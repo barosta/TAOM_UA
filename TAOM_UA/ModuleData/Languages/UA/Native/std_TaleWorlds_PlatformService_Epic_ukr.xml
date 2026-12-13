@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="BJ1626h7" text="Не вдалося ініціалізувати платформу Epic: {FAILREASON}."/>
+    <string id="KoKdRd1u" text="Не вдалося ввійти в Epic"/>
+    <string id="oGIdsL8h" text="Не вдалося отримати токен"/>
+  </strings>
+</base>

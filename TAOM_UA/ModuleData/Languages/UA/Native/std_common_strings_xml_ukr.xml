@@ -1,0 +1,1892 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="028iCb8B" text="{.FA}Джітея{.n}"/>
+    <string id="02c5bQSM" text="Скасувати"/>
+    <string id="03mPaWum" text="{.NI}Королівство"/>
+    <string id="05w8Tl7n" text="Степ"/>
+    <string id="08aYzc2F" text="{.MA}Староста"/>
+    <string id="09gOOa0h" text="{.MA}Рейнджер"/>
+    <string id="0a6Vz7wi" text="{.MI}Шкіряний{.aj} {.MI}табард{.nn}"/>
+    <string id="0B27RrYJ" text="{.FI}Баттанія{.n}"/>
+    <string id="0cQ3jk43" text="{.MI}Китовий{.aj} {.MI}жир{.nn}{@Plural}{.FI}Бочки{.nnp} китового жиру{\@}"/>
+    <string id="0CQgia2a" text="{.MA}Кулхарн{.n}"/>
+    <string id="0cZmKO76" text="Місто, відоме сьогодні як Шарас, традиційно вважають першою кальрадійською колонією на узбережжі їхнього нового континенту. За розквіту Імперії, коли столицю перенесли на північ до Паравеноса, Шарасея залишалася ключовим осередком мореплавства й торгівлі, а імперські аристократи будували літні маєтки на теплих берегах сусідньої затоки та ходили на прогулянкових човнах довкола її островів. Коли прийшли вландійці, Шарас потрапив до рук безжального Дому дей Кортайн, а його багатства фінансують їхні амбіції."/>
+    <string id="0DMM0agr" text="Вплив на воїнів дальнього бою"/>
+    <string id="0e17RZrZ" text="{.MI}Самостріл{.nn}"/>
+    <string id="0hHaefoK" text="{.FA}Діфа{.n}"/>
+    <string id="0HTNYQz2" text="Перемкнути"/>
+    <string id="0oGz5rVx" text="Чесність"/>
+    <string id="0OrIliBh" text="{.MA}Вепр"/>
+    <string id="0rBsbw1T" text="Без ефекту"/>
+    <string id="0SpLcthg" text="{.FI}Шипаста{.aj} {.FI}дубина{.nn} горців"/>
+    <string id="0SsLGsXk" text="{.NI}Довге{.aj} {.NI}вбрання{.nn} з підкладкою"/>
+    <string id="0xC75dN6" text="{.MI}Ворожий{.aj} {.MI}загін{.nn}"/>
+    <string id="0XEaaoah" text="{.FA}Розазія{.n}"/>
+    <string id="11KckWau" text="{.FA}Мітара{.n}"/>
+    <string id="1bdDdwub" text="{.MI}Шолом{.nn} з наносником поверх кольчуги"/>
+    <string id="1Bm1Wk1v" text="{.FI}Піхота"/>
+    <string id="1BXuUR3s" text="{.MI}Довгий{.aj} {.MI}гамбезон{.nn} піхотинця"/>
+    <string id="1cKxsHSh" text="{.MA}Пентон{.n}"/>
+    <string id="1CPdu9K0" text="{.MI}Камінь"/>
+    <string id="1cYka5tR" text="{.FI}Хутряна{.aj} {.FI}безрукавка{.nn}"/>
+    <string id="1GpTOIqU" text="{.FI}Капеліна{.nn} поверх підбитого койфа"/>
+    <string id="1ImuW3My" text="Куяз колись був купецькою республікою, що панувала над торгівлею між західним океаном і Перасським морем, розмовляючи нині майже зниклою канніцькою мовою, спорідненою з нахасавійською. Але імперська гегемонія поволі задушила його торгівлю, і владу перебрали найманці з Нахаси. Час від часу він опинявся під імперським ярмом, та нині є коштовним володінням Бану Гульян — провідного клану асерайського султанату."/>
+    <string id="1IpNoNL4" text="Віддати швартови"/>
+    <string id="1JlzQIXE" text="Вимк."/>
+    <string id="1jqxlEkT" text="{.FI}Спеції{.nnp}{@Plural}{.MI}Мішки{.nnp} спецій{\@}"/>
+    <string id="1r0tDsrR" text="В атаку!"/>
+    <string id="1sbJQR4H" text="{.MA}Грабіжники{.nnp}"/>
+    <string id="1sJcKkVP" text="{.FI}Гарда"/>
+    <string id="1zFYpSSY" text="{.FI}Оздоблена{.aj} {.FI}сталева{.aj} {.FI}шапка{.nn} з тороками та нащічниками"/>
+    <string id="20moIxs1" text="{.FI}Капеліна{.nn} поверх шнурованого койфа"/>
+    <string id="22a9fyiQ" text="{.MA}Батько"/>
+    <string id="275LD0Gh" text="{.MA}Працівник крамниці"/>
+    <string id="2AcfBbCR" text="{.FI}Військова{.aj} {.FI}туніка{.nn}"/>
+    <string id="2awf1tei" text="Податок"/>
+    <string id="2Bh8DS8S" text="{.FA}Сіга{.n}"/>
+    <string id="2bHoiaoe" text="Збільшена шкода проти кінноти"/>
+    <string id="2cSOn9qb" text="{.MI}Гамбезон{.nn} поверх кольчуги"/>
+    <string id="2fYYfHUI" text="{.FA}Мартіра{.n}"/>
+    <string id="2I2uKJlw" text="Милосердя"/>
+    <string id="2iDtlgM0" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} воєначальника"/>
+    <string id="2m1kWsao" text="{.MI}Шкіряний{.aj} {.MI}шолом{.nn} із заклепками поверх тонкої шкіри"/>
+    <string id="2MdVVkVL" text="{.FI}Капеліна{.nn} поверх підбитого койфа"/>
+    <string id="2N0ZP2GB" text="{.MI}Шолом{.nn} з тюрбаном і койфом"/>
+    <string id="2NR2E663" text="{.MI}Пальмовий{.aj} {.MI}сад{.nn}"/>
+    <string id="2OJEyP0d" text="{.MA}Дасіс{.n}"/>
+    <string id="2OqAomZy" text="{.MA}Орагур{.n}"/>
+    <string id="2oy7atk6" text="{.FA}Лундана{.n}"/>
+    <string id="2qisE5ys" text="{.FI}Капеліна{.nn} поверх підбитого ковпака"/>
+    <string id="2wclahIJ" text="Метання"/>
+    <string id="2XEbqNQz" text="{.FI}Оздоблені{.aj} {.FI}імперські{.aj} {.FI}латні{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="2YYRyrOO" text="Піти..."/>
+    <string id="2ZarUUbw" text="{KILLERPLAYERNAME} вбив {KILLEDPLAYERNAME}!"/>
+    <string id="2zcrC0h1" text="Ігровий процес"/>
+    <string id="35IHscBa" text="ВОРОГ"/>
+    <string id="3aOIY6wl" text="{.FI}Соляна{.aj} {.FI}копальня{.nn}"/>
+    <string id="3bqwOJ8z" text="{.FI}Хутряна{.aj} {.FI}шапка{.nn} з загнутими полями"/>
+    <string id="3CpNUnVl" text="Скасувати"/>
+    <string id="3DV3GoHb" text="{.MI}Гостроверхий{.aj} {.MI}сервельєр{.nn} з кольчугою"/>
+    <string id="3eb3ZyiU" text="{.MI}Відмінний{.aj} {.MI}лук{.nn}"/>
+    <string id="3iq3rOh8" text="{.FI}Капеліна{.nn} поверх лицарського койфа"/>
+    <string id="3lauB1HH" text="{.MI}Бронзовий{.aj} {.MI}ламелярний{.aj} {.MI}жилет{.nn} поверх гамбезона"/>
+    <string id="3o9AO00M" text="Сервер заповнений."/>
+    <string id="3PzgpFGq" text="Нейтральний"/>
+    <string id="3RBVn5yi" text="{.MA}Зорос{.n}"/>
+    <string id="3sRdGQou" text="Піти"/>
+    <string id="3syV6ymi" text="Дробильний"/>
+    <string id="3UxfT9Bu" text="{.MI}Шкіряний{.aj} {.MI}ковпак{.nn} з обмоткою"/>
+    <string id="3VosbFR0" text="{.MA}Вландійський{.aj} {.MA}чемпіон{.nn}"/>
+    <string id="3Y5dudW9" text="{.FA}Альда{.n}"/>
+    <string id="3Yax10rQ" text="Ну, можливо, в тих легендах щось є, бо я добре нажився й зробив свого господаря дуже багатим. Імперський закон тепер постановляє, що людям не дозволено вбивати на арені, та ніхто не пхає носа в те, що відбувається на приватних розвагах багатіїв, і понад два десятки моїх товаришів-рабів напевно відчули мій клинок у грудях."/>
+    <string id="3Z91Nxbf" text="{.MI}Спангенгельм{.nn} зі шкірою"/>
+    <string id="45kZUyjh" text="{.FI}Оливки{.nnp}{@Plural}{.FI}Бочки{.nnp} оливок{\@}"/>
+    <string id="46orXtt0" text="{.FI}Лісові{.aj} {.FI}шати{.nnp}"/>
+    <string id="4AfHO0BA" text="{.FI}Безрукавна{.aj} {.FI}хутряна{.aj} {.FI}броня{.nn} із заклепками"/>
+    <string id="4B2i8oxo" text="{.MI}Кафтан{.nn} із дзеркальним поясом"/>
+    <string id="4BfbPgkY" text="{.MI}Сервельєр{.nn} з наносником поверх підбитого ковпака"/>
+    <string id="4C4WiTb2" text="{.MA}Варяг{.nn}"/>
+    <string id="4cHMe6H2" text="{.MI}Оздоблений{.aj} {.MI}гауберк{.nn}"/>
+    <string id="4cU98rkg" text="Переплавлення"/>
+    <string id="4Dd2xgPm" text="Вага"/>
+    <string id="4eOHPops" text="{.FI}Міцна{.aj} {.FI}луската{.aj} {.FI}броня{.nn}"/>
+    <string id="4gOGGbeQ" text="Користувацька битва"/>
+    <string id="4HcrY0S2" text="{.FI}Шкіряні{.aj} {.FI}рукавиці{.nnp} з хутряною облямівкою"/>
+    <string id="4IuXGSdc" text="Очки міцності стін"/>
+    <string id="4kvKQuXM" text="{.FI}Шкури{.nnp}{@Plural}{.MI}Вози{.nnp} шкур{\@}"/>
+    <string id="4KYF5iCd" text="{.FI}Багатошарова{.aj} {.FI}шкіряна{.aj} {.FI}туніка{.nn}"/>
+    <string id="4lEEqyCg" text="{.MA}Джакоріос{.n}"/>
+    <string id="4MwHbMFs" text="{.MA}Карфід{.n}"/>
+    <string id="4n6n3KL7" text="{.MI}Пустельний{.aj} {.MI}головний{.aj} {.MI}убір{.nn}"/>
+    <string id="4NaOKslb" text="-"/>
+    <string id="4pqIsPhp" text="{.MI}Короткий{.aj} {.MI}підбитий{.aj} {.MI}кафтан{.nn}"/>
+    <string id="4PrfimcK" text="Значок"/>
+    <string id="4Skg9QhO" text="{.MI}Требушет{.nn}"/>
+    <string id="4UNOQQRa" text="Місто, яке хузаїти звуть Аккалат — Білою фортецею, — звів грізний падишах Гоштар під час однієї зі своїх чергових спроб підкорити Девсег. Десятиліттями священний вогонь, що палав на верхівці цитаделі, символізував його зверхність над тутешніми племенами. Та володіння падишаха, як і Імперія, нині обороняються й відступили на схід. Тепер на його місці майорять ханські прапори з кінськими хвостами."/>
+    <string id="4wdgiTta" text="{.MI}Серп{.nn}"/>
+    <string id="4YfjgtO2" text="Передати воїнів"/>
+    <string id="4YTJJaTG" text="{.FI}Важка{.aj} {.FI}шабля{.nn}"/>
+    <string id="4YxbZlbi" text="{.MI}Черевики{.nnp} з обмотками"/>
+    <string id="51EcVnzd" text="{.MI}Шолом{.nn} із забралом поверх шнурованого койфа"/>
+    <string id="564PHXk3" text="{.FI}Оздоблена{.aj} {.FI}шкіряна{.aj} {.FI}збруя{.nn}"/>
+    <string id="5ac8Boz1" text="{.FI}Дошки{.nnp}{@Plural}{.MI}Вози{.nnp} дощок{\@}"/>
+    <string id="5c4cHL9Z" text="{.FI}Бойова{.aj} {.FI}корона{.nn} хузаїтів"/>
+    <string id="5DSafcSC" text="{.MA}Конане{.n}"/>
+    <string id="5EiKEdi5" text="{.MA}Доріон{.n}"/>
+    <string id="5eTb2xr7" text="{.MA}Саніон{.n}"/>
+    <string id="5j6mIuu1" text="Що? Я не розумію."/>
+    <string id="5k4dxUEJ" text="{.MA}Воїни{.nnp}"/>
+    <string id="5LpufKs7" text="За мною"/>
+    <string id="5MH4xtlD" text="{.MA}Гуннар{.n}"/>
+    <string id="5n4rWI9T" text="{.MI}Шипастий{.aj} {.MI}шолом{.nn} з личиною"/>
+    <string id="5nEh20ju" text="{.MA}Василопс{.n}"/>
+    <string id="5rj7xQE4" text="{.MI}Лук{.nn}"/>
+    <string id="5siAbi69" text="Му Торере"/>
+    <string id="5sMBbn7y" text="Обчислення"/>
+    <string id="5SpYVtie" text="Ротае — колишнє палаїцьке городище під тінню базальтової плити гори Ерітріс, колись відоме як Роташ. Воно впало перед Імперією невдовзі після Лагети. Місцевий палаїцький вождь, почувши, що сталося з його сусідом, зарізав з десяток імперських громадян, які перебували під його захистом. Каральну колону, що взяла Роташ і спалила його дощенту, очолив дивакуватий довговолосий генерал Сарапіос. «Лагету ми взяли підступом, але з малим кровопролиттям. Роташ — чесно, та з великим кровопролиттям», — нібито сказав він потому. «Обидва запам’ятають як пляму на нашому імені. Переможця завжди звинувачують, зате золото лишається йому»."/>
+    <string id="5tbWdY1j" text="Аватар"/>
+    <string id="5Unqsx3N" text="Підтвердити"/>
+    <string id="5VzWRMTn" text="{.MA}Артімендрос{.n}"/>
+    <string id="5Xoilj6r" text="Крик"/>
+    <string id="5yFy4U4i" text="{.MA}Морінон{.n}"/>
+    <string id="66Mzk0NZ" text="{.MI}Чагарник{.nn}"/>
+    <string id="6bx9IhpD" text="Покращення"/>
+    <string id="6CMYwYai" text="{.MI}Почорнілий{.aj} {.MI}плащ{.nn}"/>
+    <string id="6Db7aDbF" text="{.FI}Стріли{.nnp} для балісти"/>
+    <string id="6Dk7LClc" text="{.MI}Розкішний{.aj} {.MI}тюрбан{.nn} поверх шолома"/>
+    <string id="6fA31IxF" text="{.MI}Важкий{.aj} {.MI}кольчужний{.aj} {.MI}жилет{.nn}"/>
+    <string id="6GSXsdeX" text="Швидкість"/>
+    <string id="6hwZwODh" text="{.FI}Глефа{.nn}"/>
+    <string id="6LMiTKZz" text="{.MA}Ламенон{.n}"/>
+    <string id="6n44BIll" text="{.MI}Гостроверхий{.aj} {.MI}сервельєр{.nn} поверх шнурованого койфа"/>
+    <string id="6nQR7yYF" text="Почати"/>
+    <string id="6vtmYjTW" text="{.FA}Йоланна{.n}"/>
+    <string id="6wZUG0ev" text="{.NI}Ворота{.nnp}"/>
+    <string id="6XxiMU52" text="{.MI}Шкіряний{.aj} {.MI}табард{.nn} поверх кольчуги"/>
+    <string id="79ElOr2x" text="{.MA}Торговець кіньми"/>
+    <string id="7b8Cwogx" text="{.MI}Акетон{.nn}"/>
+    <string id="7D3jvAfS" text="{.MI}Ковпак{.nn} зі шкури"/>
+    <string id="7dAy51ln" text="{.MI}Сервельєр{.nn} поверх лицарського койфа"/>
+    <string id="7EAEIUIY" text="{.FI}Важка{.aj} {.FI}кільчаста{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="7HbspP6x" text="{.FI}Оздоблена{.aj} {.FI}луската{.aj} {.FI}броня{.nn} легіонера"/>
+    <string id="7k9izAvC" text="{.NI}Скольдерброда{.n}"/>
+    <string id="7LmUe8fQ" text="{.MI}Менавліон{.nn}"/>
+    <string id="7MkoLtWC" text="{.FI}Сокира{.nn}"/>
+    <string id="7Q8ufo5X" text="Кораблі"/>
+    <string id="7qySRF2T" text="Пінг"/>
+    <string id="7UkzXWTQ" text="{.MA}Осаріос{.n}"/>
+    <string id="7XTkTi9B" text="{PLAYER_LITTLE_SISTER.NAME} — молодша сестра {PLAYER.LINK}."/>
+    <string id="7Xynf4IA" text="Захист рук"/>
+    <string id="7yaDnyKb" text="Додаткового впливу від переваги немає."/>
+    <string id="7zCPG8TR" text="{.MI}Гак{.nn}"/>
+    <string id="8ba4tpRU" text="{.MA}Джавваль{.n}"/>
+    <string id="8dDNWHR4" text="{.MI}Прихисток{.n}"/>
+    <string id="8hDoWBIa" text="{.FI}Сорочка{.nn} простолюдина"/>
+    <string id="8HMyTKF6" text="{.MA}Вландійці{.nnp}"/>
+    <string id="8nNLS96w" text="{.MI}Посилений{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="8nObGQqW" text="{.FI}Ромфея{.nn}"/>
+    <string id="8OIwHZF1" text="{.FI}Схованка{.nn}"/>
+    <string id="8OkPHu4f" text="Ні"/>
+    <string id="8SNS2wF9" text="{.MI}Тюрбан{.nn}"/>
+    <string id="8tHbqjmB" text="{.MI}Гостроверхий{.aj} {.MI}хутряний{.aj} {.MI}каптур{.nn}"/>
+    <string id="8uBew3nD" text="{.MI}Наручі{.nnp} із заклепками"/>
+    <string id="8UBfIenN" text="Звичайний"/>
+    <string id="8ZNOgT8Z" text="{BONUS_AMOUNT}% до шкоди в ближньому бою для воїнів у вашому строю."/>
+    <string id="915frsPd" text="{.FA}Корена{.n}"/>
+    <string id="927d3urB" text="{.MI}Дерев'яний{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="9aboazgu" text="Лінія"/>
+    <string id="9aehD627" text="{.FI}Розкішна{.aj} {.FI}туніка{.nn}"/>
+    <string id="9BENgwRK" text="{.FI}Капеліна{.nn} поверх шнурованої тканини"/>
+    <string id="9cDw6vPF" text="{.MA}Кадоменос{.n}"/>
+    <string id="9cHyHQ7a" text="{.MI}Ламелярні{.aj} {.MI}пластинчасті{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="9CnRKZOb" text="{KILLEDPLAYERNAME} вибув!"/>
+    <string id="9Eyd2qGo" text="{.MI}Посилені{.aj} {.MI}замшеві{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="9FgxK9se" text="{.MI}Високий{.aj} {.MI}шолом{.nn}"/>
+    <string id="9jSxo790" text="Реалістичний"/>
+    <string id="9pgOGq7X" text="Журнал"/>
+    <string id="9RZLSV3E" text="{BONUS_AMOUNT}% до шкоди від воїнів ближнього бою у вашому строю проти кінноти."/>
+    <string id="9sokmYMZ" text="{.MA}Падмос{.n}"/>
+    <string id="9TGLirQf" text="Коло"/>
+    <string id="9xyXdX4I" text="{.MA}Тарос{.n}"/>
+    <string id="9ZyXl25X" text="секунда"/>
+    <string id="a0MVffcN" text="{.MI}Задній{.aj} {.MI}провулок{.nn}"/>
+    <string id="a1BGHdaU" text="{.FI}Захисні{.aj} {.FI}обмотки{.nnp} для рук"/>
+    <string id="A1zFbFta" text="{.MI}Посилений{.aj} {.MI}плаский{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="a2ajWcI3" text="{.FA}Вірія{.n}"/>
+    <string id="A38xbjqm" text="Вступити в бій"/>
+    <string id="a3Vc59WV" text="Зменшена отримувана шкода від атак у ближньому бою"/>
+    <string id="A6llHL9s" text="{.MI}Довгий{.aj} {.MI}лук{.nn} низин"/>
+    <string id="a6qaFH7L" text="{.FA}Герена{.n}"/>
+    <string id="A8MJWbhf" text="{.MI}Шолом{.nn} із забралом поверх підбитої тканини"/>
+    <string id="a8ycVmwU" text="{.MI}Бердиш{.nn}"/>
+    <string id="AAqB4QxB" text="{.MA}Борту{.n}"/>
+    <string id="AB1mV5Pg" text="{.FI}Капеліна{.nn} поверх шнурованого койфа"/>
+    <string id="abbALYlp" text="{.FI}Баліста{.nn}"/>
+    <string id="abCBBVaU" text="{.MA}Ромунд{.n}"/>
+    <string id="AbEh2y8o" text="Зберегти та вийти"/>
+    <string id="AccBcEIt" text="{.FA}Зоана{.n}"/>
+    <string id="aClquusd" text="Кількість воїнів"/>
+    <string id="acp2IcMs" text="{.MA}Кротор{.n}"/>
+    <string id="AdafHtud" text="{.MI}Гостроверхий{.aj} {.MI}шолом{.nn} поверх кольчужного койфа"/>
+    <string id="ADJBbfbQ" text="{.NI}Хутро{.nn}{@Plural}{.MI}Тюки{.nnp} хутра{\@}"/>
+    <string id="AdK4Ilzw" text="{.FA}Чалія{.n}"/>
+    <string id="Ae9L1a9g" text="{.FI}Кувалда{.nn}"/>
+    <string id="aeLgc0cU" text="{.MA}Актон{.n}"/>
+    <string id="aeouhelq" text="Так"/>
+    <string id="aezwJGvY" text="{.MA}Ченон{.n}"/>
+    <string id="aGbTPme1" text="{.FI}Коса{.nn}"/>
+    <string id="agn93v7y" text="{.MA}Йориг{.n}"/>
+    <string id="agqzAXa9" text="{.MI}Шолом{.nn} із забралом поверх підбитого койфа"/>
+    <string id="ahiBhAqU" text="Броня"/>
+    <string id="Ai7qIb9I" text="{.MI}Малий{.aj} {.MI}трикутний{.aj} {.MI}щит{.nn}"/>
+    <string id="AIh1Ik4A" text="Кальрадійська імперія"/>
+    <string id="aIkffnN6" text="Персонажі"/>
+    <string id="ajKnHI1s" text="Зробити знімок"/>
+    <string id="AK0lNDmN" text="{.MI}Інкрустований{.aj} {.MI}бойовий{.aj} {.MI}вінець{.nn} з плюмажем"/>
+    <string id="alMmQrhK" text="Мораль загону"/>
+    <string id="ALWqXMiP" text="Так. Я не сумніваюся."/>
+    <string id="AmBEgOyq" text="Ясно..."/>
+    <string id="AmbKQ7LT" text="Передати"/>
+    <string id="anHqaNK0" text="{.FA}королева"/>
+    <string id="AobNdBBU" text="{.NI}Дешеве{.aj} {.NI}лахміття{.nn}"/>
+    <string id="aOn6pa0D" text="Саргот — поширена назва для пагорбів, мисів, островів та інших зручних для оборони місць у західній Кальрадії. Вона походить від укріпленого табору маса — племені, союзного вландійцям, що приєдналося до їхнього вторгнення. Хоч маса згодом рушили далі, їхня присутність часто була настільки травматичною для краю, що назва зберігалася ще довго після їхнього відходу. Цей Саргот насправді заснували на руїнах імперського міста, яке заселили вландійці, і він витіснив із пам’яті громаду, що жила тут раніше."/>
+    <string id="aoPbMKwB" text="{.MI}Пір'яний{.aj} {.MI}спангенгельм{.nn} поверх кольчуги"/>
+    <string id="aOwcs7Un" text="{.FI}Капеліна{.nn} поверх шкіри"/>
+    <string id="ap1wEfdW" text="V"/>
+    <string id="AP9bKYTb" text="Відображення курсора"/>
+    <string id="ApD0xQXT" text="{STR1}: {STR2}"/>
+    <string id="aQeOcLX4" text="{.FI}Дворога{.aj} {.FI}бронзова{.aj} {.FI}корона{.nn}"/>
+    <string id="aQN4Dlx2" text="{.MI}Важкий{.aj} {.MI}акетон{.nn}"/>
+    <string id="ar2Y8Xs9" text="{LEFT}:"/>
+    <string id="ArbBALwc" text="{.MI}Рицарський{.aj} {.MI}шолом{.nn} з бронзовим забралом"/>
+    <string id="ArPvuBYK" text="{.MI}Плетений{.aj} {.MI}тюрбан{.nn}"/>
+    <string id="aseraifaction" text="{.MI}Султанат{.nn} асераїв"/>
+    <string id="aseraimembers" text="{.MI}Султанат{.nn} асераїв"/>
+    <string id="aSNUtnbH" text="{.MA}Темун{.n}"/>
+    <string id="at4MdVBJ" text="{.MA}Фатід{.n}"/>
+    <string id="aVGSZhCN" text="{.FI}Павеза{.nn}"/>
+    <string id="AVoWvlue" text="{RANK} ({NUMBER})"/>
+    <string id="Avy8Gua1" text="Переваги"/>
+    <string id="Awc23bFS" text="{.MA}Мародер"/>
+    <string id="awQrcrt2" text="{.FI}Кераміка{.nn}{@Plural}{.FI}Ящики{.nnp} кераміки{\@}"/>
+    <string id="axaK9y6E" text="{.MI}Закритий{.aj} {.MI}рицарський{.aj} {.MI}шолом{.nn}"/>
+    <string id="Axe5FkET" text="{.MA}Талісон{.n}"/>
+    <string id="aXjlMBiE" text="{.FI}Облогова{.aj} {.FI}вежа{.nn}"/>
+    <string id="aYLCCpS4" text="{.MI}Північний{.aj} {.MI}закритий{.aj} {.MI}шолом{.nn} воєначальника"/>
+    <string id="aYoIrpe0" text="{.FI}Кольчужні{.aj} {.FI}поножі{.nnp} з ременями"/>
+    <string id="Ayrvf5yp" text="Вбити"/>
+    <string id="aZxHIra4" text="Слава"/>
+    <string id="b1pqUQju" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх підбитої тканини"/>
+    <string id="b2aRoXsb" text="{.FA}Тесса{.n}"/>
+    <string id="b2d9BYxT" text="{.FA}Свана{.n}"/>
+    <string id="b2EDkbhD" text="{.FI}Наручі{.nnp} з обмотками"/>
+    <string id="B41vvGuo" text="Неприпустима клавіша"/>
+    <string id="b4lDDcli" text="{.FI}Родина{.nn}"/>
+    <string id="B8p6E8GJ" text="{.MI}Табар"/>
+    <string id="BAaS5Dkc" text="Застосувати"/>
+    <string id="BANC61K5" text="Попередній персонаж"/>
+    <string id="BavVxSoC" text="{.MI}Дешевий{.aj} {.MI}кольоровий{.aj} {.MI}одяг{.nn}"/>
+    <string id="BbhGL8XT" text="{.MI}Бригантинний{.aj} {.MI}жилет{.nn}"/>
+    <string id="bC5aMfG0" text="Села"/>
+    <string id="BC7n6qxk" text="ГРАВЕЦЬ"/>
+    <string id="BCy1KpvR" text="{.MA}Лакаліон{.n}"/>
+    <string id="bDfKz5SZ" text="{.FI}Праща{.nn}"/>
+    <string id="bDMmX9YI" text="{.MA}Луїчан{.n}"/>
+    <string id="bdpjqoGe" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх кольчуги"/>
+    <string id="beg6guIH" text="{.MI}Плащ{.nn} з вовчої шкури"/>
+    <string id="beMSPAOG" text="{.MI}Шкіряний{.aj} {.MI}шолом{.nn} із заклепками поверх головної хустки"/>
+    <string id="bF7HmNGQ" text="{.MI}Ханат{.nn} хузаїтів"/>
+    <string id="bfQLwMUp" text="Клани"/>
+    <string id="bgjiFSHZ" text="{.MA}Баттанійці{.nnp}"/>
+    <string id="bHbR5Mgy" text="{.MA}Лосіс{.n}"/>
+    <string id="BhiOmgst" text="Під облогою"/>
+    <string id="bHTdXTwC" text="{.FA}Аларі{.n}"/>
+    <string id="bHx8jaeI" text="{.MA}Воїн"/>
+    <string id="bih4MD9a" text="Меню паузи"/>
+    <string id="bIiBytSB" text="{.MA}Лучники{.nnp}"/>
+    <string id="billionabbr" text="млрд"/>
+    <string id="bjJkW9dO" text="Переглянути профіль"/>
+    <string id="bKBa7ahF" text="{.FI}Довга{.aj} {.FI}проста{.aj} {.FI}роба{.nn}"/>
+    <string id="BKeTUf9V" text="Рух камери"/>
+    <string id="bkysJj7F" text="{.FI}Облогова{.aj} {.FI}зброя{.nn}"/>
+    <string id="Bl72Ribb" text="{.MI}Підбиті{.aj} {.MI}шкіряні{.aj} {.MI}наплічники{.nnp}"/>
+    <string id="BlidMNGT" text="Відносини"/>
+    <string id="bLXleed8" text="Персонаж гравця"/>
+    <string id="bmHAYBwX" text="{.FA}Катіла{.n}"/>
+    <string id="BNnLbOkN" text="{.FA}Адінея{.n}"/>
+    <string id="bNnQt4jN" text="{.MA}Коваль{.nn}"/>
+    <string id="BNuZ6nvd" text="{.FA}Данірія{.n}"/>
+    <string id="BPPG2XF7" text="{.FI}Пшенична{.aj} {.FI}ферма{.nn}"/>
+    <string id="bpYLTRTL" text="{.MA}Норди{.nnp}"/>
+    <string id="bQKbW8Tx" text="{.FA}Тасина{.n}"/>
+    <string id="BrjpmaJH" text="Програні ігри"/>
+    <string id="BryUh6yQ" text="{.MI}Сталевий{.aj} {.MI}ковпак{.nn}"/>
+    <string id="bsabIdYm" text="{.FI}Дворучна{.aj} {.FI}сокира{.nn}"/>
+    <string id="Bt82dbKu" text="Місткість палуби"/>
+    <string id="btoJTO9G" text="{.FI}Сокира{.nn} грабіжника"/>
+    <string id="bTUGfbH5" text="{.MI}Міцний{.aj} {.MI}гамбезон{.nn}"/>
+    <string id="bubcrmTC" text="{.MI}Шолом{.nn} з наносником поверх підбитої тканини"/>
+    <string id="bV75iwKa" text="Зберегти"/>
+    <string id="bVAPtfVG" text="{.MA}Чамбуї{.n}"/>
+    <string id="BVNCWAai" text="{.MA}Екаранд{.n}"/>
+    <string id="bVzkrtUc" text="{.MI}Пугіо{.nn}"/>
+    <string id="bWb245zO" text="{.MA}Волеос{.n}"/>
+    <string id="bxa4JHlU" text="{.MI}Шкіряні{.aj} {.MI}наручі{.nnp} із заклепками"/>
+    <string id="bXJLb0BE" text="Гібридний"/>
+    <string id="bY9U7w1Q" text="{.MI}Меч{.nn}"/>
+    <string id="ByxdPJzA" text="{.FI}Хутряна{.aj} {.FI}шапка{.nn} з вухами"/>
+    <string id="bz5lXkHS" text="{.MI}Короткий{.aj} {.MI}підбитий{.aj} {.MI}кафтан{.nn} без рукавів"/>
+    <string id="bz7Glmsm" text="Навички"/>
+    <string id="bzr6vtXi" text="{.MI}Важкий{.aj} {.MI}менавліон{.nn}"/>
+    <string id="c2pdihCB" text="Каравани"/>
+    <string id="C4n1rgBC" text="{.FA}Сіга{.n}"/>
+    <string id="C4qjBqLO" text="{.MA}Стургійці{.nnp}"/>
+    <string id="c7UNJSNi" text="{.MI}Плетені{.aj} {.MI}шкіряні{.aj} {.MI}наплічники{.nnp}"/>
+    <string id="C8bVbM65" text="{.FI}Туніка{.nn} зі шкіряним жилетом"/>
+    <string id="CAO0bycV" text="{.FI}Важка{.aj} {.FI}туніка{.nn}"/>
+    <string id="captainasleader" text="{.MA}Капітан{.nn}"/>
+    <string id="cbnvgVhH" text="{.MA}Грабіжник{.nn}"/>
+    <string id="CBUdkmIw" text="{.MI}Кольоровий{.aj} {.MI}кафтан{.nn}"/>
+    <string id="CbxLZdVg" text="{.MA}Лікос{.n}"/>
+    <string id="cBZ6OlKW" text="{.MI}Дротик{.nn}"/>
+    <string id="CcWpkREW" text="{.FI}Важка{.aj} {.FI}кольчужна{.aj} {.FI}сорочка{.nn} з широким поясом"/>
+    <string id="cDetN1Ao" text="{.MI}Саморобний{.aj} {.MI}краплеподібний{.aj} {.MI}тренувальний{.aj} {.MI}щит{.nn}"/>
+    <string id="cdmrCQfC" text="{.MA}Гурунаг{.n}"/>
+    <string id="cEhDJAQp" text="{.MI}Гамбезон{.nn} піхотинця з полами"/>
+    <string id="CePmep0z" text="{.MA}Браконьєр{.nn}"/>
+    <string id="Ch5NpCd0" text="Збільшена шкода дальнього бою"/>
+    <string id="CH9ZYhWk" text="Дуже легко (-50% шкоди)"/>
+    <string id="CIDdPt1I" text="{.FI}Бронзова{.aj} {.FI}ламелярна{.aj} {.FI}броня{.nn} поверх кольчуги"/>
+    <string id="cjH1WFwy" text="{.FI}Шапка{.nn} з хутряною облямівкою"/>
+    <string id="cjhhuTZD" text="{.FI}Ламелярна{.aj} {.FI}броня{.nn} з вичиненої шкіри"/>
+    <string id="cK5DE88I" text="Н/Д"/>
+    <string id="cL1lO5iP" text="{.MA}Ергеон{.n}"/>
+    <string id="CLTk2CMs" text="{.MI}Гамбезон{.nn} піхотинця з ременями"/>
+    <string id="CLYcnUra" text="{.FI}Шкіряна{.aj} {.FI}кіраса{.nn} з поясом"/>
+    <string id="cMdtLfGB" text="{.FI}Шати{.nnp} з китицями"/>
+    <string id="cOgmdp9e" text="Відхилити"/>
+    <string id="Cp7dI87a" text="{.MI}Авангард{.nn}"/>
+    <string id="cPbHqGrI" text="Викинути гравця"/>
+    <string id="CPI0wkaZ" text="{.MI}Арбалет{.nn} з гікорі"/>
+    <string id="CS4unEGi" text="{.MA}Бетаг{.n}"/>
+    <string id="CsjtWt1g" text="{.MA}Корчмар{.nn}"/>
+    <string id="CtJPuRDa" text="{.MI}Підбитий{.aj} {.MI}шкіряний{.aj} {.MI}плащ{.nn}"/>
+    <string id="CTtjSwRb" text="Полудень"/>
+    <string id="customgamemapname" text="Карта"/>
+    <string id="customgametitle" text="Карта"/>
+    <string id="CvVJyKYA" text="{.FA}Телея{.n}"/>
+    <string id="cZIhxH9e" text="{.MA}Пакаріос{.n}"/>
+    <string id="cZNA5Z6l" text="Стрій {NUMBER}"/>
+    <string id="cZzfNlxd" text="Осінь"/>
+    <string id="d0kbtGYn" text="У вас недостатньо золота."/>
+    <string id="D0SX1cFQ" text="{.MA}Лев{.nn}"/>
+    <string id="D33fIGQe" text="Не зважай."/>
+    <string id="D358wBWJ" text="{.FI}Важка{.aj} {.FI}ламелярна{.aj} {.FI}броня{.nn} поверх гауберка"/>
+    <string id="D6sMSANW" text="{.MA}Амальгун{.n}"/>
+    <string id="d8D98oFG" text="{.MA}Мелідир{.n}"/>
+    <string id="d8DrtmwP" text="{.MI}Шолом{.nn} із забралом поверх кольчужного койфа"/>
+    <string id="D9JrTpwU" text="{.MI}Загнуті{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="dacwWKE2" text="{.MI}Зношений{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="dB6cFDmz" text="/"/>
+    <string id="DbavaIis" text="{.MI}Залізний{.aj} {.MI}шолом{.nn} з наносником поверх кольчуги"/>
+    <string id="DbERaPfF" text="Швидкість руху"/>
+    <string id="Dc4ia4m9" text="{.MI}Підбитий{.aj} {.MI}ковпак{.nn}"/>
+    <string id="DeWp2GjP" text="{.MI}Щитолом{.nn}"/>
+    <string id="Dj64aJKQ" text="{.MI}Білхук{.nn}"/>
+    <string id="DJA4aQ8n" text="Спробувати абордаж"/>
+    <string id="DKqLY1aJ" text="Спорядити"/>
+    <string id="dlBFVkDj" text="Щодо завдання, яке ви мені дали..."/>
+    <string id="DM6luo3c" text="Продовжити"/>
+    <string id="DoiwC1Qa" text="{.FI}Кольчужні{.aj} {.FI}поножі{.nnp}"/>
+    <string id="DOYS7dmq" text="{.FI}Шкіряні{.aj} {.FI}наручі{.nnp} з ременями"/>
+    <string id="dPb2Vph3" text="Мої інформатори повідомлять мені, щойно ви присягнете на підтримку...[ib:normal2][if:convo_nonchalant]"/>
+    <string id="dPQGxmJ7" text="{.FI}Посилені{.aj} {.FI}кольчужні{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="Dqydb21E" text=" {PARTY_SIZE}"/>
+    <string id="DszSWnc3" text="Час доби"/>
+    <string id="DU9SofaW" text="Рубальний"/>
+    <string id="dVekhkIU" text="{.MI}Хутряний{.aj} {.MI}кожух{.nn} поверх туніки"/>
+    <string id="DvGueBrU" text="{.NI}Льон{.nn}{@Plural}{.MI}Рулони{.nnp} льону{\@}"/>
+    <string id="dwFZFQ6V" text="{.FA}Лісіка{.n}"/>
+    <string id="dWr3nuBq" text="{.MI}Посилений{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn} із залізною облямівкою"/>
+    <string id="DwzrsJxS" text="{.MA}Джаманіс{.n}"/>
+    <string id="DXczLzml" text="Стан"/>
+    <string id="dxlkHhw5" text="Виграні ігри"/>
+    <string id="Dxmq32qW" text="Натиск"/>
+    <string id="e0iDOkUq" text="{.MI}Ґусукан{.n}"/>
+    <string id="e0KdfaNe" text="Зберегти як"/>
+    <string id="e139gKZc" text="Повернутися до гри"/>
+    <string id="E1OwmQFb" text="Назад"/>
+    <string id="E31IJyqs" text="Набрати воїнів"/>
+    <string id="E3rYg96K" text="Це місце відходу на спочинок."/>
+    <string id="e4lKZhgv" text="{.FI}Шкіряні{.aj} {.FI}наручі{.nnp} з грубою обв’язкою"/>
+    <string id="E4WhEvu7" text="{.MI}Сотеріс{.n}"/>
+    <string id="e6csp4ha" text="{.MA}Степові{.aj} {.MA}бандити{.nnp}"/>
+    <string id="eALf5d30" text="Дякую!"/>
+    <string id="eb0nLx5E" text="{.MI}Султанат{.nn} асераїв"/>
+    <string id="Eb7Lgq10" text="Остікан був невеликим імперським портом, що став прихистком для мореплавців північних океанів. Багато хто з них був вправними корсарами, яких наймали імперські угруповання, щоб дошкуляти своїм ворогам під час пізніх, переривчастих громадянських воєн Імперії. Ба більше, деякі з перших вландійців, що прибули на береги Кальрадії, оселилися в задвірках цього міста й без сумніву сповістили своїх родичів про багатства, які можна здобути тут, якщо хтось наважиться на справжнє вторгнення."/>
+    <string id="ebbyLN2i" text="Міста"/>
+    <string id="ebHdQfbX" text="{.MI}Спангенгельм{.nn} з підбитою тканиною"/>
+    <string id="ebUrBmHK" text="Ціна"/>
+    <string id="ebUwP3Q3" text="Не втручайся."/>
+    <string id="ecUwABe2" text="Пустеля"/>
+    <string id="ECxiXTbF" text="{.MA}Ремісничий{.aj} {.MA}нотар{.nn}"/>
+    <string id="eEf7hE4r" text="Розсипатися"/>
+    <string id="EezWSI6v" text="{.FI}Посилена{.aj} {.FI}броня{.nn} найманця"/>
+    <string id="efW2XbK8" text="{.MI}Шолом{.nn} еміра"/>
+    <string id="EGatdCLg" text="{.FA}Алена{.n}"/>
+    <string id="egCbjHDT" text="{.MA}Семнон{.n}"/>
+    <string id="EHalkcEU" text="{.MA}Моркон{.n}"/>
+    <string id="eIws123Z" text="Захист ніг"/>
+    <string id="EJZLzhJk" text="Санеопа лежить на низькому перевалі, що веде з долини Невіс на північ до плеса Офтіс. Давні палаїцькі народи цього краю, як і баттанійці, вважали озера священними місцями, а Офтіс зокрема називали брамою до іншого світу. Метушня Санеопи, одного з головних торговельних центрів внутрішньої Кальрадії, разюче контрастує з темними й мовчазними водами внизу."/>
+    <string id="ekcBrNN1" text="{.MA}Ерен{.n}"/>
+    <string id="ELsDFwAD" text="{.NI}Вино{.nn}{@Plural}{.FI}Амфори{.nnp} вина{\@}"/>
+    <string id="eMbuGGus" text="Виберіть воїнів, що з’являться в строю."/>
+    <string id="empirefaction" text="{.FI}Імперія{.n}"/>
+    <string id="EmVbbIUc" text="Повернутися"/>
+    <string id="eN1eFdhF" text="{.FI}Оздоблена{.aj} {.FI}шкіряна{.aj} {.FI}збруя{.nn} поверх лускатої броні"/>
+    <string id="eob9goyW" text=" і"/>
+    <string id="EOplBvKz" text="{.MI}Імперський{.aj} {.MI}шолом{.nn} з плюмажем"/>
+    <string id="ePmSvu1s" text="{AMOUNT}{GOLD_ICON}"/>
+    <string id="epQYhd1A" text="Зараз не можна поговорити з героєм"/>
+    <string id="erlrhK2a" text="{.FI}Луската{.aj} {.FI}броня{.nn} воєначальника"/>
+    <string id="ErnykQEH" text="Результати"/>
+    <string id="es0Y3Bxc" text="Приєднатися"/>
+    <string id="eTw2aNV5" text="+"/>
+    <string id="Ew11a1Tx" text="{.FI}Катапульта{.nn}"/>
+    <string id="Ew69yN84" text="{.MA}Джутіс{.n}"/>
+    <string id="eWf7bFGo" text="{.FI}Хутряна{.aj} {.FI}броня{.nn} з ременем"/>
+    <string id="EWR2MNeM" text="{.MI}Шолом{.nn} з наносником та кольчугою"/>
+    <string id="ewrkbwI9" text="{.NI}Оливкові{.aj} {.NI}дерева{.nnp}"/>
+    <string id="ewSpZ10R" text="{.MI}Грубий{.aj} {.MI}підбитий{.aj} {.MI}ковпак{.nn}"/>
+    <string id="exitMenuOption" text="Вийти"/>
+    <string id="ExjMoUiT" text="{.FI}Тверда{.aj} {.FI}деревина{.nn}{@Plural}{.FI}Колоди{.nnp} твердої деревини{\@}"/>
+    <string id="EXLY9mEb" text="{.MI}Посилений{.aj} {.MI}великий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="EZ19JOGj" text="{.MI}Дім{.nn} {MENTOR.NAME}"/>
+    <string id="F13aYbuk" text="{.MA}Лаваліос{.n}"/>
+    <string id="f3hTGKIP" text="{.MA}Гаритопс{.n}"/>
+    <string id="F4xD8gjJ" text="{.FI}Франциска{.nn}"/>
+    <string id="F7JGCr9s" text="Рух"/>
+    <string id="f7vOVQb7" text="Літо"/>
+    <string id="F9HQABfN" text="{.MI}Посилений{.aj} {.MI}плетений{.aj} {.MI}квадратний{.aj} {.MI}щит{.nn}"/>
+    <string id="F9HxO1iS" text="У вас немає воїнів."/>
+    <string id="FAPHmzxQ" text="{.MI}Тауб{.nn}"/>
+    <string id="fAxjyMt5" text="Ніч"/>
+    <string id="Fb7PrJuc" text="{.MI}Шинові{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="fBAf3OWb" text="{.FI}Оздоблена{.aj} {.FI}пустельна{.aj} {.FI}бойова{.aj} {.FI}корона{.nn}"/>
+    <string id="fbCbFqyj" text="Підняти вітрила"/>
+    <string id="FClEZIkT" text="{.MA}Совос{.n}"/>
+    <string id="FDEIHpIN" text="{.FI}Дзеркальна{.aj} {.FI}бригандина{.nn}"/>
+    <string id="femalebeggar" text="{.FA}Жебрачка{.nn}"/>
+    <string id="femalechild" text="{.FA}Дитина{.nn}"/>
+    <string id="femaleinfant" text="{.NI}Немовля{.nn}"/>
+    <string id="femaleteenager" text="{.FA}Підлітка{.nn}"/>
+    <string id="fEQAPJ2e" text="{KEY} Використати"/>
+    <string id="FF3dQKc1" text="{.MA}Нетор{.n}"/>
+    <string id="ffjTMejn" text="Статистика"/>
+    <string id="fGFMqlGz" text="Стать"/>
+    <string id="fGmpS0Dr" text="{.FA}Гандарина{.n}"/>
+    <string id="FhOkxlXJ" text="{.NI}Ікло{.nn} моржа{@Plural}{.MI}Вози{.nnp} ікол моржа{\@}"/>
+    <string id="FjwRsf1C" text="{.FI}Вландія{.n}"/>
+    <string id="fk42FxCE" text="{.FI}Багатошарова{.aj} {.FI}роба{.nn}"/>
+    <string id="FKe05WtJ" text="Убивства"/>
+    <string id="FkhJz0po" text="Місце"/>
+    <string id="FktkkUMK" text="{.MI}Сталевий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="FLa5OuyK" text="Мандрівник"/>
+    <string id="FLBYsvxp" text="{.MI}Довгий{.aj} {.MI}меч{.nn}"/>
+    <string id="flctCQUT" text="Яка шляхетність. Сподіваюся, колись я зможу віддячити."/>
+    <string id="FLrdHzSf" text="{.MA}Анат{.n}"/>
+    <string id="fM9E7frB" text="Продуктивність"/>
+    <string id="fMSYE6Ii" text="За замовчуванням"/>
+    <string id="fOUsLdZR" text="{.NI}Пасовище{.nn}"/>
+    <string id="FOx5vZSJ" text="{.FI}Броньована{.aj} {.FI}ведмежа{.aj} {.FI}шкура{.nn}"/>
+    <string id="Fp68NbYO" text="Королівства"/>
+    <string id="fpdXZ0fl" text="Вербування"/>
+    <string id="fptsl0Qn" text="{.MI}Кілт{.nn} поверх пластинчастої шкіряної броні"/>
+    <string id="frBQ9mbP" text="{.FI}Південна{.aj} {.FI}Імперія{.n}"/>
+    <string id="frwBm3Oh" text="{.FI}Тканинна{.aj} {.FI}головна{.aj} {.FI}пов'язка{.nn}"/>
+    <string id="FsDZC8Yl" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} поверх кольчужного койфа"/>
+    <string id="ftM2TjQ5" text="Скасувати зміни"/>
+    <string id="fUmehyHq" text="{.FI}Плетені{.aj} {.FI}шкіряні{.aj} {.FI}наручі{.nnp}"/>
+    <string id="FUT6eXfw" text="{.FA}Феа{.n}"/>
+    <string id="FvYhaE3z" text="{.MI}Прапор{.nn}"/>
+    <string id="fwbD1Jqo" text="Купити"/>
+    <string id="FWFDkjBk" text="{.MI}Шолом{.nn} з наносником поверх шнурованого койфа"/>
+    <string id="FwIgakj8" text="Допомогти {DEFENDER}."/>
+    <string id="fwxHsC1h" text="{.MI}Короткий{.aj} {.MI}гамбезон{.nn} поверх туніки"/>
+    <string id="FxnFBhrF" text="{.MI}Краплеподібний{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="G0AWk1rX" text="{.FI}Драбина{.nn}"/>
+    <string id="g0l7W5xQ" text="{BONUS_AMOUNT}% до швидкості руху верхових тварин у вашому строю."/>
+    <string id="g51zVsKU" text="{.FI}Кольчужні{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="g5BPd0Oc" text="{.MI}Тканинний{.aj} {.MI}койф{.nn}"/>
+    <string id="G7AEWZ6c" text="{.MI}Оздоблений{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="G8FQ2exX" text="{.FI}Посилені{.aj} {.FI}латні{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="g9VIbA9s" text="{.MA}Сержант{.nn}"/>
+    <string id="GChIoZdd" text="Аскар контролює середню течію річки Дамар, що в’ється між уступами ескарпменту Джарджара. Цей край густо заселений уже тисячі років, але річка неспокійна й раз на кілька століть виходить з берегів, змиваючи все, що було до того. Остання столиця цього регіону починалася як імперський табір за часів їхнього найглибшого просування в Нахасу кілька століть тому, а після відходу легіонів її перебрали племена асераїв."/>
+    <string id="GD4aQgl7" text="{.FI}Вівця{.nn}{@Plural}{.FI}Вівці{.nnp}{\@}"/>
+    <string id="GeJobcre" text="{.MA}Сінор{.n}"/>
+    <string id="gENb9SSW" text="Вечір"/>
+    <string id="Gepa1szA" text="Мій батько був купцем. Коли він помер, то залишив дітям невеликий спадок. Більшість дісталася моїм братам. Вони вирушили на схід, до земель Падишаха, а мене лишили відповідальним за наші справи в Кальрадії. Щоб стати на місце батька й щоб інші купці ставилися до мене як до рівного, я знав, що мушу заробити багато грошей за короткий час — інакше мене просто витиснуть з ринку."/>
+    <string id="gFtu0j4T" text="{.FI}Стріли{.nnp}"/>
+    <string id="GghHAbIT" text="{.FI}Сокира{.nn}"/>
+    <string id="gHnfFi1s" text="На спочинку"/>
+    <string id="GJhRw7qb" text="{.MA}Аесос{.n}"/>
+    <string id="GkvX7z6Y" text="{.MA}Дракон{.nn}"/>
+    <string id="GM3tAYMr" text="Вчинити ворожу дію"/>
+    <string id="GmcgoiGy" text="Торгівля"/>
+    <string id="GmU1to3Y" text="Статистика"/>
+    <string id="GNdVXMue" text="{.MA}Шарф{.nn}"/>
+    <string id="GPESFoWD" text="{.MI}Онагр{.nn}"/>
+    <string id="gsVtO9A7" text="Ополчення"/>
+    <string id="GTaxqBcv" text="{.FI}Допоміжна{.aj} {.FI}броня{.nn}"/>
+    <string id="Gu0Wxxul" text="{BONUS_AMOUNT}% штрафу до влучності для воїнів дальнього бою у вашому строю."/>
+    <string id="guardnoun" text="{.MA}Вартовий{.nn}"/>
+    <string id="gUTqDROO" text="{.FI}Закрита{.aj} {.FI}головна{.aj} {.FI}хустка{.nn}"/>
+    <string id="GWaJ7Ksq" text="{.MA}Джокулос{.n}"/>
+    <string id="GXmDq2KR" text="{.FI}Ведмежа{.aj} {.FI}голова{.nn}"/>
+    <string id="gYATKZJp" text="{NUMBER}%"/>
+    <string id="gYit4RTe" text="{.MA}Еухор{.n}"/>
+    <string id="GzgUzrFY" text="{.FI}Кольчужна{.aj} {.FI}сорочка{.nn}"/>
+    <string id="GzICf27a" text="Обертати"/>
+    <string id="GZxFIeiJ" text="Рід занять"/>
+    <string id="H1emUb6k" text="Вік:"/>
+    <string id="h3yEHb4U" text="Допомогти {ATTACKER}."/>
+    <string id="H5tiRTya" text="Тренування"/>
+    <string id="h60wQVVX" text="{.FI}Піка{.nn}"/>
+    <string id="h6UXvU3B" text="{.MI}Сервельєр{.nn} з наносником поверх шнурованого койфа"/>
+    <string id="h9PP7EWc" text="{.FI}Шапка{.nn} з потиличним клапаном"/>
+    <string id="haax8kMa" text="Древкова зброя"/>
+    <string id="hab2DsOW" text="{.MI}Гірський{.aj} {.MI}кілт{.nn} поверх тартанових штанів"/>
+    <string id="HBaSQlSJ" text="{.FI}Бронзова{.aj} {.FI}шапка{.nn} з тороками та нащічниками"/>
+    <string id="hchDYAKL" text="{.MA}Списник{.nn}"/>
+    <string id="HCXHcBzT" text="{.MA}Маттіс{.n}"/>
+    <string id="hE8s9bpP" text="{.MI}Вигнутий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="hELN8VXv" text="{.FI}Порвана{.aj} {.FI}роба{.nn}"/>
+    <string id="HfuAdGQX" text="{.MA}Дестор{.n}"/>
+    <string id="HH7LDwlK" text="Перемкнути прискорення часу"/>
+    <string id="hHHEW1HN" text="Укріплення"/>
+    <string id="hIFazIcK" text="Хай буде так!"/>
+    <string id="HiSzYWeh" text="{.NI}Пиво{.nn}{@Plural}{.FI}Бочки{.nnp} пива{\@}"/>
+    <string id="HjqcmY6X" text="Заблокувати"/>
+    <string id="HkfY3Ds5" text="Захист тулуба"/>
+    <string id="HKRGEXqy" text="{.FI}Кольчуга{.nn} рейнджера"/>
+    <string id="HkwJao2z" text="{.FI}Сталева{.aj} {.FI}шапка{.nn} з тороками та нащічниками"/>
+    <string id="HMFb1gaq" text="Зрівняльний"/>
+    <string id="hNwjpCVP" text="{.FI}Повсть{.nn}{@Plural}{.MI}Рулони{.nnp} повсті{\@}"/>
+    <string id="ho5EndaV" text="Рішення"/>
+    <string id="hometab" text="Головна"/>
+    <string id="HP1GzM8l" text="{.MI}Тигель{.nn}"/>
+    <string id="hR6Zo6pD" text="Олігархічний"/>
+    <string id="hRHPPQQP" text="{.FI}Головна{.aj} {.FI}хустка{.nn} з обмоткою"/>
+    <string id="HSlPLC4m" text="{.FA}Іра{.n}"/>
+    <string id="HThruy9f" text="Резервна місткість"/>
+    <string id="hTzTMLsf" text="Дальність огляду"/>
+    <string id="hunterhorse" text="{.MI}Мисливець{.nn}"/>
+    <string id="hvcyO1P4" text="{.NI}Королівство{.nn} Нордвіґ"/>
+    <string id="HVJ9ax8Z" text="{.FI}Степова{.aj} {.FI}роба{.nn}"/>
+    <string id="HvjviTTW" text="{.FI}Сталева{.aj} {.FI}шапка{.nn} з нащічниками"/>
+    <string id="hVZo7xdk" text="Замки"/>
+    <string id="hwnp9abW" text="{.MA}Король{.nn}"/>
+    <string id="hXB6gvD2" text="{.FI}Ламелярна{.aj} {.FI}сорочка{.nn} з вичиненої шкіри"/>
+    <string id="hXijcZyp" text="{.MI}Короткий{.aj} {.MI}кафтан{.nn} з грубого сукна"/>
+    <string id="hxMpRxSX" text="{.FA}Містянка{.n}"/>
+    <string id="HXNb6Cqz" text="{.MI}Розкішний{.aj} {.MI}кафтан{.nn} із поясом"/>
+    <string id="hy7mIh48" text="{.MA}Відар{.n}"/>
+    <string id="hYgmzZJX" text="{.MI}Денари{.nnp}"/>
+    <string id="i0ELqRca" text="Врятувати"/>
+    <string id="I0vRCZ7U" text="{.FI}Лускаті{.aj} {.FI}наручі{.nnp} воєначальника"/>
+    <string id="I4bu7cLr" text="Чернетка"/>
+    <string id="I6OJtaMT" text="Ніколи"/>
+    <string id="IagYTD5O" text="Добробут"/>
+    <string id="iaUQ9lt9" text="{.MA}Інґалтер{.n}"/>
+    <string id="iAWzr8Q0" text="{.FI}Шкіряна{.aj} {.FI}броня{.nn} з накладками поверх кольчуги"/>
+    <string id="iBk2wbn3" text="Форма"/>
+    <string id="ICsecuVv" text="{.FI}Плечові{.aj} {.FI}накладки{.nnp} з вичиненої шкіри"/>
+    <string id="iD0ePqi7" text="{.FI}Шкіряні{.aj} {.FI}наручі{.nnp} на ґудзиках"/>
+    <string id="iDxygnVF" text="{.MA}Герофеон{.n}"/>
+    <string id="IE1KbkaH" text="Вантажомісткість"/>
+    <string id="IFqtwpb0" text="{.MA}Пікінер{.nn}"/>
+    <string id="IGazuB9B" text="{.MI}Шолом{.nn} з наносником та кольчугою"/>
+    <string id="IgSZcCW0" text="{.MA}Каріт{.n}"/>
+    <string id="IHKXNP9H" text="{.MA}Розпорядник{.nn} турніру"/>
+    <string id="IIMWPVhU" text="Кажуть, що внутрішнє місто Губ’яр збудоване на руїнах розкішного мисливського маєтку, який звів розпусний і жорстокий король Туран. Патріарх Асера вбив його, мстячись за поневолення своєї родини. Ця пам’ять, можливо, пояснює світогляд лютого й суворого Бану Кілд, які нині тримають замок і зневажають будь-яку легковажність. Та запах жасмину, що відчувається тут у нічних вітрах, несе в собі нотку спокуси. Саме тут герой Німр зазнав лиха: його застали в покої дівчини з Бану Кілд і лишили висіти в клітці на ринку, доки він не помер."/>
+    <string id="IJjrSbiV" text="{.MI}Рекурвний{.aj} {.MI}лук{.nn}"/>
+    <string id="iJXH3841" text="Розсипний стрій"/>
+    <string id="IK2IPJi1" text="{.FI}Сіль{.nn}{@Plural}{.MI}Мішки{.nnp} солі{\@}"/>
+    <string id="iLcfZ71B" text="Переконання"/>
+    <string id="iLD5Lkto" text="{.MI}Вогняний{.aj} {.MI}онагр{.nn}"/>
+    <string id="ILnr9eCQ" text="Двері замкнено!"/>
+    <string id="InGwtrWt" text="Вийти"/>
+    <string id="inKr3PbA" text="Армії"/>
+    <string id="iOYRpw24" text="{.MA}Ратагост{.n}"/>
+    <string id="iPx4jep6" text="Експозиція"/>
+    <string id="iqaRjMhe" text="{.MI}Почорнілі{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="ISCtxKub" text="{.MI}Шолом{.nn} морського розбійника з окулярним захистом"/>
+    <string id="ISQ0cdOc" text="{.MI}Важкий{.aj} {.MI}шолом{.nn} з наносником поверх кольчуги"/>
+    <string id="iSQTtNUD" text="Ця фракція не має такого типу воїнів."/>
+    <string id="Ita1lG33" text="{.MI}Краплеподібний{.aj} {.MI}щит{.nn} у шкіряній обв’язці"/>
+    <string id="Itv3fgJm" text="{.NI}Зерно{.nn}{@Plural}{.MI}Вози{.nnp} зерна{\@}"/>
+    <string id="IU63oxWD" text="{.MA}Джемінон{.n}"/>
+    <string id="IuWu5Bu7" text="Щедрість"/>
+    <string id="iVataLxL" text="{.FI}Шкіряні{.aj} {.FI}смужки{.nnp} поверх підбитої роби"/>
+    <string id="IX3kafcb" text="{.FI}Залізна{.aj} {.FI}шипаста{.aj} {.FI}капеліна{.nn} поверх кольчуги"/>
+    <string id="iXA5SttU" text="{.NI}Болото{.nn}"/>
+    <string id="IXeSHR2Y" text="Станьте васалом королівства в іншому проходженні, щоб розблокувати цей початок."/>
+    <string id="ixqTFMVA" text="{.MA}Кінний{.aj} {.MA}воїн{.nn}"/>
+    <string id="IXwOaa98" text="Розмір загону"/>
+    <string id="iXXTONWb" text=" ({PARTY_SIZE})"/>
+    <string id="iYCR3xuQ" text="{.NI}Князівство{.nn} Стургії"/>
+    <string id="J00AF9Qv" text="{.MI}Плетені{.aj} {.MI}шкіряні{.aj} {.MI}чоботи{.nnp}"/>
+    <string id="J1nh9YiN" text="{.MA}Атилон{.n}"/>
+    <string id="j1pFE61w" text="{.FI}Лісова{.aj} {.FI}тканинна{.aj} {.FI}броня{.nn}"/>
+    <string id="J2gvnexb" text="Пополудні"/>
+    <string id="j2IVY6G6" text="{.FI}Груба{.aj} {.FI}броня{.nn} зі шкури"/>
+    <string id="J3YHMkL3" text="{.FI}Підбиті{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="j4F7tTzy" text="Клан"/>
+    <string id="J4YgK18g" text="{.MI}Довгий{.aj} {.MI}фалькс{.nn}"/>
+    <string id="j9Weia10" text="Легко"/>
+    <string id="jaaQijQs" text="Вік"/>
+    <string id="jakLnIQv" text="{.MI}Шолом{.nn} з грубої луски"/>
+    <string id="JbTCDDb0" text="{.MI}Болт{.nn}"/>
+    <string id="JbV0WoO7" text="{.FI}Майстерна{.aj} {.FI}південна{.aj} {.FI}луската{.aj} {.FI}броня{.nn}"/>
+    <string id="JBVAeXx3" text="{.FI}Вила{.nnp}"/>
+    <string id="JCdVJYnQ" text="{.FI}Легка{.aj} {.FI}туніка{.nn}"/>
+    <string id="jCdZY3i4" text="{PERK_NAME} ({SKILL_LEVEL} - {SKILL})"/>
+    <string id="JceqNdWx" text="Делегування командування: вимк."/>
+    <string id="Jd0Kq9lD" text="{.MI}Щит{.nn}"/>
+    <string id="Jfe53wbr" text="Перемкнутися на {PROVIDER_NAME}"/>
+    <string id="JFVseSa3" text="{.MA}Орос{.n}"/>
+    <string id="JhLPgr5x" text="{.FA}Джинда{.n}"/>
+    <string id="Jhshwa48" text="{.MI}Латаний{.aj} {.MI}гамбезон{.nn}"/>
+    <string id="Jif1C3X3" text="{.FA}Ларія{.n}"/>
+    <string id="jimBaHvz" text="{.FI}Посилена{.aj} {.FI}шкіряна{.aj} {.FI}броня{.nn}"/>
+    <string id="jIwjYOVj" text="{.FI}Потерті{.aj} {.FI}обмотки{.nnp} для рук"/>
+    <string id="JjLQ2VdT" text="{.MI}Сервельєр{.nn} з наносником поверх підбитого койфа"/>
+    <string id="JKRQ8RDA" text="{.MI}Одяг{.nn} з підкладкою зі смужками"/>
+    <string id="jKWJpIES" text="{JOIN_ENCOUNTER_TEXT}. Ви вирішуєте..."/>
+    <string id="jlgjLDo7" text="Гарнізон"/>
+    <string id="Jm2uZiwV" text="Марунат, «Кінь броду», стоїть далеко від будь-якої річки. Але баттанійські барди найбільше люблять дивні назви місць, довкола яких можна виткати легенду. У цьому разі герой Охлайґан, якому було провіщено здолати сімох синів Ґланіс у семи поєдинках біля семи бродів, зустрів тут останнього зі своїх ворогів. Він перерізав горло своєму коневі й перейшов струмок крові, що хлинув назовні, перемігши останнього ворога та здійснивши пророцтво."/>
+    <string id="Jm3AiUo3" text="{.MI}Простий{.aj} {.MI}плащ{.nn}"/>
+    <string id="joN8ZeJ6" text="{.NI}Колесове{.aj} {.NI}навершя{.nn}"/>
+    <string id="jpBpwgAs" text="Поселення"/>
+    <string id="JPimShCw" text="Режим гри"/>
+    <string id="JuwBb2Yg" text="Безлад"/>
+    <string id="JvhvtKsT" text="{.MI}Гостроверхий{.aj} {.MI}шолом{.nn} поверх кольчуги"/>
+    <string id="jvOYgHOe" text="Власний"/>
+    <string id="jx8ohENz" text="{.MA}Бронник{.nn}"/>
+    <string id="JXyxj1J5" text="Модулі"/>
+    <string id="Jyfkahka" text="{VALUE} ({?POSITIVE}+{?}{\?}{DELTA_VALUE})"/>
+    <string id="jZYUdkXF" text="Голод"/>
+    <string id="k07wzat8" text="Я ще не готовий."/>
+    <string id="k0nSlwe9" text="Інтервал автозбереження"/>
+    <string id="k1E9DuKi" text="Вибрати все"/>
+    <string id="K1UFTirG" text="{.MI}Легкий{.aj} {.MI}арбалет{.nn}"/>
+    <string id="k1Xr4rKn" text="{.MA}Дружинник"/>
+    <string id="k3LajvfJ" text="Редактор прапора"/>
+    <string id="k4kivaf5" text="{.MI}Сталевий{.aj} {.MI}ковпак{.nn} з наносником"/>
+    <string id="K6GYskvJ" text="Культура:"/>
+    <string id="k71X3WNK" text="{.NI}Убрання{.nn} поверх кольчужного гауберка"/>
+    <string id="kalMphFt" text="Каркасна місткість"/>
+    <string id="kaR27kWL" text="{.MI}Гірський{.aj} {.MI}довгий{.aj} {.MI}тартан{.nn}"/>
+    <string id="KASD0tnO" text="Нападник"/>
+    <string id="katzUyMI" text="{.MA}Джорон{.n}"/>
+    <string id="KBq7aQRa" text="{.MA}Лек{.n}"/>
+    <string id="kCMGJl1W" text="{.MI}Міст{.nn}"/>
+    <string id="KdbHrcQx" text="{.MI}Короткий{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="keqS2dGa" text="???"/>
+    <string id="kfNW01y5" text="{.MA}Тинопс{.n}"/>
+    <string id="kftE5nvv" text="Кінський обладунок"/>
+    <string id="Kgnm0FkE" text="{.MI}Шкіряні{.aj} {.MI}черевики{.nnp}"/>
+    <string id="KiJd6Xik" text="Рух"/>
+    <string id="KjzJjj5n" text="{.MA}Ероніс{.n}"/>
+    <string id="kkUQObZn" text="{.MA}Пустельні{.aj} {.MA}бандити{.nnp}"/>
+    <string id="KKWEkA4P" text="{.FI}Груба{.aj} {.FI}ведмежа{.aj} {.FI}шкура{.nn}"/>
+    <string id="klGEDUmw" text="{BONUS_AMOUNT}% до шкоди щитам воїнів у вашому строю."/>
+    <string id="kLvWPxIK" text="Загальна місткість"/>
+    <string id="kmdjRAoG" text="{.MI}Тканинний{.aj} {.MI}койф{.nn} на шнурівці"/>
+    <string id="kNQMkh3j" text="(Наразі не призначено)"/>
+    <string id="kNxD2oer" text="{.NI}Латинське{.aj} {.NI}вітрило{.nn}"/>
+    <string id="koX9okuG" text="Немає"/>
+    <string id="KoyU5yeY" text="{.FI}Оздоблена{.aj} {.FI}бронзова{.aj} {.FI}шапка{.nn} з тороками та нащічниками"/>
+    <string id="Kqt8RHh7" text="Кузня"/>
+    <string id="Kr8b1bxY" text="{.MI}Кольчужний{.aj} {.MI}жилет{.nn} піхотинця"/>
+    <string id="KsBoNHW5" text="{.FA}Калатільд{.n}"/>
+    <string id="KTegaNPW" text="{.MI}Довгий{.aj} {.MI}лук{.nn}"/>
+    <string id="KUEHAD4U" text="Завдання"/>
+    <string id="kUxmw6U3" text="Кровні ворожнечі"/>
+    <string id="KVG0Tzaa" text="{.FI}Посилена{.aj} {.FI}дзеркальна{.aj} {.FI}броня{.nn}"/>
+    <string id="KwbnODoT" text="{.FI}Бригандина{.nn} поверх гауберка"/>
+    <string id="kwW6v202" text="Перейти на позицію стрільби"/>
+    <string id="kx7q8ybD" text="{.FI}Броня{.nn} рук"/>
+    <string id="KxH4VVU3" text="Провокувати"/>
+    <string id="KxUgSAKi" text="Жива худоба"/>
+    <string id="Ky03jg94" text="Бій"/>
+    <string id="l5JDrvbW" text="{.FI}Туніка{.nn} з тартану"/>
+    <string id="l5PPS5lG" text="{.FI}Кольчуга{.nn} піхотинця поверх шкіри"/>
+    <string id="l69aXkKH" text="{.FI}Відштовхувальні{.aj} {.FI}вила{.nnp}"/>
+    <string id="L7wn49Uz" text="Дипломатія"/>
+    <string id="l91l1TJo" text="{.MI}Кольоровий{.aj} {.MI}тюрбан{.nn}"/>
+    <string id="L9weGfoX" text="{.FA}Салея{.n}"/>
+    <string id="labbKop6" text="{BONUS_AMOUNT}% до шкоди дальнього бою для воїнів у вашому строю."/>
+    <string id="lAWwcO6b" text="{.NI}Королівство{.nn} Вландії"/>
+    <string id="lB4UF1GT" text="{.FI}Довга{.aj} {.FI}туніка{.nn}"/>
+    <string id="Lbm7asY3" text="{.MI}Високий{.aj} {.MI}трикутний{.aj} {.MI}щит{.nn}"/>
+    <string id="lBn2pSBL" text="Члени"/>
+    <string id="LBNzsqyb" text="Феоди"/>
+    <string id="lbVB6KPl" text="{.MI}Каптур{.nn}"/>
+    <string id="lC5xsoSh" text="Без обмежень"/>
+    <string id="lD1sl2XC" text="{.MA}Камнон{.n}"/>
+    <string id="LE9mRhSs" text="{.FA}Геспедія{.n}"/>
+    <string id="lEHtUGed" text="{.MA}Діокосос{.n}"/>
+    <string id="LgftnHPs" text="{.MI}Плетений{.aj} {.MI}шкіряний{.aj} {.MI}жилет{.nn}"/>
+    <string id="lgvtLEDA" text="{.FA}Мелхея{.n}"/>
+    <string id="lIJ1EVBh" text="{.FI}Шкіряні{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="LMo6MaQS" text="{.FI}Ламелярна{.aj} {.FI}броня{.nn} катафракта"/>
+    <string id="LmTqrE8x" text="Ваш флот не пришвартований у цьому поселенні."/>
+    <string id="LmwhFv5p" text="{.NI}М'ясо{.nn}{@Plural}{.MI}Вози{.nnp} м'яса{\@}"/>
+    <string id="LMWiJi6V" text="{.MA}Фірентос{.n}"/>
+    <string id="LNNXiPyV" text="{.MA}Охоронець{.nn} ватажка банди"/>
+    <string id="LOPavWRp" text="{.MI}Черевики{.nnp} з ременями"/>
+    <string id="Lp0byzGQ" text="I"/>
+    <string id="LP7yYoGQ" text="{.MA}Карібос{.n}"/>
+    <string id="LqA9uBH9" text="{.MI}Гостроверхий{.aj} {.MI}сервельєр{.nn} поверх тканинної головної пов'язки"/>
+    <string id="LqPJY4s9" text="Місто Арґорон стоїть там, де холодна, повільна річка Невіс впадає в озеро Лаконіс. Колись це були землі лаконійців, які вбачали в Імперії захист від войовничіших палаїцьких народів. Вони привітали імперських поселенців, укладали з ними шлюби, їхні вожді увійшли до Сенату, а стара мова й звичаї з часом зникли."/>
+    <string id="lr2UaD9m" text="Морська битва"/>
+    <string id="LRbGXEw2" text="{.MI}Оздоблений{.aj} {.MI}шолом{.nn} з наносником та кольчугою з плюмажем"/>
+    <string id="LsZEdD2z" text="Стіни"/>
+    <string id="LTOaBiw3" text="{.FI}Гадюка{.nn}"/>
+    <string id="LuaC2Lz2" text="Розширені параметри початку"/>
+    <string id="lULBZ714" text="{.FI}Олія{.nn}{@Plural}{.FI}Амфори{.nnp} олії{\@}"/>
+    <string id="luoXhz19" text="{.MI}Важкий{.aj} {.MI}ламелярний{.aj} {.MI}жилет{.nn}"/>
+    <string id="lVtoBMhp" text="{.MI}Тартановий{.aj} {.MI}плащ{.nn}"/>
+    <string id="LvwUsZ9p" text="Готово за {DAYS} {?DAYS==1}день{:?DAYS==2}дні{:?DAYS==3}дні{:?DAYS==4}дні{:}днів{\?}"/>
+    <string id="LW8QCm22" text="Повідомлення"/>
+    <string id="LWHIVshb" text="{.FI}Галявина{.nn}"/>
+    <string id="lwxOPEPx" text="{.MI}Гладіус{.nn}"/>
+    <string id="lZ93DOrn" text="{.MI}Підбитий{.aj} {.MI}кафтан{.nn} без рукавів"/>
+    <string id="lZZOQsxc" text="{.NI}Грубе{.aj} {.NI}вершницьке{.aj} {.NI}сідло{.nn}"/>
+    <string id="M0n609ut" text="{.MI}Кольчужні{.aj} {.MI}наплічники{.nnp}"/>
+    <string id="M2wvaObX" text="{.FI}Спата{.nn}"/>
+    <string id="m3Nv9rt2" text="{.MI}Шолом{.nn} кочівника з плюмажем"/>
+    <string id="m6uSOtE4" text="У вас недостатньо грошей."/>
+    <string id="m9ZgghCo" text="{.FA}Абаґай{.n}"/>
+    <string id="MaBSSg7I" text="{.MI}Таран{.nn}"/>
+    <string id="MaetSSa1" text="Вам потрібна перевага '{PERK}', щоб цей загін приєднався до вас."/>
+    <string id="malebeggar" text="{.MA}Жебрак{.nn}"/>
+    <string id="malechild" text="{.MA}Хлопчик{.nn}"/>
+    <string id="maleinfant" text="{.NI}Немовля{.nn}"/>
+    <string id="maleteenager" text="{.MA}Підліток{.nn}"/>
+    <string id="malethug" text="{.MA}Головоріз{.nn}"/>
+    <string id="MamotK0a" text="{.FI}Підбиті{.aj} {.FI}наручі{.nnp}"/>
+    <string id="mAxXKaXp" text="Скинути"/>
+    <string id="mbRvqDhY" text="{.MA}Вашоркі{.n}"/>
+    <string id="mbT1uNPa" text="{.MI}Кинджал{.nn}"/>
+    <string id="mBVCyRY5" text="{.FI}Оздоблена{.aj} {.FI}кольчуга{.nn} легіонера"/>
+    <string id="MChutiV6" text="{.FI}Капеліна{.nn} поверх тканини"/>
+    <string id="mfeM775z" text="{.MI}Сікач{.nn}"/>
+    <string id="MH9Pi3ao" text="Обернутися в бік"/>
+    <string id="MI2007pj" text="Легко (-25% шкоди)"/>
+    <string id="millionabbr" text="млн"/>
+    <string id="MkBPRCuF" text="Зменшений штраф до влучності дальнього бою"/>
+    <string id="mkoMUmLh" text="{.MI}Жилет{.nn} з мішковини"/>
+    <string id="MKT5IzWm" text="{.FI}Роба{.nn} з товстими рукавами"/>
+    <string id="mlJKNbbn" text="{.MI}Шкіряний{.aj} {.MI}койф{.nn}"/>
+    <string id="mMU3H6HZ" text="{.FI}Арена{.nn}"/>
+    <string id="MnmUBlbL" text="{.MI}Тарж{.nn}"/>
+    <string id="mOa9CX13" text="{.MA}Гірські{.aj} {.MA}бандити{.nnp}"/>
+    <string id="mountnoun" text="{.FI}Верхова{.aj} {.FI}тварина{.nn}"/>
+    <string id="MQ8LCvCE" text="{.FI}Тканинна{.aj} {.FI}туніка{.nn} з обв’язкою"/>
+    <string id="MqCH7R4A" text="Безпека"/>
+    <string id="mRGIxvYh" text="{.MI}Сервельєр{.nn} з наносником поверх кольчужного койфа"/>
+    <string id="MRktqZwu" text="Фокус навички"/>
+    <string id="MT4b8H9h" text="Невідомо"/>
+    <string id="MTB2BunA" text="{.FI}Посилена{.aj} {.FI}гірська{.aj} {.FI}кольчуга{.nn} поверх тартану"/>
+    <string id="mTsEaNKb" text="{.MI}Хутряний{.aj} {.MI}плащ{.nn}"/>
+    <string id="mU5CY4bz" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} хускарла"/>
+    <string id="mueocuFG" text="Показати індикатори"/>
+    <string id="mUIew6a6" text="Сітка для лазіння"/>
+    <string id="muu5cofb" text="{.MA}Міщанин{.nn}"/>
+    <string id="mvTueU1y" text="{.FI}Пластинчасті{.aj} {.FI}шкіряні{.aj} {.FI}наручі{.nnp}"/>
+    <string id="MxmOWsHj" text="Енциклопедія"/>
+    <string id="n1A47HcZ" text="{.MI}Шолом{.nn} вельможного списника"/>
+    <string id="n2FdWOtE" text="{.MA}Адрам{.n}"/>
+    <string id="n3cjEB0X" text="{.NI}Інструменти{.nnp}{@Plural}{.MI}Вози{.nnp} інструментів{\@}"/>
+    <string id="N6QTvjMf" text="{.MA}Полонені{.nnp}"/>
+    <string id="n7c7tnx9" text="{.MI}Шолом{.nn} воєначальника з наносником"/>
+    <string id="n9WMUuSp" text="Епікротея, «Всепереможна», дістала назву від дивакуватого довговолосого військового генія Сарапіоса, який розгромив баттанійське військо й закріпив за Імперією землі на захід від озера Лаконіс. Її вежі, що височать над річкою Мірон, часто ставали для північняків першим поглядом на вражаючу й грізну силу на півдні."/>
+    <string id="NaMPa4ML" text="Авторитарний"/>
+    <string id="NBAGX54b" text="{.MA}Авіґос{.n}"/>
+    <string id="NbpcDXtJ" text="{.MI}Мангонель{.nn}"/>
+    <string id="ndfDy5B8" text="{.FI}Головна{.aj} {.FI}пов'язка{.nn} з обв'язкою"/>
+    <string id="NeWvHjCw" text="{.FI}Вогняна{.aj} {.FI}баліста{.nn}"/>
+    <string id="NF627oiX" text="{.FI}Північна{.aj} {.FI}Імперія{.n}"/>
+    <string id="NFIYqaab" text="Іякіс лежить у розколині ескарпменту Джарджара, де воду лютіх, але коротких пустельних злив можна затримувати й використовувати для зрошення. Багато поколінь тому це була автономна імперська застава, відома як Яхіос, під владою клану Карасіос. П'ятдесят років тому вони зрозуміли, що панування Імперії на півдні хилиться до занепаду, й почали поріднюватися з племенами Нахаси. Сьогодні, відомі як Караз, вони посідають місця в радах султанату нарівні з будь-якою іншою родиною асераїв."/>
+    <string id="NiBDR9ld" text="{.MI}Оздоблений{.aj} {.MI}бронзовий{.aj} {.MI}шолом{.nn} з нащічниками"/>
+    <string id="NLKmdNbt" text="Пошук"/>
+    <string id="NM5f1Q6I" text="{.FA}Аріада{.n}"/>
+    <string id="nMfxbc0Y" text="Збільшена швидкість руху верхових тварин"/>
+    <string id="NOchnEwX" text="{.MA}Гузід{.n}"/>
+    <string id="nOMT0Cw6" text="Зменшений моральний шок"/>
+    <string id="NqarFr4P" text="Налаштування"/>
+    <string id="nqWulUTP" text="{BONUS_AMOUNT}% до швидкості руху піхоти у вашому строю."/>
+    <string id="nSoJkeBI" text="{.FA}Сіттацея{.n}"/>
+    <string id="NSSsxBHV" text="Випадково"/>
+    <string id="NT5fwUuJ" text="{.FI}Переправа{.nn}"/>
+    <string id="NTaol1uQ" text="{.FI}Кільчаста{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="NUHzapSv" text="{.FI}Довга{.aj} {.FI}конопляна{.aj} {.FI}туніка{.nn}"/>
+    <string id="NUmDuEqI" text="{.FI}Імперська{.aj} {.FI}верхова{.aj} {.FI}збруя{.nn}"/>
+    <string id="Nv0eZmGL" text="{.MI}Сталевий{.aj} {.MI}ковпак{.nn} з наносником"/>
+    <string id="nVDW6NNE" text="{.MI}Підбитий{.aj} {.MI}шкіряний{.aj} {.MI}ковпак{.nn}"/>
+    <string id="nVhc43US" text="{.MA}Охоронець{.nn}"/>
+    <string id="NVKwvl1G" text="{.MA}Крук{.nn}"/>
+    <string id="nWbp3o3H" text="Весна"/>
+    <string id="nwqUFaU8" text="Зима"/>
+    <string id="NXOOJs2X" text="{.MA}Патріс{.n}"/>
+    <string id="NzMX0s21" text="Я готовий."/>
+    <string id="O2oBC9sH" text="Збільшена шкода натиску"/>
+    <string id="O37kzdXO" text="{.FI}Легка{.aj} {.FI}збруя{.nn}"/>
+    <string id="O3dhjtOS" text="Захист голови"/>
+    <string id="O75XlydW" text="{.MA}Аркор{.n}"/>
+    <string id="O8TpGSDA" text="{.MI}Оксамит{.nn}{@Plural}{.MI}Рулони{.nnp} оксамиту{\@}"/>
+    <string id="oAoTaAWg" text="перший"/>
+    <string id="oBbiVeKE" text="Очки здоров’я"/>
+    <string id="ODQmOrIw" text="Титри"/>
+    <string id="oEJnxsQ1" text="{.FI}Обмотки{.nnp} для рук"/>
+    <string id="oEvhhNNR" text="{.MI}Шкіряні{.aj} {.MI}чоботи{.nnp} вершника"/>
+    <string id="oH8iFEv7" text="{.MI}Міські{.aj} {.MI}чоботи{.nnp} з відворотом"/>
+    <string id="oHaWR73d" text="Гаразд"/>
+    <string id="OhEQUMk0" text="{.MI}Широкий{.aj} {.MI}трикутний{.aj} {.MI}щит{.nn}"/>
+    <string id="oibdTnXP" text="Керованість"/>
+    <string id="OJIRIm4j" text="{.FI}Проста{.aj} {.FI}тканинна{.aj} {.FI}туніка{.nn}"/>
+    <string id="oJKXjRJ3" text="{.FI}Гірська{.aj} {.FI}луската{.aj} {.FI}броня{.nn} поверх тканини"/>
+    <string id="OKUTPdaa" text="Рівень"/>
+    <string id="ol0rBSrb" text="{STR1}{newline}{STR2}"/>
+    <string id="olamAwhb" text="{.MI}Шолом{.nn} з наносником поверх тканинної головної пов'язки"/>
+    <string id="OLkncAaD" text="{.MI}Закритий{.aj} {.MI}кольчужний{.aj} {.MI}шолом{.nn} з окулярним захистом"/>
+    <string id="OM9achAa" text="{.MI}Посилений{.aj} {.MI}дубовий{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="omLMiX89" text="{.FI}Стьобана{.aj} {.FI}шкіра{.nn} поверх кольчуги"/>
+    <string id="ONaWEKSy" text="{.MI}Шолом{.nn} з наносником поверх шкіри"/>
+    <string id="Oo0baNaq" text="{.MI}Чоботи{.nnp} з грубою обмоткою"/>
+    <string id="opVqBNLh" text="Ефект"/>
+    <string id="OpYdqPWs" text="{.MI}Відкритий{.aj} {.MI}кольчужний{.aj} {.MI}койф{.nn}"/>
+    <string id="oQSZ0XgP" text="{.MI}Оздоблений{.aj} {.MI}щільний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="OrEgjXZ1" text="{.FI}Груботкана{.aj} {.FI}кефія{.nn}"/>
+    <string id="ORFrCYSn" text="{BONUS_AMOUNT}% до шкоди ближнього бою для воїнів у вашому строю."/>
+    <string id="oUz16Nav" text="Скинути навчання"/>
+    <string id="OVcoYxj1" text="Назва сервера"/>
+    <string id="OvlG2Vu1" text="{.FI}Груба{.aj} {.FI}бригандина{.nn}"/>
+    <string id="OwqFpPwa" text="Фільтри"/>
+    <string id="Oy5dH7gZ" text="{.FA}Елея{.n}"/>
+    <string id="oZrVNUOk" text="Помилка"/>
+    <string id="p0hcyZdp" text="{.MA}Зенон{.n}"/>
+    <string id="p0JFbL7G" text="Зменшена шкода від атак дальнього бою"/>
+    <string id="P3IWytsr" text="У строю наразі нікого не призначено."/>
+    <string id="P3rMg4uZ" text="Сторона гравця"/>
+    <string id="p6NIgRpk" text="{.FI}Сиром’ятна{.aj} {.FI}шапка{.nn}"/>
+    <string id="p6QNVu8p" text="{.MI}Флот{.nn}"/>
+    <string id="P7iNhhPl" text="{.MA}Туріадос{.n}"/>
+    <string id="P8GrNSkF" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх кольчужного койфа"/>
+    <string id="p9cQARqf" text="{.FI}Кольчуга{.nn} вельможного"/>
+    <string id="pa3E7810" text="Підготовка до облоги"/>
+    <string id="PbJAOKKZ" text="Збільшена швидкість руху воїнів"/>
+    <string id="pbp0GQdO" text="Заблокувати гравця"/>
+    <string id="pBUc2pL8" text="{.MA}Пірати{.nnp}"/>
+    <string id="pCBkH35Q" text="{.MA}Данос{.n}"/>
+    <string id="pcy8IXDf" text="{?RULER.GENDER}Королева{?}Король{\?} {RULER.NAME}"/>
+    <string id="PDdh1sBj" text="Ім’я"/>
+    <string id="pEaYQqG9" text="{.MI}Лозовий{.aj} {.MI}квадратний{.aj} {.MI}щит{.nn}"/>
+    <string id="PeozdF9h" text="{.FI}Стьобана{.aj} {.FI}куртка{.nn} з вичиненої шкіри"/>
+    <string id="pgbC8UkU" text="Повстання"/>
+    <string id="pgXuyHxH" text="Переваги капітанів"/>
+    <string id="PHkC8Gia" text="Продати"/>
+    <string id="PiHpR4QL" text="Одноручне"/>
+    <string id="PjO7oY16" text="{.FI}Стургія{.n}"/>
+    <string id="PJyFY05L" text="Плисти"/>
+    <string id="pKf56MdS" text="{.FA}Баґай{.n}"/>
+    <string id="Pkw17hO0" text="Швидкість бою"/>
+    <string id="PL5SG9hI" text="{.FI}Шкіряна{.aj} {.FI}луската{.aj} {.FI}броня{.nn}"/>
+    <string id="playgame" text="Грати"/>
+    <string id="PLtQdf23" text="{.FI}Посилені{.aj} {.FI}підбиті{.aj} {.FI}рукавиці{.nnp}"/>
+    <string id="plx8kkxa" text="{.MA}Пелікос{.n}"/>
+    <string id="PnfGEvfu" text="{.MA}Кантеріон{.n}"/>
+    <string id="PNZmPprx" text="{.MI}Дворучний{.aj} {.MI}меч{.nn}"/>
+    <string id="pq0w8kry" text="{.MA}Орахос{.n}"/>
+    <string id="pqfz386V" text="Очільник клану"/>
+    <string id="PR4IqkTW" text="{.MA}Темеон{.n}"/>
+    <string id="pRbKbPK3" text="{.MA}Вадріос{.n}"/>
+    <string id="PSN8IaIg" text="Щити"/>
+    <string id="psynaDsM" text="Напрям"/>
+    <string id="PtfbqMeg" text="{.FI}Бригандина{.nn} поверх кольчуги"/>
+    <string id="PTKyNh2O" text="{.FI}Кольчуга{.nn} легіонера"/>
+    <string id="PUjDWe5j" text="Культура"/>
+    <string id="PuRfbiW3" text="{.MA}Ердюранд{.n}"/>
+    <string id="PVgSGCYK" text="{.MI}Шолом{.nn} з наносником поверх кольчужного койфа"/>
+    <string id="pVkchhqX" text="{VICTIM.NAME} загинув."/>
+    <string id="Pya9aCTd" text="{.FA}Ельтильд{.n}"/>
+    <string id="PyeZ22FL" text="{.FI}Бронзова{.aj} {.FI}шапка{.nn} з нащічниками"/>
+    <string id="pzfbPbWW" text="{.MI}Валун{.nn}"/>
+    <string id="q186AQHt" text="{.MA}Фадон{.n}"/>
+    <string id="q1z4FQub" text="{.NI}Верблюже{.aj} {.NI}сідло{.nn}"/>
+    <string id="q2Y2DHiA" text="{.MA}Кінні{.aj} {.MA}лучники{.nnp}"/>
+    <string id="Q50hfNjW" text="{.MI}Койф{.nn} з тонкої шкіри"/>
+    <string id="Q8gbZIiM" text="Морський власний бій"/>
+    <string id="qaDIU0XC" text="{.NI}Верховне{.aj} {.NI}королівство{.nn} баттанійців"/>
+    <string id="qaKGuHSt" text="{.FI}Оздоблена{.aj} {.FI}шкіряна{.aj} {.FI}збруя{.nn} з підкладкою"/>
+    <string id="QAYngoNQ" text="Ворожий персонаж"/>
+    <string id="QaysED62" text="{.FI}Туніка{.nn} з намотаною тканиною"/>
+    <string id="QbfOXJas" text="{.MI}Підбитий{.aj} {.MI}кафтан{.nn} піхотинця"/>
+    <string id="QBPrRdQJ" text="{.MA}Хірург{.nn}"/>
+    <string id="qc0P0b2r" text="{.MI}Шолом{.nn} з окулярним захистом поверх кольчуги"/>
+    <string id="qcaaJLhx" text="{.MI}Контракт{.nn} найманця"/>
+    <string id="Qd0tQLpA" text="{.FI}Клепана{.aj} {.FI}шкіряна{.aj} {.FI}броня{.nn}"/>
+    <string id="qdMP2qWG" text="{.FI}Кольчужні{.aj} {.FI}плечові{.aj} {.FI}накладки{.nnp}"/>
+    <string id="qeKskdiY" text="{.MI}Таблут{.n}"/>
+    <string id="QEp8t8u0" text="(Наразі: {COMPANION.LINK})"/>
+    <string id="qFL0VxZX" text="{.MI}Шнурований{.aj} {.MI}койф{.nn}"/>
+    <string id="qfzkMuLj" text="{.MA}Ремісник{.nn}"/>
+    <string id="QGaIYQpg" text="{.FI}Риба{.nn}{@Plural}{.FI}Бочки{.nnp} риби{\@}"/>
+    <string id="QGIAbglw" text="{.MA}Оброн{.n}"/>
+    <string id="qH5VV8In" text="{.FI}Шкіряна{.aj} {.FI}туніка{.nn} селянина"/>
+    <string id="qILO0HdK" text="{.NI}Підбите{.aj} {.NI}вбрання{.nn} без рукавів із запахом"/>
+    <string id="QIrR9NhL" text="Мудре рішення."/>
+    <string id="qiTtJyHE" text="{.FA}Ґала{.n}"/>
+    <string id="QjJAbaoT" text="{.MA}Апіс{.n}"/>
+    <string id="QJq4VAU7" text="{.FA}Месуї{.n}"/>
+    <string id="QLcP8bIs" text="{.MI}Фалькс{.nn}"/>
+    <string id="QlvnKQbc" text="{.FI}Гірська{.aj} {.FI}луската{.aj} {.FI}броня{.nn} поверх кольчуги"/>
+    <string id="QndVFTbx" text="Зняти"/>
+    <string id="qnxJYAs7" text="{.MI}Загін{.nn}"/>
+    <string id="qo8hwDNU" text="{.FI}Груба{.aj} {.FI}хутряна{.aj} {.FI}броня{.nn}"/>
+    <string id="QOWyEJrm" text="У вас недостатньо денарів."/>
+    <string id="QPoA6vvx" text="Дохід"/>
+    <string id="qqW5n5Ox" text="{.MA}Мілос{.n}"/>
+    <string id="qRqnrtdX" text="Власник"/>
+    <string id="qSi4DlT4" text="{.FI}Їжа{.nn}"/>
+    <string id="qsVRoGUv" text="{.FI}Відкрита{.aj} {.FI}головна{.aj} {.FI}хустка{.nn}"/>
+    <string id="qtII2HbK" text="{.FI}Багатство{.nn}"/>
+    <string id="QTr6UDAa" text="Зупинити"/>
+    <string id="qtwYBHIn" text="{.MA}Томунд{.n}"/>
+    <string id="QuNcB0dA" text="Гаразд. Я приймаю."/>
+    <string id="QvfUqzpF" text="{.FA}Міна{.n}"/>
+    <string id="qVj5NqrL" text="{.MI}Повний{.aj} {.MI}шолом{.nn} поверх підбитого ковпака"/>
+    <string id="QVlyuUu6" text="Вибрати корабель"/>
+    <string id="QWqvGa1P" text="{.FI}Корова{.nn}{@Plural}{.FI}Голови{.nnp} худоби{\@}"/>
+    <string id="QxzcuhmA" text="{.FI}Шкура{.nn} леопарда"/>
+    <string id="Qywm0F8B" text="{.MI}Кольчужний{.aj} {.MI}койф{.nn} з підкладкою для шолома"/>
+    <string id="QyXwJXIV" text="{.FA}Андраса{.n}"/>
+    <string id="QzAvlan7" text="{.FI}Коротка{.aj} {.FI}підбита{.aj} {.FI}роба{.nn}"/>
+    <string id="r07M9xbT" text="{.MI}Важкий{.aj} {.MI}арбалет{.nn}"/>
+    <string id="R45H8quo" text="{.FI}Тога{.nn}"/>
+    <string id="R4Gqskgq" text="Перемога"/>
+    <string id="R5kLv5kg" text="Я з тих, кого називають палаїками. Палаїцька — мова, якою вже не говорять, хіба що кілька старих. Навіть саме слово «палаїцький» — імперське. Ми — народ, що забув, ким він є.[if:convo_focused_voice]"/>
+    <string id="R6YJsK89" text="Джакулан лежить у тепліших південних краях Бісканського узбережжя, серед хвилястих пагорбів, відомих своїми оливковими деревами. Колись це був улюблений курорт імперської аристократії, що полювала на диких вепрів у дубових лісах. Незалежне селянство цього краю славиться своїми нетрадиційними поглядами. «Братство Лісу» — лише найновіше з низки повстань, що спалахували тут, інколи за підтримки аристократії, яка вбачає в них знаряддя проти суперницьких вландійських домів."/>
+    <string id="R9DiQfax" text="Битва"/>
+    <string id="rA3KybBX" text="{.FA}Етірея{.n}"/>
+    <string id="raD9MK3O" text="Складність"/>
+    <string id="RamV6yLM" text="Вийти до головного меню"/>
+    <string id="rbz1Bwbv" text="Інвентар"/>
+    <string id="RDbqA36B" text="{.FI}Ребриста{.aj} {.FI}оздоблена{.aj} {.FI}бронзова{.aj} {.FI}шапка{.nn} з нащічниками"/>
+    <string id="RddFH0BA" text="{.MI}Великий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn} із залізним ободом"/>
+    <string id="RDDq3etN" text="{.FA}Асґота{.n}"/>
+    <string id="reoVAtrE" text="{.MA}Купецький{.aj} {.MA}нотаріус{.nn}"/>
+    <string id="RF7uVEGp" text="{.MI}Бамбуковий{.aj} {.MI}спис{.nn}"/>
+    <string id="rF7Xm7C0" text="{.MI}Важкий{.aj} {.MI}трикутний{.aj} {.MI}щит{.nn}"/>
+    <string id="rFbAjSWM" text="{.MA}Ґоріґос{.n}"/>
+    <string id="rg7OuWS2" text="Маневр"/>
+    <string id="rGuYLmez" text="{.MA}Аскірон{.n}"/>
+    <string id="rGXdJybe" text="Місто Порос стоїть біля північних берегів Перраського моря. Теплі хвилясті пагорби тутешніх країв добре придатні для розведення овець і коней. Пастухи мають славу гордих і жорстоких людей, та вельможі клану Леоніпардів, що правлять цими землями, дбають про повагу до їхньої автономії. Тут звичні й крадіжки худоби, й кровні помсти, і кажуть, що Леоніпарди ніколи не втручаються, якщо їх не покличуть обидві сторони, але коли вже втручаються — їхні присуди виконують усі."/>
+    <string id="rHcVKSbA" text="Залізний рудник"/>
+    <string id="rHEi6aVz" text="Призначити капітаном"/>
+    <string id="Rhfp7ath" text="{.MI}Гостроверхий{.aj} {.MI}шолом{.nn} поверх шнурованого койфа"/>
+    <string id="RHXdqjQY" text="{.FA}Іліна{.n}"/>
+    <string id="RN6zHak0" text="Гравець"/>
+    <string id="RoKwj5XN" text="{.MA}Чаґун{.n}"/>
+    <string id="rQge8OSi" text="Тренувальний майданчик"/>
+    <string id="rQp1JolW" text="Керувати флотом"/>
+    <string id="Rr1cy5Sk" text="Набережна"/>
+    <string id="rRhypEZV" text="Визначає шкоду, якої зазнає ваш персонаж."/>
+    <string id="rSEXAMUx" text="{.MI}Шолом{.nn} легіонера"/>
+    <string id="RSn1j3tA" text="Оберіть назву своєї родини: "/>
+    <string id="RssJTUpL" text="{.MA}Берсерк{.nn}"/>
+    <string id="rTFaZCdY" text="Ліс"/>
+    <string id="rTPnyeJ3" text="Стіна щитів"/>
+    <string id="rUvnbDi2" text="{.MA}Енкуріон{.n}"/>
+    <string id="RvKwdXWs" text="Командир"/>
+    <string id="RVPidk5a" text="Вплив"/>
+    <string id="Rvr1bcu8" text="Далі"/>
+    <string id="rVUhYuvE" text="{.MA}Сутеріос{.n}"/>
+    <string id="rX8oGVvV" text="Палаїцький вождь Амітатіса мав особливо похмуру славу: він був тираном, що винищував невинних, умилостивлюючи богів підземного світу в надії, що ті подарують йому безсмертя. Неминуче він зіткнувся з Імперією, і під час облоги землетрус обвалив його мури, впустивши імперських воїнів до міста. У подальшому погромі загинуло більше людей, ніж тиран убив за все життя, та це була війна, а підсумок — приписаний гніву Неба — став улюбленим мотивом імперської пропаганди, коли вони розширювали свій плацдарм у цьому краї."/>
+    <string id="RXDyumYz" text="{.FI}Шкіряна{.aj} {.FI}збруя{.nn} з накидкою"/>
+    <string id="RYJdU43V" text="Недостатньо золота"/>
+    <string id="RyorjCXF" text="{.MA}Ґалон{.n}"/>
+    <string id="S1SUK8zk" text="{.FI}Капеліна{.nn} поверх кольчужного койфа"/>
+    <string id="S1XL4KJh" text="{.MI}Розкішний{.aj} {.MI}товстий{.aj} {.MI}плащ{.nn}"/>
+    <string id="s31DnnAf" text="Шкода"/>
+    <string id="S9htzkbe" text="{.MI}Капелюх{.nn} купця"/>
+    <string id="s9oED1IR" text="{.MA}Застрільник{.nn}"/>
+    <string id="sAbjtZbB" text="{.MA}Лісові{.ajp} {.MA}бандити{.nnp}"/>
+    <string id="sAml91Z3" text="{.FI}Розкішна{.aj} {.FI}бригандина{.nn}"/>
+    <string id="Sb1MKbvP" text="Верхові та в'ючні тварини"/>
+    <string id="sbbNL1qF" text="{.MI}Посилені{.ajp} {.MI}лускаті{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="sDFb1PRI" text="{.MA}Нортос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A1" text="{.MI}Замок{.nn} {.MI}Тубіліс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A2" text="{.MI}Замок{.nn} {.MI}Сахель{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A3" text="{.MI}Замок{.nn} {.MI}Айн{.n} {.MI}Балік{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A4" text="{.MI}Замок{.nn} {.MI}Медені{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A5" text="{.MI}Замок{.nn} {.MI}Джамає{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A6" text="{.MI}Замок{.nn} {.MI}Шібаль{.n} {.MI}Зумр{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A7" text="{.MI}Замок{.nn} {.MI}Укба{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A8" text="{.MI}Замок{.nn} {.MI}Тамнух{.n}"/>
+    <string id="Settlements.Settlement.name.castle_A9" text="{.MI}Замок{.nn} {.MI}Баріхаль{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B1" text="{.MI}Замок{.nn} {.MI}Аб{.n} {.MI}Комер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B2" text="{.MI}Замок{.nn} {.MI}Лланок{.n} {.MI}Хен{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B3" text="{.MI}Замок{.nn} {.MI}Друїммор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B4" text="{.MI}Замок{.nn} {.MI}Пендрайк{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B5" text="{.MI}Замок{.nn} {.MI}Ремтойл{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B6" text="{.MI}Замок{.nn} {.MI}Флінтолг{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B7" text="{.MI}Замок{.nn} {.MI}Астер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_B8" text="{.MI}Замок{.nn} {.MI}Утелайм{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN1" text="{.MI}Замок{.nn} {.MI}Вараґос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN2" text="{.MI}Замок{.nn} {.MI}Лохана{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN3" text="{.MI}Замок{.nn} {.MI}Ресос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN4" text="{.MI}Замок{.nn} {.MI}Ґаос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN5" text="{.MI}Замок{.nn} {.MI}Атріон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN6" text="{.MI}Замок{.nn} {.MI}Атаконія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN7" text="{.MI}Замок{.nn} {.MI}Епіноса{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN8" text="{.MI}Замок{.nn} {.MI}Сіратос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EN9" text="{.MI}Замок{.nn} {.MI}Мекаловея{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES1" text="{.MI}Замок{.nn} {.MI}Одриса{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES2" text="{.MI}Замок{.nn} {.MI}Коренія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES3" text="{.MI}Замок{.nn} {.MI}Меліон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES4" text="{.MI}Замок{.nn} {.MI}Лавенія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES5" text="{.MI}Замок{.nn} {.MI}Моренія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES6" text="{.MI}Замок{.nn} {.MI}Сестадайм{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES7" text="{.MI}Замок{.nn} {.MI}Джоґуріс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_ES8" text="{.MI}Замок{.nn} {.MI}Ханопсіс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW1" text="{.MI}Замок{.nn} {.MI}Ґаронтор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW2" text="{.MI}Замок{.nn} {.MI}Торіос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW3" text="{.MI}Замок{.nn} {.MI}Оніка{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW4" text="{.MI}Замок{.nn} {.MI}Фрактори{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW5" text="{.MI}Замок{.nn} {.MI}Верон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW6" text="{.MI}Замок{.nn} {.MI}Ертогея{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW7" text="{.MI}Замок{.nn} {.MI}Ористокорис{.n}"/>
+    <string id="Settlements.Settlement.name.castle_EW8" text="{.MI}Замок{.nn} {.MI}Ґерсеґос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K1" text="{.MI}Замок{.nn} {.MI}Усек{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K2" text="{.MI}Замок{.nn} {.MI}Акісер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K3" text="{.MI}Замок{.nn} {.MI}Хаккун{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K4" text="{.MI}Замок{.nn} {.MI}Тепес{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K5" text="{.MI}Замок{.nn} {.MI}Хімлі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K6" text="{.MI}Замок{.nn} {.MI}Динар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K7" text="{.MI}Замок{.nn} {.MI}Сіміра{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K8" text="{.MI}Замок{.nn} {.MI}Ерзенур{.n}"/>
+    <string id="Settlements.Settlement.name.castle_K9" text="{.MI}Замок{.nn} {.MI}Кайсар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S1" text="{.MI}Замок{.nn} {.MI}Устокол{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S2" text="{.MI}Замок{.nn} {.MI}Мажадан{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S3" text="{.MI}Замок{.nn} {.MI}Нев'янськ{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S4" text="{.MI}Замок{.nn} {.MI}Кранірог{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S5" text="{.MI}Замок{.nn} {.MI}Ов{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S6" text="{.MI}Замок{.nn} {.MI}Такор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S7" text="{.MI}Замок{.nn} {.MI}Урікскала{.n}"/>
+    <string id="Settlements.Settlement.name.castle_S8" text="{.MI}Замок{.nn} {.MI}Владив{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V1" text="{.MI}Замок{.nn} {.MI}Усанк{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V2" text="{.MI}Замок{.nn} {.MI}Хонґард{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V3" text="{.MI}Замок{.nn} {.MI}Драпанд{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V4" text="{.MI}Замок{.nn} {.MI}Орманфард{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V5" text="{.MI}Замок{.nn} {.MI}Тірбі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V6" text="{.MI}Замок{.nn} {.MI}Калеус{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V7" text="{.MI}Замок{.nn} {.MI}Талівел{.n}"/>
+    <string id="Settlements.Settlement.name.castle_V8" text="{.MI}Замок{.nn} {.MI}Верександ{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A1_1" text="{.MI}Тубіліс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A1_2" text="{.MI}Фанаб{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A2_1" text="{.MI}Сахель{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A2_2" text="{.MI}Асмайт{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A3_1" text="Айн-{.MI}Балік{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A3_2" text="Дейр-{.FI}Хава{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A4_1" text="{.MI}Медені{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A4_2" text="{.MI}Кіднар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A5_1" text="{.NI}Джамає{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A5_2" text="{.MI}Хунаб{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A6_1" text="Шібаль-{.MI}Зумр{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A6_2" text="{.FI}Ламеса{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A7_1" text="{.FI}Укба{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A7_2" text="{.MI}Бунказ{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A8_1" text="{.MI}Тамну{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A8_2" text="{.FI}Кука{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A9_1" text="{.MI}Баріхаль{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_A9_2" text="{.MI}Вадар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B1_1" text="Аб {.MI}Комер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B1_2" text="{.MI}Інвет{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B2_1" text="{.MI}Лланок Хен{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B2_2" text="{.MI}Кантрек{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B3_1" text="{.MI}Друїммор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B3_2" text="{.FI}Тор Меліна{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B4_1" text="{.MI}Пендрайк{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B4_2" text="{.MI}Ліндорн{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B5_1" text="{.MI}Ремтойл{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B5_2" text="{.MI}Клейг Бан{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B6_1" text="{.MI}Флінтолг{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B6_2" text="{.MI}Глінтор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B7_1" text="{.MI}Астер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B7_2" text="{.MI}Імлаг{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B8_1" text="{.MI}Утелайм{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_B8_2" text="{.MI}Сеордас{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN1_1" text="{.MI}Варагос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN1_2" text="{.FI}Еорія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN2_1" text="{.FI}Локана{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN2_2" text="{.FI}Нортаніза{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN3_1" text="{.MI}Резос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN3_2" text="{.MI}Діопаліс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN4_1" text="{.MI}Гаос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN4_2" text="{.MI}Феміс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN5_1" text="{.MI}Атріон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN5_2" text="{.FI}Масангара{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN6_1" text="{.FI}Атаконія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN6_2" text="{.MI}Потаміс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN7_1" text="{.FI}Епіноза{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN7_2" text="{.MI}Понс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN8_1" text="{.MI}Сіратос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN8_2" text="{.MI}Темемос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN9_1" text="{.FI}Мекаловія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EN9_2" text="{.MI}Агалмон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES1_1" text="{.FI}Одриса{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES1_2" text="{.FI}Кайра{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES2_1" text="{.FI}Коренія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES2_2" text="{.FI}Метакія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES3_1" text="{.MI}Меліон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES3_2" text="{.FI}Саголіна{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES4_1" text="{.FI}Лавенія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES4_2" text="{.FI}Етеміса{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES5_1" text="{.FI}Моренія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES5_2" text="{.FI}Атфінія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES6_1" text="{.MI}Сестадайм{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES6_2" text="{.MI}Амікон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES7_1" text="{.MI}Джогурис{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES7_2" text="{.FI}Евналіка{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES8_1" text="{.MI}Канопсіс{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_ES8_2" text="{.FI}Попсія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW1_1" text="{.MI}Гаронтор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW1_2" text="{.FI}Лісія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW2_1" text="{.MI}Торіос{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW2_2" text="{.MI}Бергум{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW3_1" text="{.FI}Оніка{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW3_2" text="{.MI}Таркутис{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW4_1" text="{.MI}Фрактори{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW4_2" text="{.MI}Гамардан{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW5_1" text="{.MI}Верон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW5_2" text="{.MI}Голерин{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW6_1" text="{.FI}Ертогея{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW6_2" text="{.MI}Нідеон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW7_1" text="{.MI}Ористокорис{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW7_2" text="{.FI}Елванія{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW8_1" text="{.MI}Герсег{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_EW8_2" text="{.FI}Вафея{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K1_1" text="{.MI}Узек{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K1_2" text="{.NI}Есме{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K2_1" text="{.MI}Акісер{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K2_2" text="{.MI}Камшар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K3_1" text="{.MI}Хаккун{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K3_2" text="{.MI}Кіраз{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K4_1" text="{.MI}Тепес{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K4_2" text="{.MI}Курулук{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K5_1" text="{.MI}Хімлі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K5_2" text="{.MI}Омроток{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K6_1" text="{.MI}Дінар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K6_2" text="{.MI}Карахаллі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K7_1" text="{.FI}Сіміра{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K8_1" text="{.MI}Ерзенур{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K8_2" text="{.MI}Гереден{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K9_1" text="{.MI}Кайсар{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_K9_2" text="{.MI}Пайям{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S1_1" text="{.MI}Устокол{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S1_2" text="{.MI}Жем'янь{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S2_1" text="{.MI}Мажадан{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S2_2" text="{.MI}Форін{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S3_1" text="{.MI}Нев'янськ{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S3_2" text="{.MI}Днін{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S4_1" text="{.MI}Кранірог{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S4_2" text="{.MI}Ісмілкорг{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S5_1" text="{.MI}Ов{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S5_2" text="{.MI}Ферх{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S6_1" text="{.MI}Такор{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S6_2" text="{.NI}Дворустьє{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S7_1" text="{.FI}Урикскала{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S7_2" text="{.MI}Алов{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S8_1" text="{.MI}Владив{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_S8_2" text="{.MI}Главстром{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V1_1" text="{.MI}Усанк{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V2_1" text="{.MI}Хонгард{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V2_2" text="{.MI}Фертон{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V3_1" text="{.MI}Драпанд{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V3_2" text="{.MI}Валанбі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V4_1" text="{.MI}Орманфард{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V5_1" text="{.MI}Тірбі{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V5_2" text="{.MI}Сіріндак{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V6_1" text="{.MI}Калеус{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V6_2" text="{.MI}Деріат{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V7_1" text="{.MI}Талівел{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V7_2" text="{.MI}Родетан{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V8_1" text="{.MI}Верецсанд{.n}"/>
+    <string id="Settlements.Settlement.name.castle_village_V8_2" text="{.MI}Марін{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_1" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_10" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_11" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_12" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_13" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_14" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_15" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_16" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_17" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_18" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_19" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_2" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_20" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_3" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_4" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_5" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_6" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_7" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_8" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_desert_9" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_1" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_10" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_11" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_12" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_13" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_14" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_15" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_16" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_17" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_18" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_19" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_2" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_3" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_4" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_5" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_6" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_7" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_8" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_forest_9" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_1" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_10" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_11" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_12" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_13" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_14" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_15" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_16" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_17" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_18" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_19" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_2" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_20" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_3" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_4" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_5" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_6" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_7" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_8" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_mountain_9" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_1" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_10" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_11" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_12" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_13" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_14" text="{.FI}Приморська схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_15" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_16" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_17" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_18" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_19" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_2" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_20" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_3" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_4" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_5" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_6" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_7" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_8" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_seaside_9" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_1" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_10" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_11" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_12" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_13" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_14" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_15" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_16" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_17" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_18" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_19" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_2" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_20" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_3" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_4" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_5" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_6" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_7" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_8" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.hideout_steppe_9" text="{.FI}Схованка{.n}"/>
+    <string id="Settlements.Settlement.name.town_A1" text="{.MI}Куяз{.n}"/>
+    <string id="Settlements.Settlement.name.town_A2" text="{.MI}Хусн Фулк{.n}"/>
+    <string id="Settlements.Settlement.name.town_A3" text="{.MI}Іякіс{.n}"/>
+    <string id="Settlements.Settlement.name.town_A4" text="{.MI}Разіх{.n}"/>
+    <string id="Settlements.Settlement.name.town_A5" text="{.MI}Хуб'яр{.n}"/>
+    <string id="Settlements.Settlement.name.town_A6" text="{.FI}Санала{.n}"/>
+    <string id="Settlements.Settlement.name.town_A7" text="{.MI}Аскар{.n}"/>
+    <string id="Settlements.Settlement.name.town_A8" text="{.FI}Касіра{.n}"/>
+    <string id="Settlements.Settlement.name.town_B1" text="{.MI}Марунат{.n}"/>
+    <string id="Settlements.Settlement.name.town_B2" text="{.MI}Дунгланіс{.n}"/>
+    <string id="Settlements.Settlement.name.town_B3" text="{.MI}Кар Бансет{.n}"/>
+    <string id="Settlements.Settlement.name.town_B4" text="{.MI}Сеонон{.n}"/>
+    <string id="Settlements.Settlement.name.town_B5" text="{.MI}Пен Каннок{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN1" text="{.FI}Епікротея{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN2" text="{.FI}Діатма{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN3" text="{.FI}Санеопа{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN4" text="{.MI}Аргорон{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN5" text="{.FI}Мізея{.n}"/>
+    <string id="Settlements.Settlement.name.town_EN6" text="{.FI}Ампрела{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES1" text="{.FI}Данустика{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES2" text="{.MI}Вострум{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES3" text="{.MI}Порос{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES4" text="{.MI}Лікарон{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES5" text="{.FI}Оніра{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES6" text="{.MI}Фікаон{.n}"/>
+    <string id="Settlements.Settlement.name.town_ES7" text="{.FI}Сиронея{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW1" text="{.FI}Лагета{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW2" text="{.FI}Зеоніка{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW3" text="{.MI}Джалмарис{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW4" text="{.FI}Ортисія{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW5" text="{.MI}Амітатіс{.n}"/>
+    <string id="Settlements.Settlement.name.town_EW6" text="{.MI}Роте{.n}"/>
+    <string id="Settlements.Settlement.name.town_K1" text="{.MI}Балтаханд{.n}"/>
+    <string id="Settlements.Settlement.name.town_K2" text="{.MI}Аккалат{.n}"/>
+    <string id="Settlements.Settlement.name.town_K3" text="{.MI}Макеб{.n}"/>
+    <string id="Settlements.Settlement.name.town_K4" text="{.MI}Ортонгард{.n}"/>
+    <string id="Settlements.Settlement.name.town_K5" text="{.MI}Чайканд{.n}"/>
+    <string id="Settlements.Settlement.name.town_K6" text="{.MI}Одох{.n}"/>
+    <string id="Settlements.Settlement.name.town_S1" text="{.MI}Варчег{.n}"/>
+    <string id="Settlements.Settlement.name.town_S2" text="{.MI}Балгард{.n}"/>
+    <string id="Settlements.Settlement.name.town_S3" text="{.MI}Омор{.n}"/>
+    <string id="Settlements.Settlement.name.town_S4" text="{.MI}Варноваполь{.n}"/>
+    <string id="Settlements.Settlement.name.town_S5" text="{.MI}Т'ял{.n}"/>
+    <string id="Settlements.Settlement.name.town_S6" text="{.MI}Сибір{.n}"/>
+    <string id="Settlements.Settlement.name.town_S7" text="{.MI}Ревіл{.n}"/>
+    <string id="Settlements.Settlement.name.town_V1" text="{.MI}Саргот{.n}"/>
+    <string id="Settlements.Settlement.name.town_V2" text="{.MI}Окс Холл{.n}"/>
+    <string id="Settlements.Settlement.name.town_V3" text="{.MI}Правенд{.n}"/>
+    <string id="Settlements.Settlement.name.town_V5" text="{.MI}Галенд{.n}"/>
+    <string id="Settlements.Settlement.name.town_V6" text="{.MI}Джакулан{.n}"/>
+    <string id="Settlements.Settlement.name.town_V7" text="{.MI}Чарас{.n}"/>
+    <string id="Settlements.Settlement.name.town_V8" text="{.MI}Остікан{.n}"/>
+    <string id="Settlements.Settlement.name.town_V9" text="{.MI}Ровальт{.n}"/>
+    <string id="Settlements.Settlement.name.village_A1_1" text="{.FI}Ташеба{.n}"/>
+    <string id="Settlements.Settlement.name.village_A1_2" text="{.MI}Бак{.n}"/>
+    <string id="Settlements.Settlement.name.village_A1_4" text="{.MI}Гіблет{.n}"/>
+    <string id="Settlements.Settlement.name.village_A2_2" text="{.MI}Абу Хіх{.n}"/>
+    <string id="Settlements.Settlement.name.village_A2_3" text="{.FI}Хокка{.n}"/>
+    <string id="Settlements.Settlement.name.village_A3_1" text="{.FI}Абба{.n}"/>
+    <string id="Settlements.Settlement.name.village_A3_3" text="{.MI}Бір Сейф{.n}"/>
+    <string id="Settlements.Settlement.name.village_A4_1" text="{.MI}Каблаб{.n}"/>
+    <string id="Settlements.Settlement.name.village_A4_2" text="{.MI}Муссум{.n}"/>
+    <string id="Settlements.Settlement.name.village_A4_4" text="{.FI}Дока{.n}"/>
+    <string id="Settlements.Settlement.name.village_A5_1" text="{.MI}Махлул{.n}"/>
+    <string id="Settlements.Settlement.name.village_A5_2" text="{.MI}Лівас{.n}"/>
+    <string id="Settlements.Settlement.name.village_A5_3" text="{.MI}Валтас{.n}"/>
+    <string id="Settlements.Settlement.name.village_A6_1" text="{.MI}Міджаїт{.n}"/>
+    <string id="Settlements.Settlement.name.village_A6_2" text="{.MI}Хамошават{.n}"/>
+    <string id="Settlements.Settlement.name.village_A6_3" text="{.MI}Джахасім{.n}"/>
+    <string id="Settlements.Settlement.name.village_A6_4" text="{.MI}Нахлан{.n}"/>
+    <string id="Settlements.Settlement.name.village_A7_2" text="{.MI}Байт Хатіф{.n}"/>
+    <string id="Settlements.Settlement.name.village_A7_3" text="{.MI}Мабваз{.n}"/>
+    <string id="Settlements.Settlement.name.village_A7_4" text="{.MI}Залм{.n}"/>
+    <string id="Settlements.Settlement.name.village_A8_1" text="{.MI}Езбет Нахул{.n}"/>
+    <string id="Settlements.Settlement.name.village_A8_2" text="{.MI}Абган{.n}"/>
+    <string id="Settlements.Settlement.name.village_B1_1" text="{.MI}Далменгус{.n}"/>
+    <string id="Settlements.Settlement.name.village_B1_2" text="{.MI}Еберет{.n}"/>
+    <string id="Settlements.Settlement.name.village_B1_3" text="{.MI}Бегломуар{.n}"/>
+    <string id="Settlements.Settlement.name.village_B1_4" text="{.MI}Ат Кафал{.n}"/>
+    <string id="Settlements.Settlement.name.village_B2_1" text="{.MI}Діантогмайл{.n}"/>
+    <string id="Settlements.Settlement.name.village_B2_2" text="{.MI}Гленлітріг{.n}"/>
+    <string id="Settlements.Settlement.name.village_B2_3" text="{.MI}Морігіг{.n}"/>
+    <string id="Settlements.Settlement.name.village_B3_1" text="{.MI}Бог Бет{.n}"/>
+    <string id="Settlements.Settlement.name.village_B3_2" text="{.MI}Геунат Нал{.n}"/>
+    <string id="Settlements.Settlement.name.village_B3_3" text="{.MI}Тор Лейад{.n}"/>
+    <string id="Settlements.Settlement.name.village_B4_1" text="{.MI}Брін Глас{.n}"/>
+    <string id="Settlements.Settlement.name.village_B4_2" text="{.MI}Андурн{.n}"/>
+    <string id="Settlements.Settlement.name.village_B4_3" text="{.MI}Маг Арба{.n}"/>
+    <string id="Settlements.Settlement.name.village_B4_4" text="{.MI}Свенрін{.n}"/>
+    <string id="Settlements.Settlement.name.village_B5_1" text="{.MI}Дурн{.n}"/>
+    <string id="Settlements.Settlement.name.village_B5_2" text="{.MI}Гайнсет{.n}"/>
+    <string id="Settlements.Settlement.name.village_B5_3" text="{.MI}Фенон Етір{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN1_1" text="{.FI}Маратея{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN1_2" text="{.MI}Статимос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN1_3" text="{.MI}Гімос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN2_1" text="{.FI}Алосея{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN2_2" text="{.MI}Єракос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN3_1" text="{.FI}Еноїса{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN3_3" text="{.MI}Кріос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN4_2" text="{.MI}Алатіс{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN4_4" text="{.FI}Гетанія{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN5_1" text="{.MI}Веалос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN5_2" text="{.FI}Ортра{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN5_4" text="{.FI}Самата{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN6_1" text="{.MI}Авасінтон{.n}"/>
+    <string id="Settlements.Settlement.name.village_EN6_2" text="{.FI}Бореагора{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES1_2" text="{.FI}Полісія{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES1_3" text="{.MI}Тегресос{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES1_4" text="{.MI}Еребулос{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES2_2" text="{.MI}Горкорис{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES2_3" text="{.MI}Аваліпс{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES2_4" text="{.MI}Алісіон{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES3_1" text="{.MI}Канорос{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES3_2" text="{.FI}Тевея{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES3_3" text="{.FI}Зестея{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES4_1" text="{.FI}Сагора{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES4_3" text="{.MI}Кантеріон{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES5_1" text="{.MI}Лантас{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES5_2" text="{.MI}Лартусис{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES5_3" text="{.MI}Парасемнос{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES6_1" text="{.MI}Салданніс{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES6_2" text="{.FI}Спотія{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES7_1" text="{.MI}Псотай{.n}"/>
+    <string id="Settlements.Settlement.name.village_ES7_2" text="{.MI}Варгорніс{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW1_1" text="{.MI}Прімессос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW1_2" text="{.MI}Монтос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW2_2" text="{.MI}Неокорис{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW2_3" text="{.MI}Алсасос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW2_4" text="{.MI}Зеокорис{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW3_2" text="{.FI}Егоска{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW3_3" text="{.MI}Драдіос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW4_1" text="{.MI}Арпотіс{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW4_3" text="{.FI}Вінела{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW4_4" text="{.FI}Гаренголія{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW5_1" text="{.FI}Еліпа{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW5_2" text="{.MI}Фасос{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW6_1" text="{.MI}Карфеніон{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW6_3" text="{.MI}Терсеніон{.n}"/>
+    <string id="Settlements.Settlement.name.village_EW6_4" text="{.MI}Лебленіон{.n}"/>
+    <string id="Settlements.Settlement.name.village_K1_1" text="{.MI}Фіснар{.n}"/>
+    <string id="Settlements.Settlement.name.village_K1_2" text="{.MI}Улаан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K1_4" text="{.MI}Асаліг{.n}"/>
+    <string id="Settlements.Settlement.name.village_K2_1" text="{.MI}Каракалат{.n}"/>
+    <string id="Settlements.Settlement.name.village_K3_1" text="{.MI}Шапеште{.n}"/>
+    <string id="Settlements.Settlement.name.village_K3_2" text="{.MI}Ханехи{.n}"/>
+    <string id="Settlements.Settlement.name.village_K3_3" text="{.MI}Мазен{.n}"/>
+    <string id="Settlements.Settlement.name.village_K4_2" text="{.MI}Рансам{.n}"/>
+    <string id="Settlements.Settlement.name.village_K4_3" text="{.MI}Міванджан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K4_4" text="{.MI}Урунджан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K5_2" text="{.MI}Охутан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K5_3" text="{.MI}Іспантар{.n}"/>
+    <string id="Settlements.Settlement.name.village_K5_4" text="{.MI}Пабастан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K6_1" text="{.MI}Карахан{.n}"/>
+    <string id="Settlements.Settlement.name.village_K6_2" text="{.MI}Нутюк{.n}"/>
+    <string id="Settlements.Settlement.name.village_K6_3" text="{.FI}Данара{.n}"/>
+    <string id="Settlements.Settlement.name.village_S1_1" text="{.MI}Родобас{.n}"/>
+    <string id="Settlements.Settlement.name.village_S1_3" text="{.MI}Каргрев{.n}"/>
+    <string id="Settlements.Settlement.name.village_S2_1" text="{.FI}Сафна{.n}"/>
+    <string id="Settlements.Settlement.name.village_S2_2" text="{.MI}Мараброт{.n}"/>
+    <string id="Settlements.Settlement.name.village_S3_1" text="{.MI}Чорнобас{.n}"/>
+    <string id="Settlements.Settlement.name.village_S3_2" text="{.MI}Скорін{.n}"/>
+    <string id="Settlements.Settlement.name.village_S4_1" text="{.FI}Борчовагорка{.n}"/>
+    <string id="Settlements.Settlement.name.village_S4_3" text="{.MI}Омкани{.n}"/>
+    <string id="Settlements.Settlement.name.village_S4_4" text="{.MI}Янгутум{.n}"/>
+    <string id="Settlements.Settlement.name.village_S5_1" text="{.MI}Вісіброт{.n}"/>
+    <string id="Settlements.Settlement.name.village_S5_2" text="{.MI}Букітс{.n}"/>
+    <string id="Settlements.Settlement.name.village_S6_1" text="{.MI}Квол{.n}"/>
+    <string id="Settlements.Settlement.name.village_S6_2" text="{.MI}Радакмед{.n}"/>
+    <string id="Settlements.Settlement.name.village_S6_3" text="{.MI}Алебат{.n}"/>
+    <string id="Settlements.Settlement.name.village_S7_1" text="{.MI}Корсяс{.n}"/>
+    <string id="Settlements.Settlement.name.village_S7_2" text="{.MI}Карбур{.n}"/>
+    <string id="Settlements.Settlement.name.village_V1_1" text="{.MI}Каліок{.n}"/>
+    <string id="Settlements.Settlement.name.village_V2_1" text="{.MI}Марейвен{.n}"/>
+    <string id="Settlements.Settlement.name.village_V2_2" text="{.MI}Орітан{.n}"/>
+    <string id="Settlements.Settlement.name.village_V2_3" text="{.MI}Фрегіан{.n}"/>
+    <string id="Settlements.Settlement.name.village_V3_2" text="{.MI}Рулунд{.n}"/>
+    <string id="Settlements.Settlement.name.village_V3_3" text="{.MI}Ларнак{.n}"/>
+    <string id="Settlements.Settlement.name.village_V3_4" text="{.MI}Палісонт{.n}"/>
+    <string id="Settlements.Settlement.name.village_V5_1" text="{.MI}Фурбек{.n}"/>
+    <string id="Settlements.Settlement.name.village_V5_2" text="{.MI}Мерок{.n}"/>
+    <string id="Settlements.Settlement.name.village_V5_3" text="{.MI}Ногрент{.n}"/>
+    <string id="Settlements.Settlement.name.village_V6_1" text="{.MI}Арроманк{.n}"/>
+    <string id="Settlements.Settlement.name.village_V6_2" text="{.MI}Мот{.n}"/>
+    <string id="Settlements.Settlement.name.village_V6_3" text="{.MI}Алорстан{.n}"/>
+    <string id="Settlements.Settlement.name.village_V6_4" text="{.MI}Чорнад{.n}"/>
+    <string id="Settlements.Settlement.name.village_V7_1" text="{.MI}Савінт{.n}"/>
+    <string id="Settlements.Settlement.name.village_V7_2" text="{.MI}Везін{.n}"/>
+    <string id="Settlements.Settlement.name.village_V8_1" text="{.MI}Хорсгер{.n}"/>
+    <string id="Settlements.Settlement.name.village_V8_2" text="{.MI}Кананк{.n}"/>
+    <string id="Settlements.Settlement.name.village_V8_3" text="{.MI}Рементал{.n}"/>
+    <string id="Settlements.Settlement.name.village_V9_1" text="{.MI}Алантас{.n}"/>
+    <string id="Settlements.Settlement.name.village_V9_2" text="{.MI}Галісвуст{.n}"/>
+    <string id="Settlements.Settlement.text.castle_village_A1_1" text="Тубіліс лежить на затоці Чараса, яку асераї звуть Шаріз. Селяни рибалять тут серед прибережних островів, шукаючи тунця, сардин і акул."/>
+    <string id="Settlements.Settlement.text.castle_village_A4_1" text="Медені розташоване в низинах між морем Бахр-аль-Єшм і ескарпом Джарджара. На узбережжі селяни вирощують фініки в садах, які зрошують криницями та невеликими загатами у ваді, що під час короткого сезону дощів затримують стік із круч."/>
+    <string id="Settlements.Settlement.text.castle_village_ES7_1" text="Джогурис лежить на пласких західних берегах озера Танаесіс. Спершу ці землі населяли кочові племена, і лише нещодавно їх почали обробляти. Імперські колоністи докладають великих зусиль, щоб вирощувати тут тутовник і розводити шовкопрядів — прибутковий промисел у цьому краї."/>
+    <string id="Settlements.Settlement.text.castle_village_V6_1" text="Калеус лежить на туманній прибережній рівнині на південь від затоки Варчега. Селяни розмовляють сумішшю вландійської, стургійської та баттанійської мов. У місцевих низинах вони вирощують льон."/>
+    <string id="Settlements.Settlement.text.village_A1_1" text="Ташеба лежить на західних окраїнах Бахр-аль-Єшму. Рибалки виходять у захищені води — тихі й лагідні більшу частину року — по тунця та сардин."/>
+    <string id="Settlements.Settlement.text.village_A2_1" text="Ламеса стоїть серед відкритих рівнин і ділянок сухого акацієвого лісу на східних берегах Бахр-аль-Єшму. На травах цього округу пасуться одні з найцінніших коней асераїв."/>
+    <string id="Settlements.Settlement.text.village_A3_3" text="Бір Сейф розкинувся довкола групи криниць і водойм на ескарпі Джарджара. Селяни докопуються до неглибокого водоносного шару по глину, яку продають гончарам Нахаси."/>
+    <string id="Settlements.Settlement.text.village_A4_3" text="Кука лежить біля підніжжя гряди невисоких пагорбів на схід від моря Бахр-аль-Єшм, де пустелі асераїв переходять у пустельно-степові простори з поодинокими акаціями та чагарниками. Селяни викопують криниці, щоб зрошувати свої фінікові гаї."/>
+    <string id="Settlements.Settlement.text.village_A4_4" text="Дока — рибальське село на морі Бахр-аль-Єшм. Селяни виходять у море на фелюках, щоб ловити окуня, який інколи виростає завдовжки з людський зріст, і водночас пильнують солоноводних крокодилів, що живуть у місцевих затоках і болотах та змагаються з ними за здобич."/>
+    <string id="Settlements.Settlement.text.village_A6_2" text="Хамошават лежить на нижній течії річки Дамар, просто перед тим, як вона впадає в море Бахр-аль-Єшм. Багаті мулові відклади, залишені річкою, роблять цей край одним із найродючіших у землях асераїв."/>
+    <string id="Settlements.Settlement.text.village_A6_3" text="Джахасім стоїть на південному березі моря, яке асераї звуть Бахр-аль-Єшм. У теплих водах водиться безліч тунця, боніто, сардин та іншої риби."/>
+    <string id="Settlements.Settlement.text.village_A7_1" text="Вадар розташований у кам'янистих ваді на внутрішньому краю ескарпу Джарджара, перед тим як він переходить у безплідні гравійні рівнини та дюни. Хмари з Бахр-аль-Єшму навесні й узимку скидають тут свої останні запаси вологи, лишаючи землі рівно стільки трави, щоб можна було розводити коней."/>
+    <string id="Settlements.Settlement.text.village_A7_3" text="Мабваз височіє над річкою Дамар, яка звивається поміж столових гір ескарпу Джарджара. Селяни вирощують пшеницю та інші культури на мулі заплави."/>
+    <string id="Settlements.Settlement.text.village_A8_2" text="Абган стоїть біля невеликої лагуни на південних берегах Бахр-аль-Єшму — Нефритового моря. Селяни ловлять тунця, сардин, боніто та акул."/>
+    <string id="Settlements.Settlement.text.village_B2_2" text="Гленлітріг, долина слизького струмка, лежить у високогір'ї північного Учаліону. Тутешні жителі здебільшого лісівники й постачають деревину до сусідніх міст-фортець Дунгланіс і Кар Бансет."/>
+    <string id="Settlements.Settlement.text.village_B2_5" text="Ліндорн стоїть на зелених пагорбах на північ і захід від Ллін Тівала — Темного озера. Довколишні поля засівають пшеницею та ячменем."/>
+    <string id="Settlements.Settlement.text.village_B4_3" text="Маг Арба розташований на трав'янистих височинах над Ллін Тівалом — Темним озером. Селяни засіяли льоном заболочені улоговини між пагорбами."/>
+    <string id="Settlements.Settlement.text.village_EN1_3" text="Гімос — тихе рибальське село в Діатмійській затоці на далекому заході озера Лаконіс. Селяни виловлюють у глибоких водах затоки щуку."/>
+    <string id="Settlements.Settlement.text.village_EN2_3" text="Масангара стоїть на берегах Невіса — холодної, повільної річки, що впадає в озеро Лаконіс. Тут розводять велику рогату худобу на колишніх заболочених лісах, які осушили й перетворили на луки."/>
+    <string id="Settlements.Settlement.text.village_EN4_2" text="Алатіс лежить на пласкому південному краю озера Лаконіс, у дельтових низинах, сформованих річкою Невіс. Води озера тут дуже мілкі й каламутні, зате багаті на камбалу та раків, а вище за течією Невіса можна ловити форель."/>
+    <string id="Settlements.Settlement.text.village_ES7_2" text="Варгорніс — рибальське село на озері Танаесіс. У водах озера інколи трапляється велетенська щука, а також більш звичні окунь і лящ."/>
+    <string id="Settlements.Settlement.text.village_ES7_3" text="Евналіка стоїть на західних берегах озера Танаесіс. Ці низовини — чудові землі для вирощування льону."/>
+    <string id="Settlements.Settlement.text.village_K2_4" text="Кіраз лежить в улоговині на південному краю плоскогір'я Девсег. Донедавна тут панували кочовики, і місцеві й досі заробляють переважно вівчарством."/>
+    <string id="Settlements.Settlement.text.village_K6_1" text="Карахан лежить у передгір'ях Когі Рогіні — Гір Світанку. Селяни купують коней у мандрівних племен і вирощують власних, тож саме звідси походить багато верхових коней хузаїтських військ."/>
+    <string id="Settlements.Settlement.text.village_S4_1" text="Борчовагорка стоїть на невеликому підвищенні на крутому північному березі озера Лаконіс. Село живе передусім рибальством: з озера витягають окуня, ляща, лосося, а інколи й великого осетра та щуку."/>
+    <string id="Settlements.Settlement.text.village_V3_1" text="Валанбі стоїть над естуарієм Транду. Місцеві землевласники розводять коней у загонах, облаштованих на осушених прибережних болотах."/>
+    <string id="Settlements.Settlement.text.village_V3_3" text="Ларнак стоїть на пологих пагорбах нижньої долини Транду. Селяни сіють жито, ячмінь і пшеницю на продаж голодному міському людові сусіднього Правенда."/>
+    <string id="Settlements.Settlement.text.village_V6_3" text="Алорстан лежить на терасі над морем, біля підніжжя пагорбів Біскан. Теплий південь вландійських земель добре підходить для вирощування олив."/>
+    <string id="Settlements.Settlement.text.village_V8_1" text="Хорсгер — місце, де, за легендою, воїн Горса висадився на берег і встромив спис у пісок. Нині воно славиться кіньми, що пасуться на кам'янистих прибережних схилах, укритих первоцвітом і нарцисами."/>
+    <string id="SFybYZNK" text="{.MA}Менгус{.n}"/>
+    <string id="shipcaptain" text="Капітан"/>
+    <string id="ShipDraftTypeDeep" text="Глибока"/>
+    <string id="ShipDraftTypeShallow" text="Мілка"/>
+    <string id="shL0WElC" text="Загін {TROOP.NAME}{.g}"/>
+    <string id="siegeevent" text="Облога"/>
+    <string id="sJ1R62Tn" text="{.MI}Шолом{.nn} із плюмажем"/>
+    <string id="skirmishOrder" text="Вести сутичку"/>
+    <string id="sKnYLPkn" text="{.MA}король"/>
+    <string id="smHA8Apa" text="{.FI}Оздоблена{.aj} {.FI}шапка{.nn} кочівника"/>
+    <string id="smKogclC" text="{.MI}Напівкафтан{.nn} з мішковини"/>
+    <string id="sO8Zh3ZH" text="Досягнення вимкнено через використання читів."/>
+    <string id="SoTUisL3" text="{.MA}Делтісос{.n}"/>
+    <string id="sPmQz21k" text="Ворог"/>
+    <string id="sqdzHOPe" text="Клас"/>
+    <string id="squareOrder" text="Каре"/>
+    <string id="squareSail" text="Пряме"/>
+    <string id="SrfYbg3x" text="Очільник"/>
+    <string id="SRncaw79" text="{.MA}Уріос{.n}"/>
+    <string id="sSJSTe5p" text="Загін гравця"/>
+    <string id="SSLUHH6j" text="Вплив піхоти"/>
+    <string id="sUb6FHIE" text="{REMAINING_TROOP_COUNT}/{TOTAL_TROOP_COUNT}"/>
+    <string id="SUnaVliN" text="Чайканд стоїть біля очеретяних боліт на краю озера Танаесіс. У роки, коли схід був імперським протекторатом, човни, навантажені шкурами, вовною й сіллю, курсували спокійними водами озера, повертаючись із імперськими шовками та сріблом. Із приходом хузаїтів і наступними війнами водна торгівля припинилася, але Чайканд і далі лишається великим торговельним осередком і військовою базою — володінням правлячого клану Урхунайтів. Із павільйонів свого палацу хан може дивитися через озеро й бачити туманний обрис пагорбів, на яких колись він, можливо, пастиме своїх коней."/>
+    <string id="Svtb9MQv" text="Дуель"/>
+    <string id="SvYpE52J" text="{.MI}Хутряний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="SW3lkPHe" text="{.MI}Фарбований{.aj} {.MI}бішт{.nn}"/>
+    <string id="sYFaoW7G" text="{.MA}Норди{.nnp}"/>
+    <string id="SyklU5aP" text="Інформація"/>
+    <string id="SYvBTD0p" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} поверх тканинної пов'язки"/>
+    <string id="SYYOSOoa" text="Готово"/>
+    <string id="sZLd6VHi" text="Хузаїт"/>
+    <string id="Szuxa9Bs" text="{.MI}Пошарпані{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="t1OpnZph" text="{.MA}Джеремос{.n}"/>
+    <string id="t2Oh6uty" text="Вітальне повідомлення"/>
+    <string id="T2POVRtg" text="{.FI}Допоміжна{.aj} {.FI}броня{.nn} з ремінцями"/>
+    <string id="t3tq0eoW" text="Загони"/>
+    <string id="t68bkisr" text="{.MI}Молот{.nn}"/>
+    <string id="t78atYqH" text="Дворучне"/>
+    <string id="T79exjaP" text="Зменшена шкода для щита"/>
+    <string id="TAnabTdy" text="Точність"/>
+    <string id="TbQ9w13e" text="{.MA}Фіарад{.n}"/>
+    <string id="TCQQRQgI" text="Порядок бою"/>
+    <string id="tCTzsaIu" text="{.MA}Муйнсер{.n}"/>
+    <string id="tE1VwKTZ" text="{.FI}Метальна{.aj} {.FI}сокира{.nn}"/>
+    <string id="TeIcf3Cd" text="{.FI}Важка{.aj} {.FI}ламелярна{.aj} {.FI}броня{.nn} поверх кольчуги"/>
+    <string id="tewykKdc" text="Керувати напрямком блоку"/>
+    <string id="TFT2Xapz" text="{.MI}Гостроверхий{.aj} {.MI}шолом{.nn} поверх підбитої тканини"/>
+    <string id="tG1Q8r2u" text="{.FI}Ламелярна{.aj} {.FI}броня{.nn} списника"/>
+    <string id="TGYJUUn0" text="Продовжуйте."/>
+    <string id="Th8q8wC2" text="Здобич"/>
+    <string id="thbcgVVO" text="Торговець"/>
+    <string id="thousandabbr" text="тис."/>
+    <string id="tHtt3HCn" text="{.MA}Приндор{.n}"/>
+    <string id="TI3fS2xN" text="У кожному царстві є місто, чиїх мешканців висміюють за провінційну простакуватість, і для Імперії таким містом був Джалмарис. Одна з перших імперських колоній, заснованих у глибині суходолу від Перасського моря, вона слугувала Імперії базою для підкорення західних палайських племен. Паравенос охоче приймав здобич і рабів, яких надсилали туди з його гарнізону, та нишком кепкував із них. Усе змінилося, коли джалмариський генерал Карсос учинив військовий переворот. Коли сенатор, збентежений його густим акцентом, нервово попросив повторити указ, той вихопив меч і сказав: «Ви це розумієте?»"/>
+    <string id="TiJOjUi5" text="{.MA}Валаос{.n}"/>
+    <string id="tiTTWhpW" text="{.FI}Шкіряна{.aj} {.FI}сорочка{.nn} з підкладом"/>
+    <string id="TlP31w8l" text="Бріколь"/>
+    <string id="tMLH04n4" text="{.FI}Капеліна{.nn} поверх кольчужного койфа"/>
+    <string id="tMwsE9IR" text="{.MI}Шкіряні{.ajp} {.MI}чоботи{.nnp} з ремінцями"/>
+    <string id="Toj0vayQ" text="{.MA}Мончуг{.n}"/>
+    <string id="toQLHG6x" text="Доблесть"/>
+    <string id="townPatrol" text="Патруль"/>
+    <string id="Tp7zXWGa" text="{.MI}Шолом{.nn} з наносником поверх підбитого койфа"/>
+    <string id="TPoK3GSj" text="волоцюги"/>
+    <string id="tpQLvMSM" text="{.MI}Шолом{.nn} з наносником поверх кольчуги"/>
+    <string id="tQOPRBFg" text="Пошук..."/>
+    <string id="trainingPatrolParties" text="Тренування"/>
+    <string id="tTLvo8sM" text="Рівень клану"/>
+    <string id="tTuaiLS6" text="{.MA}Меритор{.n}"/>
+    <string id="TTWL7RLe" text="{.MI}Арбалет"/>
+    <string id="tVyuxl8e" text="{.NI}Пошарпане{.aj} {.NI}вбрання{.nn}"/>
+    <string id="twCIejxn" text="Господар гри"/>
+    <string id="tWDyWroN" text="{.MA}Амнон{.n}"/>
+    <string id="tWfAPrPa" text="{.MI}Кольчужні{.ajp} {.MI}чоботи{.nnp} вершника"/>
+    <string id="TwuAVsCn" text="{.FI}Хутряна{.aj} {.FI}шапка{.nn}"/>
+    <string id="TxAYmCjr" text="{.MI}Шолом{.nn} з наносником і шкірою"/>
+    <string id="tXbRb3QO" text="{.FI}Клепана{.aj} {.FI}хутряна{.aj} {.FI}броня{.nn}"/>
+    <string id="tYmOCuuQ" text="{.FI}Капеліна{.nn} поверх кольчуги"/>
+    <string id="tzQxtv27" text="Невідома помилка."/>
+    <string id="u12ocP9f" text="Утримуйте '{EXTEND_KEY}', щоб дізнатися більше."/>
+    <string id="u1lTJoPO" text="{.MA}Немос{.n}"/>
+    <string id="u1Pkt4HC" text="{.MA}Грабіжники{.nnp}"/>
+    <string id="U4n0uSlg" text="Туго {.MI}обгорнутий{.aj} {.MI}шарф{.nn}"/>
+    <string id="U7er3V9s" text="Предмети"/>
+    <string id="u8j8nN5U" text="Обернутися до ворога"/>
+    <string id="U8QfF3Gw" text="{.MI}Довгий{.aj} {.MI}вовняний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="Ua6CNLBZ" text="Село"/>
+    <string id="UaN2lfwi" text="Зброяр"/>
+    <string id="UB4sqrWx" text="{.FA}Мати"/>
+    <string id="UbZL2BJQ" text="Очки здоров'я"/>
+    <string id="UC2XfY7V" text="{.MI}Тканинний{.aj} {.MI}каптур{.nn}"/>
+    <string id="uCyAnus4" text="{.MA}Зостіос{.n}"/>
+    <string id="uCyQNvq1" text="Клин"/>
+    <string id="ud6rhXbn" text="{.MA}Мостірос{.n}"/>
+    <string id="uDlnsFIF" text="{.MA}Урик{.n}"/>
+    <string id="uducgNbf" text="{.MA}Чаган{.n}"/>
+    <string id="uEcbnd5D" text="{.MI}Круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="uEeLvYXT" text="Натисніть '{MODIFIER_KEY}' + '{CLICK_KEY}' для перемовин."/>
+    <string id="uEPRE33m" text="{.MI}Наручі{.nnp} з грубою обмоткою"/>
+    <string id="ufnnUxKb" text="{.FI}Шкіра{@Plural}{.MI}ящики шкіри{\@}"/>
+    <string id="ugJfuabA" text="{.MA}Кінний{.aj} {.MA}лучник{.nn}"/>
+    <string id="uGM8DWrm" text="Осідлати"/>
+    <string id="Uh057UUb" text="{.MA}Пулук{.n}"/>
+    <string id="UHDv0qer" text="Бунтівний"/>
+    <string id="UHvEEEBb" text="Сиронея лежить на східних берегах озера Танаесіс. Колись це місто було притчею во язицех про розкіш і занепад. Воно було осердям імперської шовкової справи та перевалочним пунктом для товарів, що надходили з краю, відомого як Транстанаєсія — імперських володінь і протекторатів за Великим озером. Та прихід хузаїтів вирвав Транстанаєсію з імперських рук, і сенаторські родини Сиронеї змушені були заново опановувати мистецтво війни: вони витрусили пил зі старих позолочених обладунків і нагострили мечі, оздоблені коштовностями, щоб повести своїх прибічників проти воїнів Урхуна."/>
+    <string id="UI0q8rWw" text="Худоба"/>
+    <string id="UjERCi2F" text="Цю функцію вимкнено."/>
+    <string id="uLjRHv9p" text="{.FA}Надея{.n}"/>
+    <string id="uLpnmNkZ" text="{.FI}Шкіряна{.aj} {.FI}шапка{.nn}"/>
+    <string id="Umb8XsZH" text="{.MI}Колючий"/>
+    <string id="un7poy9x" text="Попередній перегляд"/>
+    <string id="unaWKloT" text="Збільшена шкода в ближньому бою"/>
+    <string id="uO4dxCl8" text="Порт Санали — брама, крізь яку зерно з нижньої течії Дамару виходило назовні, щоб годувати голодний світ. Періодичні походи Імперії на південь від Перасського моря зазвичай мали на меті захопити цей стратегічний приз. Хоч легіони давно були змушені відступити, Санала й досі є одним із найкосмополітичніших міст Кальрадії, сповненим купців із багатьох земель, які торгуються за найнижчі гуртові ціни."/>
+    <string id="UoHZGyZa" text="{.MI}Шолом{.nn} із захистом обличчя"/>
+    <string id="UPaP0B2L" text="{.FA}Альхила{.n}"/>
+    <string id="UqDNAZqM" text="Припинити очікування"/>
+    <string id="uQgNPJnc" text="Керувати воїнами"/>
+    <string id="uqO6e6vN" text="{.MI}Краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="urUwa4bf" text="Грабіжник"/>
+    <string id="uTFjknE2" text="{.MA}Андрос{.n}"/>
+    <string id="uUGAMReu" text="{.MI}Якісні{.ajp} {.MI}міські{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="UvIsHvrt" text="Річка"/>
+    <string id="uvjOVy5P" text="Труп"/>
+    <string id="UvOa4elc" text="{.MI}Зелений{.aj} {.MI}каптур{.nn}"/>
+    <string id="uW38UtSH" text="{.MA}Евпітор{.n}"/>
+    <string id="Uzsnek6O" text="Автоматичний найм воїнів"/>
+    <string id="uZYqmBST" text="{.FI}Чорнена{.aj} {.FI}броня{.nn}"/>
+    <string id="V1QLbhRl" text="{.FA}Сора{.n}"/>
+    <string id="v2664Qeo" text="..."/>
+    <string id="v48N6h1t" text="Міські ремісники"/>
+    <string id="v4THTk5O" text="{.MI}Кафтан{.nn} зі шкіряним поясом"/>
+    <string id="v5dpjybs" text="Приз"/>
+    <string id="V8BXjyYq" text="Вимкнено під час встановлення."/>
+    <string id="vAKB54zO" text="{.FA}Арва{.n}"/>
+    <string id="VaqBBaQu" text="{.MI}Короткий{.aj} {.MI}хутряний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="VbAHQ1BS" text="{.FI}Довга{.aj} {.FI}хутряна{.aj} {.FI}куртка{.nn}"/>
+    <string id="VbeHEAsa" text="Відступати"/>
+    <string id="vBkrw5VV" text="Випадково"/>
+    <string id="VbL6GFmy" text="{.NI}Масло{@Plural}{.MI}Барильця масла{\@}"/>
+    <string id="vbPBXiPC" text="{.MI}Багатий{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="VcbEaV7T" text="{.FI}Капеліна{.nn} поверх підбитої тканини"/>
+    <string id="vCywYDmp" text="{.FI}Легка{.aj} {.FI}броня{.nn} з підкладом"/>
+    <string id="VDMkVMxt" text="{.FI}Важкі{.ajp} {.FI}кольчужні{.ajp} {.FI}рукавиці{.nnp}"/>
+    <string id="vEsKYrFR" text="{.MA}Алдрік{.n}"/>
+    <string id="VG9ng2n2" text="{.MA}Чандіон{.n}"/>
+    <string id="vgBRa2BE" text="{.MA}Поракліс{.n}"/>
+    <string id="vGF5S2hE" text="Таблиця рейтингу"/>
+    <string id="VhbasI9J" text="{.MA}Кастор{.n}"/>
+    <string id="VI4gQt8Q" text="{.FI}Булава{.n}"/>
+    <string id="vimhFdZp" text="{.MI}Важкий{.aj} {.MI}шолом{.nn} з наносником поверх шкіри"/>
+    <string id="ViYdZUbQ" text="Розпустити армію"/>
+    <string id="vJOWy1QF" text="{.NI}Хузаїтське{.aj} {.NI}ханство{.nn}"/>
+    <string id="VKFTub9a" text="Яструб"/>
+    <string id="VklN5Wm6" text="Фоторежим"/>
+    <string id="VkRIefyW" text="{.FI}Розкішна{.aj} {.FI}луската{.aj} {.FI}броня{.nn}"/>
+    <string id="vl2tgsKa" text="{.MA}Урхун{.n}"/>
+    <string id="vLjgcdgB" text="Сніг"/>
+    <string id="vmMqs3Ck" text="Знать"/>
+    <string id="VN4ctHIU" text="Купити товари"/>
+    <string id="vNbhkiTB" text="{.MA}Тирсіф{.n}"/>
+    <string id="vOgACpuD" text="Напарники"/>
+    <string id="VQSdhQE3" text="{.FI}Важка{.aj} {.FI}луската{.aj} {.FI}броня{.nn} поверх кольчужного гауберка"/>
+    <string id="Vqu67a3b" text="{.MI}Шовк{.nn}-{.MI}сирець{@Plural}{.MI}Рулони шовку{\@}"/>
+    <string id="vsavMoLZ" text="{.MI}Композитний{.aj} {.MI}сервельєр{.nn} поверх підбитої тканини"/>
+    <string id="VSMpadvq" text="{.FI}Хутряна{.aj} {.FI}броня{.nn}"/>
+    <string id="vvabqi2w" text="Караван"/>
+    <string id="Vxt0xTvV" text="{.FA}Мавея{.n}"/>
+    <string id="VylHwqVq" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх шнурованого койфа"/>
+    <string id="VYmHTbTY" text="{.MI}Шолом{.nn} воєначальника поверх кольчуги"/>
+    <string id="VzhbUL60" text="{.FA}Венделія{.n}"/>
+    <string id="W0agPHes" text="Штраф до бойового духу воїнів вашого строю за втрати: {BONUS_AMOUNT}%."/>
+    <string id="W1uwgvAQ" text="{.MA}Аріон{.n}"/>
+    <string id="W2WXkiAh" text="Посередник викупу"/>
+    <string id="W4iKIM2s" text="{.MI}Малий{.aj} {.MI}щит{.nn}"/>
+    <string id="w4RuDABQ" text="{.FI}Пластинчаста{.aj} {.FI}куртка{.nn}"/>
+    <string id="W58TN2g5" text="{.MI}Напівкафтан{.nn} варяга"/>
+    <string id="w6Wa3lSL" text="Відступлено"/>
+    <string id="W73My5KO" text="Смерть"/>
+    <string id="w8Yzf0F0" text="Знищено"/>
+    <string id="w9m11T1y" text="Карта"/>
+    <string id="WahziEXA" text="{.MI}Обмотані{.ajp} {.MI}шкіряні{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="wBfGpcCO" text="{.FI}Капеліна{.nn} поверх підбитої тканини"/>
+    <string id="wbJzSg3X" text="{.MA}Ульбесос{.n}"/>
+    <string id="wbLqHvjE" text="{.FA}Зеросика{.n}"/>
+    <string id="wE7RWmIF" text="{.FI}Куртка{.nn} зі шкури вепра"/>
+    <string id="wEfZyccm" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} поверх шнурованого койфа"/>
+    <string id="wEmx6fZi" text="Корпус"/>
+    <string id="wErSpkjy" text="Я все ще над цим працюю."/>
+    <string id="WEUSMkCp" text="Стрільба з лука верхи"/>
+    <string id="WfAuSpJq" text="{.MA}Еутос{.n}"/>
+    <string id="Wg2P3acK" text="Вогняна катапульта"/>
+    <string id="wG582fzT" text="{.MI}Сервельєр{.nn} поверх підбитого ковпака"/>
+    <string id="WH7EGGIg" text="Цирульник"/>
+    <string id="WhUoF9Mw" text="Відходити"/>
+    <string id="whvMZZba" text="{.MI}Підсилені{.ajp} {.MI}наручі{.nnp} з підкладом"/>
+    <string id="WiNRdfsm" text="Готово"/>
+    <string id="WJWoYZjN" text="Керування кораблем"/>
+    <string id="wKMo2CUP" text="Діатма, місто Божественного Указу, була зведена імперським генералом на руїнах дріатського святилища, що височіло над озером Лаконіс. Це був останній бій дріатів — найпівнічнішого з палайських народів, які повстали проти Імперії й були здолані. За легендою, їх відтиснули на мілководдя озера, і вони билися, доки не знемогли, а криваві води не поглинули їх."/>
+    <string id="wKucIANJ" text="{.FI}Шкіряна{.aj} {.FI}куртка{.nn} поверх тканини"/>
+    <string id="WLJOnehi" text="{.MI}Підсилений{.aj} {.MI}щільний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="wltdyF2j" text="{.MI}Мисливський{.aj} {.MI}лук{.nn}"/>
+    <string id="WMqHlEvb" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх кольчужного койфа"/>
+    <string id="wNUcqcJP" text="Назва клану"/>
+    <string id="wQbfWNZO" text="Завдання провалено!"/>
+    <string id="WQCAanal" text="Ех, старі часи. І без сумніву, тоді вони нарікали на ще давніші часи. Я вже досить наслухався."/>
+    <string id="wQY1oqdK" text="{.FI}Оздоблена{.aj} {.FI}ребриста{.aj} {.FI}сталева{.aj} {.FI}шапка{.nn} з нащічниками"/>
+    <string id="WrAMfIG1" text="{.FA}Фенорія{.n}"/>
+    <string id="wrbea2oa" text="{.MI}Болти{.nnp}"/>
+    <string id="WrwO8xsN" text="{.MI}Прошиті{.ajp} {.MI}шкіряні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="WSk5Sibs" text="{.MI}Сир{@Plural}{.MI}Бочки{.np} сиру{\@}"/>
+    <string id="WsmZzaOq" text="Колона"/>
+    <string id="WTCIOhvV" text="{.MA}Нукар{.n}"/>
+    <string id="WtEoXblx" text="{.MA}Лицар{.n}"/>
+    <string id="WTePYMNF" text="{.MA}Заракліс{.n}"/>
+    <string id="WUArer5A" text="{.MI}Відкритий{.aj} {.MI}підбитий{.aj} {.MI}койф{.nn}"/>
+    <string id="wubDWOlh" text="Вибрати профіль"/>
+    <string id="WvDZMmaj" text="{.MI}Шолом{.nn} кочівника"/>
+    <string id="WVkc4UgX" text="Продовжуйте."/>
+    <string id="WVqaRKUm" text="{.FI}Вовна{@Plural}{.MI}Тюки вовни{\@}"/>
+    <string id="wWqavjat" text="{.FI}Легка{.aj} {.FI}довга{.aj} {.FI}броня{.nn} з підкладом"/>
+    <string id="WXAaWZVf" text="Назад"/>
+    <string id="wXCM8BnW" text="Екіпаж"/>
+    <string id="WYFDXE82" text="{.MI}Великий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="WYytQbvS" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} поверх лицарського койфа"/>
+    <string id="WzcY3WMe" text="Скинути положення камери"/>
+    <string id="x04UGQDn" text="Підземелля"/>
+    <string id="x1kf94SW" text="{.MI}Ребристий{.aj} {.MI}шолом{.nn}"/>
+    <string id="X1Wn0sBa" text="{.MI}Шкіряний{.aj} {.MI}клепаний{.aj} {.MI}шолом{.nn} поверх грубої лускової броні"/>
+    <string id="X21PahQn" text="{.MA}Менакліс{.n}"/>
+    <string id="X3gcUz7C" text="Ранок"/>
+    <string id="X3KYysuv" text="{?NPC.GENDER}Танцівниця{?}Танцівник{\?}"/>
+    <string id="x3lcf2Do" text="{.MI}Розкішний{.aj} {.MI}ламелярний{.aj} {.MI}жилет{.nn} поверх шкіри"/>
+    <string id="X3MsaG39" text="Сеонон, сумний Сеонон, має історію таку ж темну, як води Ллін Тівала. Тут Алгана Вродлива стояла на вершині вежі й оплакувала смерть свого коханого Горавана, аж доки духи Потойбіччя самі не зворушилися смутком і не дозволили його тіні піднятися крізь плесо водойми на день і ніч, щоб утішити її. Останніми часами ці землі часто спустошували стургійські грабіжники, а неподалік звідси лежить ліс, де зник король Аеріл, проклавши шлях до піднесення Каладога."/>
+    <string id="x5vn4FPi" text="Гравця запрошено до вашого загону."/>
+    <string id="X7Xp9xGe" text="Терта"/>
+    <string id="xa7KRSCy" text="{.MI}Стьобаний{.aj} {.MI}шкіряний{.aj} {.MI}жилет{.nn}"/>
+    <string id="xC3kCGte" text="{.MA}Діул"/>
+    <string id="XCz81XYm" text="Витрати"/>
+    <string id="XDAQgjpH" text="{.MA}Симир"/>
+    <string id="xebFLnH2" text="Звук"/>
+    <string id="XEVFUaFj" text="Захисник"/>
+    <string id="XgjXfmM1" text="Тюремний охоронець"/>
+    <string id="xgO3cCgR" text="Перевантажено"/>
+    <string id="XGX6DbFL" text="{.FI}Ламелярні{.ajp} {.FI}пластинчасті{.ajp} {.FI}рукавиці{.nnp}"/>
+    <string id="XGytILlt" text="{.FI}Картеч"/>
+    <string id="XH9f3yOX" text="{.MI}Хутряний{.aj} {.MI}жилет{.nn} поверх напівкафтана"/>
+    <string id="xILeUbY3" text="Панель адміністратора"/>
+    <string id="XiwTesky" text="{.MI}Шовковий{.aj} {.MI}кафтан{.nn}"/>
+    <string id="xj0MgUO0" text="Злочинність"/>
+    <string id="XjMsnpgS" text="{.MA}Тулаг"/>
+    <string id="xjrRbZ3U" text="Робіть, що мусите."/>
+    <string id="XjT8S4ng" text="Поблизу поселення {SETTLEMENT_NAME}"/>
+    <string id="XkL1Re8b" text="{.FI}Клепана{.aj} {.FI}шкіряна{.aj} {.FI}куртка{.nn}"/>
+    <string id="XKxeaF0I" text="{.MA}Далідос{.n}"/>
+    <string id="XMTD2clw" text="{.FA}Рое{.n}"/>
+    <string id="xnDWqYKW" text="Мисливець"/>
+    <string id="Xnngcfg9" text="{.MA}Сейн"/>
+    <string id="xnoAJwoy" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} поверх підбитої тканини"/>
+    <string id="XNQPPIaA" text="{.MI}Гамбезон{.nn} піхотинця поверх шкіряної куртки"/>
+    <string id="xODbCO6k" text="{.MI}Композитний{.aj} {.MI}лук{.nn}"/>
+    <string id="XqcD0WEu" text="{.FA}Аста"/>
+    <string id="xQUi0F0k" text="{.FI}Смугаста{.aj} {.FI}куртка{.nn}"/>
+    <string id="Xrb43Fv4" text="{.MI}Бронзові{.ajp} {.MI}наручі{.nnp}"/>
+    <string id="XrsKuPT5" text="{.MI}Чорнений{.aj} {.MI}каптур{.nn}"/>
+    <string id="Xs2Ffm4I" text="{.MA}Хашан"/>
+    <string id="XseYJYka" text="Керування"/>
+    <string id="xsu6bPTv" text="{.MI}Льон{@Plural}{.MI}Мішки льону{\@}"/>
+    <string id="xTv4tCbZ" text="Усі!! Слухайте мене"/>
+    <string id="xTzDM5XE" text="Пора року"/>
+    <string id="XU9WgcIO" text="{.FI}Підсилена{.aj} {.FI}замшева{.aj} {.FI}броня{.nn}"/>
+    <string id="XuwQvSDo" text="{.FI}Залізна{.aj} {.FI}капеліна{.nn} поверх кольчуги"/>
+    <string id="xVSOKf0p" text="{.FA}Чара{.n}"/>
+    <string id="xVZVYNan" text="У вас недостатньо{GOLD_ICON}."/>
+    <string id="xXSFaGW8" text="Розпустити"/>
+    <string id="XZxIpCQH" text="{.MA}Форіс{.n}"/>
+    <string id="y1YTxkmn" text="{.MI}Плечові{.ajp} {.MI}ремені{.nnp}"/>
+    <string id="y3CwqUDR" text="{.FI}Кольчужна{.aj} {.FI}сорочка{.nn} горців"/>
+    <string id="y3Lm2X8p" text="Станьте правителем королівства в іншому проходженні, щоб розблокувати цей початок."/>
+    <string id="y3oIzUEp" text="{.MI}Напівкафтан{.nn} з підплечниками"/>
+    <string id="Y94H6XnK" text="Прийняти"/>
+    <string id="Y9egTJg0" text="Щоденна зміна"/>
+    <string id="YaSnA9j0" text="Загін {LEADER_NAME} розпущено. Ви повернули {GOLD_AMOUNT}{GOLD_ICON} з його кораблів."/>
+    <string id="YAWCkOYa" text="Сліди виглядають свіжими, і на обрії я бачив дим. Вони не можуть рухатися надто швидко, якщо досі грабують і чинять набіги. Ні, я майже певен, що ми врятуємо малих... або загинемо, намагаючись."/>
+    <string id="yAZC6F7P" text="{.MA}Ексоріос{.n}"/>
+    <string id="YBGCXSEx" text="{.FA}Дебана{.n}"/>
+    <string id="yCzuXN3O" text="Морехідність"/>
+    <string id="YDibTDob" text="{.MI}Шолом{.nn} горців із вінцем"/>
+    <string id="yDykmlS7" text="{.FI}Картата{.aj} {.FI}тога{.nn}"/>
+    <string id="YDYnuBmC" text="Мережева гра"/>
+    <string id="YERtiSUn" text="Дунгланіс, «Скеля Ґланіс», стоїть на високому стрімчаку над Ллін Тівалом — озером пітьми в серці баттанських земель. Його назвали на честь давньої королеви, яка, за легендою, по черзі вийшла заміж за п'ятьох верховних королів Баттанії, наділяючи їх верховною владою. Це осердя обрядів, що підпирають баттанську королівську владу, і хоч не кожен верховний король Баттанії правив звідси, усі прагнуть володіти ним."/>
+    <string id="yfa7tpbK" text="Усе"/>
+    <string id="yG3YUySN" text="{.FI}Західна{.aj} {.FI}імперія{.nn}"/>
+    <string id="ygfhbfr0" text="{.MI}Шипастий{.aj} {.MI}шолом{.nn}"/>
+    <string id="ygJkPxyc" text="Місто Одокх лежить біля підніжжя Кохі Рохіні — Гір світанку. Одне з найвіддаленіших міст Девсеґу, воно, кажуть, було оселею царя Аххака — міфічного тирана, з чиїх плечей сповзали змії. Навіть нині Кохі Рохіні мають славу чорної магії й таємниць, що допомагає тримати чужинців осторонь. Під час хузаїтського завоювання місто дісталося клану Гарфітів, які поріднилися з гірськими народами, шанують їхні звичаї, беруть участь у їхніх обрядах і зберігають їхні таємниці."/>
+    <string id="YGQ6UXCo" text="{.MI}Гірський{.aj} {.MI}мисливський{.aj} {.MI}лук{.nn}"/>
+    <string id="Yh7Dorsr" text="{.FI}Шкіряна{.aj} {.FI}упряж{.nn} зі смугами"/>
+    <string id="YJaNtktT" text="Найняти всіх"/>
+    <string id="YK3nXtoM" text="Друзі"/>
+    <string id="YLbBHN0Z" text="Носова фігура"/>
+    <string id="yMi4ijgI" text="{.MI}Каптур{.nn} кочівника з підкладом"/>
+    <string id="YNkPy4ta" text="Кланова гра"/>
+    <string id="YNm9vaHw" text="Балтаха́нд, Фортецю Сокири, заснували ілтанлари — гірські родичі хузаїтів. Століття тому їхні беї спустилися на рівнини й збудували тут фортецю, що стереже волоки Ілтана — мережу озер і річок, яка відділяє стургійські землі від володінь хузаїтів. Люті зими захищали їх від імперської руки, та жоден порив вітру не був достатньо пронизливим, щоб спинити вершників хана Урхуна, які 40 років тому примусили це місто підкоритися ханству."/>
+    <string id="yNMrF2QF" text="Ви поранені."/>
+    <string id="yNSLGTYc" text="{.FA}Ерта{.n}"/>
+    <string id="YO0x7ZAo" text="Вірність"/>
+    <string id="YQd9C8u2" text="{.FI}Капеліна{.nn} поверх підбитого койфа"/>
+    <string id="YqhOxb1Z" text="{.MI}Ламелярний{.aj} {.MI}шолом{.nn} із плюмажем"/>
+    <string id="yQTBY9ie" text="{.NI}Прикраса{@Plural}{.NI}Прикраси{\@}"/>
+    <string id="yQtzabbe" text="Закрити"/>
+    <string id="yRIPADWl" text="{TROOP_COUNT}/{TOTAL_TROOP_COUNT}"/>
+    <string id="yS7PvrTD" text="Гаразд"/>
+    <string id="yTWOMSmv" text="{.MI}Конопляний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="YUoydtNS" text="{.FA}Яна{.n}"/>
+    <string id="YVGtcLHF" text="Кіннота"/>
+    <string id="Yvk8a2tb" text="Міцні литки"/>
+    <string id="Z2xgnrDa" text="{BONUS_AMOUNT}% до шкоди від натиску для кінноти у вашому строю."/>
+    <string id="Z54ZrDG9" text="Тоді до наступної зустрічі."/>
+    <string id="Z6Ak3H6G" text="{.MI}Джерид"/>
+    <string id="z6eTba5h" text="{.MI}Важкий{.aj} {.MI}шолом{.nn} з наносником поверх шнурованої тканини"/>
+    <string id="z6RMWTaA" text="Прислуга в таверні"/>
+    <string id="z7oMeRl3" text="{.MI}Товстий{.aj} {.MI}бригантинний{.aj} {.MI}жилет{.nn}"/>
+    <string id="Z8ntYx0Y" text="Лляне поле"/>
+    <string id="ZAGUIKOn" text="Лагету Імперія ганебно здобула зрадою. Імперський найманець-ренегат убив палайського вождя, що його найняв, захопив цитадель, впустив імперських колоністів, а тоді заповів місто Імперії. Сенат зрікся його вчинку, та заповіт прийняв. Округа тепер цілком кальрадійська, але баттанці на півночі пам'ятають, і щоразу, як імперський посол говорить про святість договорів та угод, вони лише перезираються й кажуть: «Лагета»."/>
+    <string id="zatDiaEI" text="Увімкнути делегування командування"/>
+    <string id="zAvb7WKe" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх підбитого койфа"/>
+    <string id="zBRB0P5M" text="{.MI}Оздоблений{.aj} {.MI}закритий{.aj} {.MI}шолом{.nn} з щитком"/>
+    <string id="zbsajPMp" text="{.MI}Вульж{.n}"/>
+    <string id="ZbsGBv10" text="{.FA}Свиня{.n}"/>
+    <string id="zCQaPTOK" text="Найманець"/>
+    <string id="zcTOL3gI" text="Вимоги для цієї ролі не виконано."/>
+    <string id="zEoHYEUS" text="Зачекайте тут деякий час"/>
+    <string id="ZeU1fvdz" text="{.MI}Запас{.nn} картечі"/>
+    <string id="zfCoeglY" text="Музикант"/>
+    <string id="ZFETxZKP" text="{.FI}Куфія{.nn} з шовковою перев'яззю"/>
+    <string id="ZFlIT1tH" text="{.MA}Ганіміноз{.n}"/>
+    <string id="zfUhnG7y" text="{.MA}Теместіос{.n}"/>
+    <string id="ZFwKlHIJ" text="{.MI}Довгий{.aj} {.MI}лук{.nn} мешканця лісів"/>
+    <string id="zGXZJFOb" text="{.FI}Ламелярна{.aj} {.FI}броня{.nn} з лусковою спідницею"/>
+    <string id="zInIqBD0" text="{.MA}Аренікос{.n}"/>
+    <string id="ZixS1b4u" text="Ви не керуєте військом у цій битві."/>
+    <string id="ZkaaXxeB" text="{.MA}Ісван{.n}"/>
+    <string id="zLdXCpne" text="Ринок"/>
+    <string id="Zm4a2xsf" text="{.MA}Салусіос{.n}"/>
+    <string id="zMMqgxb1" text="Тип"/>
+    <string id="ZmQx4gT3" text="{.MA}Оліхор{.n}"/>
+    <string id="znKxunbQ" text="Наступний персонаж"/>
+    <string id="ZqTFQeai" text="{.MI}Шкіряний{.aj} {.MI}напівкафтан{.nn}"/>
+    <string id="zQv3w264" text="{.MI}Підбитий{.aj} {.MI}напівкойф{.nn}"/>
+    <string id="ZRDoABz9" text="{.MI}Підбитий{.aj} хутром {.MI}шолом{.nn} із плюмажем"/>
+    <string id="ZSA1mySL" text="Лебідь"/>
+    <string id="ZtxWTS9V" text="Виноградник"/>
+    <string id="ZV1bKLUn" text="{.FI}Капеліна{.nn} зі шкірою"/>
+    <string id="ZvMcHde3" text="{.FI}Кирка{.n}"/>
+    <string id="Zwb65ufG" text="{.FI}Глина{@Plural}{.MI}Мішки глини{\@}"/>
+    <string id="zWoj91XY" text="Баг-чал"/>
+    <string id="zxMOqlhs" text="Атакувати"/>
+    <string id="zxZH2WbD" text="{.FA}Зімена{.n}"/>
+    <string id="zZ2G7uIO" text="{.FI}Капеліна{.nn} поверх кольчуги"/>
+  </strings>
+</base>

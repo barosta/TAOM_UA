@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_thenn_boots_fur_name" text="Чоботи з хутром Теннів" />
+    <string id="aom_thenn_boots_name" text="Чоботи Теннів" />
+    <string id="aom_thenn_glv2_name" text="Рукавиці Теннів II" />
+    <string id="aom_thenn_glv_name" text="Рукавиці Теннів I" />
+    <string id="aom_thenn_helm1_name" text="Шолом Теннів I" />
+    <string id="aom_thenn_helm2_name" text="Шолом Теннів II" />
+    <string id="aom_thenn_helm3_name" text="Шолом Теннів III" />
+    <string id="aom_thenn_helm4_name" text="Шолом Теннів IV" />
+    <string id="aom_thenn_helm5_name" text="Шолом Теннів V" />
+    <string id="aom_thenn_helm6_name" text="Шолом Теннів VI" />
+    <string id="aom_thenn_helm7_name" text="Шолом Теннів VII" />
+  </strings>
+</base>

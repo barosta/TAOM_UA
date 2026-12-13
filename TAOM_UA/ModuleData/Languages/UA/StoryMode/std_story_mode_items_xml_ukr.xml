@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="A1QabTDA" text="Прапор Дракона"/>
+    <string id="IzT8jY82" text="Перша частина Прапора Дракона"/>
+    <string id="LVXy2C8y" text="Друга частина Прапора Дракона"/>
+    <string id="PRsvWzGW" text="Третя частина Прапора Дракона"/>
+  </strings>
+</base>

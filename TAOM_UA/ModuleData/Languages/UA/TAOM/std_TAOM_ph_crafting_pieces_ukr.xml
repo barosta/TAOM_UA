@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_ph_dale_great_axe_a_t5_blade_name" text="Клинок великого сокири Дейлу (заповнювач)" />
+    <string id="taom_ph_dale_poleaxe_a_t6_blade_name" text="Клинок алебарди Дейлу (заповнювач)" />
+    <string id="taom_ph_dale_poleaxe_a_t7_blade_name" text="Клинок алебарди Дейлу (заповнювач)" />
+    <string id="taom_ph_erebor_spear_a_t4_blade_name" text="Клинок списа Еребору А (заповнювач)" />
+    <string id="taom_ph_erebor_spear_a_t8_blade_name" text="Клинок списа Еребору А (заповнювач)" />
+    <string id="taom_ph_erebor_spear_b_t4_blade_name" text="Клинок списа Еребору B (заповнювач)" />
+    <string id="taom_ph_erebor_spear_b_t8_blade_name" text="Клинок списа Еребору B (заповнювач)" />
+    <string id="taom_ph_gondor_spear_a_t8_blade_name" text="Клинок списа Ґондору D (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_gondor_t5_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_gondor_t8_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_pg_t5_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_pg_t8_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_swan_t5_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_swan_t8_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_t5_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gondor_spear_b_t8_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_gundabad_spear_a02_t4_blade_name" text="Клинок списа орка Ґундабаду II (заповнювач)" />
+    <string id="taom_ph_gundabad_spear_a03_t5_blade_name" text="Клинок списа орка Ґундабаду III (заповнювач)" />
+    <string id="taom_ph_gundabad_spear_a03_t8_blade_name" text="Клинок списа орка Ґундабаду III (заповнювач)" />
+    <string id="taom_ph_isengard_1h_sword_t7_blade_name" text="Клинок Меча Ізенґарду А (заповнювач)" />
+    <string id="taom_ph_isengard_berserker_sword_2h_t5_blade_name" text="Клинок Берсерка Меча Ізенґарду А (заповнювач)" />
+    <string id="taom_ph_isengard_berserker_sword_2h_t6_blade_name" text="Клинок Берсерка Меча Ізенґарду А (заповнювач)" />
+    <string id="taom_ph_isengard_spear_b_t6_blade_name" text="Клинок Списа Б01 Ізенґарду (заповнювач)" />
+    <string id="taom_ph_mirkwood_glaive_a01_t8_blade_name" text="Клинок Глависа Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_spear_a01_t2_blade_name" text="Клинок Списа I Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_spear_a01_t8_blade_name" text="Клинок Списа I Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_spear_a02_t2_blade_name" text="Клинок Списа II Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_spear_a02_t8_blade_name" text="Клинок Списа II Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_sword_t10_blade_name" text="Клинок Меча Морок-лісу (заповнювач)" />
+    <string id="taom_ph_mirkwood_sword_t8_blade_name" text="Клинок Меча Морок-лісу (заповнювач)" />
+    <string id="taom_ph_numenorean_bastard_heavy_a_t4_blade_name" text="Клинок Елітного Меча Нуменору Д (заповнювач)" />
+    <string id="taom_ph_numenorean_bastard_heavy_b_t4_blade_name" text="Клинок Елітного Меча Нуменору Д (заповнювач)" />
+    <string id="taom_ph_numenorean_greatsword_heavy_a_t7_blade_name" text="Клинок Меча Б Нуменору (заповнювач)" />
+    <string id="taom_ph_numenorean_greatsword_heavy_b_t6_blade_name" text="Клинок Меча Б Нуменору (заповнювач)" />
+    <string id="taom_ph_numenorean_greatsword_heavy_b_t7_blade_name" text="Клинок Меча Б Нуменору (заповнювач)" />
+    <string id="taom_ph_numenorean_greatsword_medium_a_t6_blade_name" text="Клинок Меча А Нуменору (заповнювач)" />
+    <string id="taom_ph_numenorean_greatsword_medium_b_t6_blade_name" text="Клинок Меча А Нуменору (заповнювач)" />
+    <string id="taom_ph_numenorean_poleaxe_heavy_t8_blade_name" text="Клинок Сокири з Довгим Рукояткою (Важка) Арнору (заповнювач)" />
+    <string id="taom_ph_sm_dg_khml_1h_mace_a_t9_blade_name" text="Головка Булави Хамула 1H А (заповнювач)" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_a_t2_blade_name" text="Клинок списа Еребору А (заповнювач)" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_a_t6_blade_name" text="Клинок списа Еребору А (заповнювач)" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_b_t4_blade_name" text="Клинок списа Еребору B (заповнювач)" />
+    <string id="taom_ph_sm_dwarf_iron_sword_a_t6_blade_name" text="Клинок Меча Залізних Пагорбів А (заповнювач)" />
+    <string id="taom_ph_sm_dwarf_iron_sword_b_t6_blade_name" text="Клинок Меча Залізних Пагорбів А (заповнювач)" />
+    <string id="taom_ph_sm_rh_drag_2h_mace_b_t9_blade_name" text="Головка Дворучної Булави Зміїв А (заповнювач)" />
+    <string id="taom_ph_sm_uruk_halberd_b_t9_blade_name" text="Клинок Алебарди Урука А2 (заповнювач)" />
+    <string id="taom_ph_sm_uruk_halberd_j_t7_blade_name" text="Клинок Алебарди Урука А3 (заповнювач)" />
+    <string id="taom_ph_wm_dol_goldur_1h_mace_a02_t7_blade_name" text="Головка Булави Орків Дол-Ґулдуру 1H II (заповнювач)" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a01_t1_blade_name" text="Клинок Списа I Орків Дол-Ґулдуру (заповнювач)" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a02_t1_blade_name" text="Спис орка з Дол-Ґулдур (заповнювач)" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a03_t1_blade_name" text="Спис орка з Дол-Ґулдур (заповнювач)" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a04_t1_blade_name" text="Спис орка з Дол-Ґулдур (заповнювач)" />
+    <string id="taom_ph_wm_gondor_lamedon_2h_sword_c_t6_blade_name" text="Клинок Меча Б Нуменору (заповнювач)" />
+    <string id="taom_ph_wm_gondor_lossarnach_1h_axe_black_ash_a_t6_blade_name" text="Сокира Лоссарнаха з Ґондору для однієї руки, чорна вільха (заповнювач)" />
+    <string id="taom_ph_wm_gondor_spear_b_cardolan_t4_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_wm_gondor_spear_b_t6_blade_name" text="Клинок списа Ґондору C (заповнювач)" />
+    <string id="taom_ph_wm_gondor_sword_a03_t10_blade_name" text="Меч еліти з Ґондору (заповнювач)" />
+    <string id="taom_ph_wm_gundabad_axe_a01_t7_blade_name" text="Сокира орка з Ґундабаду для однієї руки, лезо I (заповнювач)" />
+    <string id="taom_ph_wm_gundabad_axe_a02_t6_blade_name" text="Сокира орка з Ґундабаду для однієї руки, лезо II (заповнювач)" />
+    <string id="taom_ph_wm_gundabad_axe_a03_t8_blade_name" text="Сокира орка з Ґундабаду для однієї руки, лезо III (заповнювач)" />
+    <string id="taom_ph_wm_gundabad_mace_a01_t7_blade_name" text="Головка сокири орка з Ґундабаду I (заповнювач)" />
+    <string id="taom_ph_wm_gundabad_spear_a02_t3_blade_name" text="Клинок списа орка Ґундабаду II (заповнювач)" />
+    <string id="taom_ph_wm_mordor_set1_polearm_a01_t4_blade_name" text="Списак орка Мордору, лезо А (заповнювач)" />
+    <string id="taom_ph_wm_mordor_set1_polearm_a01_t6_blade_name" text="Списак орка Мордору, лезо А (заповнювач)" />
+    <string id="taom_ph_wm_rivendell_sword_a01_black_t10_blade_name" text="Меч Рівенділу, чорне лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_spear_a_t7_blade_name" text="Головка списа Рохану А (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_axe_1h_a01_t5_blade_name" text="Сокира для однієї руки з Рохану, лезо А (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_spear_a01_t5_blade_name" text="Спис WS A з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_spear_a02_t6_blade_name" text="Спис WS B з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_spear_a03_t6_blade_name" text="Спис WS C з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_sword_a01_t5_blade_name" text="Меч А з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_sword_a02_t6_blade_name" text="Меч B з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_rohan_ws_sword_a03_t6_blade_name" text="Меч C з Рохану, лезо (заповнювач)" />
+    <string id="taom_ph_wm_swan_knight_lance_a_t5_blade_name" text="[Ґондор] Головка списа лицаря Лебедя I (заповнювач)" />
+    <string id="taom_ph_wm_swan_knight_lance_a_t6_blade_name" text="[Ґондор] Головка списа лицаря Лебедя I (заповнювач)" />
+    <string id="taom_ph_wm_swan_knight_sworda_t7_blade_name" text="Лезо меча лицаря Лебедя А (заповнювач)" />
+    <string id="taom_ph_wm_swan_knight_swordb_t9_blade_name" text="Лезо меча лицаря Лебедя B (заповнювач)" />
+  </strings>
+</base>

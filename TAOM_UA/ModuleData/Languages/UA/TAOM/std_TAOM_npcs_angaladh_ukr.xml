@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_ang_arena" text="Борець на арені" />
+    <string id="aom_ang_armed_trader" text="Анґаладський озброєний торговець" />
+    <string id="aom_ang_armorer" text="Зброяр" />
+    <string id="aom_ang_barber" text="Цирульник" />
+    <string id="aom_ang_beggar" text="Жебрак" />
+    <string id="aom_ang_blacksmith" text="Коваль" />
+    <string id="aom_ang_caravan_guard" text="Анґаладський охоронець каравану" />
+    <string id="aom_ang_caravan_master" text="Анґаладський ватажок каравану" />
+    <string id="aom_ang_dancer" text="Танцюрист" />
+    <string id="aom_ang_edu_1" text="Анґаладський юнак" />
+    <string id="aom_ang_edu_2" text="Анґаладський юнак" />
+    <string id="aom_ang_edu_3" text="Анґаладський юнак" />
+    <string id="aom_ang_edu_4" text="Анґаладський юнак" />
+    <string id="aom_ang_edu_5" text="Анґаладський юнак" />
+    <string id="aom_ang_edu_6" text="Анґаладський юнак" />
+    <string id="aom_ang_female_beggar" text="Жебрак" />
+    <string id="aom_ang_gamehost" text="Господар гри" />
+    <string id="aom_ang_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_ang_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_ang_guard" text="Вартовий" />
+    <string id="aom_ang_headman_1" text="Непохитний анґаладський староста" />
+    <string id="aom_ang_headman_2" text="Обережний лісоруб-староста" />
+    <string id="aom_ang_headman_3" text="Кмітливий анґаладський староста" />
+    <string id="aom_ang_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_ang_merchant" text="Торговець" />
+    <string id="aom_ang_musician" text="Музикант" />
+    <string id="aom_ang_notable_0" text="Обережний лісовий торговець" />
+    <string id="aom_ang_notable_0b" text="Кмітливий лісовий купець" />
+    <string id="aom_ang_notable_1" text="Безжальний анґаладський хутроторговець" />
+    <string id="aom_ang_notable_10" text="Зневажливий лісоруб-розбійник" />
+    <string id="aom_ang_notable_11" text="Загрозливий анґаладський примушувач" />
+    <string id="aom_ang_notable_12" text="Хитрий контрабандист Анґалад" />
+    <string id="aom_ang_notable_13" text="Підступний лісовий інтриган" />
+    <string id="aom_ang_notable_1b" text="Лісник-купець із похмурим виглядом" />
+    <string id="aom_ang_notable_2" text="Анґаладський торговець коштовностями" />
+    <string id="aom_ang_notable_21" text="Лісник-землевласник із пошарпаним виглядом" />
+    <string id="aom_ang_notable_22" text="Привітний старійшина Анґалад" />
+    <string id="aom_ang_notable_2b" text="Мудрий лісник-купець" />
+    <string id="aom_ang_notable_3" text="Анґаладський купець, що зробив себе сам" />
+    <string id="aom_ang_notable_3b" text="Жвавий лісовий торговець" />
+    <string id="aom_ang_notable_4" text="Кмітливий лісник-купець" />
+    <string id="aom_ang_notable_4b" text="Підступний Анґаладський торговець" />
+    <string id="aom_ang_notable_5" text="Відданий старійшина Анґалад" />
+    <string id="aom_ang_notable_6" text="Суворий лісник-хранитель знань" />
+    <string id="aom_ang_notable_7" text="Анґаладський хранитель традицій" />
+    <string id="aom_ang_notable_8" text="Вправний лісник-коваль" />
+    <string id="aom_ang_notable_9" text="Обдарований Анґаладський майстер" />
+    <string id="aom_ang_notable_gl1" text="Сміливий лісовий ватажок" />
+    <string id="aom_ang_notable_gl4" text="Безжальний лісник-поплічник" />
+    <string id="aom_ang_practice_1" text="Боєць для тренування" />
+    <string id="aom_ang_practice_2" text="Боєць для тренування" />
+    <string id="aom_ang_practice_3" text="Боєць для тренування" />
+    <string id="aom_ang_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_ang_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_ang_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_ang_shop_worker" text="Працівник крамниці" />
+    <string id="aom_ang_tavern_wench" text="Тавернянка" />
+    <string id="aom_ang_tavernkeeper" text="Господар таверни" />
+    <string id="aom_ang_townsman" text="Міщанин" />
+    <string id="aom_ang_townsman_child" text="Міщанин" />
+    <string id="aom_ang_townsman_infant" text="Міщанин" />
+    <string id="aom_ang_townsman_teen" text="Міщанин" />
+    <string id="aom_ang_townswoman" text="Міщанка" />
+    <string id="aom_ang_townswoman_child" text="Міщанка" />
+    <string id="aom_ang_townswoman_infant" text="Міщанка" />
+    <string id="aom_ang_townswoman_teen" text="Міщанка" />
+    <string id="aom_ang_vet_caravan_guard" text="Ветеран-охоронець каравану Анґаладу" />
+    <string id="aom_ang_village_woman" text="Селючка" />
+    <string id="aom_ang_village_woman_child" text="Дитина села" />
+    <string id="aom_ang_village_woman_teen" text="Підліток із села" />
+    <string id="aom_ang_villager" text="Селянин" />
+    <string id="aom_ang_villager_child" text="Дитина села" />
+    <string id="aom_ang_villager_teen" text="Підліток із села" />
+    <string id="aom_ang_weaponsmith" text="Зброяр" />
+    <string id="aom_angaladh_lord_1" text="Сміливий лорд-лісовик" />
+    <string id="aom_angaladh_lord_2" text="Обережний лорд-лісовик" />
+  </strings>
+</base>

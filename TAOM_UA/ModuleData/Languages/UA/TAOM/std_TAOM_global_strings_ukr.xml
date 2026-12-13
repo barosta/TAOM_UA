@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_aso_cat_rules" text="Правила Середзем'я" />
+    <string id="taom_aso_desc_alignment_preset" text="Наскільки суворо дотримуються сторони Вільного світу та Зла: набір, шлюби, дезертирство й союзи. Ця кампанія зберігає ваш вибір." />
+    <string id="taom_aso_desc_custom_day1" text="День кампанії, коли починаються перші заскриптовані війни." />
+    <string id="taom_aso_desc_custom_day2" text="День кампанії, коли починається повномасштабна війна. Він завжди настає після першого дня." />
+    <string id="taom_aso_desc_eye_hunters" text="Великі подвиги проти ворога приваблюють мисливця: одного з Дев'яти для Вільного гравця, Ґлорфіндель — для Злого. Лише в однокористувацькому режимі. Ця кампанія зберігає ваш вибір." />
+    <string id="taom_aso_desc_invasion" text="Фракція, яка править більшістю Середзем'я." />
+    <string id="taom_aso_desc_large_ai_armies" text="Лорди ШІ зберігають великі загони, з якими вони починають гру, замість того щоб їх скорочувати до ванільного ліміту. Ця кампанія зберігає ваш вибір." />
+    <string id="taom_aso_desc_troop_weight" text="Елітні війська займають більше місця у вашому загоні: еліти — вдвічі, еліти 41-го рівня та вище — втричі, вершники на вовках — вдвічі, печерні тролі — учетверо, мамукили — удесятеро. Ця кампанія зберігає ваш вибір." />
+    <string id="taom_aso_desc_war_can_be_won" text="Увімкнено: одна зі сторін може здобути перемогу у Війні Персня, що завершує війну та встановлює мир. Вимкнено: війна нескінченна. Ця кампанія зберігає ваш вибір." />
+    <string id="taom_aso_desc_wotr_start" text="Коли починається війна. Оберіть один із готових варіантів або «Налаштувати», щоб встановити обидва дні самостійно." />
+    <string id="taom_aso_item_align_relaxed" text="Полегшений" />
+    <string id="taom_aso_item_align_standard" text="Стандартний" />
+    <string id="taom_aso_item_align_strict" text="Суворий" />
+    <string id="taom_aso_item_desc_align_relaxed" text="Немає блокування за вирівнюванням і дезертирства через нього, а ваше королівство може укладати союзи з будь-ким." />
+    <string id="taom_aso_item_desc_align_standard" text="Дотримується чотирьох змін вирівнювання в опціях мода TAOM." />
+    <string id="taom_aso_item_desc_align_strict" text="Набір і шлюби заблоковані через лінію Вільного світу та Зла, війська іншої сторони дезертирують, а ваше королівство не може укладати союзи з ними." />
+    <string id="taom_aso_item_desc_invasion" text="{InvasionScenarioFactionId} домінує в більшості Середзем'я." />
+    <string id="taom_aso_item_desc_randomized" text="Випадковим чином змінює початковий стан Середзем'я на ваш вибір, у розумних межах." />
+    <string id="taom_aso_item_desc_sandbox" text="Немає Війни Персня. Світ починається в стандартному стані пісочниці, і війни залишаються за королівствами." />
+    <string id="taom_aso_item_desc_start_custom" text="Встановіть обидва дні самостійно з двома повзунками нижче." />
+    <string id="taom_aso_item_desc_start_early" text="Війна Ізенгарду починається на 10-й день, а повномасштабна війна — на 20-й." />
+    <string id="taom_aso_item_desc_start_late" text="Війна Ізенгарду починається на 60-й день, а повномасштабна війна — на 90-й." />
+    <string id="taom_aso_item_desc_start_standard" text="Використовує два дні, встановлені в опціях мода TAOM (день 30 і день 44, якщо ви їх не змінювали)." />
+    <string id="taom_aso_item_desc_wotr" text="Велика війна відбувається у фазах: спочатку мир, потім війна Ізенгарду, а потім повномасштабна війна. Оберіть, коли вона починається в розділі «Початок Війни Персня»." />
+    <string id="taom_aso_item_name_randomized" text="Середзем'я з випадковим розташуванням" />
+    <string id="taom_aso_item_sandbox" text="Пісочниця (без заскриптованої війни)" />
+    <string id="taom_aso_item_start_custom" text="Налаштування" />
+    <string id="taom_aso_item_start_early" text="Ранній (день 10 та день 20)" />
+    <string id="taom_aso_item_start_late" text="Пізній (день 60 та день 90)" />
+    <string id="taom_aso_item_start_standard" text="Стандартний" />
+    <string id="taom_aso_item_wotr" text="Війна Персня" />
+    <string id="taom_aso_kingdom.abanissa" text="Абанісса" />
+    <string id="taom_aso_kingdom.anduinvale" text="Долина Андуїну" />
+    <string id="taom_aso_kingdom.angaladh" text="Анґалад" />
+    <string id="taom_aso_kingdom.arthedain" text="Артедайн" />
+    <string id="taom_aso_kingdom.aserai" text="Гарад" />
+    <string id="taom_aso_kingdom.battania" text="Ханд" />
+    <string id="taom_aso_kingdom.bluecraig" text="Ґобліни Блакитного Краю" />
+    <string id="taom_aso_kingdom.cardolan" text="Кардолан" />
+    <string id="taom_aso_kingdom.dolguldur" text="Дол-Ґулдур" />
+    <string id="taom_aso_kingdom.dorwinion" text="Дорвініон" />
+    <string id="taom_aso_kingdom.empire" text="Дунланд" />
+    <string id="taom_aso_kingdom.empire_s" text="Мордор" />
+    <string id="taom_aso_kingdom.empire_w" text="Ґондор" />
+    <string id="taom_aso_kingdom.erebor" text="Еребор" />
+    <string id="taom_aso_kingdom.eredluin" text="Еред-Луїн" />
+    <string id="taom_aso_kingdom.goblin" text="Ґобліни" />
+    <string id="taom_aso_kingdom.gundabad" text="Ґундабад" />
+    <string id="taom_aso_kingdom.isengard" text="Ізенґард" />
+    <string id="taom_aso_kingdom.khuzait" text="Рун" />
+    <string id="taom_aso_kingdom.lindon" text="Ліндон" />
+    <string id="taom_aso_kingdom.lothlorien" text="Лотлорієн" />
+    <string id="taom_aso_kingdom.mirkwood" text="Ласґален" />
+    <string id="taom_aso_kingdom.mistymountainorcs" text="Орки Імлистих гір" />
+    <string id="taom_aso_kingdom.rhudaur" text="Рудаур" />
+    <string id="taom_aso_kingdom.rivendell" text="Імладріс" />
+    <string id="taom_aso_kingdom.shaghana" text="Шагани" />
+    <string id="taom_aso_kingdom.southrhovanion" text="Південний Рованіон" />
+    <string id="taom_aso_kingdom.sturgia" text="Дейл" />
+    <string id="taom_aso_kingdom.umbar" text="Умбар" />
+    <string id="taom_aso_kingdom.vlandia" text="Рохан" />
+    <string id="taom_aso_name_alignment_preset" text="Правила вирівнювання" />
+    <string id="taom_aso_name_custom_day1" text="Війна Ізенгарду починається в день" />
+    <string id="taom_aso_name_custom_day2" text="Повна війна починається в день" />
+    <string id="taom_aso_name_eye_hunters" text="Мисливці на Око Саурона" />
+    <string id="taom_aso_name_large_ai_armies" text="Великі армії ШІ" />
+    <string id="taom_aso_name_troop_weight" text="Вага військ" />
+    <string id="taom_aso_name_war_can_be_won" text="Війна може бути виграна" />
+    <string id="taom_aso_name_wotr_start" text="Початок Війни Персня" />
+    <string id="taom_key_battle_cheat_menu" text="Відкрите Бойове Читерське Меню ([TAOM])" />
+    <string id="taom_key_battle_cheat_menu_desc" text="Відкриває список читів TAOM у місії, як елемент Cheats у меню Esc. Працює лише тоді, коли ввімкнено Enable Cheat Menu в Мод Опціях, в однокористувацькій грі. За замовчуванням H." />
+    <string id="taom_key_career_ability" text="Здатність Професії ([TAOM])" />
+    <string id="taom_key_career_ability_desc" text="Активує вашу здатність професії під час бою, коли її енергетична панель повністю заповнена. За замовчуванням V." />
+    <string id="taom_key_cheat_menu" text="Відкрити Читерське Меню ([TAOM])" />
+    <string id="taom_key_cheat_menu_desc" text="Відкриває читерське меню TAOM на карті кампанії, як кнопка Cheats. Працює лише тоді, коли ввімкнено Enable Cheat Menu в Мод Опціях, в однокористувацькій грі. За замовчуванням H." />
+    <string id="taom_key_extra_fast_forward" text="Дуже швидке прискорення (TAOM)" />
+    <string id="taom_key_extra_fast_forward_desc" text="Застосовує вищий коефіцієнт прискорення TAOM. За замовчуванням E, що також є Поворот камери праворуч; перепризначте будь-яку з них, щоб вони не спрацьовували разом." />
+    <string id="taom_key_fast_forward" text="Швидке прискорення (TAOM)" />
+    <string id="taom_key_fast_forward_desc" text="Застосовує коефіцієнт швидкості TAOM. За замовчуванням розділяє клавішу з перемиканням паузи ванільної гри, що є навмисним." />
+    <string id="taom_key_marshal_fire" text="Змінити стрільбу лучників (TAOM)" />
+    <string id="taom_key_marshal_fire_desc" text="Натисніть, коли вибрано компанію: її лучники перемикаються між стрільбою на свій розсуд, натягуванням луків до утримання до вашого слова (або максимум 14 секунд), і натягуванням та утриманням до готовності більшості з них, коли буде дано слово. За замовчуванням кома." />
+    <string id="taom_key_marshal_hold" text="Тримай стрій (TAOM)" />
+    <string id="taom_key_marshal_hold_desc" text="Натисніть, коли вибрано компанію: її щитоносні піхотинці в стіновику, колі або квадраті припиняють атакувати та тримаються на місцях і завдають удару у відповідь протягом кількох секунд, якщо їх поранено. Заряд, відступ або повторний натиск дозволяють їм битися. За замовчуванням крапка." />
+    <string id="taom_key_marshal_mark" text="Позначити, не рухатись (TAOM)" />
+    <string id="taom_key_marshal_mark_desc" text="Утримуйте під час атаки на ворожу компанію з панеллю замовлень відкритою, і ваша компанія позначає її як свою ціль та зберігає власний порядок руху. Позначка керує лучниками та іншими стрілецькими солдатами; солдати, що б'ються врукопашну, обирають власного супротивника. За замовчуванням Лівий Ctrl." />
+    <string id="taom_key_marshal_queue" text="Дати наказ по черзі (TAOM)" />
+    <string id="taom_key_marshal_queue_desc" text="Утримуйте під час видачі наказу з відкритою панеллю замовлень, і компанія виконає його після завершення поточних замовлень. За замовчуванням Лівий Shift." />
+    <string id="taom_key_marshal_widths" text="Зберігати ширину (TAOM)" />
+    <string id="taom_key_marshal_widths_desc" text="Утримуйте під час перетягування лінії для кількох компаній з відкритою панеллю замовлень, і вони повертаються як одне ціле без розтягування. За замовчуванням Лівий Alt." />
+    <string id="taom_key_marshal_word" text="Дати слово (TAOM)" />
+    <string id="taom_key_marshal_word_desc" text="Натисніть, коли вибрано компанію: її лучники, які тримають натягнутий лук, випускають стріли разом. За замовчуванням M." />
+    <string id="taom_key_realm_borders" text="Показати межі королівства (TAOM)" />
+    <string id="taom_key_realm_borders_desc" text="Відображає або приховує межі королівств та назви королівств на карті кампанії. За замовчуванням M." />
+    <string id="taom_key_realm_borders_mode" text="Режим карти меж королівства (TAOM)" />
+    <string id="taom_key_realm_borders_mode_desc" text="Перемикає межі королівств між королівствами, Вільними Народами проти Тіні та вашими союзниками й ворогами. За замовчуванням G." />
+    <string id="taom_key_seat_hide" text="Приховати інтерфейс (TAOM)" />
+    <string id="taom_key_seat_hide_desc" text="У Троні приховує весь інтерфейс для чистого огляду. Натисніть його ще раз, щоб повернути інтерфейс; він також повертається під час відкриття панелі замовлень. За замовчуванням End." />
+    <string id="taom_key_seat_keep" text="Слідкувати за цим солдатом або компанією (TAOM)" />
+    <string id="taom_key_seat_keep_desc" text="У Сидінні показує воїна в центрі екрана, або під курсором, коли він виділений, або компанію, яку ти обрав у панелі наказів. Обходить його навколо. Натисни ще раз або лети, щоб відпустити. За замовчуванням — Insert." />
+    <string id="taom_key_seat_quicken" text="Пришвидшити час (TAOM)" />
+    <string id="taom_key_seat_quicken_desc" text="У битві збільшує рівень часу місії: 0.25, 0.5, 1, 2, 4 та 10. Рівень 10 доступний лише коли ти в Сидінні або не залишилося жодного воїна, за якого можна грати. Працює як із Сидіння, так і від імені твого героя лише в одиночному режимі. За замовчуванням — Page Up." />
+    <string id="taom_key_seat_slow" text="Уповільнити час (TAOM)" />
+    <string id="taom_key_seat_slow_desc" text="У битві зменшує рівень часу місії, до чверті нормальної швидкості на найнижчому. За замовчуванням — Page Down." />
+    <string id="taom_key_seat_stay" text="Затримати час (TAOM)" />
+    <string id="taom_key_seat_stay_desc" text="У битві скасовує швидкий час і ставить місію на паузу; натисни ще раз, щоб продовжити. Вигляд Сидіння все одно літатиме під час паузи. За замовчуванням — Home." />
+    <string id="taom_key_seat_take" text="Зайняти Сидіння (TAOM)" />
+    <string id="taom_key_seat_take_desc" text="Відриває твій погляд від героя, щоб ти міг літати над полем бою, і повертає його з коротким польотом. Твій герой стоїть на місці, поки ти в повітрі, або продовжує битися, якщо це встановлено. За замовчуванням — Q." />
+    <string id="taom_key_seat_take_soldier" text="Захопити цього воїна (TAOM)" />
+    <string id="taom_key_seat_take_soldier_desc" text="У Сидінні, після падіння героя в битві, захоплює воїна в центрі екрана або найближчого з компанії, яку ти тримаєш. Він тоді виконуватиме твої накази. За замовчуванням — Delete." />
+    <string id="taom_key_turbo" text="Турбо-час, утримуй Ctrl (TAOM)" />
+    <string id="taom_key_turbo_desc" text="Утримуй клавішу Ctrl разом із цією кнопкою для найвищого множника швидкості TAOM. Відпускання будь-якої кнопки відновлює попередню швидкість." />
+  </strings>
+</base>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+      xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/ModuleLanguage.xsd" >
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="MCMSettings_Name" text="Меню налаштування модів {VERSION}"/>
+    <string id="BaseSettings_Default" text="Типово"/>
+    <string id="SettingsPropertyGroupDefinition_Misc" text="Інше"/>
+    <!-- UI -->
+    <string id="dzeWx4xSfR" text="Попередження від MCM!" />
+    <string id="FE6ya1gzZR" text="Модуль {REQUIRED_MODULE} не знайдено!" />
+    <string id="EvI6KPAqTT" text="Виявлено несумісний модуль {DENIED_MODULE}!" />
+    <string id="5G9zffrgMh" text="{MODULE} завантажено перед {DEPENDENT_MODULE}!{NL}Переконайтеся, що {MODULE} завантажується після {DEPENDENT_MODULE}!" />
+    <string id="UZ8zfvudMs" text="{MODULE} завантажено після {DEPENDENT_MODULE}!{NL}Переконайтеся, що {MODULE} завантажується перед {DEPENDENT_MODULE}!" />
+    <string id="FcR4BXnhx8" text="Для {MODULE} задано взаємовиключні вказівки порядку модів щодо {REQUIRED_MODULE}!" />
+    <string id="eXs6FLm5DP" text="Наполегливо радимо зараз завершити гру. Завершити її?" />
+    <string id="fGt6Gthg5y" text="Ця версія MCM призначена для v1.0.0 і новіших! Використовується {GAMEVERSION}!" />
+
+    <string id="MCMUISettings_Name" text="Інтерфейс MCM {VERSION}"/>
+    <string id="ModOptionsVM_NotSpecified" text="Назву моду не вказано"/>
+    <string id="ModOptionsVM_Name" text="Налаштування модів"/>
+    <string id="ModOptionsVM_ChangeToPreset" text="Перейти до пресета '{PRESET}'"/>
+    <string id="ModOptionsVM_Discard" text="Ви справді хочете відкинути поточні налаштування {NAME} і перейти до '{ITEM}'?"/>
+    <string id="ModOptionsVM_RestartTitle" text="Потрібно перезапустити гру"/>
+    <string id="ModOptionsVM_RestartDesc" text="Щоб застосувати зміни налаштувань моду, гру потрібно перезапустити. Закрити гру зараз?"/>
+    <string id="SettingsPropertyGroupVM_Disabled" text="{GROUPNAME} (вимкнено)"/>
+    <string id="SettingsVM_Custom" text="Власне"/>
+    <string id="ModOptionsPageView_Mods" text="Моди"/>
+    <string id="MainMenu_ModOptions" text="Налаштування модів"/>
+    <string id="EscapeMenu_ModOptions" text="Налаштування модів"/>
+    <string id="MCMUISettings_Name" text="Реалізація інтерфейсу MCM {VERSION}"/>
+    <string id="MCMUISettings_Name_General" text="Загальне"/>
+    <string id="MCMUISettings_Name_HideMainMenuEntry" text="Приховати пункт головного меню"/>
+    <string id="MCMUISettings_Name_HideMainMenuEntryDesc" text="Приховує пункт «Налаштування модів» у головному меню MCM."/>
+    <string id="ButterLibSettings_Name" text="ButterLib {VERSION}"/>
+    <string id="ButterLibSettings_Name_Logging" text="Журналювання"/>
+    <string id="ButterLibSettings_Name_LogLevel" text="Рівень журналювання"/>
+    <string id="ButterLibSettings_Name_LogLevelDesc" text="Рівень повідомлень, які записувати в журнал."/>
+
+    <string id="ModOptionsVM_SaveAsPreset" text="Зберегти як пресет"/>
+    <string id="ModOptionsVM_SaveAsPresetDesc" text="Виберіть назву пресета"/>
+    <string id="ModOptionsVM_OverridePreset" text="Пресет уже існує"/>
+    <string id="ModOptionsVM_OverridePresetDesc" text="Пресет уже існує! Перезаписати його?"/>
+    <string id="ModOptionsVM_ManagePresets" text="Керування пресетами"/>
+    <string id="ModOptionsVM_ManagePresetsImport" text="Імпортувати новий пресет"/>
+    <string id="ModOptionsVM_ManagePresetsExport" text="Експортувати пресет '{PRESETNAME}'"/>
+    <string id="ModOptionsVM_ManagePresetsDelete" text="Видалити пресет '{PRESETNAME}'"/>
+    <string id="ModOptionsVM_SaveAsPresetError" text="Не вдалося зберегти пресет '{PRESETNAME}'!"/>
+    <string id="ModOptionsVM_Unavailable" text="Налаштування доступні лише під час ігрової сесії!"/>
+    <string id="ModOptionsVM_ManagePacks" text="Керування наборами налаштувань"/>
+    <string id="ModOptionsVM_ManagePackImport" text="Імпортувати набір налаштувань"/>
+    <string id="ModOptionsVM_ManagePackExport" text="Експортувати набір налаштувань"/>
+
+    <string id="HOV8WIcBrb" text="Скинути значення налаштувань моду до типового"/>
+    <string id="2d99VmOZZH" text="Скидає значення в меню налаштувань модів до типового після наведення курсора."/>
+  </strings>
+</base>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_southrhovanion_lord_1" text="Сміливий лорд Рованіону" />
+    <string id="aom_southrhovanion_lord_2" text="Обережний лорд Рованіону" />
+    <string id="aom_srh_armed_trader" text="Збройний торговець" />
+    <string id="aom_srh_armorer" text="Зброяр" />
+    <string id="aom_srh_barber" text="Цирульник" />
+    <string id="aom_srh_beggar" text="Жебрак" />
+    <string id="aom_srh_blacksmith" text="Коваль" />
+    <string id="aom_srh_caravan_guard" text="Вартовий каравану" />
+    <string id="aom_srh_caravan_master" text="Керівник каравану" />
+    <string id="aom_srh_female_beggar" text="Жебрак" />
+    <string id="aom_srh_female_dancer" text="Танцюрист" />
+    <string id="aom_srh_gangleader_bg" text="Тілоохоронець" />
+    <string id="aom_srh_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_srh_gear_practice_dummy" text="Манекен для тренування спорядження" />
+    <string id="aom_srh_guard" text="Вартовий" />
+    <string id="aom_srh_headman_1" text="Непохитний голова Рованіону" />
+    <string id="aom_srh_headman_2" text="Обережний голова Рованіону" />
+    <string id="aom_srh_headman_3" text="Хитрий голова коня-лорда" />
+    <string id="aom_srh_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_srh_merchant" text="Купець" />
+    <string id="aom_srh_musician" text="Музикант" />
+    <string id="aom_srh_notable_0" text="Обережний торговець з Рованіону" />
+    <string id="aom_srh_notable_0b" text="Винороб з Рованіону" />
+    <string id="aom_srh_notable_1" text="Гордий купець-лорд коней" />
+    <string id="aom_srh_notable_10" text="Знущальний ватажок банди з Рованіону" />
+    <string id="aom_srh_notable_11" text="Жорстокий прибічник банди з Рованіону" />
+    <string id="aom_srh_notable_12" text="Хитрий контрабандист з Рованіону" />
+    <string id="aom_srh_notable_13" text="Грізний ватажок банди з Рованіону" />
+    <string id="aom_srh_notable_1b" text="Холодний торговець з Рованіону" />
+    <string id="aom_srh_notable_2" text="Тихий постачальник з Рованіону" />
+    <string id="aom_srh_notable_21" text="Змучений землевласник з Рованіону" />
+    <string id="aom_srh_notable_22" text="Шанований старійшина з Рованіону" />
+    <string id="aom_srh_notable_2b" text="Обережний торговець зерном з Рованіону" />
+    <string id="aom_srh_notable_3" text="Торговець, що зробив себе сам у Рованіоні" />
+    <string id="aom_srh_notable_3b" text="Веселий торговець з Рованіону" />
+    <string id="aom_srh_notable_4" text="Кмітливий торговець з Рованіону" />
+    <string id="aom_srh_notable_4b" text="Підступний володар коней-торговець" />
+    <string id="aom_srh_notable_5" text="Відданий старійшина з Рованіону" />
+    <string id="aom_srh_notable_6" text="Суворий мудрець з Рованіону" />
+    <string id="aom_srh_notable_7" text="Зберігач традицій Рованіону" />
+    <string id="aom_srh_notable_8" text="Вправний коваль з Рованіону" />
+    <string id="aom_srh_notable_9" text="Обдарований майстер з Рованіону" />
+    <string id="aom_srh_notable_gl1" text="Сміливий ватажок банди з Рованіону" />
+    <string id="aom_srh_notable_gl4" text="Дикий головоріз-власник коней" />
+    <string id="aom_srh_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_srh_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_srh_shop_worker" text="Працівник крамниці" />
+    <string id="aom_srh_tavern_wench" text="Тавернянка" />
+    <string id="aom_srh_taverngamehost" text="Ведучий таверняних ігор" />
+    <string id="aom_srh_tavernkeeper" text="Власник таверни" />
+    <string id="aom_srh_tournament_master" text="Майстер турніру" />
+    <string id="aom_srh_townsman" text="Міщанин" />
+    <string id="aom_srh_townsman_child" text="Міщанин" />
+    <string id="aom_srh_townsman_infant" text="Міщанин" />
+    <string id="aom_srh_townsman_teen" text="Міщанин" />
+    <string id="aom_srh_townswoman" text="Міщанка" />
+    <string id="aom_srh_townswoman_child" text="Міщанка" />
+    <string id="aom_srh_townswoman_infant" text="Міщанка" />
+    <string id="aom_srh_townswoman_teen" text="Міщанка" />
+    <string id="aom_srh_vet_caravan_guard" text="Досвідчений охоронець каравану" />
+    <string id="aom_srh_village_woman" text="Селючка" />
+    <string id="aom_srh_village_woman_child" text="Селючка" />
+    <string id="aom_srh_village_woman_teen" text="Селючка" />
+    <string id="aom_srh_villager" text="Селянин" />
+    <string id="aom_srh_villager_child" text="Селянин" />
+    <string id="aom_srh_villager_teen" text="Селянин" />
+    <string id="aom_srh_weaponsmith" text="Зброяр" />
+    <string id="aom_srh_wpractice_1" text="Манекен для тренування зброї, етап 1" />
+    <string id="aom_srh_wpractice_2" text="Манекен для тренування зброї, етап 2" />
+    <string id="aom_srh_wpractice_3" text="Манекен для тренування зброї, етап 3" />
+  </strings>
+</base>

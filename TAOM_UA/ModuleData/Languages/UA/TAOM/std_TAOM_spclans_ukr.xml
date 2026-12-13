@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="TAOM_beni_zilal_name" text="Сліпе Око" />
+    <string id="TAOM_beni_zilal_short" text="Сліпе Око" />
+    <string id="TAOM_beni_zilal_text" text="Сліпе Око — це братство контрабандистів, перекупників та найманих вбивць, що діє вздовж узбережжя Гараду та в глибокій пустелі. Кажуть, воно походить від культу вбивць, які служили забутому гарадримському королю, а його методи — отрута, тінь і використання секретів — залишаються незмінними. Володарі, котрі бажають тихо усунути суперника або купці, яким потрібно перевезти вантаж без митного огляду, знають, куди залишити золоту монету та запечатаного листа." />
+    <string id="TAOM_brotherhood_name" text="Набіги Дунландців" />
+    <string id="TAOM_brotherhood_short" text="Набіги" />
+    <string id="TAOM_brotherhood_text" text="Набіги Дунландців — це знедолені залишки гірського племені, що колись жило в долинах, якими тепер править Роган. Їхні діди були вигнані з родючих земель на кам'янисті висоти, і вони перетворили цю гіркоту у філософію розбійника: все взяте у південця чи підданого короля — це лише повернення того, що було вкрадено. На практиці ж вони грабіжники, але небезпечні, які знають кожну стежку через пагорби." />
+    <string id="TAOM_clan_aserai_1" text="Аєрікка" />
+    <string id="TAOM_clan_aserai_2" text="Хадномаа" />
+    <string id="TAOM_clan_aserai_3" text="Камалакка" />
+    <string id="TAOM_clan_aserai_4" text="Калмаціліоні" />
+    <string id="TAOM_clan_aserai_5" text="Такфімін" />
+    <string id="TAOM_clan_aserai_6" text="Меджанома" />
+    <string id="TAOM_clan_aserai_7" text="Зіялокка" />
+    <string id="TAOM_clan_aserai_8" text="Авзаліка" />
+    <string id="TAOM_clan_aserai_9" text="Ікендакя" />
+    <string id="TAOM_clan_battania_1" text="Вангаріс" />
+    <string id="TAOM_clan_battania_2" text="Араз" />
+    <string id="TAOM_clan_battania_3" text="Торабай" />
+    <string id="TAOM_clan_battania_4" text="Хорваш" />
+    <string id="TAOM_clan_battania_5" text="Хурдан" />
+    <string id="TAOM_clan_battania_6" text="Урдаш" />
+    <string id="TAOM_clan_battania_7" text="Кархатай" />
+    <string id="TAOM_clan_battania_8" text="Варяш" />
+    <string id="TAOM_clan_empire_north_1" text="Блайд-лут" />
+    <string id="TAOM_clan_empire_north_2" text="Турч-лут" />
+    <string id="TAOM_clan_empire_north_3" text="Уч-лут" />
+    <string id="TAOM_clan_empire_north_4" text="Арт-лут" />
+    <string id="TAOM_clan_empire_north_5" text="Цигфран-лут" />
+    <string id="TAOM_clan_empire_north_6" text="Гебок-лут" />
+    <string id="TAOM_clan_empire_north_7" text="Драїг-лут" />
+    <string id="TAOM_clan_empire_north_8" text="Кару-лут" />
+    <string id="TAOM_clan_empire_north_9" text="Аванц-лут" />
+    <string id="TAOM_clan_empire_south_1" text="Долгубет" />
+    <string id="TAOM_clan_empire_south_2" text="Гоернедіад" />
+    <string id="TAOM_clan_empire_south_3" text="Мелконділі" />
+    <string id="TAOM_clan_empire_south_4" text="Моргукар" />
+    <string id="TAOM_clan_empire_south_5" text="Болгрукіг" />
+    <string id="TAOM_clan_empire_south_6" text="Кям Лагурз" />
+    <string id="TAOM_clan_empire_south_7" text="Бразґукіш" />
+    <string id="TAOM_clan_empire_south_8" text="Хорахім" />
+    <string id="TAOM_clan_empire_south_9" text="Ваврім" />
+    <string id="TAOM_clan_empire_west_1" text="Дім Гурініонатів" />
+    <string id="TAOM_clan_empire_west_2" text="Дім Імразоріонатів" />
+    <string id="TAOM_clan_empire_west_3" text="Дім Еарнуріонатів" />
+    <string id="TAOM_clan_empire_west_4" text="Дім Багіріонатів" />
+    <string id="TAOM_clan_empire_west_5" text="Дім Аусіріонатів" />
+    <string id="TAOM_clan_empire_west_6" text="Дім Гальбороніонатів" />
+    <string id="TAOM_clan_empire_west_7" text="Дім Маланділіонатів" />
+    <string id="TAOM_clan_empire_west_8" text="Дім Оліндуріонатів" />
+    <string id="TAOM_clan_empire_west_9" text="Дім Данугіріонатів" />
+    <string id="TAOM_clan_khuzait_1" text="Гуз" />
+    <string id="TAOM_clan_khuzait_2" text="Салуріан" />
+    <string id="TAOM_clan_khuzait_3" text="Нікатіан" />
+    <string id="TAOM_clan_khuzait_4" text="Карміан" />
+    <string id="TAOM_clan_khuzait_5" text="Амдурід" />
+    <string id="TAOM_clan_khuzait_6" text="Хундолар" />
+    <string id="TAOM_clan_khuzait_7" text="Кузайтіан" />
+    <string id="TAOM_clan_khuzait_8" text="Машакіан" />
+    <string id="TAOM_clan_khuzait_9" text="Бозорґаніт" />
+    <string id="TAOM_clan_sturgia_1" text="Бардинг" />
+    <string id="TAOM_clan_sturgia_2" text="Мюллер" />
+    <string id="TAOM_clan_sturgia_3" text="Опарин" />
+    <string id="TAOM_clan_sturgia_4" text="Гленбрук" />
+    <string id="TAOM_clan_sturgia_5" text="Фріґар" />
+    <string id="TAOM_clan_sturgia_6" text="Телліор" />
+    <string id="TAOM_clan_sturgia_7" text="Вольфорт" />
+    <string id="TAOM_clan_sturgia_8" text="Фрейя" />
+    <string id="TAOM_clan_sturgia_9" text="Арнстір" />
+    <string id="TAOM_clan_vlandia_1" text="Рід Еорлінґів" />
+    <string id="TAOM_clan_vlandia_10" text="Рід Еофорінгів" />
+    <string id="TAOM_clan_vlandia_11" text="Рід Тордагінгів" />
+    <string id="TAOM_clan_vlandia_2" text="Рід Цердіцингів" />
+    <string id="TAOM_clan_vlandia_3" text="Рід Ґріммінґасів" />
+    <string id="TAOM_clan_vlandia_4" text="Рід Фела́ндінгів" />
+    <string id="TAOM_clan_vlandia_5" text="Рід Оскітелінгів" />
+    <string id="TAOM_clan_vlandia_6" text="Рід Ордацингів" />
+    <string id="TAOM_clan_vlandia_7" text="Рід Етеллафінгів" />
+    <string id="TAOM_clan_vlandia_8" text="Рід Ґріммодінгів" />
+    <string id="TAOM_clan_vlandia_9" text="Рід Дунінґів" />
+    <string id="TAOM_company_name" text="Клинки Корсарів" />
+    <string id="TAOM_company_short" text="Корсари" />
+    <string id="TAOM_company_text" text="Клинки Корсарів — це ветерани морських боїв з гаваней Умбару, які взялися продавати свої вміння на суші. Вони б'ються як арбалетники — улюблена зброя корабельної війни — і почуваються так само впевнено під час облоги, як і на хисткій палубі. Їхній капітан, шрамований вигнанець нуменорського роду, тримає їх за контрактами залізною дисципліною, знаючи, що їхня репутація — найцінніший вантаж." />
+    <string id="TAOM_eleftheroi_name" text="Беорнінги" />
+    <string id="TAOM_eleftheroi_short" text="беорнінги" />
+    <string id="TAOM_eleftheroi_text" text="Беорнінги — це великі лісові люди, що живуть у долині Андуїну між Імлистими горами та Морок-лісом. Ними керують ті, хто змінює шкіру з роду Беорна. Вони не дозволяють жодному орку перетнути їхню територію, беруть мито на Броді Карока для фінансування своєї варти і нікому в Середзем'ї не підкоряються. Хоча вони торгуватимуть та розмовлятимуть з ельфами й дворфами, будь-яка армія, що пройде їхнім лісом без дозволу, виявить, що у беорнінгів дуже великі зуби." />
+    <string id="TAOM_embers_name" text="Культ Беззорого Ока" />
+    <string id="TAOM_embers_short" text="Культ Невидного Ока" />
+    <string id="TAOM_embers_text" text="Культ Невидного Ока — це таємне товариство, що вкорінене у Чорній нуменорській традиції, яке шанує Саурона як божественного царя, який відновить своїх вірних до слави, коли він знову підніметься. Вони вербують серед позбавлених Дунланду та забутих куточків королівства, обіцяючи божественний захист і земну владу. Насправді їхні лідери відповідають агентам Барад-дуру, а їхня структура на основі осередків робить майже неможливим для правосуддя будь-якого лорда викорінити їх." />
+    <string id="TAOM_forest_people_name" text="Друедайн" />
+    <string id="TAOM_forest_people_short" text="Воси" />
+    <string id="TAOM_forest_people_text" text="Друедайн, відомі людям як воси або дикі люди лісу, — це стародавній народ, що живе в глибокому лісі Друадан і прихованих долинах Білих гір. Вони розчищають землю вогнем, вирощують те, що їм потрібно на попелястому ґрунті, і йдуть далі, коли земля вичерпується — спосіб життя, якого осілі люди Середзем'я ніколи не розуміли та навіть не намагалися. Друедайн не хочуть жодного лорда, не платять податків і просять лише залишити їх у лісовій тиші." />
+    <string id="TAOM_ghilman_name" text="Змієва Варта" />
+    <string id="TAOM_ghilman_short" text="Змієва Варта" />
+    <string id="TAOM_ghilman_text" text="Змієва Варта — це вершники на службі Змійового Володаря з Близького Гараду. Виховані в сідлі на хвилястих рівнинах південніше Ефел-Дуат, вони не мають собі рівних як лучники у всіх південних землях Середзем'я. У мирний час між Гарадом і Мордором Варта здає свої послуги лордам гарадримів та будь-якій іншій силі, яка може дозволити собі їх золоту плату." />
+    <string id="TAOM_hidden_hand_name" text="Послуги Устника" />
+    <string id="TAOM_hidden_hand_short" text="Послуги" />
+    <string id="TAOM_hidden_hand_text" text="Послуги Устника — це Очі Барад-дуру, які діють за межами Чорної Брами — інформатори, виконавці та шпигуни, впроваджені серед народів, що межують з Мордором. Там, де армії Саурона ще не можуть досягти, ці агенти стягують данину й придушують будь-які прояви непокори. Вони діють через підкуп, шантаж і тихе вбивство, забезпечуючи те, щоб жодна змова проти Темного Володаря не пустила коріння, перш ніж її викорчують і розчавлять." />
+    <string id="TAOM_jawwal_name" text="Піщані Вершники" />
+    <string id="TAOM_jawwal_short" text="Піщані Вершники" />
+    <string id="TAOM_jawwal_text" text="Піщані Вершники — це кочові пустельні клани глибокого Гараду, господарі безводних просторів між Ефел-Дуат і далеким південним морем. Вони бродять по маршрутах, відомих лише їм самим, вимагаючи данину з будь-якої каравани, яка наважиться перетнути їхню територію. Осілі лорди Близького Гараду вважають їх неприємністю; Піщані Вершники розглядають осілих лордів як злодіїв, які вкрали те, що пустеля вже вільно дала." />
+    <string id="TAOM_karakhuzaits_name" text="Дикі Східняки" />
+    <string id="TAOM_karakhuzaits_short" text="Дикі" />
+    <string id="TAOM_karakhuzaits_text" text="Дикі Східняки — це нескорені степові клани Моря Руну, які чинили опір владі кожного лорда, який намагався приборкати їх — вождя Руну, лейтенанта Мордору та короля Дейлу. Вони бродять по луках східніше Целдуїна, збираючи коней, грабуючи стада й стягуючи данину з будь-якої каравани, яка наважиться перетнути їхній степ без озброєного супроводу." />
+    <string id="TAOM_lakepike_name" text="Руйнівники Довгого Озера" />
+    <string id="TAOM_lakepike_short" text="Зруйнівники" />
+    <string id="TAOM_lakepike_text" text="Зруйнівники Довгого Озера живуть у очеретах і старих, гнилих причалах на затінених берегах Довгого Озера, далеко від поважних вогнів Есґароту. Вони заробляють собі на життя тим, що підманюють баржі на приховані мілини хибними ліхтарями, а потім розкрадають вантаж і продають його через перекупників у самому місті. Попри зусилля Майстра Озерного Міста та купців Дейлу, Зруйнівники мають надто багато друзів у причальних шинках, щоб їх можна було легко вигнати." />
+    <string id="TAOM_legion_name" text="Сірий Загін" />
+    <string id="TAOM_legion_short" text="Сірий Загін" />
+    <string id="TAOM_legion_text" text="Сірий Загін — останнє організоване братство слідопитів Дюнедайн, нащадків королів Арнору, які втратили своє королівство багато віків тому. Вони їздять по Півночі без власного дому, підтримуючи мир у землях, що забули їхні імена. Хоч їхня перша відданість належить лінії Еленділа, вони беруть контракти в лордів звідусіль у Середзем'ї, коли їхнє блукання приводить їх до цивілізованих земель." />
+    <string id="TAOM_skolderbrotva_name" text="Сокири Еребору" />
+    <string id="TAOM_skolderbrotva_short" text="Сокириші" />
+    <string id="TAOM_skolderbrotva_text" text="Сокири Еребору — ветерани боїв короля Торіна, яким мирне життя не до вподоби. Навчені рукопашному бою у залах дворфів — стінкою щитів, короткими сокирами та мотиками, вони є грізною силою на будь-якій місцевості, але особливо добре діють у гірських перевалах, що з'єднують Еребор із землями людей. Вони беруться за контракти від тих, хто може заплатити їхню ціну, але не піднімуть сокиру проти Еребору чи Рівенділу." />
+    <string id="TAOM_wolfskins_name" text="Варязькі Руйнівники" />
+    <string id="TAOM_wolfskins_short" text="Руйнівники" />
+    <string id="TAOM_wolfskins_text" text="Варязькі руйнівники — це воїнські дружини молодих варягів із степів Ханду, які проводять ранню юність у стані ритуального військового стану: вони можуть не вживати приготовану їжу, спати під постійною покрівлею та не виявляти милосердя. Хоча більшість зрештою повертається до осілого життя своїх кланів, деякі цього ніколи не роблять і утворюють руйнівників — розбійників, які грабують дороги Ханду й нападають через його кордони в Гарад та Ґондор." />
+  </strings>
+</base>

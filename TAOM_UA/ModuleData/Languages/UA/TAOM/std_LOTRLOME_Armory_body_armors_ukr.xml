@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_ar_ardunian_elite_armour_name" text="Чорна нуменорська зброя Мордору" />
+    <string id="aom_boromir_jerkin_name" text="[Ґондор] Жилет Бороміра" />
+    <string id="aom_cts_rohan_armor1111_name" text="[Рохан] Ланцюговий обладунок I - Зелений" />
+    <string id="aom_cts_rohan_armor111_name" text="[Рохан] Ланцюговий обладунок I - Золотий" />
+    <string id="aom_cts_rohan_armor11_name" text="[Рохан] Ланцюговий обладунок I - Коричневий" />
+    <string id="aom_cts_rohan_armor1_name" text="[Рохан] Ланцюговий обладунок I" />
+    <string id="aom_cts_rohan_armor2222_name" text="[Рохан] Лускатий обладунок I - Зелений" />
+    <string id="aom_cts_rohan_armor222_name" text="[Рохан] Лускатий обладунок I - Золотий" />
+    <string id="aom_cts_rohan_armor22_name" text="Луската броня Рохану - Коричнева" />
+    <string id="aom_cts_rohan_armor2_name" text="Луската броня Рохану" />
+    <string id="aom_cts_rohan_armor3333_name" text="[Рохан] Ланцюговий обладунок I - Зелений" />
+    <string id="aom_cts_rohan_armor333_name" text="[Рохан] Ланцюговий обладунок I - Коричневий" />
+    <string id="aom_cts_rohan_armor3_name" text="Ланцюгова броня II Рохану" />
+    <string id="aom_cts_rohan_armor4444_name" text="Шкіряна броня I Рохану - Зелена" />
+    <string id="aom_cts_rohan_armor444_name" text="Шкіряна броня I Рохану - Золота" />
+    <string id="aom_cts_rohan_armor44_name" text="Шкіряна броня I Рохану - Коричнева" />
+    <string id="aom_cts_rohan_armor4_name" text="Шкіряна броня I Рохану" />
+    <string id="aom_cts_rohan_armor_captain1_name" text="Броня капітана II Рохану" />
+    <string id="aom_cts_rohan_armor_captain_name" text="Броня капітана I Рохану" />
+    <string id="aom_cts_rohan_royal_guard_armor_name" text="Броня королівської гвардії I Рохану" />
+    <string id="aom_dunland_caerdh_chainmail_elite_a_name" text="Елітна кольчуга Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_elite_b_name" text="Елітна кольчуга Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_elite_c_name" text="Елітна кольчуга Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_elite_d_name" text="Елітна кольчуга Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_elite_e_name" text="Елітна кольчуга Кайрдха V з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_elite_f_name" text="Елітна кольчуга Кайрдха VI з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_a_name" text="Важка кольчуга Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_b_name" text="Важка кольчуга Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_c_name" text="Важка кольчуга Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_d_name" text="Важка кольчуга Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_e_name" text="Важка кольчуга Кайрдха V з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_heavy_f_name" text="Важка кольчуга Кайрдха VI з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_light_a_name" text="Легка кольчуга Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_light_b_name" text="Легка кольчуга Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_lord_a_name" text="Кольчуга лорда Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_lord_b_name" text="Кольчуга лорда Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_lord_c_name" text="Кольчуга лорда Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_chainmail_lord_d_name" text="Кольчуга лорда Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_wulf_scalemail_elite_a_name" text="Елітна луската кольчуга Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_scalemail_elite_b_name" text="Елітна луската кольчуга Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_scalemail_elite_c_name" text="Елітна луската кольчуга Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_scalemail_elite_d_name" text="Елітна луската кольчуга Вульфа з Дунланду IV" />
+    <string id="aom_dunland_wulf_scalemail_elite_e_name" text="Елітна луската кольчуга Вульфа з Дунланду V" />
+    <string id="aom_dunland_wulf_scalemail_elite_f_name" text="Елітна луската кольчуга Вульфа з Дунланду VI" />
+    <string id="aom_dunland_wulf_scalemail_heavy_a_name" text="Важка луската кольчуга Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_scalemail_heavy_b_name" text="Важка луската кольчуга Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_scalemail_heavy_c_name" text="Важка луската кольчуга Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_scalemail_heavy_d_name" text="Важка луската кольчуга Вульфа з Дунланду IV" />
+    <string id="aom_dunland_wulf_scalemail_heavy_e_name" text="Важка луската кольчуга Вульфа з Дунланду V" />
+    <string id="aom_dunland_wulf_scalemail_heavy_f_name" text="Важка луската кольчуга Вульфа з Дунланду VI" />
+    <string id="aom_dunland_wulf_scalemail_light_a_name" text="Легка луската кольчуга Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_scalemail_light_b_name" text="Легка луската кольчуга Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_scalemail_lord_a_name" text="Луската кольчуга лорда Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_scalemail_lord_b_name" text="Луската кольчуга лорда Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_scalemail_lord_c_name" text="Луската кольчуга лорда Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_scalemail_lord_d_name" text="Луската кольчуга лорда Вульфа з Дунланду IV" />
+    <string id="aom_erkenbrand_torso_name" text="Броня Еркенбранда I [Рохан]" />
+    <string id="aom_faramir_armor_name" text="Броня Фараміра [Ґондор]" />
+    <string id="aom_gf_body_1_name" text="Груди Золотої Квіткової Лицарки Нолдору I" />
+    <string id="aom_gf_body_2_name" text="Груди Золотої Квіткової Лицарки Нолдору II" />
+    <string id="aom_gf_body_3_name" text="Груди Золотої Квіткової Лицарки Нолдору III" />
+    <string id="aom_gf_body_4_name" text="Груди Золотої Квіткової Лицарки Нолдору IV" />
+    <string id="aom_glorfindel_body_name" text="Груди Ґлорфіндела Нолдору" />
+    <string id="aom_gondor_noble_coat_a_name" text="Шляхетний плащ А Ґондору" />
+    <string id="aom_gondor_noble_coat_b_name" text="Шляхетний плащ Б Ґондору" />
+    <string id="aom_gondor_noble_jerkin_a_name" text="Шляхетна жилетка А Ґондору" />
+    <string id="aom_gondor_noble_jerkin_b_name" text="Шляхетна жилетка Б Ґондору" />
+    <string id="aom_ithilien_jerkin_long_name" text="Довга жилетка Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_jerkin_long_var_name" text="Довга жилетка Ітілієну (другий) [Ґондор]" />
+    <string id="aom_ithilien_jerkin_short_name" text="Коротка жилетка Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_jerkin_short_var_name" text="Коротка жилетка Ітілієну (другий) [Ґондор]" />
+    <string id="aom_khamul_body_name" text="Броня Хамула [Мордор]" />
+    <string id="aom_legolas_body_name" text="[Морок-ліс] Панцир Леголаса" />
+    <string id="aom_lotr_troll_armor_name" text="Броня печерного троля" />
+    <string id="aom_m_northern_armor_a1_name" text="[Північна] Прошита броня I" />
+    <string id="aom_m_northern_armor_a3_name" text="[Північна] Прошита броня III" />
+    <string id="aom_m_northern_armor_b1_name" text="[Північна] Броня I" />
+    <string id="aom_m_northern_armor_b3_name" text="[Північна] Броня III" />
+    <string id="aom_mirkwood_body_name" text="Палацова броня варти [Морок-ліс]" />
+    <string id="aom_mkwd_inf3_chest_bronze_name" text="[Морок-ліс] Піхотна кіраса III" />
+    <string id="aom_mkwd_inf3_chest_name" text="[Морок-ліс] Піхотна кіраса I" />
+    <string id="aom_mkwd_inf3_chest_silver_name" text="[Морок-ліс] Піхотна кіраса II" />
+    <string id="aom_nazgul_armor_name" text="Броня назгула (Мордор)" />
+    <string id="aom_nazgul_v1_armor_name" text="Броня назгула I (Мордор)" />
+    <string id="aom_rivendell_body_gold_a_name" text="[Нолдор] Панцир I — Золото I" />
+    <string id="aom_rivendell_body_gold_b_name" text="[Нолдор] Панцир I — Золото II" />
+    <string id="aom_rivendell_body_gold_c_name" text="[Нолдор] Панцир I — Золото III" />
+    <string id="aom_rivendell_body_gold_d_name" text="[Нолдор] Панцир I — Золото IV" />
+    <string id="aom_rivendell_body_silver_a_name" text="[Нолдор] Панцир I — Срібло I" />
+    <string id="aom_rivendell_body_silver_b_name" text="[Нолдор] Панцир I — Срібло II" />
+    <string id="aom_rivendell_body_silver_c_name" text="[Нолдор] Панцир I — Срібло III" />
+    <string id="aom_rivendell_body_silver_d_name" text="[Нолдор] Панцир I — Срібло IV" />
+    <string id="aom_rivendell_torso_heavy_tier1_name" text="Золоті важкі обладунки I нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier1_silver_name" text="Срібні важкі обладунки I нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier1_silvergold_name" text="Срібно-золоті важкі обладунки I нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier2_name" text="Золоті важкі обладунки II нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier2_silver_name" text="Срібні важкі обладунки II нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier2_silvergold_name" text="Срібно-золоті важкі обладунки II нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier3_name" text="Золоті важкі обладунки III нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier3_silver_name" text="Срібні важкі обладунки III нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier3_silverb_name" text="Срібні важкі обладунки III нолдорів — B" />
+    <string id="aom_rivendell_torso_heavy_tier3_silvergold_name" text="Срібно-золоті важкі обладунки III нолдорів" />
+    <string id="aom_rivendell_torso_heavy_tier3_silvergoldb_name" text="Срібно-золоті важкі обладунки III нолдорів — B" />
+    <string id="aom_rivendell_torso_infantry_tier1_name" text="Золотий піхотний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier1_silver_name" text="Срібний піхотний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier1_silvergold_name" text="Золото-срібний піхотний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier2_name" text="Золотий піхотний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier2_silver_name" text="Срібний піхотний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier2_silvergold_name" text="Золото-срібний піхотний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier3_name" text="Золотий піхотний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier3_silver_name" text="Срібний піхотний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier3_silvergold_name" text="Золото-срібний піхотний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier4_name" text="Золотий піхотний обладунок IV нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier4_silver_name" text="Срібний піхотний обладунок IV нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier4_silverb_name" text="Срібний піхотний обладунок IV - B нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier4_silvergold_name" text="Золото-срібний піхотний обладунок IV нолдорів" />
+    <string id="aom_rivendell_torso_infantry_tier4_silvergoldb_name" text="Золото-срібний піхотний обладунок IV - B нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier1_name" text="Золотий середній обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier1_silver_name" text="Срібний середній обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier1_silvergold_name" text="Золото-срібний середній обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier2_name" text="Золотий середній обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier2_silver_name" text="Срібний середній обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier2_silvergold_name" text="Золото-срібний середній обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier3_name" text="Золотий середній обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier3_silver_name" text="Срібний середній обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_light_armored_tier3_silvergold_name" text="Золото-срібний середній обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_light_light_tier1_name" text="Легкий обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_light_light_tier2_name" text="Легкий обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_light_light_tier3_name" text="Легкий обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_light_light_tier4_name" text="Легкий обладунок IV нолдорів" />
+    <string id="aom_rivendell_torso_lord1_name" text="Золотий панцерний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_lord1_silver_name" text="Срібний панцерний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_lord1_silvergold_name" text="Золото-срібний панцерний обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_lord2_name" text="Золотий панцерний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_lord2_silver_name" text="Срібний панцерний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_lord2_silvergold_name" text="Золото-срібний панцерний обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_lord3_name" text="Золотий панцерний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_lord3_silver_name" text="Срібний панцерний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_lord3_silvergold_name" text="Золото-срібний панцерний обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier1_name" text="Золотий лускатий обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier1_silver_name" text="Срібний лускатий обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier1_silvergold_name" text="Золото-срібний лускатий обладунок I нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier2_name" text="Золотий лускатий обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier2_silver_name" text="Срібний лускатий обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier2_silverb_name" text="Срібний лускатий обладунок II - B нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier2_silvergold_name" text="Золото-срібний лускатий обладунок II нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier2_silvergoldb_name" text="Золото-срібний лускатий обладунок II - B нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier3_name" text="Золотий лускатий обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier3_silver_name" text="Срібний лускатий обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier3_silverb_name" text="Срібний лускатий обладунок III - B нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier3_silvergold_name" text="Золото-срібний лускатий обладунок III нолдорів" />
+    <string id="aom_rivendell_torso_scalemail_tier3_silvergoldb_name" text="Золото-срібний лускатий обладунок III - B нолдорів" />
+    <string id="aom_roh_nbl_arm_1_name" text="Ланцюгова броня III [Рохан]" />
+    <string id="aom_roh_nbl_arm_b_name" text="Ланцюгова броня II [Рохан]" />
+    <string id="aom_roh_nbl_arm_g_name" text="Ланцюгова броня II - Зелена [Рохан]" />
+    <string id="aom_roh_nbl_arm_r_name" text="Ланцюгова броня II - Червона [Рохан]" />
+    <string id="aom_roh_nbl_arm_y_name" text="Ланцюгова броня V - Жовта [Рохан]" />
+    <string id="aom_rohan_militia_armour_a_name" text="[Рохан] Броня ополченця I" />
+    <string id="aom_rohan_militia_armour_b_name" text="[Рохан] Броня ополченця II" />
+    <string id="aom_rohan_militia_armour_c_name" text="[Рохан] Броня ополченця III" />
+    <string id="aom_rohan_militia_armour_d_name" text="[Рохан] Броня ополченця IV" />
+    <string id="aom_rohan_militia_armour_e_name" text="[Рохан] Броня ополченця V" />
+    <string id="aom_rohan_militia_armour_f_name" text="[Рохан] Броня ополченця VI" />
+    <string id="aom_rohan_militia_armour_g_name" text="[Рохан] Броня ополченця VII" />
+    <string id="aom_rohan_militia_tunic_a_name" text="[Рохан] Туніка ополченця I" />
+    <string id="aom_rohan_militia_tunic_b_name" text="[Рохан] Туніка ополченця II" />
+    <string id="aom_rohan_militia_tunic_c_name" text="[Рохан] Туніка ополченця III" />
+    <string id="aom_sauron_torso_name" text="Броня Саурона" />
+    <string id="aom_sk_ar_art_chainmail_full_a_name" text="Повний ланцюговий обладунок Арнору" />
+    <string id="aom_sk_ar_art_chainmail_full_b_name" text="Повний ланцюговий обладунок Арнору" />
+    <string id="aom_sk_ar_art_chainmail_half_a_name" text="Напівланцюговий обладунок Арнору" />
+    <string id="aom_sk_ar_art_chainmail_half_b_name" text="Напівланцюговий обладунок Арнору" />
+    <string id="aom_sk_ar_art_chest_inf_heavy_a_name" text="Важкі лати піхотинця Арнору" />
+    <string id="aom_sk_ar_art_chest_inf_heavy_b_name" text="Важкі лати піхотинця Арнору" />
+    <string id="aom_sk_ar_art_chest_inf_med_a_name" text="Лати піхотинця Арнору" />
+    <string id="aom_sk_ar_art_chest_inf_med_b_name" text="Лати піхотинця Арнору" />
+    <string id="aom_sk_ar_art_chest_noble_heavy_a_name" text="Важкі лати шляхтича Арнору" />
+    <string id="aom_sk_ar_art_chest_noble_heavy_b_name" text="Важкі лати шляхтича Арнору" />
+    <string id="aom_sk_ar_art_chest_noble_med_a_name" text="Лати шляхтича Арнору" />
+    <string id="aom_sk_ar_art_chest_noble_med_b_name" text="Лати шляхтича Арнору" />
+    <string id="aom_sk_dale_chest_archer_a01_name" text="Броня лучника Дейлу A01" />
+    <string id="aom_sk_dale_chest_archer_a02_name" text="Броня лучника Дейлу A02" />
+    <string id="aom_sk_dale_chest_archer_a03_name" text="Броня лучника Дейлу A03" />
+    <string id="aom_sk_dale_chest_archer_a04_name" text="Броня лучника Дейлу A04" />
+    <string id="aom_sk_dale_chest_archer_b01_name" text="Важка броня лучника Дейлу B01" />
+    <string id="aom_sk_dale_chest_archer_b02_name" text="Важка броня лучника Дейлу B02" />
+    <string id="aom_sk_dale_chest_archer_b03_name" text="Елітна броня лучника Дейлу B03" />
+    <string id="aom_sk_dale_chest_archer_b04_name" text="Елітна броня лучника Дейлу B04" />
+    <string id="aom_sk_dale_chest_chivalry_a01_name" text="Броня лицаря Дейлу A01" />
+    <string id="aom_sk_dale_chest_chivalry_a02_name" text="Броня лицаря Дейлу A02" />
+    <string id="aom_sk_dale_chest_chivalry_a03_name" text="Броня лицаря Дейлу A03" />
+    <string id="aom_sk_dale_chest_chivalry_a04_name" text="Броня лицаря Дейлу A04" />
+    <string id="aom_sk_dale_chest_chivalry_b01_name" text="Важка броня лицаря Дейлу B01" />
+    <string id="aom_sk_dale_chest_chivalry_b02_name" text="Важка броня лицаря Дейлу B02" />
+    <string id="aom_sk_dale_chest_chivalry_b03_name" text="Елітна броня лицаря Дейлу B03" />
+    <string id="aom_sk_dale_chest_chivalry_b04_name" text="Елітна броня лицаря Дейлу B04" />
+    <string id="aom_sk_dale_chest_infrantry_a01_name" text="Броня піхотинця Дейлу A01" />
+    <string id="aom_sk_dale_chest_infrantry_a02_name" text="Броня піхотинця Дейлу A02" />
+    <string id="aom_sk_dale_chest_infrantry_a03_name" text="Броня піхотинця Дейлу A03" />
+    <string id="aom_sk_dale_chest_infrantry_a04_name" text="Броня піхотинця Дейлу A04" />
+    <string id="aom_sk_dale_chest_infrantry_b01_name" text="Важка броня піхотинця Дейлу B01" />
+    <string id="aom_sk_dale_chest_infrantry_b02_name" text="Важка броня піхотинця Дейлу B02" />
+    <string id="aom_sk_dale_chest_infrantry_b03_name" text="Елітна броня піхотинця Дейлу B03" />
+    <string id="aom_sk_dale_chest_infrantry_b04_name" text="Елітна броня піхотинця Дейлу B04" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_a01_name" text="Броня моряка Озера з Дейлу А01" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_a02_name" text="Броня моряка Озера з Дейлу А02" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_a03_name" text="Броня моряка Озера з Дейлу А03" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_a04_name" text="Броня моряка Озера з Дейлу А04" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_b01_name" text="Важка броня моряка Озера з Дейлу Б01" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_b02_name" text="Важка броня моряка Озера з Дейлу Б02" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_b03_name" text="Елітна броня моряка Озера з Дейлу Б03" />
+    <string id="aom_sk_dale_lake_town_chest_mariner_b04_name" text="Елітна броня моряка Озера з Дейлу Б04" />
+    <string id="aom_sk_dg_khml_chainmail_a_name" text="Кольчуга Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_elite_a_name" text="Елітний ламелярний обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_elite_b_name" text="Елітний ламелярний обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_heavy_a_name" text="Важкий ламелярний обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_heavy_b_name" text="Важкий ламелярний обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_heavy_c_name" text="Важкий шипастий обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_heavy_d_name" text="Важкий шипастий обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_light_a_name" text="Ламелярний обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_light_b_name" text="Ламелярний обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_light_c_name" text="Шипастий обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_light_d_name" text="Шипастий обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_lord_a_name" text="Лордовий ламелярний обладунок Хамула з Руну" />
+    <string id="aom_sk_dg_khml_chest_lord_b_name" text="Лордовий ламелярний обладунок Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_chest_med_a_name" text="Ламелярний обладунок Хамула III з Руну" />
+    <string id="aom_sk_dg_khml_chest_med_b_name" text="Ламелярний обладунок Хамула IV з Руну" />
+    <string id="aom_sk_dg_khml_chest_med_c_name" text="Шипастий обладунок Хамула III з Руну" />
+    <string id="aom_sk_dg_khml_chest_med_d_name" text="Шипастий обладунок Хамула IV з Руну" />
+    <string id="aom_sk_dg_khml_hplate_elite_a_name" text="Напівпанцерний Обладунок Еліти Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_hplate_elite_b_name" text="Напівпанцерний Обладунок Еліти Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_hplate_elite_c_name" text="Напівпанцерний Обладунок Еліти Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_hplate_heavy_a_name" text="Важкий Напівпанцерний Обладунок Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_hplate_heavy_b_name" text="Важкий Напівпанцерний Обладунок Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_hplate_light_a_name" text="Напівпанцерний Обладунок Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_hplate_med_a_name" text="Напівпанцерний Обладунок Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_hplate_med_b_name" text="Напівпанцерний Обладунок Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_plate_elite_a_name" text="Елітні рунічні пластинчасті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_plate_elite_b_name" text="Елітні рунічні пластинчасті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_plate_elite_c_name" text="Елітні рунічні пластинчасті обладунки Хамула III" />
+    <string id="aom_sk_dg_khml_plate_heavy_a_name" text="Рунічні важкі пластинчасті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_plate_heavy_b_name" text="Рунічні важкі пластинчасті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_plate_light_a_name" text="Рунічні пластинчасті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_plate_med_a_name" text="Рунічні пластинчасті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_scalemail_elite_a_name" text="Елітні рунічні лускуваті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_scalemail_elite_b_name" text="Елітні рунічні лускуваті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_scalemail_heavy_a_name" text="Рунічні важкі лускуваті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_scalemail_heavy_b_name" text="Рунічні важкі лускуваті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_scalemail_light_a_name" text="Рунічні лускуваті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_scalemail_light_b_name" text="Рунічні лускуваті обладунки Хамула II" />
+    <string id="aom_sk_dg_khml_scalemail_lord_a_name" text="Лордові рунічні лускуваті обладунки Хамула" />
+    <string id="aom_sk_dg_khml_scalemail_med_a_name" text="Рунічні лускуваті обладунки Хамула III" />
+    <string id="aom_sk_dg_khml_scalemail_med_b_name" text="Рунічні лускуваті обладунки Хамула IV" />
+    <string id="aom_sk_dg_uruk_chest_elite_a_name" text="Елітний нагрудник орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_chest_elite_b_name" text="Елітний нагрудник орка з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_chest_elite_c_name" text="Елітний нагрудник орка з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_chest_elite_d_name" text="Елітний нагрудник орка з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_chest_elite_e_name" text="Елітний нагрудник орка з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_chest_elite_f_name" text="Елітний нагрудник орка з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_chest_heavy_a_name" text="Важкий нагрудник орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_chest_heavy_b_name" text="Важкий нагрудник орка з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_chest_heavy_c_name" text="Важкий нагрудник орка з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_chest_heavy_d_name" text="Дол-Ґулдур. Важкі нагрудники урука IV" />
+    <string id="aom_sk_dg_uruk_chest_heavy_e_name" text="Дол-Ґулдур. Важкі нагрудники урука V" />
+    <string id="aom_sk_dg_uruk_chest_heavy_f_name" text="Дол-Ґулдур. Важкі нагрудники урука VI" />
+    <string id="aom_sk_dg_uruk_chest_light_a_name" text="Дол-Ґулдур. Легкі нагрудники урука I" />
+    <string id="aom_sk_dg_uruk_chest_light_b_name" text="Дол-Ґулдур. Легкі нагрудники урука II" />
+    <string id="aom_sk_dg_uruk_chest_light_c_name" text="Дол-Ґулдур. Легкі нагрудники урука III" />
+    <string id="aom_sk_dg_uruk_chest_light_d_name" text="Дол-Ґулдур. Легкі нагрудники урука IV" />
+    <string id="aom_sk_dg_uruk_chest_med_a_name" text="Дол-Ґулдур. Середні нагрудники урука I" />
+    <string id="aom_sk_dg_uruk_chest_med_b_name" text="Дол-Ґулдур. Середні нагрудники урука II" />
+    <string id="aom_sk_dg_uruk_chest_med_c_name" text="Дол-Ґулдур. Середні нагрудники урука III" />
+    <string id="aom_sk_dg_uruk_chest_med_d_name" text="Дол-Ґулдур. Середні нагрудники урука IV" />
+    <string id="aom_sk_dg_uruk_chest_med_e_name" text="Дол-Ґулдур. Середні нагрудники урука V" />
+    <string id="aom_sk_dg_uruk_chest_med_f_name" text="Дол-Ґулдур. Середні нагрудники урука VI" />
+    <string id="aom_sk_dwarf_dain_chest_heavy_a_name" text="Важка нагрудна броня Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_chest_heavy_b_name" text="Важка нагрудна броня Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_chest_heavy_c_name" text="Важка нагрудна броня Даїна Еребору C" />
+    <string id="aom_sk_dwarf_dain_chest_heavy_d_name" text="Важка нагрудна броня Даїна Еребору D" />
+    <string id="aom_sk_dwarf_dain_chest_med_a_name" text="Середня нагрудна броня Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_chest_med_b_name" text="Середня нагрудна броня Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_chest_med_c_name" text="Середня нагрудна броня Даїна Еребору C" />
+    <string id="aom_sk_dwarf_dain_chest_med_d_name" text="Середня нагрудна броня Даїна Еребору D" />
+    <string id="aom_sk_dwarf_dress_normal_a_name" text="Сукня цивільної жінки з Еребору (A)" />
+    <string id="aom_sk_dwarf_dress_normal_b_name" text="Сукня цивільної жінки з Еребору (B)" />
+    <string id="aom_sk_dwarf_dress_normal_c_name" text="Сукня цивільної жінки з Еребору (C)" />
+    <string id="aom_sk_dwarf_dress_normal_d_name" text="Сукня цивільної жінки з Еребору (D)" />
+    <string id="aom_sk_dwarf_dress_normal_e_name" text="Сукня цивільної жінки з Еребору (E)" />
+    <string id="aom_sk_dwarf_dress_normal_f_name" text="Сукня цивільної жінки з Еребору (F)" />
+    <string id="aom_sk_dwarf_dress_normal_g_name" text="Сукня цивільної жінки з Еребору (G)" />
+    <string id="aom_sk_dwarf_dress_normal_h_name" text="Сукня цивільної жінки з Еребору (H)" />
+    <string id="aom_sk_dwarf_dress_normal_i_name" text="Сукня цивільної жінки з Еребору (I)" />
+    <string id="aom_sk_dwarf_erebor_chest_chain_a_name" text="Ланцюгова броня I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_leather_light_a_name" text="Шкіряна броня I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_leather_light_b_name" text="Шкіряна броня II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_leather_light_c_name" text="Шкіряна броня III (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_leather_med_a_name" text="Середня шкіряна броня I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_leather_med_b_name" text="Середня шкіряна броня II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_a2_name" text="Еребор. Золоті ламелярні обладунки I" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_a_name" text="Еребор. Елітні ламелярні обладунки I" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_b2_name" text="Еребор. Золоті ламелярні обладунки II" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_b_name" text="Еребор. Елітні ламелярні обладунки II" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_c2_name" text="Еребор. Золоті ламелярні обладунки III" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_c_name" text="Еребор. Елітні ламелярні обладунки III" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_d2_name" text="Еребор. Золоті ламелярні обладунки IV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_d_name" text="Еребор. Елітні ламелярні обладунки IV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_e2_name" text="Еребор. Золоті ламелярні обладунки V" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_e_name" text="Еребор. Елітні ламелярні обладунки V" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_f2_name" text="Еребор. Золоті ламелярні обладунки VI" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_f_name" text="Еребор. Елітні ламелярні обладунки VI" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_a_name" text="Еребор. Важкі ламелярні обладунки I" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_b_name" text="Еребор. Важкі ламелярні обладунки II" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_c_name" text="Еребор. Важкі ламелярні обладунки III" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_d_name" text="Еребор. Важкі ламелярні обладунки IV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_e_name" text="Еребор. Важкі ламелярні обладунки V" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_heavy_f_name" text="Еребор. Важкі ламелярні обладунки VI" />
+    <string id="aom_sk_dwarf_erebor_chest_scale_a_name" text="Еребор. Луската броня I" />
+    <string id="aom_sk_dwarf_iron_chest_chain_a_name" text="Ланцюгова броня Залізних Пагорбів A" />
+    <string id="aom_sk_dwarf_iron_chest_elite_a_name" text="Елітна броня Залізних Пагорбів A" />
+    <string id="aom_sk_dwarf_iron_chest_elite_b_name" text="Елітна броня Залізних Пагорбів B" />
+    <string id="aom_sk_dwarf_iron_chest_elite_c_name" text="Елітна броня Залізних Пагорбів C" />
+    <string id="aom_sk_dwarf_iron_chest_elite_d_name" text="Елітна броня Залізних Пагорбів D" />
+    <string id="aom_sk_dwarf_iron_chest_elite_e_name" text="Елітна броня Залізних Пагорбів E" />
+    <string id="aom_sk_dwarf_iron_chest_elite_f_name" text="Елітний обладунок [Залізних Пагорбів] F" />
+    <string id="aom_sk_dwarf_iron_chest_heavy_a_name" text="Важкий обладунок [Залізних Пагорбів] A" />
+    <string id="aom_sk_dwarf_iron_chest_heavy_b_name" text="Важкий обладунок [Залізних Пагорбів] B" />
+    <string id="aom_sk_dwarf_iron_chest_heavy_c_name" text="Важкий обладунок [Залізних Пагорбів] C" />
+    <string id="aom_sk_dwarf_iron_chest_heavy_d_name" text="Важкий обладунок [Залізних Пагорбів] D" />
+    <string id="aom_sk_dwarf_iron_chest_heavy_e_name" text="Важкий обладунок [Залізних Пагорбів] E" />
+    <string id="aom_sk_dwarf_iron_chest_light_a_name" text="Легкий обладунок [Залізних Пагорбів] A" />
+    <string id="aom_sk_dwarf_iron_chest_light_b_name" text="Легкий обладунок [Залізних Пагорбів] B" />
+    <string id="aom_sk_dwarf_iron_chest_scale_a_name" text="Лускатий обладунок [Залізних Пагорбів] A" />
+    <string id="aom_sk_dwarf_tunic_noble_a_name" text="Шовкова туніка [Еребор] Аристократа А" />
+    <string id="aom_sk_dwarf_tunic_noble_b_name" text="Шовкова туніка [Еребор] Аристократа Б" />
+    <string id="aom_sk_dwarf_tunic_noble_c_name" text="Шовкова туніка [Еребор] Аристократа В" />
+    <string id="aom_sk_dwarf_tunic_normal_a_name" text="Полотняна туніка [Еребор] Цивільна А" />
+    <string id="aom_sk_dwarf_tunic_normal_b_name" text="Полотняна туніка [Еребор] Цивільна Б" />
+    <string id="aom_sk_gb_orc_arc_chest_heavy_a_name" text="Важкі мисливські обладунки Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_arc_chest_heavy_b_name" text="Важкі мисливські обладунки Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_arc_chest_light_a_name" text="Легкий одяг для полювання Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_arc_chest_light_b_name" text="Легкий одяг для полювання Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_arc_chest_med_a_name" text="Обладунки для полювання Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_arc_chest_med_b_name" text="Обладунки для полювання Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_arc_tunic_a_name" text="Туніка Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_arc_tunic_b_name" text="Туніка Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_inf_chest_heavy_a_name" text="Важкі обладунки Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_chest_heavy_b_name" text="Важкі обладунки Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_inf_chest_light_a_name" text="Легкі обладунки Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_chest_light_b_name" text="Легкі обладунки Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_inf_chest_med_a_name" text="Середні обладунки Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_chest_med_b_name" text="Середні обладунки Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_uruk_chest_elite_a_name" text="Елітний нагрудник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_chest_elite_b_name" text="Елітний нагрудник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_chest_elite_c_name" text="Елітний нагрудник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_chest_elite_d_name" text="Елітний нагрудник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_chest_elite_e_name" text="Елітний нагрудник урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_chest_elite_f_name" text="Елітний нагрудник урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_chest_heavy_a_name" text="Важкий нагрудник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_chest_heavy_b_name" text="Важкий нагрудник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_chest_heavy_c_name" text="Важкий нагрудник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_chest_heavy_d_name" text="Важкий нагрудник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_chest_heavy_e_name" text="Важкий нагрудник урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_chest_heavy_f_name" text="Важкий нагрудник урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_chest_light_a_name" text="Легкий нагрудник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_chest_light_b_name" text="Легкий нагрудник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_chest_light_c_name" text="Легкий нагрудник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_chest_light_d_name" text="Легкий нагрудник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_chest_lord_a_name" text="Нагрудник вождя урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_chest_lord_b_name" text="Нагрудник вождя урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_chest_lord_c_name" text="Нагрудник вождя урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_chest_lord_d_name" text="Нагрудник вождя урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_chest_lord_e_name" text="Нагрудник вождя урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_chest_lord_f_name" text="Нагрудник вождя урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_chest_med_a_name" text="Середній нагрудник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_chest_med_b_name" text="Середній нагрудник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_chest_med_c_name" text="Середній нагрудник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_chest_med_d_name" text="Середній нагрудник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_chest_med_e_name" text="Середній нагрудник урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_chest_med_f_name" text="Середній нагрудник урука Ґундабаду VI" />
+    <string id="aom_sk_gd_anf_inf_chainmail_a_name" text="Кольчуга Анфаласу А" />
+    <string id="aom_sk_gd_anf_inf_chainmail_b_name" text="Кольчуга Анфаласу Б" />
+    <string id="aom_sk_gd_anf_inf_chest_heavy_a_name" text="Важкі обладунки Анфаласу А" />
+    <string id="aom_sk_gd_anf_inf_chest_heavy_b_name" text="Важка броня Анфаласу Б (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_chest_med_a_name" text="Броня Анфаласу А (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_chest_med_b_name" text="Броня Анфаласу Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_chainmail_full_a_name" text="Повна ланцюгова броня Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_chainmail_full_b_name" text="Повна ланцюгова броня Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_chainmail_half_a_name" text="Напівланцюгова броня Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_chainmail_half_b_name" text="Напівланцюгова броня Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_chest_heavy_a_name" text="Важка броня піхотинця Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_chest_heavy_b_name" text="Важка броня піхотинця Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_chest_med_a_name" text="Броня піхотинця Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_chest_med_b_name" text="Броня піхотинця Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_bel_inf_chainmail_a_name" text="Кольчуга Бельфаласу А" />
+    <string id="aom_sk_gd_bel_inf_chainmail_b_name" text="Кольчуга Бельфаласу Б" />
+    <string id="aom_sk_gd_bel_inf_chest_heavy_a_name" text="Важкі обладунки Бельфаласу А" />
+    <string id="aom_sk_gd_bel_inf_chest_heavy_b_name" text="Важкі обладунки Бельфаласу Б" />
+    <string id="aom_sk_gd_bel_inf_chest_med_a_name" text="Обладунки Бельфаласу А" />
+    <string id="aom_sk_gd_bel_inf_chest_med_b_name" text="Обладунки Бельфаласу Б" />
+    <string id="aom_sk_gd_cair_chainmail_half_b_name" text="Половина кольчуги Кайр Андос" />
+    <string id="aom_sk_gd_cair_inf_chest_elite_a_name" text="Елітні обладунки Кайр Андос" />
+    <string id="aom_sk_gd_cair_inf_chest_heavy_a_name" text="Важкі обладунки Кайр Андос А" />
+    <string id="aom_sk_gd_cair_inf_chest_heavy_b_name" text="Важкі обладунки Кайр Андос Б" />
+    <string id="aom_sk_gd_cair_inf_chest_med_a_name" text="Обладунки Кайр Андос А" />
+    <string id="aom_sk_gd_cair_inf_chest_med_b_name" text="Обладунки Кайр Андос Б" />
+    <string id="aom_sk_gd_dol_chainmail_a_name" text="Кольчуга шляхетного Дол Амрот" />
+    <string id="aom_sk_gd_dol_chest_elite_a_name" text="Обладунки лицаря лебедя Дол Амрот А" />
+    <string id="aom_sk_gd_dol_chest_elite_b_name" text="Обладунки лицаря лебедя Дол Амрот Б" />
+    <string id="aom_sk_gd_dol_chest_heavy_a_name" text="Важкі обладунки шляхетного Дол Амрот А" />
+    <string id="aom_sk_gd_dol_chest_heavy_b_name" text="Важкі обладунки шляхетного Дол Амрот Б" />
+    <string id="aom_sk_gd_dol_chest_med_a_name" text="Обладунки шляхетного Дол Амрот А" />
+    <string id="aom_sk_gd_dol_chest_med_b_name" text="Обладунки шляхетного Дол Амрот Б" />
+    <string id="aom_sk_gd_har_inf_chainmail_a_name" text="Кольчуга Гарондору (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_chest_heavy_a_name" text="Важкі обладунки Гарондору (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_chest_med_a_name" text="Обладунки Гарондору (Ґондор)" />
+    <string id="aom_sk_gd_ith_chest_noble_heavy_a_name" text="Важкі обладунки варти Ітілю A (Ґондор)" />
+    <string id="aom_sk_gd_ith_chest_noble_heavy_b_name" text="Важкі обладунки варти Ітілю B (Ґондор)" />
+    <string id="aom_sk_gd_ith_chest_noble_med_a_name" text="Обладунки варти Ітілю A (Ґондор)" />
+    <string id="aom_sk_gd_ith_chest_noble_med_b_name" text="Обладунки варти Ітілю B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chainmail_a_name" text="Кольчуга Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chest_heavy_a_name" text="Важкі обладунки Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chest_lord_a_name" text="Обладунки лорда Ламедону (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chest_med_a_name" text="Обладунки Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chainmail_a_name" text="Кольчуга шляхетного Калембелю (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_elite_a_name" text="Елітний обладунок благородного Калембеля А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_elite_b_name" text="Елітний обладунок благородного Калембеля Б (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_heavy_a_name" text="Важкий обладунок благородного Калембеля А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_heavy_b_name" text="Важкий обладунок благородного Калембеля Б (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_lord_a_name" text="Обладунок лорда Калембеля (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_chest_med_a_name" text="Обладунок благородного Калембеля (Ґондор)" />
+    <string id="aom_sk_gd_leb_chainmail_a_name" text="Кольчуга Лебенніна А (Ґондор)" />
+    <string id="aom_sk_gd_leb_chainmail_b_name" text="Кольчуга Лебенніна Б (Ґондор)" />
+    <string id="aom_sk_gd_leb_inf_chest_heavy_a_name" text="Важкий обладунок Лебенніна А (Ґондор)" />
+    <string id="aom_sk_gd_leb_inf_chest_heavy_b_name" text="Важкий обладунок Лебенніна Б (Ґондор)" />
+    <string id="aom_sk_gd_leb_inf_chest_med_a_name" text="Обладунок Лебенніна А (Ґондор)" />
+    <string id="aom_sk_gd_leb_inf_chest_med_b_name" text="Обладунок Лебенніна Б (Ґондор)" />
+    <string id="aom_sk_gd_lin_chainmail_a_name" text="Благородна кольчуга Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_chest_elite_a_name" text="Обладунок лорда Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_chest_heavy_a_name" text="Важкий обладунок благородного Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_chest_med_a_name" text="Обладунок благородного Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lon_chainmail_a_name" text="Ланцюгова броня благородного Лонд-Ґалена Ґондору" />
+    <string id="aom_sk_gd_lon_chest_heavy_a_name" text="Важка латна броня благородного Лонд-Ґалена Ґондору" />
+    <string id="aom_sk_gd_lon_chest_lord_a_name" text="Броня лорда благородного Лонд-Ґалена Ґондору" />
+    <string id="aom_sk_gd_lon_chest_med_a_name" text="Броня благородного Лонд-Ґалена Ґондору" />
+    <string id="aom_sk_gd_los_inf_chainmail_a_name" text="Ланцюгова броня Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_inf_chest_elite_a_name" text="Елітна броня Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_inf_chest_heavy_a_name" text="Важка броня Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_inf_chest_med_a_name" text="Броня Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_nob_chainmail_a_name" text="Ланцюгова броня благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_nob_chest_heavy_a_name" text="Важка латна броня благородного Лоссарнаха А Ґондору" />
+    <string id="aom_sk_gd_los_nob_chest_heavy_b_name" text="Важка латна броня благородного Лоссарнаха Б Ґондору" />
+    <string id="aom_sk_gd_los_nob_chest_lord_a_name" text="Броня лорда благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_nob_chest_med_a_name" text="Броня благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_mns_citadel_chest_heavy_a_name" text="Важка броня варти Цитаделі Ґондору" />
+    <string id="aom_sk_gd_mns_citadel_chest_med_a_name" text="Броня варти Цитаделі Ґондору" />
+    <string id="aom_sk_gd_mns_fount_chest_elite_a_name" text="Елітна броня варти Фонтану Ґондору" />
+    <string id="aom_sk_gd_mns_fount_chest_heavy_a_name" text="Броня варти Фонтану Ґондору" />
+    <string id="aom_sk_gd_osg_inf_chest_elite_a_name" text="Осґіліатська елітна броня Ґондору" />
+    <string id="aom_sk_gd_osg_inf_chest_heavy_a_name" text="Осґіліатська важка броня А Ґондору" />
+    <string id="aom_sk_gd_osg_inf_chest_heavy_b_name" text="Осґіліатська важка броня Б Ґондору" />
+    <string id="aom_sk_gd_osg_inf_chest_med_a_name" text="Осґіліатська броня А Ґондору" />
+    <string id="aom_sk_gd_osg_inf_chest_med_b_name" text="Осґіліатська броня Б Ґондору" />
+    <string id="aom_sk_gd_pin_chainmail_a_name" text="Ланцюгова броня Піннат Гелін А Ґондору" />
+    <string id="aom_sk_gd_pin_chainmail_b_name" text="Ланцюгова броня Піннат Гелін Б Ґондору" />
+    <string id="aom_sk_gd_pin_inf_chest_heavy_a_name" text="Важка броня Піннат Гелін А Ґондору" />
+    <string id="aom_sk_gd_pin_inf_chest_heavy_b_name" text="Важка броня Піннат Гелін Б Ґондору" />
+    <string id="aom_sk_gd_pin_inf_chest_med_a_name" text="Броня Піннат Гелін А Ґондору" />
+    <string id="aom_sk_gd_pin_inf_chest_med_b_name" text="Броня Піннат Гелін Б Ґондору" />
+    <string id="aom_sk_gd_pin_nob_chest_elite_a_name" text="Броня пагорб-лицаря Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_nob_chest_elite_b_name" text="Броня лорда Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_nob_chest_heavy_a_name" text="Важка шляхетна броня Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_nob_chest_med_a_name" text="Шляхетна броня Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_nob_chest_med_b_name" text="Шляхетна броня Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_noble_chainmail_a_name" text="Ланцюгова броня шляхетного воїна Арндіра Ґондору" />
+    <string id="aom_sk_gd_rin_nob_chest_elite_a_name" text="Елітний обладунок шляхетного воїна Долини Рінґло" />
+    <string id="aom_sk_gd_rin_nob_chest_heavy_a_name" text="Важкий обладунок шляхетного воїна Долини Рінґло" />
+    <string id="aom_sk_gd_rin_nob_chest_med_a_name" text="Обладунок шляхетного воїна Долини Рінґло" />
+    <string id="aom_sk_gd_sere_chest_elite_a_name" text="Елітний обладунок Серелонду" />
+    <string id="aom_sk_gd_sere_chest_heavy_a_name" text="Важкий обладунок А Серелонду" />
+    <string id="aom_sk_gd_sere_chest_heavy_b_name" text="Важкий обладунок Б Серелонду" />
+    <string id="aom_sk_gd_sere_chest_med_a_name" text="Обладунок Серелонду" />
+    <string id="aom_sk_gd_vale_chest_heavy_a_name" text="Обладунок мисливця в тінях Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_chest_heavy_b_name" text="Обладунок розвідника А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_chest_heavy_c_name" text="Обладунок розвідника Б Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_chest_med_a_name" text="Обладунок А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_chest_med_b_name" text="Обладунок Б Долини Чорного Коріння" />
+    <string id="aom_sk_hr_pz_camel_bard_elite_a_name" text="Верхове спорядження для верблюда Пезарсану Гараду — Еліта" />
+    <string id="aom_sk_hr_pz_camel_bard_heavy_a_name" text="Верхове спорядження для верблюда Пезарсану Гараду — Важке" />
+    <string id="aom_sk_hr_pz_camel_bard_light_a_name" text="Верхове спорядження для верблюда Пезарсану Гараду — Легке" />
+    <string id="aom_sk_hr_pz_camel_bard_med_a_name" text="Верхова збруя для верблюда Пезарсана - Середня" />
+    <string id="aom_sk_hr_st_bard_cav_heavy_a_name" text="Важка збруя Гаравану I" />
+    <string id="aom_sk_hr_st_bard_cav_heavy_b_name" text="Важка збруя Гаравану II" />
+    <string id="aom_sk_hr_st_bard_cav_light_a_name" text="Легка збруя Гаравану I" />
+    <string id="aom_sk_hr_st_bard_cav_light_b_name" text="Легка збруя Гаравану II" />
+    <string id="aom_sk_hr_st_bard_cav_med_a_name" text="Збруя Гаравану I" />
+    <string id="aom_sk_hr_st_bard_cav_med_b_name" text="Збруя Гаравану II" />
+    <string id="aom_sk_hr_st_chest_arc_heavy_a_name" text="Важка нагрудна броня лучника А" />
+    <string id="aom_sk_hr_st_chest_arc_heavy_b_name" text="Важка нагрудна броня лучника Б" />
+    <string id="aom_sk_hr_st_chest_arc_light_a_name" text="Легка нагрудна броня лучника А" />
+    <string id="aom_sk_hr_st_chest_arc_light_b_name" text="Легка нагрудна броня лучника Б" />
+    <string id="aom_sk_hr_st_chest_arc_med_a_name" text="Середня нагрудна броня лучника А" />
+    <string id="aom_sk_hr_st_chest_arc_med_b_name" text="Середня нагрудна броня лучника Б" />
+    <string id="aom_sk_hr_st_chest_cav_heavy_a_name" text="Важка нагрудна броня вершника А" />
+    <string id="aom_sk_hr_st_chest_cav_heavy_b_name" text="Важка нагрудна броня вершника Б" />
+    <string id="aom_sk_hr_st_chest_cav_light_a_name" text="Легка нагрудна броня вершника А" />
+    <string id="aom_sk_hr_st_chest_cav_light_b_name" text="Легка нагрудна броня вершника Б" />
+    <string id="aom_sk_hr_st_chest_cav_med_a_name" text="Середня нагрудна броня вершника А" />
+    <string id="aom_sk_hr_st_chest_cav_med_b_name" text="Середня нагрудна броня вершника Б" />
+    <string id="aom_sk_hr_st_chest_inf_chest_heavy_a_name" text="Важка нагрудна броня піхотинця А" />
+    <string id="aom_sk_hr_st_chest_inf_chest_heavy_b_name" text="Важка нагрудна броня піхотинця Б" />
+    <string id="aom_sk_hr_st_chest_inf_chest_light_a_name" text="Легка нагрудна броня піхотинця А" />
+    <string id="aom_sk_hr_st_chest_inf_chest_light_b_name" text="Легка нагрудна броня піхотинця Б" />
+    <string id="aom_sk_hr_st_chest_inf_chest_med_a_name" text="Середня нагрудна броня піхотинця А" />
+    <string id="aom_sk_hr_st_chest_inf_chest_med_b_name" text="Середня нагрудна броня піхотинця Б" />
+    <string id="aom_sk_hr_st_saddle_a_name" text="[Гаран] Сідло для вершника Гараду" />
+    <string id="aom_sk_hr_st_tunic_a_name" text="[Гаран] Туніка A" />
+    <string id="aom_sk_hr_st_tunic_b_name" text="[Гаран] Туніка B" />
+    <string id="aom_sk_ll_gl_chest_elite_a_name" text="[Лотлорієн] Елітний обладунок Ґаладриму A" />
+    <string id="aom_sk_ll_gl_chest_elite_b_name" text="[Лотлорієн] Елітний обладунок Ґаладриму B" />
+    <string id="aom_sk_ll_gl_chest_heavy_a_name" text="[Лотлорієн] Важкий обладунок Ґаладриму A" />
+    <string id="aom_sk_ll_gl_chest_heavy_b_name" text="[Лотлорієн] Важкий обладунок Ґаладриму B" />
+    <string id="aom_sk_ll_gl_chest_med_a_name" text="[Лотлорієн] Середній обладунок Ґаладриму A" />
+    <string id="aom_sk_ll_gl_chest_med_b_name" text="[Лотлорієн] Середній обладунок Ґаладриму B" />
+    <string id="aom_sk_ll_gl_galad_chest_a_name" text="Сукня Ґаладріелі з Лотлорієну" />
+    <string id="aom_sk_ll_ml_chest_elite_a_name" text="Елітний обладунок А маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_chest_elite_b_name" text="Елітний обладунок Б маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_chest_heavy_a_name" text="Важкий обладунок А маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_chest_heavy_b_name" text="Важкий обладунок Б маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_mw_chest_heavy_a_name" text="Важкий обладунок А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_chest_heavy_b_name" text="Важкий обладунок Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_chest_med_a_name" text="Середній обладунок А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_chest_med_b_name" text="Середній обладунок Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_rg_chest_heavy_a_name" text="Важкі обладунки Лорієнські" />
+    <string id="aom_sk_ll_rg_chest_light_a_name" text="Легкі обладунки Лорієнські А" />
+    <string id="aom_sk_ll_rg_chest_light_b_name" text="Легкі обладунки Лорієнські Б" />
+    <string id="aom_sk_ll_rg_chest_med_a_name" text="Середні обладунки Лорієнські" />
+    <string id="aom_sk_md_mor_arc_chest_heavy_a_name" text="Важкі нагрудники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_chest_heavy_b_name" text="Важкі нагрудники лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_chest_heavy_c_name" text="Важкі нагрудники лучника Мораннону III" />
+    <string id="aom_sk_md_mor_arc_chest_heavy_d_name" text="Важкі нагрудники лучника Мораннону IV" />
+    <string id="aom_sk_md_mor_arc_chest_light_a_name" text="Легкі нагрудники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_chest_light_b_name" text="Легкі нагрудники лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_chest_med_a_name" text="Середні нагрудники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_chest_med_b_name" text="Середні нагрудники лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_chest_med_c_name" text="Середні нагрудники лучника Мораннону III" />
+    <string id="aom_sk_md_mor_arc_chest_med_d_name" text="Середні нагрудники лучника Мораннону IV" />
+    <string id="aom_sk_md_mor_inf_chest_heavy_a_name" text="Важкі нагрудник піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_chest_heavy_b_name" text="Важкі нагрудники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_chest_heavy_c_name" text="Важкі нагрудники піхотинця Мордорів III" />
+    <string id="aom_sk_md_mor_inf_chest_heavy_d_name" text="Важкі нагрудники піхотинця Мордорів IV" />
+    <string id="aom_sk_md_mor_inf_chest_light_a_name" text="Легкий нагрудник піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_chest_light_b_name" text="Легкий нагрудник піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_chest_med_a_name" text="Середній нагрудник піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_chest_med_b_name" text="Середній нагрудник піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_chest_med_c_name" text="Середній нагрудник піхотинця Мордорів III" />
+    <string id="aom_sk_md_mor_inf_chest_med_d_name" text="Середній нагрудник піхотинця Мордорів IV" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_a_name" text="Важкий шкіряний нагрудник I орка Мордору" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_b_name" text="Важкий шкіряний нагрудник II орка Мордору" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_c_name" text="Мордорський орк у важкій лускатій броні, частина I" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_d_name" text="Мордорський орк у важкій лускатій броні, частина II" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_e_name" text="Мордорський орк у важкій ремінній броні, частина I" />
+    <string id="aom_sk_md_orc_arc_chest_heavy_f_name" text="Мордорський орк у важкій ремінній броні, частина II" />
+    <string id="aom_sk_md_orc_arc_chest_light_a_name" text="Мордорський орк у туніці, частина I" />
+    <string id="aom_sk_md_orc_arc_chest_light_b_name" text="Мордорський орк у туніці, частина II" />
+    <string id="aom_sk_md_orc_arc_chest_light_c_name" text="Мордорський орк у туніці, частина III" />
+    <string id="aom_sk_md_orc_arc_chest_med_a_name" text="Мордорський орк зі шкіряною бронею" />
+    <string id="aom_sk_md_orc_arc_chest_med_b_name" text="Мордорський орк у лускатій броні" />
+    <string id="aom_sk_md_orc_arc_chest_med_c_name" text="Мордорський орк у ремінній броні" />
+    <string id="aom_sk_md_orc_inf_chainmail_light_a_name" text="Ланцюгова броня легкого типу у мордорських орків" />
+    <string id="aom_sk_md_orc_inf_chainmail_med_a_name" text="Мордорська ланцюгова броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chainmail_med_b_name" text="Мордорська ланцюгова броня, частина II" />
+    <string id="aom_sk_md_orc_inf_chest_elite_a_name" text="Повна пластинчаста броня (капітана) у мордорських орків" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_a_name" text="Мордорська ланцюгова та шкіряна важка броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_b_name" text="Мордорська ланцюгова та шкіряна важка броня, частина II" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_c_name" text="Мордорська ланцюгова та луската важка броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_d_name" text="Мордорська ланцюгова та луската важка броня, частина II" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_e_name" text="Мордорська ланцюгова та пластинчаста важка броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_heavy_f_name" text="Мордорська ланцюгова та пластинчаста важка броня, частина II" />
+    <string id="aom_sk_md_orc_inf_chest_med_a_name" text="Мордорська ланцюгова та шкіряна броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_med_b_name" text="Мордорська ланцюгова та луската броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_med_c_name" text="Мордорська ланцюгова та пластинчаста броня, частина I" />
+    <string id="aom_sk_md_orc_inf_chest_med_d_name" text="Мордорська ланцюгова та пластинчаста броня, частина II" />
+    <string id="aom_sk_northern_armor_light_a_name" text="Легкі обладунки [Північні землі]" />
+    <string id="aom_sk_northern_armor_light_b_name" text="Легкі обладунки [Північні землі]" />
+    <string id="aom_sk_northern_armor_medium_a_name" text="Середні обладунки [Північні землі]" />
+    <string id="aom_sk_northern_armor_medium_b_name" text="Середні обладунки [Північні землі]" />
+    <string id="aom_sk_rh_drag_chainmail_a_name" text="Кольчуга з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_elite_a_name" text="Елітна ламінарна броня з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_elite_b_name" text="Елітна ламінарна броня II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_heavy_a_name" text="Важка ламінарна броня з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_heavy_b_name" text="Важка ламінарна броня II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_heavy_c_name" text="Броня з Руну, важка гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_heavy_d_name" text="Броня II з Руну, важка гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_light_a_name" text="Ламінарна броня з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_light_b_name" text="Ламінарна броня II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_light_c_name" text="Броня з Руну, гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_light_d_name" text="Броня II з Руну, гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_lord_a_name" text="Лордська ламінарна броня з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_lord_b_name" text="Лордська ламінарна броня II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_med_a_name" text="Ламінарна броня III з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_med_b_name" text="Ламінарна броня IV з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_med_c_name" text="Броня III з Руну, гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_chest_med_d_name" text="Броня IV з Руну, гостроконечна «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_hplate_elite_a_name" text="Елітний напівпанцерний обладунок «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_elite_b_name" text="Елітний напівпанцерний обладунок II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_elite_c_name" text="Елітний напівпанцерний обладунок III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_heavy_a_name" text="Важкий напівпанцерний обладунок «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_heavy_b_name" text="Важкий напівпанцерний обладунок II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_light_a_name" text="Напівпанцерний обладунок «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_med_a_name" text="Напівпанцерний обладунок II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hplate_med_b_name" text="Напівпанцерний обладунок III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_plate_elite_a_name" text="Елітний пластинчастий обладунок «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_plate_elite_b_name" text="Елітний пластинчастий обладунок «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_plate_elite_c_name" text="Елітний пластинчастий обладунок «Люті Дракони Руну» III" />
+    <string id="aom_sk_rh_drag_plate_heavy_a_name" text="Важкий пластинчастий обладунок «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_plate_heavy_b_name" text="Важкий пластинчастий обладунок «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_plate_light_a_name" text="Пластинчастий обладунок «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_plate_med_a_name" text="Пластинчастий обладунок «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_scalemail_elite_a_name" text="Елітна луската кольчуга «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_scalemail_elite_b_name" text="Елітна луската кольчуга «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_scalemail_heav_a_name" text="Важка луската кольчуга «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_scalemail_heav_b_name" text="Важка луската кольчуга «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_scalemail_light_a_name" text="Луската кольчуга «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_scalemail_light_b_name" text="Луската кольчуга «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_scalemail_lord_a_name" text="Шляхетна луската кольчуга «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_scalemail_med_a_name" text="Луската кольчуга «Люті Дракони Руну» III" />
+    <string id="aom_sk_rh_drag_scalemail_med_b_name" text="Луската кольчуга «Люті Дракони Руну» IV" />
+    <string id="aom_sk_rh_loke_chest_elite_a_name" text="Елітна ламінарна броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_elite_b_name" text="Елітна ламінарна броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_heavy_a_name" text="Важка ламінарна броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_heavy_b_name" text="Важка ламінарна броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_heavy_c_name" text="Важка шипована броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_heavy_d_name" text="Важка шипована броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_light_a_name" text="Ламінарна броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_light_b_name" text="Ламінарна броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_light_c_name" text="Шипована броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_light_d_name" text="Шипована броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_lord_a_name" text="Лордська ламінарна броня Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_chest_lord_b_name" text="Лордська ламінарна броня Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_chest_med_a_name" text="Ламінарна броня Локе-Ріму III [Рун]" />
+    <string id="aom_sk_rh_loke_chest_med_b_name" text="Ламінарна броня Локе-Ріму IV [Рун]" />
+    <string id="aom_sk_rh_loke_chest_med_c_name" text="Шипована броня Локе-Ріму III [Рун]" />
+    <string id="aom_sk_rh_loke_chest_med_d_name" text="Шипована броня Локе-Ріму IV [Рун]" />
+    <string id="aom_sk_rh_loke_hplate_elite_a_name" text="Елітний нагрудник з півпластинчастим панциром Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hplate_elite_b_name" text="Елітний нагрудник з півпластинчастим панциром Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_hplate_elite_c_name" text="Елітний нагрудник з півпластинчастим панциром Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_hplate_heavy_a_name" text="Важкий нагрудник з півпластинчастим панциром Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hplate_heavy_b_name" text="Важкий нагрудник з півпластинчастим панциром Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_hplate_light_a_name" text="Нагрудник з півпластинчастим панциром Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hplate_med_a_name" text="Нагрудник з півпластинчастим панциром Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_hplate_med_b_name" text="Нагрудник з півпластинчастим панциром Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_plate_elite_a_name" text="[Рун] Елітний пластинчастий обладунок Локе-Крима" />
+    <string id="aom_sk_rh_loke_plate_elite_b_name" text="[Рун] Елітний пластинчастий обладунок Локе-Крима II" />
+    <string id="aom_sk_rh_loke_plate_elite_c_name" text="[Рун] Елітний пластинчастий обладунок Локе-Крима III" />
+    <string id="aom_sk_rh_loke_plate_heavy_a_name" text="[Рун] Важкий пластинчастий обладунок Локе-Крима" />
+    <string id="aom_sk_rh_loke_plate_heavy_b_name" text="[Рун] Важкий пластинчастий обладунок Локе-Крима II" />
+    <string id="aom_sk_rh_loke_plate_light_a_name" text="[Рун] Пластинчастий обладунок Локе-Крима" />
+    <string id="aom_sk_rh_loke_plate_med_a_name" text="[Рун] Пластинчастий обладунок Локе-Крима II" />
+    <string id="aom_sk_rh_loke_scalemail_elite_a_name" text="[Рун] Елітна луската кольчуга Локе-Крима" />
+    <string id="aom_sk_rh_loke_scalemail_elite_b_name" text="[Рун] Елітна луската кольчуга Локе-Крима II" />
+    <string id="aom_sk_rh_loke_scalemail_heavy_a_name" text="[Рун] Важка луската кольчуга Локе-Крима" />
+    <string id="aom_sk_rh_loke_scalemail_heavy_b_name" text="[Рун] Важка луската кольчуга Локе-Крима II" />
+    <string id="aom_sk_rh_loke_scalemail_light_a_name" text="[Рун] Луската кольчуга Локе-Крима" />
+    <string id="aom_sk_rh_loke_scalemail_light_b_name" text="[Рун] Луската кольчуга Локе-Крима II" />
+    <string id="aom_sk_rh_loke_scalemail_lord_a_name" text="[Рун] Панська луската кольчуга Локе-Крима" />
+    <string id="aom_sk_rh_loke_scalemail_med_a_name" text="[Рун] Луската кольчуга Локе-Крима III" />
+    <string id="aom_sk_rh_loke_scalemail_med_b_name" text="[Рун] Луската кольчуга Локе-Крима IV" />
+    <string id="aom_sk_rh_loke_tunic_a_name" text="[Рун] Туніка Локе-Крима" />
+    <string id="aom_sk_sg_st_bard_cav_heavy_a_name" text="[Шаґана] Південний важкий обладунок для коней I" />
+    <string id="aom_sk_sg_st_bard_cav_heavy_b_name" text="[Шаґана] Південний важкий обладунок для коней II" />
+    <string id="aom_sk_sg_st_bard_cav_light_a_name" text="[Шаґана] Південний легкий обладунок для коней I" />
+    <string id="aom_sk_sg_st_bard_cav_light_b_name" text="[Шаґана] Південний легкий обладунок для коней II" />
+    <string id="aom_sk_sg_st_bard_cav_med_a_name" text="[Шаґана] Важкий обладунок для коней I" />
+    <string id="aom_sk_sg_st_bard_cav_med_b_name" text="[Шаґана] Важкий обладунок для коней II" />
+    <string id="aom_sk_sg_st_chest_arc_heavy_a_name" text="[Шаґана] Важка нагрудна броня лучника А" />
+    <string id="aom_sk_sg_st_chest_arc_heavy_b_name" text="[Шаґана] Важка нагрудна броня лучника Б" />
+    <string id="aom_sk_sg_st_chest_arc_light_a_name" text="[Шаґана] Легка нагрудна броня лучника А" />
+    <string id="aom_sk_sg_st_chest_arc_light_b_name" text="[Шаґана] Легка нагрудна броня лучника Б" />
+    <string id="aom_sk_sg_st_chest_arc_med_a_name" text="[Шаґана] Нагрудна броня лучника середнього класу А" />
+    <string id="aom_sk_sg_st_chest_arc_med_b_name" text="[Шаґана] Нагрудна броня лучника середнього класу Б" />
+    <string id="aom_sk_sg_st_chest_cav_heavy_a_name" text="[Шаґана] Важка нагрудна броня вершника А" />
+    <string id="aom_sk_sg_st_chest_cav_heavy_b_name" text="[Шаґана] Важка нагрудна броня вершника Б" />
+    <string id="aom_sk_sg_st_chest_cav_light_a_name" text="[Шаґана] Легка нагрудна броня вершника А" />
+    <string id="aom_sk_sg_st_chest_cav_light_b_name" text="[Шаґана] Легка нагрудна броня вершника Б" />
+    <string id="aom_sk_sg_st_chest_cav_med_a_name" text="[Шаґана] Нагрудна броня вершника середнього класу А" />
+    <string id="aom_sk_sg_st_chest_cav_med_b_name" text="[Шаґана] Нагрудна броня вершника середнього класу Б" />
+    <string id="aom_sk_sg_st_chest_inf_chest_heavy_a_name" text="[Шаґана] Важка нагрудна броня піхотинця А" />
+    <string id="aom_sk_sg_st_chest_inf_chest_heavy_b_name" text="[Шаґана] Важкі нагрудники піхоти B" />
+    <string id="aom_sk_sg_st_chest_inf_chest_light_a_name" text="[Шаґана] Легкі нагрудники піхоти A" />
+    <string id="aom_sk_sg_st_chest_inf_chest_light_b_name" text="[Шаґана] Легкі нагрудники піхоти B" />
+    <string id="aom_sk_sg_st_chest_inf_chest_med_a_name" text="[Шаґана] Середні нагрудники піхоти A" />
+    <string id="aom_sk_sg_st_chest_inf_chest_med_b_name" text="[Шаґана] Середні нагрудники піхоти B" />
+    <string id="aom_sk_sg_st_saddle_a_name" text="[Шаґана] Південна сідла" />
+    <string id="aom_sk_uruk_hai_chainmail_a1_name" text="Кольчуга урук-хая Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_chainmail_a2_name" text="Кольчуга урук-хая Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_plate_elite_a1_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_plate_elite_a2_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_plate_elite_a3_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_plate_elite_b1_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_plate_elite_b2_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_plate_elite_b3_name" text="Елітний пластинчастий обладунок урук-хаїв Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_plate_heavy_a1_name" text="Важкий пластинчастий обладунок урук-хаїв Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_plate_heavy_a2_name" text="Важкий пластинчастий обладунок урук-хаїв Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_plate_heavy_b1_name" text="Важкий пластинчастий обладунок урук-хаїв Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_plate_heavy_b2_name" text="Важкий пластинчастий обладунок урук-хаїв Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_plate_light_a1_name" text="Легкий пластинчастий обладунок урук-хаїв Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_plate_light_a2_name" text="Легкий пластинчастий обладунок урук-хаїв Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_plate_light_b1_name" text="Легкий пластинчастий обладунок урук-хаїв Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_plate_light_b2_name" text="Легкий пластинчастий обладунок урук-хаїв Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_plate_med_a1_name" text="Середній пластинчастий обладунок урук-хаїв Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_plate_med_a2_name" text="Середній пластинчастий обладунок урук-хаїв Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_plate_med_b1_name" text="Середній пластинчастий обладунок урук-хаїв Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_plate_med_b2_name" text="Середній пластинчастий обладунок урук-хаїв Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_skirt_a1_name" text="Пояс берсерка урук-хаїв" />
+    <string id="aom_sk_uruk_hai_tunic_a1_name" text="Туніка урук-хаїв I" />
+    <string id="aom_sk_uruk_hai_tunic_a2_name" text="Туніка урук-хаїв II" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_a1_name" text="Ланцюгова броня капітана I Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_a2_name" text="Ланцюгова броня капітана II Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_b1_name" text="Ланцюгова броня капітана III Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_b2_name" text="Ланцюгова броня капітана IV Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_c1_name" text="Ланцюгова броня капітана V Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_c2_name" text="Ланцюгова броня капітана VI Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_d1_name" text="Ланцюгова броня капітана VII Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_captain_d2_name" text="Ланцюгова броня капітана VIII Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_a1_name" text="Елітна ланцюгова броня I Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_a2_name" text="Елітна ланцюгова броня II Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_b1_name" text="Елітна ланцюгова броня III Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_b2_name" text="Елітна ланцюгова броня IV Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_c1_name" text="Елітна ланцюгова броня V Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_c2_name" text="Елітна ланцюгова броня VI Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_d1_name" text="Елітна ланцюгова броня VII Мордору" />
+    <string id="aom_sk_uruk_mordor_chainmail_elite_d2_name" text="Елітна ламелярна броня Мордору VIII" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_a1_name" text="Важка ламелярна броня Мордору I" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_a2_name" text="Важка ламелярна броня Мордору II" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_b1_name" text="Важка ламелярна броня Мордору III" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_b2_name" text="Важка ламелярна броня Мордору IV" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_c1_name" text="Важка ламелярна броня Мордору V" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_c2_name" text="Важка ламелярна броня Мордору VI" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_d1_name" text="Важка ламелярна броня Мордору VII" />
+    <string id="aom_sk_uruk_mordor_chainmail_heavy_d2_name" text="Важка ламелярна броня Мордору VIII" />
+    <string id="aom_sk_uruk_mordor_chainmail_light_a_name" text="Ламелярна броня Мордору I" />
+    <string id="aom_sk_uruk_mordor_chainmail_light_b_name" text="Ламелярна броня Мордору II" />
+    <string id="aom_sk_uruk_mordor_chainmail_light_c_name" text="Ламелярна броня Мордору III" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_a1_name" text="Середня ламелярна броня Мордору I" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_a2_name" text="Середня ламелярна броня Мордору V" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_b1_name" text="Середня ламелярна броня Мордору II" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_b2_name" text="Середня ламелярна броня Мордору VI" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_c1_name" text="Середня ламелярна броня Мордору III" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_c2_name" text="Середня ламелярна броня Мордору VII" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_d1_name" text="Середня ламелярна броня Мордору IV" />
+    <string id="aom_sk_uruk_mordor_chainmail_medium_d2_name" text="Середня ламелярна броня Мордору VIII" />
+    <string id="aom_sm_md_num_arc_chest_elite_a_name" text="[Мордор] Груди лучника еліти Чорних Нуменорців I" />
+    <string id="aom_sm_md_num_arc_chest_elite_b_name" text="[Мордор] Груди лучника еліти Чорних Нуменорців II" />
+    <string id="aom_sm_md_num_arc_chest_heavy_a_name" text="[Мордор] Груди важкого лучника Чорних Нуменорців I" />
+    <string id="aom_sm_md_num_arc_chest_heavy_b_name" text="[Мордор] Груди важкого лучника Чорних Нуменорців II" />
+    <string id="aom_sm_md_num_arc_chest_med_a_name" text="[Мордор] Груди лучника Чорних Нуменорців I" />
+    <string id="aom_sm_md_num_arc_chest_med_b_name" text="Груди Чорного Нуменорського Лучника II (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_elite_a_name" text="Груди Еліти Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_elite_b_name" text="Груди Еліти Кавалерії Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_heavy_a_name" text="Важкі Груди Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_heavy_b_name" text="Важкі Груди Кавалерії Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_med_a_name" text="Груди Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_cav_chest_med_b_name" text="Груди Кавалерії Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_chest_light_a_name" text="Груди Початківця Чорного Нуменорця (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_elite_a_name" text="Груди Еліти Піхоти Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_elite_b_name" text="Груди Еліти Піхоти Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_heavy_a_name" text="Важкі Груди Піхоти Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_heavy_b_name" text="Важкі Груди Піхоти Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_med_a_name" text="Груди Піхоти Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_chest_med_b_name" text="Груди Піхоти Чорного Нуменорця II (Мордор)" />
+    <string id="aom_thenn_armor1_name" text="Броня Тенна I" />
+    <string id="aom_thenn_armor2_name" text="Броня Тенна II" />
+    <string id="aom_thenn_armor3_name" text="Броня Тенна III" />
+    <string id="aom_thenn_armor4_name" text="Броня Тенна IV" />
+    <string id="aom_thenn_armor5_name" text="Броня Тенна V" />
+    <string id="aom_thenn_armor6_name" text="Броня Тенна VI" />
+    <string id="aom_thenn_armor7_name" text="Броня Тенна VII" />
+    <string id="aom_thenn_armor8_name" text="Броня Тенна VIII" />
+    <string id="aom_thenn_armor_heavy1_name" text="Важкі обладунки Теннів I" />
+    <string id="aom_thenn_armor_heavy2_name" text="Важкі обладунки Теннів II" />
+    <string id="aom_thenn_armor_med1_name" text="Середні обладунки Теннів I" />
+    <string id="aom_thenn_armor_med2_name" text="Середні обладунки Теннів II" />
+    <string id="aom_thenn_armor_med3_name" text="Середні обладунки Теннів III" />
+    <string id="aom_theoden_torso_name" text="[Рохан] Обладунки Теодена I" />
+    <string id="aom_theodred_armour_name" text="[Рохан] Обладунки Теодреда" />
+    <string id="aom_thranduil_body_name" text="[Морок-ліс] Обладунки Трандуїла" />
+    <string id="aom_urukscout_body_name" text="Урук-хайський Розвідувальний Панцир" />
+    <string id="aom_whiterun_armor_name" text="Королівський Вартовий Панцир II" />
+    <string id="aom_witch_king_name" text="Панцир Короля-Чаклуна" />
+  </strings>
+</base>

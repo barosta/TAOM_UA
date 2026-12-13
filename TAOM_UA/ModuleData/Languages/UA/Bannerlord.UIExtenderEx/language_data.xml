@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Українська" name="Українська" subtitle_extension="ua" supported_iso="ua,ukr,ua-ua,uk-UA" text_processor="TaleWorlds.Localization.TextProcessor.LanguageProcessors.UkrainianTextProcessor" under_development="false">
+  <LanguageFile xml_path="UA/Bannerlord.UIExtenderEx/sta_strings_ukr.xml" />
+</LanguageData>

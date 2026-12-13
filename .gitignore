@@ -1,0 +1,33 @@
+# Артефакти збірки та релізів
+*.zip
+*.7z
+*.rar
+out/
+work/
+release/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Секрети та локальні налаштування
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Логи та дампи
+*.log
+*.dmp
+*.pdb
+
+# ОС та редактори
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="aseraipeasantman" text="{.MA}Асерайський{.aj} {.MA}селянин{.n}"/>
+    <string id="battaniapeasantman" text="{.MA}Баттанський{.aj} {.MA}селянин{.n}"/>
+    <string id="empirepeasantman" text="{.MA}Імперський{.aj} {.MA}селянин{.n}"/>
+    <string id="khuzaitpeasantman" text="{.MA}Хузаїтський{.aj} {.MA}селянин{.n}"/>
+    <string id="sturgiapeasantman" text="{.MA}Стургійський{.aj} {.MA}селянин{.n}"/>
+    <string id="vlandiapeasantman" text="{.MA}Вландійський{.aj} {.MA}селянин{.n}"/>
+  </strings>
+</base>

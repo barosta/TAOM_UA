@@ -1,0 +1,2425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_abanissa_clan_1" text="Дім Факшарану" />
+    <string id="aom_abanissa_clan_2" text="Дім Хошедарми" />
+    <string id="aom_abanissa_clan_3" text="Дім Васнараду" />
+    <string id="aom_abanissa_clan_4" text="Дім Горазехану" />
+    <string id="aom_abanissa_clan_5" text="Дім Азадафрозану" />
+    <string id="aom_abanissa_clan_6" text="Дім Артакшасану" />
+    <string id="aom_abanissa_clan_7" text="Дім Ардачарану" />
+    <string id="aom_abanissa_clan_8" text="Дім Тірдахани" />
+    <string id="aom_abanissa_female_name_1" text="Факхара" />
+    <string id="aom_abanissa_female_name_10" text="Хорба" />
+    <string id="aom_abanissa_female_name_11" text="Фарзана" />
+    <string id="aom_abanissa_female_name_12" text="Маздана" />
+    <string id="aom_abanissa_female_name_13" text="Рушана" />
+    <string id="aom_abanissa_female_name_14" text="Бакура" />
+    <string id="aom_abanissa_female_name_15" text="Дарія" />
+    <string id="aom_abanissa_female_name_16" text="Цирана" />
+    <string id="aom_abanissa_female_name_17" text="Аршана" />
+    <string id="aom_abanissa_female_name_18" text="Кавана" />
+    <string id="aom_abanissa_female_name_19" text="Джемші" />
+    <string id="aom_abanissa_female_name_2" text="Хошеда" />
+    <string id="aom_abanissa_female_name_20" text="Парвана" />
+    <string id="aom_abanissa_female_name_21" text="Бахрама" />
+    <string id="aom_abanissa_female_name_22" text="Сохраба" />
+    <string id="aom_abanissa_female_name_23" text="Хусрови" />
+    <string id="aom_abanissa_female_name_24" text="Ардавани" />
+    <string id="aom_abanissa_female_name_25" text="Рошдана" />
+    <string id="aom_abanissa_female_name_26" text="Манучех" />
+    <string id="aom_abanissa_female_name_27" text="Зобайда" />
+    <string id="aom_abanissa_female_name_28" text="Фархада" />
+    <string id="aom_abanissa_female_name_29" text="Наріма" />
+    <string id="aom_abanissa_female_name_3" text="Васнара" />
+    <string id="aom_abanissa_female_name_30" text="Тахмура" />
+    <string id="aom_abanissa_female_name_4" text="Горазха" />
+    <string id="aom_abanissa_female_name_5" text="Азаде" />
+    <string id="aom_abanissa_female_name_6" text="Арташна" />
+    <string id="aom_abanissa_female_name_7" text="Ардачех" />
+    <string id="aom_abanissa_female_name_8" text="Тірдана" />
+    <string id="aom_abanissa_female_name_9" text="Шарана" />
+    <string id="aom_abanissa_male_name_1" text="Факсар" />
+    <string id="aom_abanissa_male_name_10" text="Хорман" />
+    <string id="aom_abanissa_male_name_11" text="Фарзан" />
+    <string id="aom_abanissa_male_name_12" text="Маздан" />
+    <string id="aom_abanissa_male_name_13" text="Рушан" />
+    <string id="aom_abanissa_male_name_14" text="Бабак" />
+    <string id="aom_abanissa_male_name_15" text="Дарій" />
+    <string id="aom_abanissa_male_name_16" text="Киран" />
+    <string id="aom_abanissa_male_name_17" text="Аршан" />
+    <string id="aom_abanissa_male_name_18" text="Каван" />
+    <string id="aom_abanissa_male_name_19" text="Джемшид" />
+    <string id="aom_abanissa_male_name_2" text="Хошед" />
+    <string id="aom_abanissa_male_name_20" text="Парвіз" />
+    <string id="aom_abanissa_male_name_21" text="Баграм" />
+    <string id="aom_abanissa_male_name_22" text="Сохраб" />
+    <string id="aom_abanissa_male_name_23" text="Хосров" />
+    <string id="aom_abanissa_male_name_24" text="Ардаван" />
+    <string id="aom_abanissa_male_name_25" text="Рошдан" />
+    <string id="aom_abanissa_male_name_26" text="Мануч" />
+    <string id="aom_abanissa_male_name_27" text="Зобаїд" />
+    <string id="aom_abanissa_male_name_28" text="Фархад" />
+    <string id="aom_abanissa_male_name_29" text="Наріман" />
+    <string id="aom_abanissa_male_name_3" text="Васнар" />
+    <string id="aom_abanissa_male_name_30" text="Тахмур" />
+    <string id="aom_abanissa_male_name_4" text="Ґоразе" />
+    <string id="aom_abanissa_male_name_5" text="Азадан" />
+    <string id="aom_abanissa_male_name_6" text="Арташ" />
+    <string id="aom_abanissa_male_name_7" text="Ардах" />
+    <string id="aom_abanissa_male_name_8" text="Тірда" />
+    <string id="aom_abanissa_male_name_9" text="Шарун" />
+    <string id="aom_anduinvale_clan_1" text="Дім Довгої Повені" />
+    <string id="aom_anduinvale_clan_10" text="Люди Туманних Схилів" />
+    <string id="aom_anduinvale_clan_11" text="Дім Високої Зали" />
+    <string id="aom_anduinvale_clan_12" text="Мисливці на вовків Долини" />
+    <string id="aom_anduinvale_clan_2" text="Люди Полів Гледану" />
+    <string id="aom_anduinvale_clan_3" text="Охоронці Високого перевалу" />
+    <string id="aom_anduinvale_clan_4" text="Дім Фрамсбургу" />
+    <string id="aom_anduinvale_clan_5" text="Ведмежі люди Долини" />
+    <string id="aom_anduinvale_clan_6" text="Охоронці меду Залу Беорна" />
+    <string id="aom_anduinvale_clan_7" text="Перевізники Андуїну" />
+    <string id="aom_anduinvale_clan_8" text="Дім Орлиного гнізда" />
+    <string id="aom_anduinvale_clan_9" text="Пастухи Верхньої Долини" />
+    <string id="aom_anduinvale_desc" text="Беорнінги охороняють верхню долину Андуїна між Імлистими горами та Морок-лісом, народ землеробів, пастухів і бджолярів, які ділять річкові луки з лісовиками долин. Вони утримують Карок і Старий Брід, не беруть мита зі щирих мандрівників і важке — з орків та вовків. Їхніх вождів обирають за силу й відвертість мови, а вони самі ніколи не підуть слідом за королем у війну, яка їх не стосується." />
+    <string id="aom_anduinvale_female_name_1" text="Беорвін" />
+    <string id="aom_anduinvale_female_name_10" text="Осбурх" />
+    <string id="aom_anduinvale_female_name_11" text="Сігебурх" />
+    <string id="aom_anduinvale_female_name_12" text="Вінфлаед" />
+    <string id="aom_anduinvale_female_name_13" text="Еанфлаед" />
+    <string id="aom_anduinvale_female_name_14" text="Брегосвіт" />
+    <string id="aom_anduinvale_female_name_15" text="Геабурх" />
+    <string id="aom_anduinvale_female_name_16" text="Леофгит" />
+    <string id="aom_anduinvale_female_name_17" text="Мілдтріт" />
+    <string id="aom_anduinvale_female_name_18" text="Саетріт" />
+    <string id="aom_anduinvale_female_name_19" text="Беорнфлеад" />
+    <string id="aom_anduinvale_female_name_2" text="Едгіт" />
+    <string id="aom_anduinvale_female_name_20" text="Квенбурх" />
+    <string id="aom_anduinvale_female_name_21" text="Едбурх" />
+    <string id="aom_anduinvale_female_name_22" text="Фрітусвіт" />
+    <string id="aom_anduinvale_female_name_23" text="Ельфвін" />
+    <string id="aom_anduinvale_female_name_24" text="Вульфтріт" />
+    <string id="aom_anduinvale_female_name_3" text="Ельгвіфу" />
+    <string id="aom_anduinvale_female_name_4" text="Вульфвін" />
+    <string id="aom_anduinvale_female_name_5" text="Леофрун" />
+    <string id="aom_anduinvale_female_name_6" text="Ґодґвіфу" />
+    <string id="aom_anduinvale_female_name_7" text="Гільдесвіт" />
+    <string id="aom_anduinvale_female_name_8" text="Кінебурх" />
+    <string id="aom_anduinvale_female_name_9" text="Еальсвіт" />
+    <string id="aom_anduinvale_male_name_1" text="Беорнвульф" />
+    <string id="aom_anduinvale_male_name_10" text="Фолкбеорн" />
+    <string id="aom_anduinvale_male_name_11" text="Гунбеорн" />
+    <string id="aom_anduinvale_male_name_12" text="Торгтбеорн" />
+    <string id="aom_anduinvale_male_name_13" text="Вільбеорн" />
+    <string id="aom_anduinvale_male_name_14" text="Кутбеорн" />
+    <string id="aom_anduinvale_male_name_15" text="Саебеорн" />
+    <string id="aom_anduinvale_male_name_16" text="Тідбеорн" />
+    <string id="aom_anduinvale_male_name_17" text="Осрік" />
+    <string id="aom_anduinvale_male_name_18" text="Освін" />
+    <string id="aom_anduinvale_male_name_19" text="Едрік" />
+    <string id="aom_anduinvale_male_name_2" text="Беорнот" />
+    <string id="aom_anduinvale_male_name_20" text="Ельдред" />
+    <string id="aom_anduinvale_male_name_21" text="Віґард" />
+    <string id="aom_anduinvale_male_name_22" text="Леофвін" />
+    <string id="aom_anduinvale_male_name_23" text="Цеолвульф" />
+    <string id="aom_anduinvale_male_name_24" text="Гераврд" />
+    <string id="aom_anduinvale_male_name_25" text="Ельфере" />
+    <string id="aom_anduinvale_male_name_26" text="Бреґовін" />
+    <string id="aom_anduinvale_male_name_27" text="Деорвін" />
+    <string id="aom_anduinvale_male_name_28" text="Еанред" />
+    <string id="aom_anduinvale_male_name_29" text="Фрітувальд" />
+    <string id="aom_anduinvale_male_name_3" text="Беорнред" />
+    <string id="aom_anduinvale_male_name_30" text="Ґутлак" />
+    <string id="aom_anduinvale_male_name_31" text="Геремод" />
+    <string id="aom_anduinvale_male_name_32" text="Гіґеред" />
+    <string id="aom_anduinvale_male_name_33" text="Меревальд" />
+    <string id="aom_anduinvale_male_name_34" text="Ордгар" />
+    <string id="aom_anduinvale_male_name_35" text="Ваермунд" />
+    <string id="aom_anduinvale_male_name_36" text="Вінстан" />
+    <string id="aom_anduinvale_male_name_37" text="Еальмунд" />
+    <string id="aom_anduinvale_male_name_38" text="Беорнгельм" />
+    <string id="aom_anduinvale_male_name_39" text="Гунвальд" />
+    <string id="aom_anduinvale_male_name_4" text="Беорнстан" />
+    <string id="aom_anduinvale_male_name_40" text="Віґстан" />
+    <string id="aom_anduinvale_male_name_5" text="Еалдбеорн" />
+    <string id="aom_anduinvale_male_name_6" text="Віґбеорн" />
+    <string id="aom_anduinvale_male_name_7" text="Геаббеорн" />
+    <string id="aom_anduinvale_male_name_8" text="Сігебеорн" />
+    <string id="aom_anduinvale_male_name_9" text="Кінебеорн" />
+    <string id="aom_anduinvale_name" text="беорнінги" />
+    <string id="aom_angaladh_clan_1" text="Дім у Лісовому містечку" />
+    <string id="aom_angaladh_clan_10" text="Дім Старих Королів" />
+    <string id="aom_angaladh_clan_11" text="Охоронці лісової дороги" />
+    <string id="aom_angaladh_clan_12" text="Люди Чорного Озера" />
+    <string id="aom_angaladh_clan_2" text="Лучники Західних Схилів" />
+    <string id="aom_angaladh_clan_3" text="Дім Залізного Лісу" />
+    <string id="aom_angaladh_clan_4" text="Люди Росґобелу" />
+    <string id="aom_angaladh_clan_5" text="Мисливці Вузьких Місць" />
+    <string id="aom_angaladh_clan_6" text="Вуглярі Морок-лісу" />
+    <string id="aom_angaladh_clan_7" text="Дім Великого Дуба" />
+    <string id="aom_angaladh_clan_8" text="Павукоборці Схилів" />
+    <string id="aom_angaladh_clan_9" text="Люди Східного Берега" />
+    <string id="aom_angaladh_desc" text="Лісовики Анґаладу живуть під західними схилами Морок-лісу, де їхні батьки прорубали садиби серед дерев настільки твердих, що сокири дзвенять об них як залізо. Вони лучники, лісоруби та мисливці, небагаточисельні й не схильні довіряти, у злагоді з ельфами північного лісу. Щороку тінь на півдні лісу зростає, і щороку їхній король посилає більше своїх лучників стежити за Вузькими Місцями." />
+    <string id="aom_angaladh_female_name_1" text="Відумаві" />
+    <string id="aom_angaladh_female_name_10" text="Гільдуґунда" />
+    <string id="aom_angaladh_female_name_11" text="Аудофледа" />
+    <string id="aom_angaladh_female_name_12" text="Баддо" />
+    <string id="aom_angaladh_female_name_13" text="Суніґільда" />
+    <string id="aom_angaladh_female_name_14" text="Лювіґунда" />
+    <string id="aom_angaladh_female_name_15" text="Рагнахільда" />
+    <string id="aom_angaladh_female_name_16" text="Теуделінда" />
+    <string id="aom_angaladh_female_name_17" text="Ґундівара" />
+    <string id="aom_angaladh_female_name_18" text="Сванаґільда" />
+    <string id="aom_angaladh_female_name_19" text="Айвільда" />
+    <string id="aom_angaladh_female_name_2" text="Амаласунфа" />
+    <string id="aom_angaladh_female_name_20" text="Фрітіґунда" />
+    <string id="aom_angaladh_female_name_21" text="Вілітруд" />
+    <string id="aom_angaladh_female_name_22" text="Роделінда" />
+    <string id="aom_angaladh_female_name_23" text="Ансіґунда" />
+    <string id="aom_angaladh_female_name_24" text="Ерменберга" />
+    <string id="aom_angaladh_female_name_3" text="Матасунфа" />
+    <string id="aom_angaladh_female_name_4" text="Амалафріда" />
+    <string id="aom_angaladh_female_name_5" text="Тіудіґофо" />
+    <string id="aom_angaladh_female_name_6" text="Остроґофо" />
+    <string id="aom_angaladh_female_name_7" text="Ґаафа" />
+    <string id="aom_angaladh_female_name_8" text="Ґальсвінфа" />
+    <string id="aom_angaladh_female_name_9" text="Ґойсвінфа" />
+    <string id="aom_angaladh_male_name_1" text="Відуґавія" />
+    <string id="aom_angaladh_male_name_10" text="Фрітігерн" />
+    <string id="aom_angaladh_male_name_11" text="Атанарик" />
+    <string id="aom_angaladh_male_name_12" text="Ґайнас" />
+    <string id="aom_angaladh_male_name_13" text="Сарус" />
+    <string id="aom_angaladh_male_name_14" text="Сігерік" />
+    <string id="aom_angaladh_male_name_15" text="Валія" />
+    <string id="aom_angaladh_male_name_16" text="Торізмунд" />
+    <string id="aom_angaladh_male_name_17" text="Тіудімір" />
+    <string id="aom_angaladh_male_name_18" text="Ґезімунд" />
+    <string id="aom_angaladh_male_name_19" text="Гунімунд" />
+    <string id="aom_angaladh_male_name_2" text="Вінітарія" />
+    <string id="aom_angaladh_male_name_20" text="Ґунтаминд" />
+    <string id="aom_angaladh_male_name_21" text="Гілерік" />
+    <string id="aom_angaladh_male_name_22" text="Аґіла" />
+    <string id="aom_angaladh_male_name_23" text="Атанаґільд" />
+    <string id="aom_angaladh_male_name_24" text="Ліува" />
+    <string id="aom_angaladh_male_name_25" text="Вітерік" />
+    <string id="aom_angaladh_male_name_26" text="Ґундемар" />
+    <string id="aom_angaladh_male_name_27" text="Свінтіла" />
+    <string id="aom_angaladh_male_name_28" text="Чінтіла" />
+    <string id="aom_angaladh_male_name_29" text="Тулґа" />
+    <string id="aom_angaladh_male_name_3" text="Маргаварі" />
+    <string id="aom_angaladh_male_name_30" text="Егіка" />
+    <string id="aom_angaladh_male_name_31" text="Берімунд" />
+    <string id="aom_angaladh_male_name_32" text="Ансігар" />
+    <string id="aom_angaladh_male_name_33" text="Тіудаґаст" />
+    <string id="aom_angaladh_male_name_34" text="Айвамунд" />
+    <string id="aom_angaladh_male_name_35" text="Бауділа" />
+    <string id="aom_angaladh_male_name_36" text="Фравітта" />
+    <string id="aom_angaladh_male_name_37" text="Вульфіла" />
+    <string id="aom_angaladh_male_name_38" text="Гродігаст" />
+    <string id="aom_angaladh_male_name_39" text="Аудавін" />
+    <string id="aom_angaladh_male_name_4" text="Мархвані" />
+    <string id="aom_angaladh_male_name_40" text="Ерманарик" />
+    <string id="aom_angaladh_male_name_5" text="Фортвіні" />
+    <string id="aom_angaladh_male_name_6" text="Аталарік" />
+    <string id="aom_angaladh_male_name_7" text="Теодемір" />
+    <string id="aom_angaladh_male_name_8" text="Валамір" />
+    <string id="aom_angaladh_male_name_9" text="Відимир" />
+    <string id="aom_angaladh_name" text="Лісовики" />
+    <string id="aom_arthedain_clan_1" text="Дім Амлайту" />
+    <string id="aom_arthedain_clan_10" text="Дім Дамби Мертвих" />
+    <string id="aom_arthedain_clan_11" text="Дім Пагорбів Вітру" />
+    <string id="aom_arthedain_clan_12" text="Дім Ненуіалу" />
+    <string id="aom_arthedain_clan_2" text="Дім Форносту" />
+    <string id="aom_arthedain_clan_3" text="Дім Аннумінасу" />
+    <string id="aom_arthedain_clan_4" text="Дім Амону Сулу" />
+    <string id="aom_arthedain_clan_5" text="Дім Північних Рівнин" />
+    <string id="aom_arthedain_clan_6" text="Дім Евендіму" />
+    <string id="aom_arthedain_clan_7" text="Дім Барандуїну" />
+    <string id="aom_arthedain_clan_8" text="Дім Кута" />
+    <string id="aom_arthedain_clan_9" text="Дім Брее" />
+    <string id="aom_arthedain_desc" text="Дунедайни Артедайну — останні спадкоємці Арнору, Північного королівства, заснованого Еленділом. З Форносту на Північних Рівнинах рід Арведуї досі тримає варту, яку спадкоємці Ісілдура берегли тисячу років, хоча їхніх міст мало, а лорди бідні, і тінь Ангмара ніколи не покидає пагорби. Вони менші за своїх південних родичів і гордіші за свої числа, і з кожним сезоном дикі землі наступають ближче." />
+    <string id="aom_arthedain_female_name_1" text="Ґілраен" />
+    <string id="aom_arthedain_female_name_10" text="Ріаннель" />
+    <string id="aom_arthedain_female_name_11" text="Сіліврен" />
+    <string id="aom_arthedain_female_name_12" text="Іфілвен" />
+    <string id="aom_arthedain_female_name_13" text="Аервен" />
+    <string id="aom_arthedain_female_name_14" text="Кальвен" />
+    <string id="aom_arthedain_female_name_15" text="Елфіель" />
+    <string id="aom_arthedain_female_name_16" text="Маефіель" />
+    <string id="aom_arthedain_female_name_17" text="Варвен" />
+    <string id="aom_arthedain_female_name_18" text="Анвіель" />
+    <string id="aom_arthedain_female_name_19" text="Кувен" />
+    <string id="aom_arthedain_female_name_2" text="Іворвен" />
+    <string id="aom_arthedain_female_name_20" text="Фаервен" />
+    <string id="aom_arthedain_female_name_21" text="Гефілін" />
+    <string id="aom_arthedain_female_name_22" text="Луїніль" />
+    <string id="aom_arthedain_female_name_23" text="Тірвен" />
+    <string id="aom_arthedain_female_name_24" text="Арвіель" />
+    <string id="aom_arthedain_female_name_3" text="Фіріель" />
+    <string id="aom_arthedain_female_name_4" text="Дірвен" />
+    <string id="aom_arthedain_female_name_5" text="Ейріен" />
+    <string id="aom_arthedain_female_name_6" text="Еланвен" />
+    <string id="aom_arthedain_female_name_7" text="Ґілвен" />
+    <string id="aom_arthedain_female_name_8" text="Лотвен" />
+    <string id="aom_arthedain_female_name_9" text="Менеліель" />
+    <string id="aom_arthedain_male_name_1" text="Амлайт" />
+    <string id="aom_arthedain_male_name_10" text="Арвеґіл" />
+    <string id="aom_arthedain_male_name_11" text="Араваль" />
+    <string id="aom_arthedain_male_name_12" text="Арафант" />
+    <string id="aom_arthedain_male_name_13" text="Арведуї" />
+    <string id="aom_arthedain_male_name_14" text="Аранарт" />
+    <string id="aom_arthedain_male_name_15" text="Арахель" />
+    <string id="aom_arthedain_male_name_16" text="Арануїр" />
+    <string id="aom_arthedain_male_name_17" text="Аравір" />
+    <string id="aom_arthedain_male_name_18" text="Арагост" />
+    <string id="aom_arthedain_male_name_19" text="Араворн" />
+    <string id="aom_arthedain_male_name_2" text="Белеґ" />
+    <string id="aom_arthedain_male_name_20" text="Арахад" />
+    <string id="aom_arthedain_male_name_21" text="Аргонуї" />
+    <string id="aom_arthedain_male_name_22" text="Арадор" />
+    <string id="aom_arthedain_male_name_23" text="Арасуїль" />
+    <string id="aom_arthedain_male_name_24" text="Дірхель" />
+    <string id="aom_arthedain_male_name_25" text="Мальбес" />
+    <string id="aom_arthedain_male_name_26" text="Галбарад" />
+    <string id="aom_arthedain_male_name_27" text="Калмір" />
+    <string id="aom_arthedain_male_name_28" text="Дорлас" />
+    <string id="aom_arthedain_male_name_29" text="Ґалдір" />
+    <string id="aom_arthedain_male_name_3" text="Малор" />
+    <string id="aom_arthedain_male_name_30" text="Галдан" />
+    <string id="aom_arthedain_male_name_31" text="Іорхель" />
+    <string id="aom_arthedain_male_name_32" text="Маблост" />
+    <string id="aom_arthedain_male_name_33" text="Нарділ" />
+    <string id="aom_arthedain_male_name_34" text="Роднор" />
+    <string id="aom_arthedain_male_name_35" text="Таріон" />
+    <string id="aom_arthedain_male_name_36" text="Саелон" />
+    <string id="aom_arthedain_male_name_37" text="Морвеґіл" />
+    <string id="aom_arthedain_male_name_38" text="Кірдір" />
+    <string id="aom_arthedain_male_name_39" text="Гірвеґіл" />
+    <string id="aom_arthedain_male_name_4" text="Целефарн" />
+    <string id="aom_arthedain_male_name_40" text="Галлатан" />
+    <string id="aom_arthedain_male_name_5" text="Селефіндор" />
+    <string id="aom_arthedain_male_name_6" text="Мальвеґіл" />
+    <string id="aom_arthedain_male_name_7" text="Арґелеб" />
+    <string id="aom_arthedain_male_name_8" text="Арвелег" />
+    <string id="aom_arthedain_male_name_9" text="Арафор" />
+    <string id="aom_arthedain_name" text="Артедайн" />
+    <string id="aom_bluecraig_clan_1" text="Орда Блакитної Скелі" />
+    <string id="aom_bluecraig_clan_10" text="Нападники Сірих Гір" />
+    <string id="aom_bluecraig_clan_11" text="Орда Еттенмур" />
+    <string id="aom_bluecraig_clan_12" text="Загін Снаг" />
+    <string id="aom_bluecraig_clan_13" text="Рід Скарнака" />
+    <string id="aom_bluecraig_clan_14" text="Клан Чорного Ікла" />
+    <string id="aom_bluecraig_clan_15" text="Пошесть Синіх гір" />
+    <string id="aom_bluecraig_clan_2" text="Клан Блакитної Скелі" />
+    <string id="aom_bluecraig_clan_3" text="Вовки Містичних Гір" />
+    <string id="aom_bluecraig_clan_4" text="Зграя варгів" />
+    <string id="aom_bluecraig_clan_5" text="Орда кам'яних велетнів" />
+    <string id="aom_bluecraig_clan_6" text="Залишки Ноґрода" />
+    <string id="aom_bluecraig_clan_7" text="Потомство Луне-мута" />
+    <string id="aom_bluecraig_clan_8" text="Нащадки Крейга" />
+    <string id="aom_bluecraig_clan_9" text="Загін війни Карн Дума" />
+    <string id="aom_bluecraig_desc" text="Ґобліни Блакитної Скелі тримають західні відроги Еред-Луїн, відокремлені від своїх родичів під Еред-Луїн довжиною Еріадору. Вони нападають на шляхи до дворфських поселень та узбережжя річки Лун, а ельфи Мітлонду вважають їх ближчим ворогом." />
+    <string id="aom_bluecraig_female_name_1" text="Ґралза" />
+    <string id="aom_bluecraig_female_name_10" text="Улзара" />
+    <string id="aom_bluecraig_female_name_11" text="Борза" />
+    <string id="aom_bluecraig_female_name_12" text="Зарґра" />
+    <string id="aom_bluecraig_female_name_13" text="Груша" />
+    <string id="aom_bluecraig_female_name_14" text="Дурша" />
+    <string id="aom_bluecraig_female_name_15" text="Талра" />
+    <string id="aom_bluecraig_female_name_16" text="Ворла" />
+    <string id="aom_bluecraig_female_name_17" text="Наргул" />
+    <string id="aom_bluecraig_female_name_18" text="Турка" />
+    <string id="aom_bluecraig_female_name_19" text="Ульша" />
+    <string id="aom_bluecraig_female_name_2" text="Турка" />
+    <string id="aom_bluecraig_female_name_20" text="Музрак" />
+    <string id="aom_bluecraig_female_name_21" text="Кралша" />
+    <string id="aom_bluecraig_female_name_22" text="Гралша" />
+    <string id="aom_bluecraig_female_name_23" text="Дурша" />
+    <string id="aom_bluecraig_female_name_24" text="Транза" />
+    <string id="aom_bluecraig_female_name_25" text="Нарґра" />
+    <string id="aom_bluecraig_female_name_26" text="Ульзіра" />
+    <string id="aom_bluecraig_female_name_27" text="Борлія" />
+    <string id="aom_bluecraig_female_name_28" text="Зорга" />
+    <string id="aom_bluecraig_female_name_29" text="Дурла" />
+    <string id="aom_bluecraig_female_name_3" text="Зулґара" />
+    <string id="aom_bluecraig_female_name_30" text="Музша" />
+    <string id="aom_bluecraig_female_name_31" text="Трулга" />
+    <string id="aom_bluecraig_female_name_32" text="Нарша" />
+    <string id="aom_bluecraig_female_name_33" text="Кралга" />
+    <string id="aom_bluecraig_female_name_34" text="Гринза" />
+    <string id="aom_bluecraig_female_name_35" text="Талзія" />
+    <string id="aom_bluecraig_female_name_36" text="Ворга" />
+    <string id="aom_bluecraig_female_name_37" text="Ульзіла" />
+    <string id="aom_bluecraig_female_name_38" text="Дуржа" />
+    <string id="aom_bluecraig_female_name_39" text="Наргула" />
+    <string id="aom_bluecraig_female_name_4" text="Воржа" />
+    <string id="aom_bluecraig_female_name_40" text="Трулга" />
+    <string id="aom_bluecraig_female_name_41" text="Музла" />
+    <string id="aom_bluecraig_female_name_42" text="Грална" />
+    <string id="aom_bluecraig_female_name_43" text="Тарка" />
+    <string id="aom_bluecraig_female_name_44" text="Улзара" />
+    <string id="aom_bluecraig_female_name_45" text="Кралза" />
+    <string id="aom_bluecraig_female_name_46" text="Дурка" />
+    <string id="aom_bluecraig_female_name_47" text="Труна" />
+    <string id="aom_bluecraig_female_name_48" text="Борза" />
+    <string id="aom_bluecraig_female_name_49" text="Зорга" />
+    <string id="aom_bluecraig_female_name_5" text="Дурґа" />
+    <string id="aom_bluecraig_female_name_50" text="Нарлія" />
+    <string id="aom_bluecraig_female_name_6" text="Нарґра" />
+    <string id="aom_bluecraig_female_name_7" text="Трулза" />
+    <string id="aom_bluecraig_female_name_8" text="Музра" />
+    <string id="aom_bluecraig_female_name_9" text="Кралза" />
+    <string id="aom_bluecraig_male_name_1" text="Азґар" />
+    <string id="aom_bluecraig_male_name_10" text="Муґзун" />
+    <string id="aom_bluecraig_male_name_11" text="Лурзок" />
+    <string id="aom_bluecraig_male_name_12" text="Зорґа" />
+    <string id="aom_bluecraig_male_name_13" text="Трумак" />
+    <string id="aom_bluecraig_male_name_14" text="Нарґот" />
+    <string id="aom_bluecraig_male_name_15" text="Борзак" />
+    <string id="aom_bluecraig_male_name_16" text="Друзнар" />
+    <string id="aom_bluecraig_male_name_17" text="Краґлот" />
+    <string id="aom_bluecraig_male_name_18" text="Вурзаґ" />
+    <string id="aom_bluecraig_male_name_19" text="Нарлоґ" />
+    <string id="aom_bluecraig_male_name_2" text="Дрозмак" />
+    <string id="aom_bluecraig_male_name_20" text="Талруґ" />
+    <string id="aom_bluecraig_male_name_21" text="Урзул" />
+    <string id="aom_bluecraig_male_name_22" text="Ґралтак" />
+    <string id="aom_bluecraig_male_name_23" text="Ворґрім" />
+    <string id="aom_bluecraig_male_name_24" text="Мазкор" />
+    <string id="aom_bluecraig_male_name_25" text="Скарнакáт" />
+    <string id="aom_bluecraig_male_name_26" text="Луртак" />
+    <string id="aom_bluecraig_male_name_27" text="Труґол" />
+    <string id="aom_bluecraig_male_name_28" text="Нарзук" />
+    <string id="aom_bluecraig_male_name_29" text="Крузнор" />
+    <string id="aom_bluecraig_male_name_3" text="Карґот" />
+    <string id="aom_bluecraig_male_name_30" text="Тразґул" />
+    <string id="aom_bluecraig_male_name_31" text="Дурзак" />
+    <string id="aom_bluecraig_male_name_32" text="Зулґот" />
+    <string id="aom_bluecraig_male_name_33" text="Ворзак" />
+    <string id="aom_bluecraig_male_name_34" text="Кроґар" />
+    <string id="aom_bluecraig_male_name_35" text="Трунак" />
+    <string id="aom_bluecraig_male_name_36" text="Ґразар" />
+    <string id="aom_bluecraig_male_name_37" text="Нарзоґ" />
+    <string id="aom_bluecraig_male_name_38" text="Улґрім" />
+    <string id="aom_bluecraig_male_name_39" text="Вурлак" />
+    <string id="aom_bluecraig_male_name_4" text="Тразак" />
+    <string id="aom_bluecraig_male_name_40" text="Борзак" />
+    <string id="aom_bluecraig_male_name_41" text="Ду́рзор" />
+    <string id="aom_bluecraig_male_name_42" text="Музрáг" />
+    <string id="aom_bluecraig_male_name_43" text="Ґра́льтор" />
+    <string id="aom_bluecraig_male_name_44" text="Тарзоґ" />
+    <string id="aom_bluecraig_male_name_45" text="Вроґнак" />
+    <string id="aom_bluecraig_male_name_46" text="Карнáк" />
+    <string id="aom_bluecraig_male_name_47" text="Борзак" />
+    <string id="aom_bluecraig_male_name_48" text="Нарзул" />
+    <string id="aom_bluecraig_male_name_49" text="Трульґот" />
+    <string id="aom_bluecraig_male_name_5" text="Улґрім" />
+    <string id="aom_bluecraig_male_name_50" text="Друзмок" />
+    <string id="aom_bluecraig_male_name_6" text="Зорґат" />
+    <string id="aom_bluecraig_male_name_7" text="Ґраґор" />
+    <string id="aom_bluecraig_male_name_8" text="Дурмаш" />
+    <string id="aom_bluecraig_male_name_9" text="Ворґот" />
+    <string id="aom_bluecraig_name" text="Ґобліни Блакитного Краю" />
+    <string id="aom_cardolan_clan_1" text="Дім Тирн Ґортаду." />
+    <string id="aom_cardolan_clan_10" text="Дім Зеленої Дороги." />
+    <string id="aom_cardolan_clan_11" text="Дім Сванфліту." />
+    <string id="aom_cardolan_clan_12" text="Дім Андрату." />
+    <string id="aom_cardolan_clan_2" text="Дім Тарбаду." />
+    <string id="aom_cardolan_clan_3" text="Дім Сірої Повені." />
+    <string id="aom_cardolan_clan_4" text="Дім Мінгіріату" />
+    <string id="aom_cardolan_clan_5" text="Дім Південних Пагорбів" />
+    <string id="aom_cardolan_clan_6" text="Дім Броду Сарну" />
+    <string id="aom_cardolan_clan_7" text="Дім Ерин Ворн" />
+    <string id="aom_cardolan_clan_8" text="Дім Курганів" />
+    <string id="aom_cardolan_clan_9" text="Дім Мінас Ейтель" />
+    <string id="aom_cardolan_desc" text="Дунедайни Кардолану володіють півднем старого Арнору, рівнинами та річковими землями між Барандуїном і Сірою Повіню. Їхні королі спочивають у курганах Тирн Ґортаду, їхні баржі й досі піднімаються вгору по Тарбад, а вершники — найкращі з трьох північних королівств. У них мало міст, і їхні лорди сваряться з Артедайном та Рудауром через старий престол, тоді як дикі землі стають дедалі сміливішими щороку." />
+    <string id="aom_cardolan_female_name_1" text="Елендіс" />
+    <string id="aom_cardolan_female_name_10" text="Іврен" />
+    <string id="aom_cardolan_female_name_11" text="Ліндіс" />
+    <string id="aom_cardolan_female_name_12" text="Мірвен" />
+    <string id="aom_cardolan_female_name_13" text="Морлет" />
+    <string id="aom_cardolan_female_name_14" text="Неллас" />
+    <string id="aom_cardolan_female_name_15" text="Німлот" />
+    <string id="aom_cardolan_female_name_16" text="Орвен" />
+    <string id="aom_cardolan_female_name_17" text="Ріан" />
+    <string id="aom_cardolan_female_name_18" text="Саелінд" />
+    <string id="aom_cardolan_female_name_19" text="Тірнел" />
+    <string id="aom_cardolan_female_name_2" text="Аерін" />
+    <string id="aom_cardolan_female_name_20" text="Ванве" />
+    <string id="aom_cardolan_female_name_21" text="Андрет" />
+    <string id="aom_cardolan_female_name_22" text="Емелдір" />
+    <string id="aom_cardolan_female_name_23" text="Лалайт" />
+    <string id="aom_cardolan_female_name_24" text="Сільмарієн" />
+    <string id="aom_cardolan_female_name_3" text="Беріел" />
+    <string id="aom_cardolan_female_name_4" text="Каліме" />
+    <string id="aom_cardolan_female_name_5" text="Даеріел" />
+    <string id="aom_cardolan_female_name_6" text="Ейлінел" />
+    <string id="aom_cardolan_female_name_7" text="Фаелет" />
+    <string id="aom_cardolan_female_name_8" text="Ґваерен" />
+    <string id="aom_cardolan_female_name_9" text="Галет" />
+    <string id="aom_cardolan_male_name_1" text="Анаріл" />
+    <string id="aom_cardolan_male_name_10" text="Ершон" />
+    <string id="aom_cardolan_male_name_11" text="Фаелон" />
+    <string id="aom_cardolan_male_name_12" text="Ґаергіл" />
+    <string id="aom_cardolan_male_name_13" text="Галлон" />
+    <string id="aom_cardolan_male_name_14" text="Гірлуїн" />
+    <string id="aom_cardolan_male_name_15" text="Іорлас" />
+    <string id="aom_cardolan_male_name_16" text="Лотон" />
+    <string id="aom_cardolan_male_name_17" text="Маллос" />
+    <string id="aom_cardolan_male_name_18" text="Морлад" />
+    <string id="aom_cardolan_male_name_19" text="Нардур" />
+    <string id="aom_cardolan_male_name_2" text="Артаер" />
+    <string id="aom_cardolan_male_name_20" text="Ородгел" />
+    <string id="aom_cardolan_male_name_21" text="Пелендур" />
+    <string id="aom_cardolan_male_name_22" text="Руїтель" />
+    <string id="aom_cardolan_male_name_23" text="Саранділ" />
+    <string id="aom_cardolan_male_name_24" text="Тарандор" />
+    <string id="aom_cardolan_male_name_25" text="Таліон" />
+    <string id="aom_cardolan_male_name_26" text="Турґіл" />
+    <string id="aom_cardolan_male_name_27" text="Ворондил" />
+    <string id="aom_cardolan_male_name_28" text="Брегор" />
+    <string id="aom_cardolan_male_name_29" text="Целедор" />
+    <string id="aom_cardolan_male_name_3" text="Барадгел" />
+    <string id="aom_cardolan_male_name_30" text="Діріон" />
+    <string id="aom_cardolan_male_name_31" text="Ґоласґіл" />
+    <string id="aom_cardolan_male_name_32" text="Гадріон" />
+    <string id="aom_cardolan_male_name_33" text="Інґолд" />
+    <string id="aom_cardolan_male_name_34" text="Мардаціл" />
+    <string id="aom_cardolan_male_name_35" text="Німбор" />
+    <string id="aom_cardolan_male_name_36" text="Охтар" />
+    <string id="aom_cardolan_male_name_37" text="Рондор" />
+    <string id="aom_cardolan_male_name_38" text="Тауріон" />
+    <string id="aom_cardolan_male_name_39" text="Ульбор" />
+    <string id="aom_cardolan_male_name_4" text="Белетор" />
+    <string id="aom_cardolan_male_name_40" text="Галмір" />
+    <string id="aom_cardolan_male_name_5" text="Каладгор" />
+    <string id="aom_cardolan_male_name_6" text="Каленон" />
+    <string id="aom_cardolan_male_name_7" text="Целеброс" />
+    <string id="aom_cardolan_male_name_8" text="Даґнір" />
+    <string id="aom_cardolan_male_name_9" text="Дортар" />
+    <string id="aom_cardolan_name" text="Кардолан" />
+    <string id="aom_dolguldur_clan_1" text="Послушники Некроманта." />
+    <string id="aom_dolguldur_clan_10" text="Тіньові розвідники." />
+    <string id="aom_dolguldur_clan_11" text="Лезо Згуби." />
+    <string id="aom_dolguldur_clan_12" text="Орда Морок-лісу." />
+    <string id="aom_dolguldur_clan_13" text="Примарні вартові." />
+    <string id="aom_dolguldur_clan_14" text="Послуги Хамула." />
+    <string id="aom_dolguldur_clan_15" text="Сутінкові розбійники." />
+    <string id="aom_dolguldur_clan_2" text="Тіньова рать." />
+    <string id="aom_dolguldur_clan_3" text="Гарнізон Дол-Ґулдуру." />
+    <string id="aom_dolguldur_clan_4" text="Військовий загін Морґулу." />
+    <string id="aom_dolguldur_clan_5" text="Потайники Морок-лісу" />
+    <string id="aom_dolguldur_clan_6" text="Вершники павуків." />
+    <string id="aom_dolguldur_clan_7" text="Охоронці темного чаклуна." />
+    <string id="aom_dolguldur_clan_8" text="Потомство Амон Ланку." />
+    <string id="aom_dolguldur_clan_9" text="Доглядачі потворних звірів." />
+    <string id="aom_dolguldur_desc" text="Дол-Ґулдур — фортеця тіней і злоби. Колись твердиня Саурона в Морок-лісі, нині нею править темна рать Некроманта. Армії Дол-Ґулдуру — це грізна суміш орків, вовкодавів та темної магії. Цей бастіон зла отруює навколишній ліс, поширюючи занепад і відчай. Воїни Дол-Ґулдуру невблаганні, керовані волею свого темного володаря." />
+    <string id="aom_dolguldur_female_name_1" text="Трулза" />
+    <string id="aom_dolguldur_female_name_10" text="Казрія" />
+    <string id="aom_dolguldur_female_name_11" text="Наргула" />
+    <string id="aom_dolguldur_female_name_12" text="Лурга" />
+    <string id="aom_dolguldur_female_name_13" text="Дружка" />
+    <string id="aom_dolguldur_female_name_14" text="Та́рзія" />
+    <string id="aom_dolguldur_female_name_15" text="Зулґара" />
+    <string id="aom_dolguldur_female_name_16" text="Дурла" />
+    <string id="aom_dolguldur_female_name_17" text="Нарзія" />
+    <string id="aom_dolguldur_female_name_18" text="Трулна" />
+    <string id="aom_dolguldur_female_name_19" text="Ульша" />
+    <string id="aom_dolguldur_female_name_2" text="Нарша" />
+    <string id="aom_dolguldur_female_name_20" text="Ворга" />
+    <string id="aom_dolguldur_female_name_21" text="Музра" />
+    <string id="aom_dolguldur_female_name_22" text="Ґралза" />
+    <string id="aom_dolguldur_female_name_23" text="Казла" />
+    <string id="aom_dolguldur_female_name_24" text="Нарша" />
+    <string id="aom_dolguldur_female_name_25" text="Талка" />
+    <string id="aom_dolguldur_female_name_26" text="Ульза" />
+    <string id="aom_dolguldur_female_name_27" text="Ду́рзія" />
+    <string id="aom_dolguldur_female_name_28" text="Луржа" />
+    <string id="aom_dolguldur_female_name_29" text="Зорла" />
+    <string id="aom_dolguldur_female_name_3" text="Ґраша" />
+    <string id="aom_dolguldur_female_name_30" text="Трулра" />
+    <string id="aom_dolguldur_female_name_31" text="Ворза" />
+    <string id="aom_dolguldur_female_name_32" text="На́рзулра" />
+    <string id="aom_dolguldur_female_name_33" text="Музгра" />
+    <string id="aom_dolguldur_female_name_34" text="Дурга" />
+    <string id="aom_dolguldur_female_name_35" text="Нарґра" />
+    <string id="aom_dolguldur_female_name_36" text="Та́рзія" />
+    <string id="aom_dolguldur_female_name_37" text="Казрія" />
+    <string id="aom_dolguldur_female_name_38" text="Ґралзія" />
+    <string id="aom_dolguldur_female_name_39" text="Урзара" />
+    <string id="aom_dolguldur_female_name_4" text="Дуржа" />
+    <string id="aom_dolguldur_female_name_40" text="Друзнія" />
+    <string id="aom_dolguldur_female_name_41" text="Ворґрія" />
+    <string id="aom_dolguldur_female_name_42" text="Трулзія" />
+    <string id="aom_dolguldur_female_name_43" text="Зулґора" />
+    <string id="aom_dolguldur_female_name_44" text="Нарзія" />
+    <string id="aom_dolguldur_female_name_45" text="Казнія" />
+    <string id="aom_dolguldur_female_name_46" text="Лурзія" />
+    <string id="aom_dolguldur_female_name_47" text="Дурла" />
+    <string id="aom_dolguldur_female_name_48" text="Ґралнія" />
+    <string id="aom_dolguldur_female_name_49" text="Талка" />
+    <string id="aom_dolguldur_female_name_5" text="Зарґра" />
+    <string id="aom_dolguldur_female_name_50" text="Ворла" />
+    <string id="aom_dolguldur_female_name_6" text="Талка" />
+    <string id="aom_dolguldur_female_name_7" text="Морґра" />
+    <string id="aom_dolguldur_female_name_8" text="Улзра" />
+    <string id="aom_dolguldur_female_name_9" text="Воржа" />
+    <string id="aom_dolguldur_male_name_1" text="Транґул" />
+    <string id="aom_dolguldur_male_name_10" text="Трарґол" />
+    <string id="aom_dolguldur_male_name_11" text="Казраґ" />
+    <string id="aom_dolguldur_male_name_12" text="Зорґрул" />
+    <string id="aom_dolguldur_male_name_13" text="Морзаґ" />
+    <string id="aom_dolguldur_male_name_14" text="Дружак" />
+    <string id="aom_dolguldur_male_name_15" text="Талурк" />
+    <string id="aom_dolguldur_male_name_16" text="Лорґат" />
+    <string id="aom_dolguldur_male_name_17" text="Нарґраш" />
+    <string id="aom_dolguldur_male_name_18" text="Урзок" />
+    <string id="aom_dolguldur_male_name_19" text="Ворзул" />
+    <string id="aom_dolguldur_male_name_2" text="Морґулаш" />
+    <string id="aom_dolguldur_male_name_20" text="Ґралзук" />
+    <string id="aom_dolguldur_male_name_21" text="Дурморґ" />
+    <string id="aom_dolguldur_male_name_22" text="Торзаґ" />
+    <string id="aom_dolguldur_male_name_23" text="Крозар" />
+    <string id="aom_dolguldur_male_name_24" text="Зулгат" />
+    <string id="aom_dolguldur_male_name_25" text="Турнак" />
+    <string id="aom_dolguldur_male_name_26" text="Варгул" />
+    <string id="aom_dolguldur_male_name_27" text="Дарнаш" />
+    <string id="aom_dolguldur_male_name_28" text="Лургаз" />
+    <string id="aom_dolguldur_male_name_29" text="Музка́р" />
+    <string id="aom_dolguldur_male_name_3" text="Дразґор" />
+    <string id="aom_dolguldur_male_name_30" text="Трорґаш" />
+    <string id="aom_dolguldur_male_name_31" text="Ґорваш" />
+    <string id="aom_dolguldur_male_name_32" text="Нардук" />
+    <string id="aom_dolguldur_male_name_33" text="Зулґор" />
+    <string id="aom_dolguldur_male_name_34" text="Дулрук" />
+    <string id="aom_dolguldur_male_name_35" text="Труґаш" />
+    <string id="aom_dolguldur_male_name_36" text="Карґул" />
+    <string id="aom_dolguldur_male_name_37" text="Улзар" />
+    <string id="aom_dolguldur_male_name_38" text="Вогрáш" />
+    <string id="aom_dolguldur_male_name_39" text="Дургаз" />
+    <string id="aom_dolguldur_male_name_4" text="Заркаш" />
+    <string id="aom_dolguldur_male_name_40" text="Гронак" />
+    <string id="aom_dolguldur_male_name_41" text="Лургаш" />
+    <string id="aom_dolguldur_male_name_42" text="Нарзул" />
+    <string id="aom_dolguldur_male_name_43" text="Та́ргóл" />
+    <string id="aom_dolguldur_male_name_44" text="Моркáш" />
+    <string id="aom_dolguldur_male_name_45" text="Зортáк" />
+    <string id="aom_dolguldur_male_name_46" text="Дургак" />
+    <string id="aom_dolguldur_male_name_47" text="Казгул" />
+    <string id="aom_dolguldur_male_name_48" text="Трурґ" />
+    <string id="aom_dolguldur_male_name_49" text="Зарлуґ" />
+    <string id="aom_dolguldur_male_name_5" text="Ґорзаґ" />
+    <string id="aom_dolguldur_male_name_50" text="Музрак" />
+    <string id="aom_dolguldur_male_name_6" text="Ултрак" />
+    <string id="aom_dolguldur_male_name_7" text="Вортак" />
+    <string id="aom_dolguldur_male_name_8" text="Нарзуґ" />
+    <string id="aom_dolguldur_male_name_9" text="Дуркар" />
+    <string id="aom_dolguldur_name" text="Орки Дол-Ґулдуру" />
+    <string id="aom_dorwinion_clan_1" text="Дім Виноробень" />
+    <string id="aom_dorwinion_clan_10" text="Охоронці Південних Лоз" />
+    <string id="aom_dorwinion_clan_11" text="Люди Садівників" />
+    <string id="aom_dorwinion_clan_12" text="Дім Ельфійського Вина" />
+    <string id="aom_dorwinion_clan_2" text="Винороби Червоної Води" />
+    <string id="aom_dorwinion_clan_3" text="Човнярі Річки, що Тече" />
+    <string id="aom_dorwinion_clan_4" text="Дім Сонячних Схилів" />
+    <string id="aom_dorwinion_clan_5" text="Підвальники Виноградного Дому" />
+    <string id="aom_dorwinion_clan_6" text="Прибережники Внутрішнього Моря" />
+    <string id="aom_dorwinion_clan_7" text="Торговці Виноробної Стежки" />
+    <string id="aom_dorwinion_clan_8" text="Дім Золотого Грона" />
+    <string id="aom_dorwinion_clan_9" text="Баржовики Карнену" />
+    <string id="aom_dorwinion_desc" text="Дорвініон, без сумніву, одне з найбагатших і найкрасивіших місць у Середзем'ї. Принаймні так кажуть дорвінійці. Їхнє королівство офіційно називають «Країною Вина», хоча змішане суспільство ельфів та людей зазвичай звертається до нього його синдаринською назвою. Великі виноградники простягаються по більшій частині сільської місцевості, охоплюючи пагорби й доли. На сході їх оточує Золоте Королівство Медлоканів — східняки під владою Саурона. Дорвінійці є великими виноробами та кулінарами, відомі своєю кіннотою і становлять східний рубіж проти зазіхань Темного Володаря. Завдяки вигідному розташуванню на Великій Рунській Дорозі — одній з головних торгових артерій Середзем'я — Дорвініон надзвичайно розбагатів і зміцнів, а протягом багатьох століть підтримує дружні відносини як із аварами Нельдорету, так і з людьми Дейлу. Ці зв'язки можуть знадобитися швидше, ніж очікувалося." />
+    <string id="aom_dorwinion_female_name_1" text="Ґундеперґа" />
+    <string id="aom_dorwinion_female_name_10" text="Ансельперґа" />
+    <string id="aom_dorwinion_female_name_11" text="Ліутперґа" />
+    <string id="aom_dorwinion_female_name_12" text="Ратруда" />
+    <string id="aom_dorwinion_female_name_13" text="Тассія" />
+    <string id="aom_dorwinion_female_name_14" text="Ґайла" />
+    <string id="aom_dorwinion_female_name_15" text="Віґілінда" />
+    <string id="aom_dorwinion_female_name_16" text="Ромільда" />
+    <string id="aom_dorwinion_female_name_17" text="Альдеґунда" />
+    <string id="aom_dorwinion_female_name_18" text="Ґунтрада" />
+    <string id="aom_dorwinion_female_name_19" text="Сіндрада" />
+    <string id="aom_dorwinion_female_name_2" text="Анса" />
+    <string id="aom_dorwinion_female_name_20" text="Гільдеґарда" />
+    <string id="aom_dorwinion_female_name_21" text="Ґундрада" />
+    <string id="aom_dorwinion_female_name_22" text="Теодорада" />
+    <string id="aom_dorwinion_female_name_23" text="Ермелінда" />
+    <string id="aom_dorwinion_female_name_24" text="Ансперґа" />
+    <string id="aom_dorwinion_female_name_3" text="Ратперґа" />
+    <string id="aom_dorwinion_female_name_4" text="Клотсуїнда" />
+    <string id="aom_dorwinion_female_name_5" text="Вальдерада" />
+    <string id="aom_dorwinion_female_name_6" text="Розамунда" />
+    <string id="aom_dorwinion_female_name_7" text="Ерменґарда" />
+    <string id="aom_dorwinion_female_name_8" text="Ґізела" />
+    <string id="aom_dorwinion_female_name_9" text="Адельперґа" />
+    <string id="aom_dorwinion_male_name_1" text="Альбоїн" />
+    <string id="aom_dorwinion_male_name_10" text="Перктарит" />
+    <string id="aom_dorwinion_male_name_11" text="Кунінцперт" />
+    <string id="aom_dorwinion_male_name_12" text="Аріперт" />
+    <string id="aom_dorwinion_male_name_13" text="Ротар" />
+    <string id="aom_dorwinion_male_name_14" text="Арівальд" />
+    <string id="aom_dorwinion_male_name_15" text="Вахо" />
+    <string id="aom_dorwinion_male_name_16" text="Тато" />
+    <string id="aom_dorwinion_male_name_17" text="Ґодеперт" />
+    <string id="aom_dorwinion_male_name_18" text="Ґарібальд" />
+    <string id="aom_dorwinion_male_name_19" text="Анспранд" />
+    <string id="aom_dorwinion_male_name_2" text="Аудоїн" />
+    <string id="aom_dorwinion_male_name_20" text="Гільдебранд" />
+    <string id="aom_dorwinion_male_name_21" text="Родуальд" />
+    <string id="aom_dorwinion_male_name_22" text="Адалоальд" />
+    <string id="aom_dorwinion_male_name_23" text="Алагіс" />
+    <string id="aom_dorwinion_male_name_24" text="Ґундагар" />
+    <string id="aom_dorwinion_male_name_25" text="Ґундіок" />
+    <string id="aom_dorwinion_male_name_26" text="Ґодеґізель" />
+    <string id="aom_dorwinion_male_name_27" text="Ґундомар" />
+    <string id="aom_dorwinion_male_name_28" text="Ґіслагар" />
+    <string id="aom_dorwinion_male_name_29" text="Ґібіка" />
+    <string id="aom_dorwinion_male_name_3" text="Аґільульф" />
+    <string id="aom_dorwinion_male_name_30" text="Ґайзерік" />
+    <string id="aom_dorwinion_male_name_31" text="Гунерік" />
+    <string id="aom_dorwinion_male_name_32" text="Трасамунд" />
+    <string id="aom_dorwinion_male_name_33" text="Гелімер" />
+    <string id="aom_dorwinion_male_name_34" text="Годігізель" />
+    <string id="aom_dorwinion_male_name_35" text="Ардарік" />
+    <string id="aom_dorwinion_male_name_36" text="Турізінд" />
+    <string id="aom_dorwinion_male_name_37" text="Кунімунд" />
+    <string id="aom_dorwinion_male_name_38" text="Турсмод" />
+    <string id="aom_dorwinion_male_name_39" text="Гізульф" />
+    <string id="aom_dorwinion_male_name_4" text="Аутар" />
+    <string id="aom_dorwinion_male_name_40" text="Ромуальд" />
+    <string id="aom_dorwinion_male_name_5" text="Клеф" />
+    <string id="aom_dorwinion_male_name_6" text="Гримоальд" />
+    <string id="aom_dorwinion_male_name_7" text="Ліутпранд" />
+    <string id="aom_dorwinion_male_name_8" text="Ратіс" />
+    <string id="aom_dorwinion_male_name_9" text="Айстульф" />
+    <string id="aom_dorwinion_name" text="Люди Дорвініону" />
+    <string id="aom_erebor_clan_1" text="Довгобороді" />
+    <string id="aom_erebor_clan_10" text="Срібноклин" />
+    <string id="aom_erebor_clan_11" text="Дубощит" />
+    <string id="aom_erebor_clan_12" text="Каменепадіння" />
+    <string id="aom_erebor_clan_13" text="Глибинний копач" />
+    <string id="aom_erebor_clan_14" text="Кам'яноруб" />
+    <string id="aom_erebor_clan_15" text="Сівобородий" />
+    <string id="aom_erebor_clan_2" text="Залізна нога" />
+    <string id="aom_erebor_clan_3" text="Кам'яний шолом" />
+    <string id="aom_erebor_clan_4" text="Широкий промінь" />
+    <string id="aom_erebor_clan_5" text="Вогонь у бороді" />
+    <string id="aom_erebor_clan_6" text="Стійка борода" />
+    <string id="aom_erebor_clan_7" text="Чорний замок" />
+    <string id="aom_erebor_clan_8" text="Залізний кулак" />
+    <string id="aom_erebor_clan_9" text="Ґолелі" />
+    <string id="aom_erebor_desc" text="Довгобороді з Еребору — гордий і працьовитий народ, що мешкає в залах Самотньої Гори. Майстри ремесла та гірничої справи, вони славляться своєю майстерністю у викуванні зброї, обладунків і скарбів незрівнянної краси. Очолювані своїм Королем під горою, дворфи Еребору — стійкий народ, який люто захищає свою батьківщину та її багатства." />
+    <string id="aom_erebor_female_name_1" text="Бриндіс" />
+    <string id="aom_erebor_female_name_10" text="Карна" />
+    <string id="aom_erebor_female_name_11" text="Руна" />
+    <string id="aom_erebor_female_name_12" text="Лоріта" />
+    <string id="aom_erebor_female_name_13" text="Тарва" />
+    <string id="aom_erebor_female_name_14" text="Балда" />
+    <string id="aom_erebor_female_name_15" text="Фріта" />
+    <string id="aom_erebor_female_name_16" text="Дралда" />
+    <string id="aom_erebor_female_name_17" text="Ворла" />
+    <string id="aom_erebor_female_name_18" text="Кірніс" />
+    <string id="aom_erebor_female_name_19" text="Гренда" />
+    <string id="aom_erebor_female_name_2" text="Харла" />
+    <string id="aom_erebor_female_name_20" text="Халвінн" />
+    <string id="aom_erebor_female_name_21" text="Брініс" />
+    <string id="aom_erebor_female_name_22" text="Морна" />
+    <string id="aom_erebor_female_name_23" text="Кілдра" />
+    <string id="aom_erebor_female_name_24" text="Зільна" />
+    <string id="aom_erebor_female_name_25" text="Трандіс" />
+    <string id="aom_erebor_female_name_26" text="Оріна" />
+    <string id="aom_erebor_female_name_27" text="Дранна" />
+    <string id="aom_erebor_female_name_28" text="Налдра" />
+    <string id="aom_erebor_female_name_29" text="Галда" />
+    <string id="aom_erebor_female_name_3" text="Горла" />
+    <string id="aom_erebor_female_name_30" text="Тільва" />
+    <string id="aom_erebor_female_name_31" text="Зарвін" />
+    <string id="aom_erebor_female_name_32" text="Корла" />
+    <string id="aom_erebor_female_name_33" text="Воррін" />
+    <string id="aom_erebor_female_name_34" text="Тіра" />
+    <string id="aom_erebor_female_name_35" text="Фринна" />
+    <string id="aom_erebor_female_name_36" text="Дрісла" />
+    <string id="aom_erebor_female_name_37" text="Бралда" />
+    <string id="aom_erebor_female_name_38" text="Орліт" />
+    <string id="aom_erebor_female_name_39" text="Тірла" />
+    <string id="aom_erebor_female_name_4" text="Тальдіс" />
+    <string id="aom_erebor_female_name_40" text="Морна" />
+    <string id="aom_erebor_female_name_41" text="Гвінла" />
+    <string id="aom_erebor_female_name_42" text="Ілрін" />
+    <string id="aom_erebor_female_name_43" text="Кільна" />
+    <string id="aom_erebor_female_name_44" text="Зандра" />
+    <string id="aom_erebor_female_name_45" text="Дрісна" />
+    <string id="aom_erebor_female_name_46" text="Галдіра" />
+    <string id="aom_erebor_female_name_47" text="Карріл" />
+    <string id="aom_erebor_female_name_48" text="Тілла" />
+    <string id="aom_erebor_female_name_49" text="Зальвін" />
+    <string id="aom_erebor_female_name_5" text="Фалдіра" />
+    <string id="aom_erebor_female_name_50" text="Фрінда" />
+    <string id="aom_erebor_female_name_6" text="Гільда" />
+    <string id="aom_erebor_female_name_7" text="Норвінн" />
+    <string id="aom_erebor_female_name_8" text="Дорна" />
+    <string id="aom_erebor_female_name_9" text="Зарлін" />
+    <string id="aom_erebor_male_name_1" text="Берлінг" />
+    <string id="aom_erebor_male_name_10" text="Дорвін" />
+    <string id="aom_erebor_male_name_11" text="Тулдор" />
+    <string id="aom_erebor_male_name_12" text="Гарлін" />
+    <string id="aom_erebor_male_name_13" text="Халдун" />
+    <string id="aom_erebor_male_name_14" text="Ґлоні" />
+    <string id="aom_erebor_male_name_15" text="Тгарґрім" />
+    <string id="aom_erebor_male_name_16" text="Гарвор" />
+    <string id="aom_erebor_male_name_17" text="Бріндал" />
+    <string id="aom_erebor_male_name_18" text="Ольфар" />
+    <string id="aom_erebor_male_name_19" text="Драккар" />
+    <string id="aom_erebor_male_name_2" text="Друлін" />
+    <string id="aom_erebor_male_name_20" text="Форґін" />
+    <string id="aom_erebor_male_name_21" text="Калдан" />
+    <string id="aom_erebor_male_name_22" text="Фаррін" />
+    <string id="aom_erebor_male_name_23" text="Тальрін" />
+    <string id="aom_erebor_male_name_24" text="Галдін" />
+    <string id="aom_erebor_male_name_25" text="Фундін" />
+    <string id="aom_erebor_male_name_26" text="Скоргрім" />
+    <string id="aom_erebor_male_name_27" text="Брогрім" />
+    <string id="aom_erebor_male_name_28" text="Талфар" />
+    <string id="aom_erebor_male_name_29" text="Тубі" />
+    <string id="aom_erebor_male_name_3" text="Горвін" />
+    <string id="aom_erebor_male_name_30" text="Ґаміль" />
+    <string id="aom_erebor_male_name_31" text="Рульвін" />
+    <string id="aom_erebor_male_name_32" text="Торґран" />
+    <string id="aom_erebor_male_name_33" text="Дарі" />
+    <string id="aom_erebor_male_name_34" text="Бардрін" />
+    <string id="aom_erebor_male_name_35" text="Зарвін" />
+    <string id="aom_erebor_male_name_36" text="Орінор" />
+    <string id="aom_erebor_male_name_37" text="Карніл" />
+    <string id="aom_erebor_male_name_38" text="Тальґрім" />
+    <string id="aom_erebor_male_name_39" text="Фрондін" />
+    <string id="aom_erebor_male_name_4" text="Норін" />
+    <string id="aom_erebor_male_name_40" text="Дрор" />
+    <string id="aom_erebor_male_name_41" text="Ґалдор" />
+    <string id="aom_erebor_male_name_42" text="Веґґір" />
+    <string id="aom_erebor_male_name_43" text="Ярн" />
+    <string id="aom_erebor_male_name_44" text="Уні" />
+    <string id="aom_erebor_male_name_45" text="Оран" />
+    <string id="aom_erebor_male_name_46" text="Бардорн" />
+    <string id="aom_erebor_male_name_47" text="Таран" />
+    <string id="aom_erebor_male_name_48" text="Нурун" />
+    <string id="aom_erebor_male_name_49" text="Ґамісар" />
+    <string id="aom_erebor_male_name_5" text="Бальрік" />
+    <string id="aom_erebor_male_name_50" text="Ґормар" />
+    <string id="aom_erebor_male_name_6" text="Хорін" />
+    <string id="aom_erebor_male_name_7" text="Рундрін" />
+    <string id="aom_erebor_male_name_8" text="Ґанар" />
+    <string id="aom_erebor_male_name_9" text="Ґалар" />
+    <string id="aom_erebor_name" text="дворфи" />
+    <string id="aom_eredluin_clan_1" text="Дім Делінгура" />
+    <string id="aom_eredluin_clan_10" text="Дім Азаґала" />
+    <string id="aom_eredluin_clan_11" text="Хранителі Дворфської дороги" />
+    <string id="aom_eredluin_clan_12" text="Дім Ґаміля" />
+    <string id="aom_eredluin_clan_2" text="Дім Дваліна" />
+    <string id="aom_eredluin_clan_3" text="Дім Урі" />
+    <string id="aom_eredluin_clan_4" text="Дім Елдрана" />
+    <string id="aom_eredluin_clan_5" text="Дім Фреріна" />
+    <string id="aom_eredluin_clan_6" text="Дім Нарві" />
+    <string id="aom_eredluin_clan_7" text="Кам'янорукі з Белеґосту" />
+    <string id="aom_eredluin_clan_8" text="Молотобійці Ноґроду" />
+    <string id="aom_eredluin_clan_9" text="Дім Тельхара" />
+    <string id="aom_eredluin_desc" text="Дворфи Еред-Луїна мешкають у Синіх горах на західному краю Середзем'я. Народ Дуріна прийшов туди в засланні та збудував Зали Торіна, а в ці дні Широкобороді та Вогнебороді знову тримають Белеґост і Ноґрод — найдавніші дворфські міста Заходу. Вони гірники та ковалі, бідніші за своїх родичів на сході, і торгують залізом з ельфами Ліндону та людьми Еріадору, тоді як гобліни Блакитної Скелі гризуть їхні шляхи." />
+    <string id="aom_eredluin_female_name_1" text="Бриндіс" />
+    <string id="aom_eredluin_female_name_10" text="Ейдіс" />
+    <string id="aom_eredluin_female_name_11" text="Гільдіс" />
+    <string id="aom_eredluin_female_name_12" text="Тордіс" />
+    <string id="aom_eredluin_female_name_13" text="Арндіс" />
+    <string id="aom_eredluin_female_name_14" text="Вальдіс" />
+    <string id="aom_eredluin_female_name_15" text="Йодіс" />
+    <string id="aom_eredluin_female_name_16" text="Інгдіс" />
+    <string id="aom_eredluin_female_name_17" text="Штайндіс" />
+    <string id="aom_eredluin_female_name_18" text="Ельрун" />
+    <string id="aom_eredluin_female_name_19" text="Ґудрун" />
+    <string id="aom_eredluin_female_name_2" text="Ґерда" />
+    <string id="aom_eredluin_female_name_20" text="Гервор" />
+    <string id="aom_eredluin_female_name_21" text="Тора" />
+    <string id="aom_eredluin_female_name_22" text="Ярнсакса" />
+    <string id="aom_eredluin_female_name_23" text="Брин'я" />
+    <string id="aom_eredluin_female_name_24" text="Свангілд" />
+    <string id="aom_eredluin_female_name_3" text="Гліф" />
+    <string id="aom_eredluin_female_name_4" text="Сіґрун" />
+    <string id="aom_eredluin_female_name_5" text="Аста" />
+    <string id="aom_eredluin_female_name_6" text="Ведіс" />
+    <string id="aom_eredluin_female_name_7" text="Раґна" />
+    <string id="aom_eredluin_female_name_8" text="Гердіс" />
+    <string id="aom_eredluin_female_name_9" text="Уна" />
+    <string id="aom_eredluin_male_name_1" text="Андварі" />
+    <string id="aom_eredluin_male_name_10" text="Гар" />
+    <string id="aom_eredluin_male_name_11" text="Альф" />
+    <string id="aom_eredluin_male_name_12" text="Інгві" />
+    <string id="aom_eredluin_male_name_13" text="Фіннар" />
+    <string id="aom_eredluin_male_name_14" text="Гльєванґ" />
+    <string id="aom_eredluin_male_name_15" text="Долгтрасір" />
+    <string id="aom_eredluin_male_name_16" text="Гауґспорі" />
+    <string id="aom_eredluin_male_name_17" text="Свіур" />
+    <string id="aom_eredluin_male_name_18" text="Нірад" />
+    <string id="aom_eredluin_male_name_19" text="Реґінн" />
+    <string id="aom_eredluin_male_name_2" text="Фджалар" />
+    <string id="aom_eredluin_male_name_20" text="Вітр" />
+    <string id="aom_eredluin_male_name_21" text="Літр" />
+    <string id="aom_eredluin_male_name_22" text="Веґр" />
+    <string id="aom_eredluin_male_name_23" text="Анарр" />
+    <string id="aom_eredluin_male_name_24" text="Горнборі" />
+    <string id="aom_eredluin_male_name_25" text="Фреґ" />
+    <string id="aom_eredluin_male_name_26" text="Лоін" />
+    <string id="aom_eredluin_male_name_27" text="Барін" />
+    <string id="aom_eredluin_male_name_28" text="Дурі" />
+    <string id="aom_eredluin_male_name_29" text="Текк" />
+    <string id="aom_eredluin_male_name_3" text="Фрості" />
+    <string id="aom_eredluin_male_name_30" text="Ґлор" />
+    <string id="aom_eredluin_male_name_31" text="Нарві" />
+    <string id="aom_eredluin_male_name_32" text="Борин" />
+    <string id="aom_eredluin_male_name_33" text="Фаррін" />
+    <string id="aom_eredluin_male_name_34" text="Ґрор" />
+    <string id="aom_eredluin_male_name_35" text="Трар" />
+    <string id="aom_eredluin_male_name_36" text="Дурлін" />
+    <string id="aom_eredluin_male_name_37" text="Ґанар" />
+    <string id="aom_eredluin_male_name_38" text="Бруні" />
+    <string id="aom_eredluin_male_name_39" text="Скафід" />
+    <string id="aom_eredluin_male_name_4" text="Ґіннар" />
+    <string id="aom_eredluin_male_name_40" text="Ейкін" />
+    <string id="aom_eredluin_male_name_5" text="Гепті" />
+    <string id="aom_eredluin_male_name_6" text="Скірфір" />
+    <string id="aom_eredluin_male_name_7" text="Вірфір" />
+    <string id="aom_eredluin_male_name_8" text="Ауранг" />
+    <string id="aom_eredluin_male_name_9" text="Ярі" />
+    <string id="aom_eredluin_name" text="Дворфи Еред-Луїну" />
+    <string id="aom_goblin_clan_1" text="Орда Ґоблінграду" />
+    <string id="aom_goblin_clan_10" text="Нападники Сірих Гір" />
+    <string id="aom_goblin_clan_11" text="Орда Еттенмур" />
+    <string id="aom_goblin_clan_12" text="Загін Снаг" />
+    <string id="aom_goblin_clan_13" text="Рід Болга" />
+    <string id="aom_goblin_clan_14" text="Клан Чорного Ікла" />
+    <string id="aom_goblin_clan_15" text="Пошесть Залізних Пагорбів" />
+    <string id="aom_goblin_clan_2" text="Клан Ґоблінграду" />
+    <string id="aom_goblin_clan_3" text="Вовки Містичних Гір" />
+    <string id="aom_goblin_clan_4" text="Зграя варгів" />
+    <string id="aom_goblin_clan_5" text="Орда кам'яних велетнів" />
+    <string id="aom_goblin_clan_6" text="Рештки Морії" />
+    <string id="aom_goblin_clan_7" text="Потомство Кіріт Унґолу" />
+    <string id="aom_goblin_clan_8" text="Діти Анґмару" />
+    <string id="aom_goblin_clan_9" text="Загін війни Карн Дума" />
+    <string id="aom_goblin_desc" text="Ґобліни Ґоблінграду насідають у тунелях під Високим перевалом Імлистих гір. Боягузливі поодинці, але непереможні в кількості, вони безкінечно плодяться в темряві та виповзають заманювати подорожніх на гірських дорогах. Під проводом Великого Ґобліна й його капітанів вони тероризують ельфів, дворфів і людей, служачи Тіні, що зростає, заради грабунку та злості." />
+    <string id="aom_goblin_female_name_1" text="Ґралза" />
+    <string id="aom_goblin_female_name_10" text="Улзара" />
+    <string id="aom_goblin_female_name_11" text="Борза" />
+    <string id="aom_goblin_female_name_12" text="Зарґра" />
+    <string id="aom_goblin_female_name_13" text="Груша" />
+    <string id="aom_goblin_female_name_14" text="Дурша" />
+    <string id="aom_goblin_female_name_15" text="Талра" />
+    <string id="aom_goblin_female_name_16" text="Ворла" />
+    <string id="aom_goblin_female_name_17" text="Наргул" />
+    <string id="aom_goblin_female_name_18" text="Турка" />
+    <string id="aom_goblin_female_name_19" text="Ульша" />
+    <string id="aom_goblin_female_name_2" text="Турка" />
+    <string id="aom_goblin_female_name_20" text="Музрак" />
+    <string id="aom_goblin_female_name_21" text="Кралша" />
+    <string id="aom_goblin_female_name_22" text="Гралша" />
+    <string id="aom_goblin_female_name_23" text="Дурша" />
+    <string id="aom_goblin_female_name_24" text="Транза" />
+    <string id="aom_goblin_female_name_25" text="Нарґра" />
+    <string id="aom_goblin_female_name_26" text="Ульзіра" />
+    <string id="aom_goblin_female_name_27" text="Борлія" />
+    <string id="aom_goblin_female_name_28" text="Зорга" />
+    <string id="aom_goblin_female_name_29" text="Дурла" />
+    <string id="aom_goblin_female_name_3" text="Зулґара" />
+    <string id="aom_goblin_female_name_30" text="Музша" />
+    <string id="aom_goblin_female_name_31" text="Трулга" />
+    <string id="aom_goblin_female_name_32" text="Нарша" />
+    <string id="aom_goblin_female_name_33" text="Кралга" />
+    <string id="aom_goblin_female_name_34" text="Гринза" />
+    <string id="aom_goblin_female_name_35" text="Талзія" />
+    <string id="aom_goblin_female_name_36" text="Ворга" />
+    <string id="aom_goblin_female_name_37" text="Ульзіла" />
+    <string id="aom_goblin_female_name_38" text="Дуржа" />
+    <string id="aom_goblin_female_name_39" text="Наргула" />
+    <string id="aom_goblin_female_name_4" text="Воржа" />
+    <string id="aom_goblin_female_name_40" text="Трулга" />
+    <string id="aom_goblin_female_name_41" text="Музла" />
+    <string id="aom_goblin_female_name_42" text="Грална" />
+    <string id="aom_goblin_female_name_43" text="Тарка" />
+    <string id="aom_goblin_female_name_44" text="Улзара" />
+    <string id="aom_goblin_female_name_45" text="Кралза" />
+    <string id="aom_goblin_female_name_46" text="Дурка" />
+    <string id="aom_goblin_female_name_47" text="Труна" />
+    <string id="aom_goblin_female_name_48" text="Борза" />
+    <string id="aom_goblin_female_name_49" text="Зорга" />
+    <string id="aom_goblin_female_name_5" text="Дурґа" />
+    <string id="aom_goblin_female_name_50" text="Нарлія" />
+    <string id="aom_goblin_female_name_6" text="Нарґра" />
+    <string id="aom_goblin_female_name_7" text="Трулза" />
+    <string id="aom_goblin_female_name_8" text="Музра" />
+    <string id="aom_goblin_female_name_9" text="Кралза" />
+    <string id="aom_goblin_male_name_1" text="Азґар" />
+    <string id="aom_goblin_male_name_10" text="Муґзун" />
+    <string id="aom_goblin_male_name_11" text="Лурзок" />
+    <string id="aom_goblin_male_name_12" text="Зорґа" />
+    <string id="aom_goblin_male_name_13" text="Трумак" />
+    <string id="aom_goblin_male_name_14" text="Нарґот" />
+    <string id="aom_goblin_male_name_15" text="Борзак" />
+    <string id="aom_goblin_male_name_16" text="Друзнар" />
+    <string id="aom_goblin_male_name_17" text="Краґлот" />
+    <string id="aom_goblin_male_name_18" text="Вурзаґ" />
+    <string id="aom_goblin_male_name_19" text="Нарлоґ" />
+    <string id="aom_goblin_male_name_2" text="Дрозмак" />
+    <string id="aom_goblin_male_name_20" text="Талруґ" />
+    <string id="aom_goblin_male_name_21" text="Урзул" />
+    <string id="aom_goblin_male_name_22" text="Ґралтак" />
+    <string id="aom_goblin_male_name_23" text="Ворґрім" />
+    <string id="aom_goblin_male_name_24" text="Мазкор" />
+    <string id="aom_goblin_male_name_25" text="Болґат" />
+    <string id="aom_goblin_male_name_26" text="Луртак" />
+    <string id="aom_goblin_male_name_27" text="Труґол" />
+    <string id="aom_goblin_male_name_28" text="Нарзук" />
+    <string id="aom_goblin_male_name_29" text="Крузнор" />
+    <string id="aom_goblin_male_name_3" text="Карґот" />
+    <string id="aom_goblin_male_name_30" text="Тразґул" />
+    <string id="aom_goblin_male_name_31" text="Дурзак" />
+    <string id="aom_goblin_male_name_32" text="Зулґот" />
+    <string id="aom_goblin_male_name_33" text="Ворзак" />
+    <string id="aom_goblin_male_name_34" text="Кроґар" />
+    <string id="aom_goblin_male_name_35" text="Трунак" />
+    <string id="aom_goblin_male_name_36" text="Ґразар" />
+    <string id="aom_goblin_male_name_37" text="Нарзоґ" />
+    <string id="aom_goblin_male_name_38" text="Улґрім" />
+    <string id="aom_goblin_male_name_39" text="Вурлак" />
+    <string id="aom_goblin_male_name_4" text="Тразак" />
+    <string id="aom_goblin_male_name_40" text="Борзак" />
+    <string id="aom_goblin_male_name_41" text="Ду́рзор" />
+    <string id="aom_goblin_male_name_42" text="Музрáг" />
+    <string id="aom_goblin_male_name_43" text="Ґра́льтор" />
+    <string id="aom_goblin_male_name_44" text="Тарзоґ" />
+    <string id="aom_goblin_male_name_45" text="Вроґнак" />
+    <string id="aom_goblin_male_name_46" text="Карнáк" />
+    <string id="aom_goblin_male_name_47" text="Борзак" />
+    <string id="aom_goblin_male_name_48" text="Нарзул" />
+    <string id="aom_goblin_male_name_49" text="Трульґот" />
+    <string id="aom_goblin_male_name_5" text="Улґрім" />
+    <string id="aom_goblin_male_name_50" text="Друзмок" />
+    <string id="aom_goblin_male_name_6" text="Зорґат" />
+    <string id="aom_goblin_male_name_7" text="Ґраґор" />
+    <string id="aom_goblin_male_name_8" text="Дурмаш" />
+    <string id="aom_goblin_male_name_9" text="Ворґот" />
+    <string id="aom_goblin_name" text="Ґобліни" />
+    <string id="aom_gondor_clan_1" text="Дім Гуріна" />
+    <string id="aom_gondor_clan_10" text="Дім Етіра" />
+    <string id="aom_gondor_clan_11" text="Дім Анфаласу" />
+    <string id="aom_gondor_clan_12" text="Дім Ламедона" />
+    <string id="aom_gondor_clan_13" text="Дім Ітілієну" />
+    <string id="aom_gondor_clan_14" text="Дім Кайр Андросу" />
+    <string id="aom_gondor_clan_15" text="Дім Тарносту" />
+    <string id="aom_gondor_clan_2" text="Дім Дол Амрот" />
+    <string id="aom_gondor_clan_3" text="Дім Анаріона" />
+    <string id="aom_gondor_clan_4" text="Дім Лоссарначу" />
+    <string id="aom_gondor_clan_5" text="Дім Піннат Ґеліну" />
+    <string id="aom_gondor_clan_6" text="Дім Мортонду" />
+    <string id="aom_gondor_clan_7" text="Дім Рінґло" />
+    <string id="aom_gondor_clan_8" text="Дім Лебенніну" />
+    <string id="aom_gondor_clan_9" text="Дім Пеларґіру" />
+    <string id="aom_gondor_desc" text="Люди Ґондору — гордий і стійкий народ, спадкоємці найбільшої держави людей у Середзем'ї. Заснована вигнанцями з Нуменору Ісільдуром та Анаріоном, Ґондор стоїть як бастіон сили й надії проти темряви Мордору, що наростає. Його кам'яні міста, вінчані величним Мінас-Тірітом, є дивами інженерії та витривалості. Керуючись шляхетними управителями та відважними капітанами, вони виставляють дисципліновані армії стійких піхотинців і швидких кінних лицарів — сяюче світло непокори перед розпачем." />
+    <string id="aom_gondor_female_name_1" text="Лотіріель" />
+    <string id="aom_gondor_female_name_10" text="Сільмарієн" />
+    <string id="aom_gondor_female_name_11" text="Еарвен" />
+    <string id="aom_gondor_female_name_12" text="Ліндоріє" />
+    <string id="aom_gondor_female_name_13" text="Альмаріан" />
+    <string id="aom_gondor_female_name_14" text="Ерендіс" />
+    <string id="aom_gondor_female_name_15" text="Інзільбе́т" />
+    <string id="aom_gondor_female_name_16" text="Тельвен" />
+    <string id="aom_gondor_female_name_17" text="Даеріел" />
+    <string id="aom_gondor_female_name_18" text="Нініель" />
+    <string id="aom_gondor_female_name_19" text="Ріан" />
+    <string id="aom_gondor_female_name_2" text="Іврініель" />
+    <string id="aom_gondor_female_name_20" text="Галет" />
+    <string id="aom_gondor_female_name_21" text="Анкаліме́" />
+    <string id="aom_gondor_female_name_22" text="Вардіель" />
+    <string id="aom_gondor_female_name_23" text="Еле́двен" />
+    <string id="aom_gondor_female_name_24" text="Німродель" />
+    <string id="aom_gondor_female_name_25" text="Каладвен" />
+    <string id="aom_gondor_female_name_26" text="Мітре́лас" />
+    <string id="aom_gondor_female_name_27" text="Ейлінел" />
+    <string id="aom_gondor_female_name_28" text="Аерін" />
+    <string id="aom_gondor_female_name_29" text="Андрет" />
+    <string id="aom_gondor_female_name_3" text="Фіндуїлас" />
+    <string id="aom_gondor_female_name_30" text="Белдіс" />
+    <string id="aom_gondor_female_name_31" text="Гілміт" />
+    <string id="aom_gondor_female_name_32" text="Ра́гнель" />
+    <string id="aom_gondor_female_name_33" text="Анорієн" />
+    <string id="aom_gondor_female_name_34" text="Лосіель" />
+    <string id="aom_gondor_female_name_35" text="Ідріль" />
+    <string id="aom_gondor_female_name_36" text="О́ріель" />
+    <string id="aom_gondor_female_name_37" text="Фаервель" />
+    <string id="aom_gondor_female_name_38" text="Цельвен" />
+    <string id="aom_gondor_female_name_39" text="Браніель" />
+    <string id="aom_gondor_female_name_4" text="Морвен" />
+    <string id="aom_gondor_female_name_40" text="Тіріель" />
+    <string id="aom_gondor_female_name_41" text="Варадіс" />
+    <string id="aom_gondor_female_name_42" text="Ді́ріель" />
+    <string id="aom_gondor_female_name_43" text="Геледіс" />
+    <string id="aom_gondor_female_name_44" text="Менельвен" />
+    <string id="aom_gondor_female_name_45" text="Сі́ріель" />
+    <string id="aom_gondor_female_name_46" text="Еланор" />
+    <string id="aom_gondor_female_name_47" text="Гірвен" />
+    <string id="aom_gondor_female_name_48" text="Маліель" />
+    <string id="aom_gondor_female_name_49" text="Белвен" />
+    <string id="aom_gondor_female_name_5" text="Ґілраен" />
+    <string id="aom_gondor_female_name_50" text="Анаріель" />
+    <string id="aom_gondor_female_name_6" text="Йорет" />
+    <string id="aom_gondor_female_name_7" text="Берутіель" />
+    <string id="aom_gondor_female_name_8" text="Анвен" />
+    <string id="aom_gondor_female_name_9" text="Міріель" />
+    <string id="aom_gondor_male_name_1" text="Боромір" />
+    <string id="aom_gondor_male_name_10" text="Циріон" />
+    <string id="aom_gondor_male_name_11" text="Ектеліон" />
+    <string id="aom_gondor_male_name_12" text="Тургон" />
+    <string id="aom_gondor_male_name_13" text="Белектор" />
+    <string id="aom_gondor_male_name_14" text="Ерадан" />
+    <string id="aom_gondor_male_name_15" text="Гірґон" />
+    <string id="aom_gondor_male_name_16" text="Дерворін" />
+    <string id="aom_gondor_male_name_17" text="Дуїнгір" />
+    <string id="aom_gondor_male_name_18" text="Форлонг" />
+    <string id="aom_gondor_male_name_19" text="Ґоласґіл" />
+    <string id="aom_gondor_male_name_2" text="Фарамір" />
+    <string id="aom_gondor_male_name_20" text="Анґбор" />
+    <string id="aom_gondor_male_name_21" text="Марділ" />
+    <string id="aom_gondor_male_name_22" text="Ворондил" />
+    <string id="aom_gondor_male_name_23" text="Пелендур" />
+    <string id="aom_gondor_male_name_24" text="Геріон" />
+    <string id="aom_gondor_male_name_25" text="Белеґорн" />
+    <string id="aom_gondor_male_name_26" text="Баранор" />
+    <string id="aom_gondor_male_name_27" text="Інґолд" />
+    <string id="aom_gondor_male_name_28" text="Бергіл" />
+    <string id="aom_gondor_male_name_29" text="Галас" />
+    <string id="aom_gondor_male_name_3" text="Берегонд" />
+    <string id="aom_gondor_male_name_30" text="Еґалмот" />
+    <string id="aom_gondor_male_name_31" text="Калмаціл" />
+    <string id="aom_gondor_male_name_32" text="Телумехтар" />
+    <string id="aom_gondor_male_name_33" text="Алдамір" />
+    <string id="aom_gondor_male_name_34" text="Елдакар" />
+    <string id="aom_gondor_male_name_35" text="Мінарділ" />
+    <string id="aom_gondor_male_name_36" text="Циріанділ" />
+    <string id="aom_gondor_male_name_37" text="Тараннон" />
+    <string id="aom_gondor_male_name_38" text="Анаріл" />
+    <string id="aom_gondor_male_name_39" text="Менелділ" />
+    <string id="aom_gondor_male_name_4" text="Імрагіл" />
+    <string id="aom_gondor_male_name_40" text="Ерніль" />
+    <string id="aom_gondor_male_name_41" text="Ґаладор" />
+    <string id="aom_gondor_male_name_42" text="Адрагіл" />
+    <string id="aom_gondor_male_name_43" text="Нармаціль" />
+    <string id="aom_gondor_male_name_44" text="Дуїлін" />
+    <string id="aom_gondor_male_name_45" text="Деруфін" />
+    <string id="aom_gondor_male_name_46" text="Гірлуїн" />
+    <string id="aom_gondor_male_name_47" text="Іорлас" />
+    <string id="aom_gondor_male_name_48" text="Таргон" />
+    <string id="aom_gondor_male_name_49" text="Маблунг" />
+    <string id="aom_gondor_male_name_5" text="Гурін" />
+    <string id="aom_gondor_male_name_50" text="Дамрод" />
+    <string id="aom_gondor_male_name_6" text="Денетор" />
+    <string id="aom_gondor_male_name_7" text="Анаріон" />
+    <string id="aom_gondor_male_name_8" text="Еленділ" />
+    <string id="aom_gondor_male_name_9" text="Торонґіл" />
+    <string id="aom_gondor_name" text="ґондоріанин" />
+    <string id="aom_gundabad_clan_1" text="Плем'я орків Ґундабаду" />
+    <string id="aom_gundabad_clan_10" text="Нападники Сірих Гір" />
+    <string id="aom_gundabad_clan_11" text="Орда Еттенмур" />
+    <string id="aom_gundabad_clan_12" text="Загін Снаг" />
+    <string id="aom_gundabad_clan_13" text="Рід Болга" />
+    <string id="aom_gundabad_clan_14" text="Клан Чорного Ікла" />
+    <string id="aom_gundabad_clan_15" text="Пошесть Залізних Пагорбів" />
+    <string id="aom_gundabad_clan_2" text="Клан Ґоблінграду" />
+    <string id="aom_gundabad_clan_3" text="Вовки Містичних Гір" />
+    <string id="aom_gundabad_clan_4" text="Зграя варгів" />
+    <string id="aom_gundabad_clan_5" text="Орда кам'яних велетнів" />
+    <string id="aom_gundabad_clan_6" text="Рештки Морії" />
+    <string id="aom_gundabad_clan_7" text="Потомство Кіріт Унґолу" />
+    <string id="aom_gundabad_clan_8" text="Діти Анґмару" />
+    <string id="aom_gundabad_clan_9" text="Загін війни Карн Дума" />
+    <string id="aom_gundabad_desc" text="Орки Ґундабаду з Імлистих гір — дикі та невблаганні. З давньої фортеці Гори Ґундабад вони нападають на навколишні землі, керовані жагою помсти й завоювання. Під владою могутніх вождів вони збирають легіони гоблінів, вервольфів і тролів. Воїни Ґундабаду — грубі та підступні майстри засідки та нищівної сили." />
+    <string id="aom_gundabad_female_name_1" text="Ґралза" />
+    <string id="aom_gundabad_female_name_10" text="Улзара" />
+    <string id="aom_gundabad_female_name_11" text="Борза" />
+    <string id="aom_gundabad_female_name_12" text="Зарґра" />
+    <string id="aom_gundabad_female_name_13" text="Груша" />
+    <string id="aom_gundabad_female_name_14" text="Дурша" />
+    <string id="aom_gundabad_female_name_15" text="Талра" />
+    <string id="aom_gundabad_female_name_16" text="Ворла" />
+    <string id="aom_gundabad_female_name_17" text="Наргул" />
+    <string id="aom_gundabad_female_name_18" text="Турка" />
+    <string id="aom_gundabad_female_name_19" text="Ульша" />
+    <string id="aom_gundabad_female_name_2" text="Турка" />
+    <string id="aom_gundabad_female_name_20" text="Музрак" />
+    <string id="aom_gundabad_female_name_21" text="Кралша" />
+    <string id="aom_gundabad_female_name_22" text="Гралша" />
+    <string id="aom_gundabad_female_name_23" text="Дурша" />
+    <string id="aom_gundabad_female_name_24" text="Транза" />
+    <string id="aom_gundabad_female_name_25" text="Нарґра" />
+    <string id="aom_gundabad_female_name_26" text="Ульзіра" />
+    <string id="aom_gundabad_female_name_27" text="Борлія" />
+    <string id="aom_gundabad_female_name_28" text="Зорга" />
+    <string id="aom_gundabad_female_name_29" text="Дурла" />
+    <string id="aom_gundabad_female_name_3" text="Зулґара" />
+    <string id="aom_gundabad_female_name_30" text="Музша" />
+    <string id="aom_gundabad_female_name_31" text="Трулга" />
+    <string id="aom_gundabad_female_name_32" text="Нарша" />
+    <string id="aom_gundabad_female_name_33" text="Кралга" />
+    <string id="aom_gundabad_female_name_34" text="Гринза" />
+    <string id="aom_gundabad_female_name_35" text="Талзія" />
+    <string id="aom_gundabad_female_name_36" text="Ворга" />
+    <string id="aom_gundabad_female_name_37" text="Ульзіла" />
+    <string id="aom_gundabad_female_name_38" text="Дуржа" />
+    <string id="aom_gundabad_female_name_39" text="Наргула" />
+    <string id="aom_gundabad_female_name_4" text="Воржа" />
+    <string id="aom_gundabad_female_name_40" text="Трулга" />
+    <string id="aom_gundabad_female_name_41" text="Музла" />
+    <string id="aom_gundabad_female_name_42" text="Грална" />
+    <string id="aom_gundabad_female_name_43" text="Тарка" />
+    <string id="aom_gundabad_female_name_44" text="Улзара" />
+    <string id="aom_gundabad_female_name_45" text="Кралза" />
+    <string id="aom_gundabad_female_name_46" text="Дурка" />
+    <string id="aom_gundabad_female_name_47" text="Труна" />
+    <string id="aom_gundabad_female_name_48" text="Борза" />
+    <string id="aom_gundabad_female_name_49" text="Зорга" />
+    <string id="aom_gundabad_female_name_5" text="Дурґа" />
+    <string id="aom_gundabad_female_name_50" text="Нарлія" />
+    <string id="aom_gundabad_female_name_6" text="Нарґра" />
+    <string id="aom_gundabad_female_name_7" text="Трулза" />
+    <string id="aom_gundabad_female_name_8" text="Музра" />
+    <string id="aom_gundabad_female_name_9" text="Кралза" />
+    <string id="aom_gundabad_male_name_1" text="Азґар" />
+    <string id="aom_gundabad_male_name_10" text="Муґзун" />
+    <string id="aom_gundabad_male_name_11" text="Лурзок" />
+    <string id="aom_gundabad_male_name_12" text="Зорґа" />
+    <string id="aom_gundabad_male_name_13" text="Трумак" />
+    <string id="aom_gundabad_male_name_14" text="Нарґот" />
+    <string id="aom_gundabad_male_name_15" text="Борзак" />
+    <string id="aom_gundabad_male_name_16" text="Друзнар" />
+    <string id="aom_gundabad_male_name_17" text="Краґлот" />
+    <string id="aom_gundabad_male_name_18" text="Вурзаґ" />
+    <string id="aom_gundabad_male_name_19" text="Нарлоґ" />
+    <string id="aom_gundabad_male_name_2" text="Дрозмак" />
+    <string id="aom_gundabad_male_name_20" text="Талруґ" />
+    <string id="aom_gundabad_male_name_21" text="Урзул" />
+    <string id="aom_gundabad_male_name_22" text="Ґралтак" />
+    <string id="aom_gundabad_male_name_23" text="Ворґрім" />
+    <string id="aom_gundabad_male_name_24" text="Мазкор" />
+    <string id="aom_gundabad_male_name_25" text="Болґат" />
+    <string id="aom_gundabad_male_name_26" text="Луртак" />
+    <string id="aom_gundabad_male_name_27" text="Труґол" />
+    <string id="aom_gundabad_male_name_28" text="Нарзук" />
+    <string id="aom_gundabad_male_name_29" text="Крузнор" />
+    <string id="aom_gundabad_male_name_3" text="Карґот" />
+    <string id="aom_gundabad_male_name_30" text="Тразґул" />
+    <string id="aom_gundabad_male_name_31" text="Дурзак" />
+    <string id="aom_gundabad_male_name_32" text="Зулґот" />
+    <string id="aom_gundabad_male_name_33" text="Ворзак" />
+    <string id="aom_gundabad_male_name_34" text="Кроґар" />
+    <string id="aom_gundabad_male_name_35" text="Трунак" />
+    <string id="aom_gundabad_male_name_36" text="Ґразар" />
+    <string id="aom_gundabad_male_name_37" text="Нарзоґ" />
+    <string id="aom_gundabad_male_name_38" text="Улґрім" />
+    <string id="aom_gundabad_male_name_39" text="Вурлак" />
+    <string id="aom_gundabad_male_name_4" text="Тразак" />
+    <string id="aom_gundabad_male_name_40" text="Борзак" />
+    <string id="aom_gundabad_male_name_41" text="Ду́рзор" />
+    <string id="aom_gundabad_male_name_42" text="Музрáг" />
+    <string id="aom_gundabad_male_name_43" text="Ґра́льтор" />
+    <string id="aom_gundabad_male_name_44" text="Тарзоґ" />
+    <string id="aom_gundabad_male_name_45" text="Вроґнак" />
+    <string id="aom_gundabad_male_name_46" text="Карнáк" />
+    <string id="aom_gundabad_male_name_47" text="Борзак" />
+    <string id="aom_gundabad_male_name_48" text="Нарзул" />
+    <string id="aom_gundabad_male_name_49" text="Трульґот" />
+    <string id="aom_gundabad_male_name_5" text="Улґрім" />
+    <string id="aom_gundabad_male_name_50" text="Друзмок" />
+    <string id="aom_gundabad_male_name_6" text="Зорґат" />
+    <string id="aom_gundabad_male_name_7" text="Ґраґор" />
+    <string id="aom_gundabad_male_name_8" text="Дурмаш" />
+    <string id="aom_gundabad_male_name_9" text="Ворґот" />
+    <string id="aom_gundabad_name" text="Орки Ґундабаду" />
+    <string id="aom_isengard_clan_1" text="Біла Рука" />
+    <string id="aom_isengard_clan_10" text="Бійці на арені" />
+    <string id="aom_isengard_clan_11" text="Обрані Сарумана" />
+    <string id="aom_isengard_clan_12" text="Вартові вежі" />
+    <string id="aom_isengard_clan_13" text="Нападники з Фанґорну" />
+    <string id="aom_isengard_clan_14" text="Західнокрайні розбійники" />
+    <string id="aom_isengard_clan_15" text="Клан Чорної Сталі" />
+    <string id="aom_isengard_clan_2" text="Бойові урук-хаї" />
+    <string id="aom_isengard_clan_3" text="Авангард Ізенґарду" />
+    <string id="aom_isengard_clan_4" text="Вершники на варгах" />
+    <string id="aom_isengard_clan_5" text="Бенкет берсерків" />
+    <string id="aom_isengard_clan_6" text="Варта Ортанку" />
+    <string id="aom_isengard_clan_7" text="Легіон Залізного Кулака" />
+    <string id="aom_isengard_clan_8" text="Союзники дунландців" />
+    <string id="aom_isengard_clan_9" text="Загін Нан Курунір" />
+    <string id="aom_isengard_desc" text="Люди Ізенґарду — це легіони Сарумана, викувані працею та підживлені темним баченням панування. У центрі їхньої держави стоїть неприступна вежа Ортанк; тут мешкають урук-хаї, розведені для сили, витривалості й слухняності. За допомогою військових машин і хитрощів свого володаря вони з невблаганною точністю нищать усіх супротивників." />
+    <string id="aom_isengard_female_name_1" text="Грішна" />
+    <string id="aom_isengard_female_name_10" text="Дурга" />
+    <string id="aom_isengard_female_name_11" text="Ґрішка" />
+    <string id="aom_isengard_female_name_12" text="Урбазія" />
+    <string id="aom_isengard_female_name_13" text="Горла" />
+    <string id="aom_isengard_female_name_14" text="Казра" />
+    <string id="aom_isengard_female_name_15" text="Ворла" />
+    <string id="aom_isengard_female_name_16" text="Дуршка" />
+    <string id="aom_isengard_female_name_17" text="Зорлія" />
+    <string id="aom_isengard_female_name_18" text="Наршка" />
+    <string id="aom_isengard_female_name_19" text="Турза" />
+    <string id="aom_isengard_female_name_2" text="Тара" />
+    <string id="aom_isengard_female_name_20" text="Лурга" />
+    <string id="aom_isengard_female_name_21" text="Морліна" />
+    <string id="aom_isengard_female_name_22" text="Дульґра" />
+    <string id="aom_isengard_female_name_23" text="Ворліза" />
+    <string id="aom_isengard_female_name_24" text="Ґрілра" />
+    <string id="aom_isengard_female_name_25" text="Заржа" />
+    <string id="aom_isengard_female_name_26" text="На́рзулра" />
+    <string id="aom_isengard_female_name_27" text="Та́рзія" />
+    <string id="aom_isengard_female_name_28" text="Дурва" />
+    <string id="aom_isengard_female_name_29" text="Казліза" />
+    <string id="aom_isengard_female_name_3" text="Урзра" />
+    <string id="aom_isengard_female_name_30" text="Трулра" />
+    <string id="aom_isengard_female_name_31" text="Урзала" />
+    <string id="aom_isengard_female_name_32" text="Воргулія" />
+    <string id="aom_isengard_female_name_33" text="Мордрія" />
+    <string id="aom_isengard_female_name_34" text="Дурган" />
+    <string id="aom_isengard_female_name_35" text="Лургулія" />
+    <string id="aom_isengard_female_name_36" text="Наршка" />
+    <string id="aom_isengard_female_name_37" text="Зорнія" />
+    <string id="aom_isengard_female_name_38" text="Тарлія" />
+    <string id="aom_isengard_female_name_39" text="Казрія" />
+    <string id="aom_isengard_female_name_4" text="Воргула" />
+    <string id="aom_isengard_female_name_40" text="Урбазія" />
+    <string id="aom_isengard_female_name_41" text="Гріліза" />
+    <string id="aom_isengard_female_name_42" text="Дуррина" />
+    <string id="aom_isengard_female_name_43" text="Воржа" />
+    <string id="aom_isengard_female_name_44" text="Нарвіла" />
+    <string id="aom_isengard_female_name_45" text="Трулія" />
+    <string id="aom_isengard_female_name_46" text="Горлія" />
+    <string id="aom_isengard_female_name_47" text="Ду́рзія" />
+    <string id="aom_isengard_female_name_48" text="Казула" />
+    <string id="aom_isengard_female_name_49" text="Лурзія" />
+    <string id="aom_isengard_female_name_5" text="Дурлія" />
+    <string id="aom_isengard_female_name_50" text="Ворлія" />
+    <string id="aom_isengard_female_name_6" text="Мордрит" />
+    <string id="aom_isengard_female_name_7" text="Зарнаша" />
+    <string id="aom_isengard_female_name_8" text="Нарза" />
+    <string id="aom_isengard_female_name_9" text="Траша" />
+    <string id="aom_isengard_male_name_1" text="Грашнах" />
+    <string id="aom_isengard_male_name_10" text="Траск" />
+    <string id="aom_isengard_male_name_11" text="Дурмаш" />
+    <string id="aom_isengard_male_name_12" text="Грошнах" />
+    <string id="aom_isengard_male_name_13" text="Урбаш" />
+    <string id="aom_isengard_male_name_14" text="Ґгорзул" />
+    <string id="aom_isengard_male_name_15" text="Казрук" />
+    <string id="aom_isengard_male_name_16" text="Ворзог" />
+    <string id="aom_isengard_male_name_17" text="Туґрат" />
+    <string id="aom_isengard_male_name_18" text="Зорґрак" />
+    <string id="aom_isengard_male_name_19" text="Нарзуґ" />
+    <string id="aom_isengard_male_name_2" text="Тарзоґ" />
+    <string id="aom_isengard_male_name_20" text="Друлак" />
+    <string id="aom_isengard_male_name_21" text="Ґраґнор" />
+    <string id="aom_isengard_male_name_22" text="Тарнак" />
+    <string id="aom_isengard_male_name_23" text="Урзроґ" />
+    <string id="aom_isengard_male_name_24" text="Дарґаш" />
+    <string id="aom_isengard_male_name_25" text="Зоґрул" />
+    <string id="aom_isengard_male_name_26" text="Вораш" />
+    <string id="aom_isengard_male_name_27" text="Дураш" />
+    <string id="aom_isengard_male_name_28" text="Лурзар" />
+    <string id="aom_isengard_male_name_29" text="Наршак" />
+    <string id="aom_isengard_male_name_3" text="Лурдаґ" />
+    <string id="aom_isengard_male_name_30" text="Тарґаш" />
+    <string id="aom_isengard_male_name_31" text="Зарґрат" />
+    <string id="aom_isengard_male_name_32" text="Морґаш" />
+    <string id="aom_isengard_male_name_33" text="Дуркаш" />
+    <string id="aom_isengard_male_name_34" text="Трарнак" />
+    <string id="aom_isengard_male_name_35" text="Ґорзуґ" />
+    <string id="aom_isengard_male_name_36" text="Казлур" />
+    <string id="aom_isengard_male_name_37" text="Урброґ" />
+    <string id="aom_isengard_male_name_38" text="Нарзул" />
+    <string id="aom_isengard_male_name_39" text="Турзак" />
+    <string id="aom_isengard_male_name_4" text="Урзак" />
+    <string id="aom_isengard_male_name_40" text="Лурґрок" />
+    <string id="aom_isengard_male_name_41" text="Дурнак" />
+    <string id="aom_isengard_male_name_42" text="Форґаш" />
+    <string id="aom_isengard_male_name_43" text="Морзаґ" />
+    <string id="aom_isengard_male_name_44" text="Торзок" />
+    <string id="aom_isengard_male_name_45" text="Урзлук" />
+    <string id="aom_isengard_male_name_46" text="Ґранаґар" />
+    <string id="aom_isengard_male_name_47" text="Казгул" />
+    <string id="aom_isengard_male_name_48" text="Форзуґ" />
+    <string id="aom_isengard_male_name_49" text="Нарбул" />
+    <string id="aom_isengard_male_name_5" text="Варкул" />
+    <string id="aom_isengard_male_name_50" text="Дурмуґ" />
+    <string id="aom_isengard_male_name_6" text="Дургат" />
+    <string id="aom_isengard_male_name_7" text="Мордрук" />
+    <string id="aom_isengard_male_name_8" text="Зоґаш" />
+    <string id="aom_isengard_male_name_9" text="Нарзуґ" />
+    <string id="aom_isengard_name" text="Ізенґард" />
+    <string id="aom_lindon_clan_1" text="Дім Кірдана" />
+    <string id="aom_lindon_clan_10" text="Дім Елмота" />
+    <string id="aom_lindon_clan_11" text="Кірданат" />
+    <string id="aom_lindon_clan_12" text="Дім Сальмара" />
+    <string id="aom_lindon_clan_13" text="Дім Німлота" />
+    <string id="aom_lindon_clan_14" text="Дім Гіль-ґалада" />
+    <string id="aom_lindon_clan_15" text="Дім Кірдана" />
+    <string id="aom_lindon_clan_2" text="Дім Фалатару" />
+    <string id="aom_lindon_clan_3" text="Дім Ґалдора" />
+    <string id="aom_lindon_clan_4" text="Дім Аерандіра" />
+    <string id="aom_lindon_clan_5" text="Дім Ереллонта" />
+    <string id="aom_lindon_clan_6" text="Ґвайт-і-Фалат" />
+    <string id="aom_lindon_clan_7" text="Дім Німроса" />
+    <string id="aom_lindon_clan_8" text="Дім Ґілдора" />
+    <string id="aom_lindon_clan_9" text="Дім Белегона" />
+    <string id="aom_lindon_desc" text="Фалатріми Ліндону — останні з Сіндар-корабелів, що живуть у Мітлонду, де затока Луне зустрічається з морем. Кірдан тримає Сірі Гавані від Першої Епохи, і саме з його причалів білі кораблі пливуть на Захід." />
+    <string id="aom_lindon_female_name_1" text="Анаріель" />
+    <string id="aom_lindon_female_name_10" text="Сілвен" />
+    <string id="aom_lindon_female_name_11" text="Ітрель" />
+    <string id="aom_lindon_female_name_12" text="Галадвен" />
+    <string id="aom_lindon_female_name_13" text="Меліна" />
+    <string id="aom_lindon_female_name_14" text="Суїлвен" />
+    <string id="aom_lindon_female_name_15" text="Калиндра" />
+    <string id="aom_lindon_female_name_16" text="Ардіен" />
+    <string id="aom_lindon_female_name_17" text="Веліндра" />
+    <string id="aom_lindon_female_name_18" text="Етіріель" />
+    <string id="aom_lindon_female_name_19" text="Таліель" />
+    <string id="aom_lindon_female_name_2" text="Еленна" />
+    <string id="aom_lindon_female_name_20" text="Караніель" />
+    <string id="aom_lindon_female_name_21" text="Мінлотвен" />
+    <string id="aom_lindon_female_name_22" text="Аеліріель" />
+    <string id="aom_lindon_female_name_23" text="Фалінвен" />
+    <string id="aom_lindon_female_name_24" text="Тіріель" />
+    <string id="aom_lindon_female_name_25" text="Ідріель" />
+    <string id="aom_lindon_female_name_26" text="Ельванна" />
+    <string id="aom_lindon_female_name_27" text="Цирявен" />
+    <string id="aom_lindon_female_name_28" text="Ліндалвен" />
+    <string id="aom_lindon_female_name_29" text="Еретіель" />
+    <string id="aom_lindon_female_name_3" text="Каленвен" />
+    <string id="aom_lindon_female_name_30" text="Сілмаріель" />
+    <string id="aom_lindon_female_name_31" text="Ґаладієн" />
+    <string id="aom_lindon_female_name_32" text="Аелінор" />
+    <string id="aom_lindon_female_name_33" text="Тальвін" />
+    <string id="aom_lindon_female_name_34" text="Етірвен" />
+    <string id="aom_lindon_female_name_35" text="Німлотіель" />
+    <string id="aom_lindon_female_name_36" text="Суїленна" />
+    <string id="aom_lindon_female_name_37" text="Нольвін" />
+    <string id="aom_lindon_female_name_38" text="Татвен" />
+    <string id="aom_lindon_female_name_39" text="Каліндріель" />
+    <string id="aom_lindon_female_name_4" text="Німріель" />
+    <string id="aom_lindon_female_name_40" text="Ітріель" />
+    <string id="aom_lindon_female_name_41" text="Вельвен" />
+    <string id="aom_lindon_female_name_42" text="Аелінна" />
+    <string id="aom_lindon_female_name_43" text="Фалініель" />
+    <string id="aom_lindon_female_name_44" text="Ерель" />
+    <string id="aom_lindon_female_name_45" text="Каріель" />
+    <string id="aom_lindon_female_name_46" text="Лотханна" />
+    <string id="aom_lindon_female_name_47" text="Еларіель" />
+    <string id="aom_lindon_female_name_48" text="Ґальвін" />
+    <string id="aom_lindon_female_name_49" text="Німіндіель" />
+    <string id="aom_lindon_female_name_5" text="Татріель" />
+    <string id="aom_lindon_female_name_50" text="Сільваріель" />
+    <string id="aom_lindon_female_name_6" text="Амаріель" />
+    <string id="aom_lindon_female_name_7" text="Вальвен" />
+    <string id="aom_lindon_female_name_8" text="Еларіель" />
+    <string id="aom_lindon_female_name_9" text="Лотіріель" />
+    <string id="aom_lindon_male_name_1" text="Каленіон" />
+    <string id="aom_lindon_male_name_10" text="Ородін" />
+    <string id="aom_lindon_male_name_11" text="Аеґлір" />
+    <string id="aom_lindon_male_name_12" text="Етіріон" />
+    <string id="aom_lindon_male_name_13" text="Анаріон" />
+    <string id="aom_lindon_male_name_14" text="Целегір" />
+    <string id="aom_lindon_male_name_15" text="Фалінор" />
+    <string id="aom_lindon_male_name_16" text="Елродір" />
+    <string id="aom_lindon_male_name_17" text="Арадіон" />
+    <string id="aom_lindon_male_name_18" text="Воренділ" />
+    <string id="aom_lindon_male_name_19" text="Меліанар" />
+    <string id="aom_lindon_male_name_2" text="Ерелліон" />
+    <string id="aom_lindon_male_name_20" text="Татрін" />
+    <string id="aom_lindon_male_name_21" text="Ґаліон" />
+    <string id="aom_lindon_male_name_22" text="Еледір" />
+    <string id="aom_lindon_male_name_23" text="Марділ" />
+    <string id="aom_lindon_male_name_24" text="Сілонар" />
+    <string id="aom_lindon_male_name_25" text="Німлотонон" />
+    <string id="aom_lindon_male_name_26" text="Циріандір" />
+    <string id="aom_lindon_male_name_27" text="Артон" />
+    <string id="aom_lindon_male_name_28" text="Елміріон" />
+    <string id="aom_lindon_male_name_29" text="Карадіон" />
+    <string id="aom_lindon_male_name_3" text="Амаріон" />
+    <string id="aom_lindon_male_name_30" text="Фінгалор" />
+    <string id="aom_lindon_male_name_31" text="Ерендур" />
+    <string id="aom_lindon_male_name_32" text="Тіріон" />
+    <string id="aom_lindon_male_name_33" text="Веландор" />
+    <string id="aom_lindon_male_name_34" text="Алатіон" />
+    <string id="aom_lindon_male_name_35" text="Міррандір" />
+    <string id="aom_lindon_male_name_36" text="Ґалдоріон" />
+    <string id="aom_lindon_male_name_37" text="Лотонанор" />
+    <string id="aom_lindon_male_name_38" text="Тірандір" />
+    <string id="aom_lindon_male_name_39" text="Ереглін" />
+    <string id="aom_lindon_male_name_4" text="Ноліндір" />
+    <string id="aom_lindon_male_name_40" text="Таладір" />
+    <string id="aom_lindon_male_name_41" text="Анаріndor" />
+    <string id="aom_lindon_male_name_42" text="Калінор" />
+    <string id="aom_lindon_male_name_43" text="Суілон" />
+    <string id="aom_lindon_male_name_44" text="Еларіон" />
+    <string id="aom_lindon_male_name_45" text="Рілліон" />
+    <string id="aom_lindon_male_name_46" text="Талорін" />
+    <string id="aom_lindon_male_name_47" text="Веланор" />
+    <string id="aom_lindon_male_name_48" text="Катанор" />
+    <string id="aom_lindon_male_name_49" text="Араніон" />
+    <string id="aom_lindon_male_name_5" text="Таліон" />
+    <string id="aom_lindon_male_name_50" text="Латіон" />
+    <string id="aom_lindon_male_name_51" text="Фалата́р" />
+    <string id="aom_lindon_male_name_52" text="Аерандір" />
+    <string id="aom_lindon_male_name_53" text="Ереллонт" />
+    <string id="aom_lindon_male_name_54" text="Белегон" />
+    <string id="aom_lindon_male_name_55" text="Німрос" />
+    <string id="aom_lindon_male_name_56" text="Сальмар" />
+    <string id="aom_lindon_male_name_57" text="Елмот" />
+    <string id="aom_lindon_male_name_58" text="Нове" />
+    <string id="aom_lindon_male_name_59" text="Фалата́р" />
+    <string id="aom_lindon_male_name_6" text="Сальмар" />
+    <string id="aom_lindon_male_name_7" text="Сараніон" />
+    <string id="aom_lindon_male_name_8" text="Ітраліон" />
+    <string id="aom_lindon_male_name_9" text="Валенділ" />
+    <string id="aom_lindon_name" text="Фалатрімські ельфи" />
+    <string id="aom_lothlorien_clan_1" text="Дім Ґаладріель" />
+    <string id="aom_lothlorien_clan_10" text="Рід Срібного Потоку" />
+    <string id="aom_lothlorien_clan_11" text="Братство Золотого Лісу" />
+    <string id="aom_lothlorien_clan_12" text="Варта Керін Амрот" />
+    <string id="aom_lothlorien_clan_13" text="Рід Зореплетів" />
+    <string id="aom_lothlorien_clan_14" text="Дім Галдіра" />
+    <string id="aom_lothlorien_clan_15" text="Варта Лотланну" />
+    <string id="aom_lothlorien_clan_2" text="Дім Келеборана" />
+    <string id="aom_lothlorien_clan_3" text="Вартовий Галадримів" />
+    <string id="aom_lothlorien_clan_4" text="Маршові Вартові" />
+    <string id="aom_lothlorien_clan_5" text="Коло Мальорну" />
+    <string id="aom_lothlorien_clan_6" text="Вартові Найту" />
+    <string id="aom_lothlorien_clan_7" text="Народ Карас Ґаладон" />
+    <string id="aom_lothlorien_clan_8" text="Рід Німродель" />
+    <string id="aom_lothlorien_clan_9" text="Спадщина Амрот" />
+    <string id="aom_lothlorien_desc" text="Ельфи Лотлорієну, відомі як Ґаладрими, — це шляхетний і загадковий народ, що мешкає в Золотому Лісі. Керуючись мудрістю та силою Пані Ґаладріель і Володаря Келеборана, вони є охоронцями однієї з останніх твердинь ельфійської краси й спокою в Середзем'ї. Ґаладрими — неперевершені лучники, що бездоганно поєднуються із золотими маллорновими деревами своєї батьківщини." />
+    <string id="aom_lothlorien_female_name_1" text="Каленвен" />
+    <string id="aom_lothlorien_female_name_10" text="Тауріель" />
+    <string id="aom_lothlorien_female_name_11" text="Еленвен" />
+    <string id="aom_lothlorien_female_name_12" text="Рілвен" />
+    <string id="aom_lothlorien_female_name_13" text="Караніель" />
+    <string id="aom_lothlorien_female_name_14" text="Ерілвен" />
+    <string id="aom_lothlorien_female_name_15" text="Анаріель" />
+    <string id="aom_lothlorien_female_name_16" text="Веларвен" />
+    <string id="aom_lothlorien_female_name_17" text="Таліонвен" />
+    <string id="aom_lothlorien_female_name_18" text="Ерінвен" />
+    <string id="aom_lothlorien_female_name_19" text="Німріель" />
+    <string id="aom_lothlorien_female_name_2" text="Лотріель" />
+    <string id="aom_lothlorien_female_name_20" text="Галіндиріель" />
+    <string id="aom_lothlorien_female_name_21" text="Аеліріель" />
+    <string id="aom_lothlorien_female_name_22" text="Калиндра" />
+    <string id="aom_lothlorien_female_name_23" text="Татріель" />
+    <string id="aom_lothlorien_female_name_24" text="Еленіс" />
+    <string id="aom_lothlorien_female_name_25" text="Таліндіс" />
+    <string id="aom_lothlorien_female_name_26" text="Лотіс" />
+    <string id="aom_lothlorien_female_name_27" text="Анаріт" />
+    <string id="aom_lothlorien_female_name_28" text="Ередріель" />
+    <string id="aom_lothlorien_female_name_29" text="Каранвен" />
+    <string id="aom_lothlorien_female_name_3" text="Ериндіс" />
+    <string id="aom_lothlorien_female_name_30" text="Веланіс" />
+    <string id="aom_lothlorien_female_name_31" text="Сілвен" />
+    <string id="aom_lothlorien_female_name_32" text="Галоріель" />
+    <string id="aom_lothlorien_female_name_33" text="Таліріс" />
+    <string id="aom_lothlorien_female_name_34" text="Німлотіс" />
+    <string id="aom_lothlorien_female_name_35" text="Аелвен" />
+    <string id="aom_lothlorien_female_name_36" text="Ріліель" />
+    <string id="aom_lothlorien_female_name_37" text="Каланіс" />
+    <string id="aom_lothlorien_female_name_38" text="Ліндаріель" />
+    <string id="aom_lothlorien_female_name_39" text="Ередвен" />
+    <string id="aom_lothlorien_female_name_4" text="Таріель" />
+    <string id="aom_lothlorien_female_name_40" text="Таліндріель" />
+    <string id="aom_lothlorien_female_name_41" text="Веліндіс" />
+    <string id="aom_lothlorien_female_name_42" text="Сільдіс" />
+    <string id="aom_lothlorien_female_name_43" text="Тауреніс" />
+    <string id="aom_lothlorien_female_name_44" text="Галадніс" />
+    <string id="aom_lothlorien_female_name_45" text="Анарвен" />
+    <string id="aom_lothlorien_female_name_46" text="Караніс" />
+    <string id="aom_lothlorien_female_name_47" text="Лотеніс" />
+    <string id="aom_lothlorien_female_name_48" text="Ериндіс" />
+    <string id="aom_lothlorien_female_name_49" text="Аелінор" />
+    <string id="aom_lothlorien_female_name_5" text="Веліндра" />
+    <string id="aom_lothlorien_female_name_50" text="Німіндріель" />
+    <string id="aom_lothlorien_female_name_6" text="Німлотвен" />
+    <string id="aom_lothlorien_female_name_7" text="Галадвен" />
+    <string id="aom_lothlorien_female_name_8" text="Аеліндіс" />
+    <string id="aom_lothlorien_female_name_9" text="Сільдріель" />
+    <string id="aom_lothlorien_male_name_1" text="Каладіон" />
+    <string id="aom_lothlorien_male_name_10" text="Елендор" />
+    <string id="aom_lothlorien_male_name_11" text="Сільдаріон" />
+    <string id="aom_lothlorien_male_name_12" text="Таріон" />
+    <string id="aom_lothlorien_male_name_13" text="Анаріон" />
+    <string id="aom_lothlorien_male_name_14" text="Ріліндир" />
+    <string id="aom_lothlorien_male_name_15" text="Калиндір" />
+    <string id="aom_lothlorien_male_name_16" text="Ліндіріон" />
+    <string id="aom_lothlorien_male_name_17" text="Ередор" />
+    <string id="aom_lothlorien_male_name_18" text="Галендир" />
+    <string id="aom_lothlorien_male_name_19" text="Фалінор" />
+    <string id="aom_lothlorien_male_name_2" text="Таліріон" />
+    <string id="aom_lothlorien_male_name_20" text="Татаріон" />
+    <string id="aom_lothlorien_male_name_21" text="Веландір" />
+    <string id="aom_lothlorien_male_name_22" text="Аелендор" />
+    <string id="aom_lothlorien_male_name_23" text="Сіліон" />
+    <string id="aom_lothlorien_male_name_24" text="Тіріон" />
+    <string id="aom_lothlorien_male_name_25" text="Ородіон" />
+    <string id="aom_lothlorien_male_name_26" text="Німлотонон" />
+    <string id="aom_lothlorien_male_name_27" text="Циріандір" />
+    <string id="aom_lothlorien_male_name_28" text="Лотхаріон" />
+    <string id="aom_lothlorien_male_name_29" text="Анаргхір" />
+    <string id="aom_lothlorien_male_name_3" text="Еріндор" />
+    <string id="aom_lothlorien_male_name_30" text="Таліон" />
+    <string id="aom_lothlorien_male_name_31" text="Арандір" />
+    <string id="aom_lothlorien_male_name_32" text="Каранор" />
+    <string id="aom_lothlorien_male_name_33" text="Веладан" />
+    <string id="aom_lothlorien_male_name_34" text="Рілліон" />
+    <string id="aom_lothlorien_male_name_35" text="Галіонор" />
+    <string id="aom_lothlorien_male_name_36" text="Еленор" />
+    <string id="aom_lothlorien_male_name_37" text="Таурандір" />
+    <string id="aom_lothlorien_male_name_38" text="Трандрір" />
+    <string id="aom_lothlorien_male_name_39" text="Лотонанор" />
+    <string id="aom_lothlorien_male_name_4" text="Ґаладіон" />
+    <string id="aom_lothlorien_male_name_40" text="Суіліон" />
+    <string id="aom_lothlorien_male_name_41" text="Еларіон" />
+    <string id="aom_lothlorien_male_name_42" text="Таталіон" />
+    <string id="aom_lothlorien_male_name_43" text="Каланор" />
+    <string id="aom_lothlorien_male_name_44" text="Веліонор" />
+    <string id="aom_lothlorien_male_name_45" text="Ериндір" />
+    <string id="aom_lothlorien_male_name_46" text="Ліндаріон" />
+    <string id="aom_lothlorien_male_name_47" text="Аерліндір" />
+    <string id="aom_lothlorien_male_name_48" text="Карадіон" />
+    <string id="aom_lothlorien_male_name_49" text="Галандір" />
+    <string id="aom_lothlorien_male_name_5" text="Німдор" />
+    <string id="aom_lothlorien_male_name_50" text="Тарліндор" />
+    <string id="aom_lothlorien_male_name_6" text="Аеліндір" />
+    <string id="aom_lothlorien_male_name_7" text="Каратіон" />
+    <string id="aom_lothlorien_male_name_8" text="Веланор" />
+    <string id="aom_lothlorien_male_name_9" text="Тауріон" />
+    <string id="aom_lothlorien_name" text="Галадрімські ельфи" />
+    <string id="aom_mirkwood_clan_1" text="Дім Трандуїла." />
+    <string id="aom_mirkwood_clan_10" text="Пост Емін-Дуїр" />
+    <string id="aom_mirkwood_clan_11" text="Варта Амон Ланку." />
+    <string id="aom_mirkwood_clan_12" text="Клан Срібного Терну." />
+    <string id="aom_mirkwood_clan_13" text="Родина Ельфійського Короля." />
+    <string id="aom_mirkwood_clan_14" text="Народ Плинної Ріки." />
+    <string id="aom_mirkwood_clan_15" text="Клан Зеленого Листя." />
+    <string id="aom_mirkwood_clan_2" text="Таварвайт" />
+    <string id="aom_mirkwood_clan_3" text="Варта Зеленого Лісу" />
+    <string id="aom_mirkwood_clan_4" text="Сильванська Варта" />
+    <string id="aom_mirkwood_clan_5" text="Лісовики Дейлу" />
+    <string id="aom_mirkwood_clan_6" text="Братство Галіона" />
+    <string id="aom_mirkwood_clan_7" text="Охоронці Лісу" />
+    <string id="aom_mirkwood_clan_8" text="Клан Дубового Гілки" />
+    <string id="aom_mirkwood_clan_9" text="Вартові Зіркового Світла" />
+    <string id="aom_mirkwood_desc" text="Сильванські ельфи Морок-лісу, також відомі як Лісове королівство, — це гордий і стійкий народ, який називає велетенський ліс своїм домом. Вони правлять під проводом Короля Трандуїла та є вправними мисливцями й воїнами, що орієнтуються у затінених хащах з неперевершеною спритністю та точністю. Мурквудські ельфи — майстри лука, які швидко і безшумно нападають із дерев." />
+    <string id="aom_mirkwood_female_name_1" text="Каленвен" />
+    <string id="aom_mirkwood_female_name_10" text="Тауріель" />
+    <string id="aom_mirkwood_female_name_11" text="Еленвен" />
+    <string id="aom_mirkwood_female_name_12" text="Рілвен" />
+    <string id="aom_mirkwood_female_name_13" text="Караніель" />
+    <string id="aom_mirkwood_female_name_14" text="Ерілвен" />
+    <string id="aom_mirkwood_female_name_15" text="Анаріель" />
+    <string id="aom_mirkwood_female_name_16" text="Веларвен" />
+    <string id="aom_mirkwood_female_name_17" text="Таліонвен" />
+    <string id="aom_mirkwood_female_name_18" text="Ерінвен" />
+    <string id="aom_mirkwood_female_name_19" text="Німріель" />
+    <string id="aom_mirkwood_female_name_2" text="Лотріель" />
+    <string id="aom_mirkwood_female_name_20" text="Галіндиріель" />
+    <string id="aom_mirkwood_female_name_21" text="Аеліндіс" />
+    <string id="aom_mirkwood_female_name_22" text="Калиндра" />
+    <string id="aom_mirkwood_female_name_23" text="Татріель" />
+    <string id="aom_mirkwood_female_name_24" text="Еленіс" />
+    <string id="aom_mirkwood_female_name_25" text="Таліндіс" />
+    <string id="aom_mirkwood_female_name_26" text="Лотіс" />
+    <string id="aom_mirkwood_female_name_27" text="Анаріт" />
+    <string id="aom_mirkwood_female_name_28" text="Ередріель" />
+    <string id="aom_mirkwood_female_name_29" text="Каранвен" />
+    <string id="aom_mirkwood_female_name_3" text="Ерін'єль" />
+    <string id="aom_mirkwood_female_name_30" text="Веланіс" />
+    <string id="aom_mirkwood_female_name_31" text="Сілвен" />
+    <string id="aom_mirkwood_female_name_32" text="Галоріель" />
+    <string id="aom_mirkwood_female_name_33" text="Таліріс" />
+    <string id="aom_mirkwood_female_name_34" text="Німлотіс" />
+    <string id="aom_mirkwood_female_name_35" text="Аелвен" />
+    <string id="aom_mirkwood_female_name_36" text="Ріліель" />
+    <string id="aom_mirkwood_female_name_37" text="Каланіс" />
+    <string id="aom_mirkwood_female_name_38" text="Ліндаріель" />
+    <string id="aom_mirkwood_female_name_39" text="Ередвен" />
+    <string id="aom_mirkwood_female_name_4" text="Таріель" />
+    <string id="aom_mirkwood_female_name_40" text="Таліндріель" />
+    <string id="aom_mirkwood_female_name_41" text="Веліндіс" />
+    <string id="aom_mirkwood_female_name_42" text="Сільдіс" />
+    <string id="aom_mirkwood_female_name_43" text="Тауреніс" />
+    <string id="aom_mirkwood_female_name_44" text="Галадніс" />
+    <string id="aom_mirkwood_female_name_45" text="Анарвен" />
+    <string id="aom_mirkwood_female_name_46" text="Караніс" />
+    <string id="aom_mirkwood_female_name_47" text="Лотеніс" />
+    <string id="aom_mirkwood_female_name_48" text="Ериндіс" />
+    <string id="aom_mirkwood_female_name_49" text="Аелінор" />
+    <string id="aom_mirkwood_female_name_5" text="Веліндра" />
+    <string id="aom_mirkwood_female_name_50" text="Німіндріель" />
+    <string id="aom_mirkwood_female_name_6" text="Німлотвен" />
+    <string id="aom_mirkwood_female_name_7" text="Галадвен" />
+    <string id="aom_mirkwood_female_name_8" text="Аерініель" />
+    <string id="aom_mirkwood_female_name_9" text="Сільдріель" />
+    <string id="aom_mirkwood_male_name_1" text="Таріон" />
+    <string id="aom_mirkwood_male_name_10" text="Орофар" />
+    <string id="aom_mirkwood_male_name_11" text="Аерліндор" />
+    <string id="aom_mirkwood_male_name_12" text="Каранор" />
+    <string id="aom_mirkwood_male_name_13" text="Таліондір" />
+    <string id="aom_mirkwood_male_name_14" text="Веланар" />
+    <string id="aom_mirkwood_male_name_15" text="Ліндоріон" />
+    <string id="aom_mirkwood_male_name_16" text="Трандрір" />
+    <string id="aom_mirkwood_male_name_17" text="Ериліон" />
+    <string id="aom_mirkwood_male_name_18" text="Сільмір" />
+    <string id="aom_mirkwood_male_name_19" text="Ередар" />
+    <string id="aom_mirkwood_male_name_2" text="Ериндір" />
+    <string id="aom_mirkwood_male_name_20" text="Галіонор" />
+    <string id="aom_mirkwood_male_name_21" text="Німладір" />
+    <string id="aom_mirkwood_male_name_22" text="Каленор" />
+    <string id="aom_mirkwood_male_name_23" text="Тауріон" />
+    <string id="aom_mirkwood_male_name_24" text="Арадір" />
+    <string id="aom_mirkwood_male_name_25" text="Елендар" />
+    <string id="aom_mirkwood_male_name_26" text="Ротіон" />
+    <string id="aom_mirkwood_male_name_27" text="Доралін" />
+    <string id="aom_mirkwood_male_name_28" text="Веладан" />
+    <string id="aom_mirkwood_male_name_29" text="Талос" />
+    <string id="aom_mirkwood_male_name_3" text="Каленхір" />
+    <string id="aom_mirkwood_male_name_30" text="Еріндор" />
+    <string id="aom_mirkwood_male_name_31" text="Галандір" />
+    <string id="aom_mirkwood_male_name_32" text="Анаргхір" />
+    <string id="aom_mirkwood_male_name_33" text="Лотхандор" />
+    <string id="aom_mirkwood_male_name_34" text="Еріонор" />
+    <string id="aom_mirkwood_male_name_35" text="Каліріон" />
+    <string id="aom_mirkwood_male_name_36" text="Німіріон" />
+    <string id="aom_mirkwood_male_name_37" text="Тарліндор" />
+    <string id="aom_mirkwood_male_name_38" text="Каратір" />
+    <string id="aom_mirkwood_male_name_39" text="Сіладан" />
+    <string id="aom_mirkwood_male_name_4" text="Лотхаріон" />
+    <string id="aom_mirkwood_male_name_40" text="Веліонор" />
+    <string id="aom_mirkwood_male_name_41" text="Арвеліон" />
+    <string id="aom_mirkwood_male_name_42" text="Ліндаріон" />
+    <string id="aom_mirkwood_male_name_43" text="Трандар" />
+    <string id="aom_mirkwood_male_name_44" text="Аерінор" />
+    <string id="aom_mirkwood_male_name_45" text="Рілендір" />
+    <string id="aom_mirkwood_male_name_46" text="Тауріелан" />
+    <string id="aom_mirkwood_male_name_47" text="Каларнор" />
+    <string id="aom_mirkwood_male_name_48" text="Ґалрадір" />
+    <string id="aom_mirkwood_male_name_49" text="Велотар" />
+    <string id="aom_mirkwood_male_name_5" text="Німхір" />
+    <string id="aom_mirkwood_male_name_50" text="Тарандір" />
+    <string id="aom_mirkwood_male_name_6" text="Галендир" />
+    <string id="aom_mirkwood_male_name_7" text="Таурандір" />
+    <string id="aom_mirkwood_male_name_8" text="Еленар" />
+    <string id="aom_mirkwood_male_name_9" text="Сільдаріон" />
+    <string id="aom_mirkwood_name" text="Сильванські ельфи" />
+    <string id="aom_mistymountainorcs_clan_1" text="Господар Імлистих гір" />
+    <string id="aom_mistymountainorcs_clan_10" text="Нападники Сірих Гір" />
+    <string id="aom_mistymountainorcs_clan_11" text="Орда Еттенмур" />
+    <string id="aom_mistymountainorcs_clan_12" text="Загін Снаг" />
+    <string id="aom_mistymountainorcs_clan_13" text="Рід Болга" />
+    <string id="aom_mistymountainorcs_clan_14" text="Клан Чорного Ікла" />
+    <string id="aom_mistymountainorcs_clan_15" text="Пошесть Залізних Пагорбів" />
+    <string id="aom_mistymountainorcs_clan_2" text="Клан Ґоблінграду" />
+    <string id="aom_mistymountainorcs_clan_3" text="Вовки Містичних Гір" />
+    <string id="aom_mistymountainorcs_clan_4" text="Зграя варгів" />
+    <string id="aom_mistymountainorcs_clan_5" text="Орда кам'яних велетнів" />
+    <string id="aom_mistymountainorcs_clan_6" text="Рештки Морії" />
+    <string id="aom_mistymountainorcs_clan_7" text="Потомство Кіріт Унґолу" />
+    <string id="aom_mistymountainorcs_clan_8" text="Діти Анґмару" />
+    <string id="aom_mistymountainorcs_clan_9" text="Загін війни Карн Дума" />
+    <string id="aom_mistymountainorcs_desc" text="Орки Імлистих гір — це дика воїнська рать, що мешкає серед високих вершин і глибоких печер хребта. Вони керуються давньою ненавистю до ельфів та дворфів і збирають величезні й погано озброєні легіони, нападаючи на землі внизу, служачи темним силам, що будяться на Сході." />
+    <string id="aom_mistymountainorcs_female_name_1" text="Ґралза" />
+    <string id="aom_mistymountainorcs_female_name_10" text="Улзара" />
+    <string id="aom_mistymountainorcs_female_name_11" text="Борза" />
+    <string id="aom_mistymountainorcs_female_name_12" text="Зарґра" />
+    <string id="aom_mistymountainorcs_female_name_13" text="Груша" />
+    <string id="aom_mistymountainorcs_female_name_14" text="Дурша" />
+    <string id="aom_mistymountainorcs_female_name_15" text="Талра" />
+    <string id="aom_mistymountainorcs_female_name_16" text="Ворла" />
+    <string id="aom_mistymountainorcs_female_name_17" text="Наргул" />
+    <string id="aom_mistymountainorcs_female_name_18" text="Турка" />
+    <string id="aom_mistymountainorcs_female_name_19" text="Ульша" />
+    <string id="aom_mistymountainorcs_female_name_2" text="Турка" />
+    <string id="aom_mistymountainorcs_female_name_20" text="Музрак" />
+    <string id="aom_mistymountainorcs_female_name_21" text="Кралша" />
+    <string id="aom_mistymountainorcs_female_name_22" text="Гралша" />
+    <string id="aom_mistymountainorcs_female_name_23" text="Дурша" />
+    <string id="aom_mistymountainorcs_female_name_24" text="Транза" />
+    <string id="aom_mistymountainorcs_female_name_25" text="Нарґра" />
+    <string id="aom_mistymountainorcs_female_name_26" text="Ульзіра" />
+    <string id="aom_mistymountainorcs_female_name_27" text="Борлія" />
+    <string id="aom_mistymountainorcs_female_name_28" text="Зорга" />
+    <string id="aom_mistymountainorcs_female_name_29" text="Дурла" />
+    <string id="aom_mistymountainorcs_female_name_3" text="Зулґара" />
+    <string id="aom_mistymountainorcs_female_name_30" text="Музша" />
+    <string id="aom_mistymountainorcs_female_name_31" text="Трулга" />
+    <string id="aom_mistymountainorcs_female_name_32" text="Нарша" />
+    <string id="aom_mistymountainorcs_female_name_33" text="Кралга" />
+    <string id="aom_mistymountainorcs_female_name_34" text="Гринза" />
+    <string id="aom_mistymountainorcs_female_name_35" text="Талзія" />
+    <string id="aom_mistymountainorcs_female_name_36" text="Ворга" />
+    <string id="aom_mistymountainorcs_female_name_37" text="Ульзіла" />
+    <string id="aom_mistymountainorcs_female_name_38" text="Дуржа" />
+    <string id="aom_mistymountainorcs_female_name_39" text="Наргула" />
+    <string id="aom_mistymountainorcs_female_name_4" text="Воржа" />
+    <string id="aom_mistymountainorcs_female_name_40" text="Трулга" />
+    <string id="aom_mistymountainorcs_female_name_41" text="Музла" />
+    <string id="aom_mistymountainorcs_female_name_42" text="Грална" />
+    <string id="aom_mistymountainorcs_female_name_43" text="Тарка" />
+    <string id="aom_mistymountainorcs_female_name_44" text="Улзара" />
+    <string id="aom_mistymountainorcs_female_name_45" text="Кралза" />
+    <string id="aom_mistymountainorcs_female_name_46" text="Дурка" />
+    <string id="aom_mistymountainorcs_female_name_47" text="Труна" />
+    <string id="aom_mistymountainorcs_female_name_48" text="Борза" />
+    <string id="aom_mistymountainorcs_female_name_49" text="Зорга" />
+    <string id="aom_mistymountainorcs_female_name_5" text="Дурґа" />
+    <string id="aom_mistymountainorcs_female_name_50" text="Нарлія" />
+    <string id="aom_mistymountainorcs_female_name_6" text="Нарґра" />
+    <string id="aom_mistymountainorcs_female_name_7" text="Трулза" />
+    <string id="aom_mistymountainorcs_female_name_8" text="Музра" />
+    <string id="aom_mistymountainorcs_female_name_9" text="Кралза" />
+    <string id="aom_mistymountainorcs_male_name_1" text="Азґар" />
+    <string id="aom_mistymountainorcs_male_name_10" text="Муґзун" />
+    <string id="aom_mistymountainorcs_male_name_11" text="Лурзок" />
+    <string id="aom_mistymountainorcs_male_name_12" text="Зорґа" />
+    <string id="aom_mistymountainorcs_male_name_13" text="Трумак" />
+    <string id="aom_mistymountainorcs_male_name_14" text="Нарґот" />
+    <string id="aom_mistymountainorcs_male_name_15" text="Борзак" />
+    <string id="aom_mistymountainorcs_male_name_16" text="Друзнар" />
+    <string id="aom_mistymountainorcs_male_name_17" text="Краґлот" />
+    <string id="aom_mistymountainorcs_male_name_18" text="Вурзаґ" />
+    <string id="aom_mistymountainorcs_male_name_19" text="Нарлоґ" />
+    <string id="aom_mistymountainorcs_male_name_2" text="Дрозмак" />
+    <string id="aom_mistymountainorcs_male_name_20" text="Талруґ" />
+    <string id="aom_mistymountainorcs_male_name_21" text="Урзул" />
+    <string id="aom_mistymountainorcs_male_name_22" text="Ґралтак" />
+    <string id="aom_mistymountainorcs_male_name_23" text="Ворґрім" />
+    <string id="aom_mistymountainorcs_male_name_24" text="Мазкор" />
+    <string id="aom_mistymountainorcs_male_name_25" text="Болґат" />
+    <string id="aom_mistymountainorcs_male_name_26" text="Луртак" />
+    <string id="aom_mistymountainorcs_male_name_27" text="Труґол" />
+    <string id="aom_mistymountainorcs_male_name_28" text="Нарзук" />
+    <string id="aom_mistymountainorcs_male_name_29" text="Крузнор" />
+    <string id="aom_mistymountainorcs_male_name_3" text="Карґот" />
+    <string id="aom_mistymountainorcs_male_name_30" text="Тразґул" />
+    <string id="aom_mistymountainorcs_male_name_31" text="Дурзак" />
+    <string id="aom_mistymountainorcs_male_name_32" text="Зулґот" />
+    <string id="aom_mistymountainorcs_male_name_33" text="Ворзак" />
+    <string id="aom_mistymountainorcs_male_name_34" text="Кроґар" />
+    <string id="aom_mistymountainorcs_male_name_35" text="Трунак" />
+    <string id="aom_mistymountainorcs_male_name_36" text="Ґразар" />
+    <string id="aom_mistymountainorcs_male_name_37" text="Нарзоґ" />
+    <string id="aom_mistymountainorcs_male_name_38" text="Улґрім" />
+    <string id="aom_mistymountainorcs_male_name_39" text="Вурлак" />
+    <string id="aom_mistymountainorcs_male_name_4" text="Тразак" />
+    <string id="aom_mistymountainorcs_male_name_40" text="Борзак" />
+    <string id="aom_mistymountainorcs_male_name_41" text="Ду́рзор" />
+    <string id="aom_mistymountainorcs_male_name_42" text="Музрáг" />
+    <string id="aom_mistymountainorcs_male_name_43" text="Ґра́льтор" />
+    <string id="aom_mistymountainorcs_male_name_44" text="Тарзоґ" />
+    <string id="aom_mistymountainorcs_male_name_45" text="Вроґнак" />
+    <string id="aom_mistymountainorcs_male_name_46" text="Карнáк" />
+    <string id="aom_mistymountainorcs_male_name_47" text="Борзак" />
+    <string id="aom_mistymountainorcs_male_name_48" text="Нарзул" />
+    <string id="aom_mistymountainorcs_male_name_49" text="Трульґот" />
+    <string id="aom_mistymountainorcs_male_name_5" text="Улґрім" />
+    <string id="aom_mistymountainorcs_male_name_50" text="Друзмок" />
+    <string id="aom_mistymountainorcs_male_name_6" text="Зорґат" />
+    <string id="aom_mistymountainorcs_male_name_7" text="Ґраґор" />
+    <string id="aom_mistymountainorcs_male_name_8" text="Дурмаш" />
+    <string id="aom_mistymountainorcs_male_name_9" text="Ворґот" />
+    <string id="aom_mistymountainorcs_name" text="Орки Імлистих гір" />
+    <string id="aom_mordor_clan_1" text="Легіон Червоного Ока" />
+    <string id="aom_mordor_clan_10" text="Залізна Корона" />
+    <string id="aom_mordor_clan_11" text="Орда Удуну" />
+    <string id="aom_mordor_clan_12" text="Тіньова рать." />
+    <string id="aom_mordor_clan_13" text="Варта Барад-дуру" />
+    <string id="aom_mordor_clan_14" text="Кузня Оровогорну" />
+    <string id="aom_mordor_clan_15" text="Ґарнізон Дуртанґу" />
+    <string id="aom_mordor_clan_2" text="Пацюки Морґулу" />
+    <string id="aom_mordor_clan_3" text="Чорні Уруки" />
+    <string id="aom_mordor_clan_4" text="Варта вежі" />
+    <string id="aom_mordor_clan_5" text="Загін Ґоргароту" />
+    <string id="aom_mordor_clan_6" text="Зграя Кіріт Унґолу" />
+    <string id="aom_mordor_clan_7" text="Плем'я Аш-гори" />
+    <string id="aom_mordor_clan_8" text="Раби Нурну" />
+    <string id="aom_mordor_clan_9" text="Нападники Літладу" />
+    <string id="aom_mordor_desc" text="Орки Мордору — жорстока й невблаганна сила, виведена в темних ямах Барад-дуру на служіння волі Саурона. Злі та дикі, вони вирушають у війну нескінченними ордами, володіючи грубою, але смертоносною зброєю, кутою в горнилах Оровогорну. Вкриті пощербленим панциром і несучи чорні знамена із зображенням Червоного Ока, вони приносять страх та руйнування всюди, де ступають їхні ноги. Зв'язані залізною волею свого Темного Володаря, орки Мордору розділені на загони під проводом безжальних капітанів, об'єднаних лише прагненням до завоювань." />
+    <string id="aom_mordor_female_name_1" text="Ґулша" />
+    <string id="aom_mordor_female_name_10" text="Урґа" />
+    <string id="aom_mordor_female_name_11" text="Луґша" />
+    <string id="aom_mordor_female_name_12" text="Горбул" />
+    <string id="aom_mordor_female_name_13" text="Нуржа" />
+    <string id="aom_mordor_female_name_14" text="Пушґа" />
+    <string id="aom_mordor_female_name_15" text="Шагра" />
+    <string id="aom_mordor_female_name_16" text="Мокша" />
+    <string id="aom_mordor_female_name_17" text="Душля" />
+    <string id="aom_mordor_female_name_18" text="Крімлюґ" />
+    <string id="aom_mordor_female_name_19" text="Таруґа" />
+    <string id="aom_mordor_female_name_2" text="Крмумша" />
+    <string id="aom_mordor_female_name_20" text="Горша" />
+    <string id="aom_mordor_female_name_21" text="Булґа" />
+    <string id="aom_mordor_female_name_22" text="Скурна" />
+    <string id="aom_mordor_female_name_23" text="Ґулна" />
+    <string id="aom_mordor_female_name_24" text="Уфша" />
+    <string id="aom_mordor_female_name_25" text="Грімбул" />
+    <string id="aom_mordor_female_name_26" text="Нарґа" />
+    <string id="aom_mordor_female_name_27" text="Кулша" />
+    <string id="aom_mordor_female_name_28" text="Дурбга" />
+    <string id="aom_mordor_female_name_29" text="Глубна" />
+    <string id="aom_mordor_female_name_3" text="Дурґа" />
+    <string id="aom_mordor_female_name_30" text="Таркул" />
+    <string id="aom_mordor_female_name_31" text="Муґша" />
+    <string id="aom_mordor_female_name_32" text="Шракла" />
+    <string id="aom_mordor_female_name_33" text="Оргхул" />
+    <string id="aom_mordor_female_name_34" text="Бурґна" />
+    <string id="aom_mordor_female_name_35" text="Ґашля" />
+    <string id="aom_mordor_female_name_36" text="Круша" />
+    <string id="aom_mordor_female_name_37" text="Лурґа" />
+    <string id="aom_mordor_female_name_38" text="Дуґша" />
+    <string id="aom_mordor_female_name_39" text="Скулба" />
+    <string id="aom_mordor_female_name_4" text="Мурзаг" />
+    <string id="aom_mordor_female_name_40" text="Ґарбна" />
+    <string id="aom_mordor_female_name_41" text="Нурґа" />
+    <string id="aom_mordor_female_name_42" text="Труша" />
+    <string id="aom_mordor_female_name_43" text="Улґна" />
+    <string id="aom_mordor_female_name_44" text="Ґурбла" />
+    <string id="aom_mordor_female_name_45" text="Бушга" />
+    <string id="aom_mordor_female_name_46" text="Круґа" />
+    <string id="aom_mordor_female_name_47" text="Шарул" />
+    <string id="aom_mordor_female_name_48" text="Мурша" />
+    <string id="aom_mordor_female_name_49" text="Дургла" />
+    <string id="aom_mordor_female_name_5" text="Скулга" />
+    <string id="aom_mordor_female_name_50" text="Ґулбна" />
+    <string id="aom_mordor_female_name_6" text="Буржа" />
+    <string id="aom_mordor_female_name_7" text="Ґаша" />
+    <string id="aom_mordor_female_name_8" text="Тракна" />
+    <string id="aom_mordor_female_name_9" text="Груша" />
+    <string id="aom_mordor_male_name_1" text="Ґорбаґ" />
+    <string id="aom_mordor_male_name_10" text="Болґ" />
+    <string id="aom_mordor_male_name_11" text="Маугур" />
+    <string id="aom_mordor_male_name_12" text="Углук" />
+    <string id="aom_mordor_male_name_13" text="Ґашнак" />
+    <string id="aom_mordor_male_name_14" text="Дургаш" />
+    <string id="aom_mordor_male_name_15" text="Крімпул" />
+    <string id="aom_mordor_male_name_16" text="Тракул" />
+    <string id="aom_mordor_male_name_17" text="Ґримбурз" />
+    <string id="aom_mordor_male_name_18" text="Буржаш" />
+    <string id="aom_mordor_male_name_19" text="назгули" />
+    <string id="aom_mordor_male_name_2" text="Шаґрат" />
+    <string id="aom_mordor_male_name_20" text="Ґултрак" />
+    <string id="aom_mordor_male_name_21" text="Скулгад" />
+    <string id="aom_mordor_male_name_22" text="Оргаш" />
+    <string id="aom_mordor_male_name_23" text="Луґдуш" />
+    <string id="aom_mordor_male_name_24" text="Крумґад" />
+    <string id="aom_mordor_male_name_25" text="Тарук" />
+    <string id="aom_mordor_male_name_26" text="Ґорул" />
+    <string id="aom_mordor_male_name_27" text="Душґой" />
+    <string id="aom_mordor_male_name_28" text="Мокурз" />
+    <string id="aom_mordor_male_name_29" text="Ургаш" />
+    <string id="aom_mordor_male_name_3" text="Ґрішна́х" />
+    <string id="aom_mordor_male_name_30" text="Пушняк" />
+    <string id="aom_mordor_male_name_31" text="Ґлобтрак" />
+    <string id="aom_mordor_male_name_32" text="Скурлаґ" />
+    <string id="aom_mordor_male_name_33" text="Буржагол" />
+    <string id="aom_mordor_male_name_34" text="Ґашнак" />
+    <string id="aom_mordor_male_name_35" text="Дурбурз" />
+    <string id="aom_mordor_male_name_36" text="Крумлаґ" />
+    <string id="aom_mordor_male_name_37" text="Таркул" />
+    <string id="aom_mordor_male_name_38" text="Шагрул" />
+    <string id="aom_mordor_male_name_39" text="Уфґаш" />
+    <string id="aom_mordor_male_name_4" text="Музґаш" />
+    <string id="aom_mordor_male_name_40" text="Муграт" />
+    <string id="aom_mordor_male_name_41" text="Луграт" />
+    <string id="aom_mordor_male_name_42" text="Ґорлаґ" />
+    <string id="aom_mordor_male_name_43" text="Нурзгаш" />
+    <string id="aom_mordor_male_name_44" text="Душгоб" />
+    <string id="aom_mordor_male_name_45" text="Ґулбаґ" />
+    <string id="aom_mordor_male_name_46" text="Крімґул" />
+    <string id="aom_mordor_male_name_47" text="Тракнул" />
+    <string id="aom_mordor_male_name_48" text="Скарўг" />
+    <string id="aom_mordor_male_name_49" text="Бургол" />
+    <string id="aom_mordor_male_name_5" text="Лаґдуф" />
+    <string id="aom_mordor_male_name_50" text="Ґрубаш" />
+    <string id="aom_mordor_male_name_6" text="Радбуґ" />
+    <string id="aom_mordor_male_name_7" text="Уфтак" />
+    <string id="aom_mordor_male_name_8" text="Снага" />
+    <string id="aom_mordor_male_name_9" text="Ґотмоґ" />
+    <string id="aom_mordor_name" text="Мордор" />
+    <string id="aom_rhudaur_clan_1" text="Дім Камет Брін" />
+    <string id="aom_rhudaur_clan_10" text="Дім Еґладілу" />
+    <string id="aom_rhudaur_clan_11" text="Дім Пагорбів" />
+    <string id="aom_rhudaur_clan_12" text="Дім Ґрейфелл" />
+    <string id="aom_rhudaur_clan_2" text="Дім Кута" />
+    <string id="aom_rhudaur_clan_3" text="Дім Етендейлу" />
+    <string id="aom_rhudaur_clan_4" text="Дім Холодних Пагорбів" />
+    <string id="aom_rhudaur_clan_5" text="Дім Троллшавс" />
+    <string id="aom_rhudaur_clan_6" text="Дім Останнього Мосту" />
+    <string id="aom_rhudaur_clan_7" text="Дім Гучної Води" />
+    <string id="aom_rhudaur_clan_8" text="Дім Сірої Річки" />
+    <string id="aom_rhudaur_clan_9" text="Дім Еттенмур" />
+    <string id="aom_rhudaur_desc" text="Рудаур — це гірське королівство старого Арнору, між Сірою Річкою та Гучною Водою. Його дунедайські володарі тримають Кут і вежу Камет Брін і правлять народом пагорбів, які ніколи не любили Захід. Лінія першого короля все ще існує, але його замки холодні, його пагорби повні тролів, а орки гір пильнують кожен перевал." />
+    <string id="aom_rhudaur_female_name_1" text="Ґілвен" />
+    <string id="aom_rhudaur_female_name_10" text="Ілар" />
+    <string id="aom_rhudaur_female_name_11" text="Ловрі" />
+    <string id="aom_rhudaur_female_name_12" text="Маеліс" />
+    <string id="aom_rhudaur_female_name_13" text="Морфудд" />
+    <string id="aom_rhudaur_female_name_14" text="Неста" />
+    <string id="aom_rhudaur_female_name_15" text="Олвен" />
+    <string id="aom_rhudaur_female_name_16" text="Росін" />
+    <string id="aom_rhudaur_female_name_17" text="Серен" />
+    <string id="aom_rhudaur_female_name_18" text="Теґвен" />
+    <string id="aom_rhudaur_female_name_19" text="Андрасте" />
+    <string id="aom_rhudaur_female_name_2" text="Аелін" />
+    <string id="aom_rhudaur_female_name_20" text="Брин'я" />
+    <string id="aom_rhudaur_female_name_21" text="Елунед" />
+    <string id="aom_rhudaur_female_name_22" text="Ґвеніт" />
+    <string id="aom_rhudaur_female_name_23" text="Мірієн" />
+    <string id="aom_rhudaur_female_name_24" text="Ріяйн" />
+    <string id="aom_rhudaur_female_name_3" text="Бранвен" />
+    <string id="aom_rhudaur_female_name_4" text="Керіс" />
+    <string id="aom_rhudaur_female_name_5" text="Ділвен" />
+    <string id="aom_rhudaur_female_name_6" text="Ейрліс" />
+    <string id="aom_rhudaur_female_name_7" text="Ффіон" />
+    <string id="aom_rhudaur_female_name_8" text="Ґленвен" />
+    <string id="aom_rhudaur_female_name_9" text="Геледд" />
+    <string id="aom_rhudaur_male_name_1" text="Белеґорн" />
+    <string id="aom_rhudaur_male_name_10" text="Ґалдрик" />
+    <string id="aom_rhudaur_male_name_11" text="Горлан" />
+    <string id="aom_rhudaur_male_name_12" text="Галдрик" />
+    <string id="aom_rhudaur_male_name_13" text="Гарнот" />
+    <string id="aom_rhudaur_male_name_14" text="Ітрандор" />
+    <string id="aom_rhudaur_male_name_15" text="Келмар" />
+    <string id="aom_rhudaur_male_name_16" text="Лорган" />
+    <string id="aom_rhudaur_male_name_17" text="Мальбор" />
+    <string id="aom_rhudaur_male_name_18" text="Моркгай" />
+    <string id="aom_rhudaur_male_name_19" text="Нетріл" />
+    <string id="aom_rhudaur_male_name_2" text="Амродір" />
+    <string id="aom_rhudaur_male_name_20" text="Ородір" />
+    <string id="aom_rhudaur_male_name_21" text="Пеллам" />
+    <string id="aom_rhudaur_male_name_22" text="Радруїн" />
+    <string id="aom_rhudaur_male_name_23" text="Ростан" />
+    <string id="aom_rhudaur_male_name_24" text="Сарн" />
+    <string id="aom_rhudaur_male_name_25" text="Тальгар" />
+    <string id="aom_rhudaur_male_name_26" text="Торондур" />
+    <string id="aom_rhudaur_male_name_27" text="Улфар" />
+    <string id="aom_rhudaur_male_name_28" text="Варділ" />
+    <string id="aom_rhudaur_male_name_29" text="Вулфрик" />
+    <string id="aom_rhudaur_male_name_3" text="Браннок" />
+    <string id="aom_rhudaur_male_name_30" text="Арнах" />
+    <string id="aom_rhudaur_male_name_31" text="Брин" />
+    <string id="aom_rhudaur_male_name_32" text="Кутрет" />
+    <string id="aom_rhudaur_male_name_33" text="Драуґор" />
+    <string id="aom_rhudaur_male_name_34" text="Еґалрік" />
+    <string id="aom_rhudaur_male_name_35" text="Форнор" />
+    <string id="aom_rhudaur_male_name_36" text="Ґарт" />
+    <string id="aom_rhudaur_male_name_37" text="Гунтор" />
+    <string id="aom_rhudaur_male_name_38" text="Іворн" />
+    <string id="aom_rhudaur_male_name_39" text="Мардок" />
+    <string id="aom_rhudaur_male_name_4" text="Кадорн" />
+    <string id="aom_rhudaur_male_name_40" text="Торґіл" />
+    <string id="aom_rhudaur_male_name_5" text="Корран" />
+    <string id="aom_rhudaur_male_name_6" text="Дерґіл" />
+    <string id="aom_rhudaur_male_name_7" text="Дунггал" />
+    <string id="aom_rhudaur_male_name_8" text="Ередгір" />
+    <string id="aom_rhudaur_male_name_9" text="Фенгар" />
+    <string id="aom_rhudaur_name" text="Рудаур" />
+    <string id="aom_rivendell_clan_1" text="Дім Елронда" />
+    <string id="aom_rivendell_clan_10" text="Дім Ерестора" />
+    <string id="aom_rivendell_clan_11" text="Ламбенґолмор" />
+    <string id="aom_rivendell_clan_12" text="Дім Ліндіру" />
+    <string id="aom_rivendell_clan_13" text="Дім Арвен" />
+    <string id="aom_rivendell_clan_14" text="Дім Гіль-ґалада" />
+    <string id="aom_rivendell_clan_15" text="Дім Кірдана" />
+    <string id="aom_rivendell_clan_2" text="Дім Феанора" />
+    <string id="aom_rivendell_clan_3" text="Дім Фінґолфіна" />
+    <string id="aom_rivendell_clan_4" text="Дім Фінарфіна" />
+    <string id="aom_rivendell_clan_5" text="Дім Тургона" />
+    <string id="aom_rivendell_clan_6" text="Ґвайт-і-Мірдайни" />
+    <string id="aom_rivendell_clan_7" text="Дім Целебримбора" />
+    <string id="aom_rivendell_clan_8" text="Дім Ґілдора" />
+    <string id="aom_rivendell_clan_9" text="Дім Ґлорфіндель" />
+    <string id="aom_rivendell_desc" text="Нолдорські ельфи Рівенділу — мудрий і давній народ, відомий своїми неперевершеними знаннями, мистецтвом і доблестю. Під керівництвом Володаря Елронда вони зберігають красу та перекази Стародавніх Днів у прихованому святилищі Імладрісу. Майстри як меча, так і лука, нолдор поєднують бойову майстерність із грацією та точністю свого роду." />
+    <string id="aom_rivendell_female_name_1" text="Анаріель" />
+    <string id="aom_rivendell_female_name_10" text="Сілвен" />
+    <string id="aom_rivendell_female_name_11" text="Ітрель" />
+    <string id="aom_rivendell_female_name_12" text="Галадвен" />
+    <string id="aom_rivendell_female_name_13" text="Меліна" />
+    <string id="aom_rivendell_female_name_14" text="Суїлвен" />
+    <string id="aom_rivendell_female_name_15" text="Калиндра" />
+    <string id="aom_rivendell_female_name_16" text="Ардіен" />
+    <string id="aom_rivendell_female_name_17" text="Веліндра" />
+    <string id="aom_rivendell_female_name_18" text="Етіріель" />
+    <string id="aom_rivendell_female_name_19" text="Таліель" />
+    <string id="aom_rivendell_female_name_2" text="Еленна" />
+    <string id="aom_rivendell_female_name_20" text="Караніель" />
+    <string id="aom_rivendell_female_name_21" text="Мінлотвен" />
+    <string id="aom_rivendell_female_name_22" text="Аеліріель" />
+    <string id="aom_rivendell_female_name_23" text="Фалінвен" />
+    <string id="aom_rivendell_female_name_24" text="Тіріель" />
+    <string id="aom_rivendell_female_name_25" text="Ідріель" />
+    <string id="aom_rivendell_female_name_26" text="Ельванна" />
+    <string id="aom_rivendell_female_name_27" text="Цирявен" />
+    <string id="aom_rivendell_female_name_28" text="Ліндалвен" />
+    <string id="aom_rivendell_female_name_29" text="Еретіель" />
+    <string id="aom_rivendell_female_name_3" text="Каленвен" />
+    <string id="aom_rivendell_female_name_30" text="Сілмаріель" />
+    <string id="aom_rivendell_female_name_31" text="Ґаладієн" />
+    <string id="aom_rivendell_female_name_32" text="Аелінор" />
+    <string id="aom_rivendell_female_name_33" text="Тальвін" />
+    <string id="aom_rivendell_female_name_34" text="Етірвен" />
+    <string id="aom_rivendell_female_name_35" text="Арвеніель" />
+    <string id="aom_rivendell_female_name_36" text="Суїленна" />
+    <string id="aom_rivendell_female_name_37" text="Нольвін" />
+    <string id="aom_rivendell_female_name_38" text="Татвен" />
+    <string id="aom_rivendell_female_name_39" text="Каліндріель" />
+    <string id="aom_rivendell_female_name_4" text="Німріель" />
+    <string id="aom_rivendell_female_name_40" text="Ітріель" />
+    <string id="aom_rivendell_female_name_41" text="Вельвен" />
+    <string id="aom_rivendell_female_name_42" text="Аелінна" />
+    <string id="aom_rivendell_female_name_43" text="Фалініель" />
+    <string id="aom_rivendell_female_name_44" text="Ерель" />
+    <string id="aom_rivendell_female_name_45" text="Каріель" />
+    <string id="aom_rivendell_female_name_46" text="Лотханна" />
+    <string id="aom_rivendell_female_name_47" text="Еларіель" />
+    <string id="aom_rivendell_female_name_48" text="Ґальвін" />
+    <string id="aom_rivendell_female_name_49" text="Німіндіель" />
+    <string id="aom_rivendell_female_name_5" text="Татріель" />
+    <string id="aom_rivendell_female_name_50" text="Сільваріель" />
+    <string id="aom_rivendell_female_name_6" text="Амаріель" />
+    <string id="aom_rivendell_female_name_7" text="Вальвен" />
+    <string id="aom_rivendell_female_name_8" text="Еларіель" />
+    <string id="aom_rivendell_female_name_9" text="Лотіріель" />
+    <string id="aom_rivendell_male_name_1" text="Каленіон" />
+    <string id="aom_rivendell_male_name_10" text="Ородін" />
+    <string id="aom_rivendell_male_name_11" text="Аеґлір" />
+    <string id="aom_rivendell_male_name_12" text="Етіріон" />
+    <string id="aom_rivendell_male_name_13" text="Анаріон" />
+    <string id="aom_rivendell_male_name_14" text="Целегір" />
+    <string id="aom_rivendell_male_name_15" text="Фалінор" />
+    <string id="aom_rivendell_male_name_16" text="Елродір" />
+    <string id="aom_rivendell_male_name_17" text="Арадіон" />
+    <string id="aom_rivendell_male_name_18" text="Воренділ" />
+    <string id="aom_rivendell_male_name_19" text="Меліанар" />
+    <string id="aom_rivendell_male_name_2" text="Ерелліон" />
+    <string id="aom_rivendell_male_name_20" text="Татрін" />
+    <string id="aom_rivendell_male_name_21" text="Ґаліон" />
+    <string id="aom_rivendell_male_name_22" text="Еледір" />
+    <string id="aom_rivendell_male_name_23" text="Марділ" />
+    <string id="aom_rivendell_male_name_24" text="Сілонар" />
+    <string id="aom_rivendell_male_name_25" text="Німлотонон" />
+    <string id="aom_rivendell_male_name_26" text="Циріандір" />
+    <string id="aom_rivendell_male_name_27" text="Артон" />
+    <string id="aom_rivendell_male_name_28" text="Елміріон" />
+    <string id="aom_rivendell_male_name_29" text="Карадіон" />
+    <string id="aom_rivendell_male_name_3" text="Амаріон" />
+    <string id="aom_rivendell_male_name_30" text="Фінгалор" />
+    <string id="aom_rivendell_male_name_31" text="Ерендур" />
+    <string id="aom_rivendell_male_name_32" text="Тіріон" />
+    <string id="aom_rivendell_male_name_33" text="Веландор" />
+    <string id="aom_rivendell_male_name_34" text="Алатіон" />
+    <string id="aom_rivendell_male_name_35" text="Міррандір" />
+    <string id="aom_rivendell_male_name_36" text="Ґалдоріон" />
+    <string id="aom_rivendell_male_name_37" text="Лотонанор" />
+    <string id="aom_rivendell_male_name_38" text="Тірандір" />
+    <string id="aom_rivendell_male_name_39" text="Ереглін" />
+    <string id="aom_rivendell_male_name_4" text="Ноліндір" />
+    <string id="aom_rivendell_male_name_40" text="Таладір" />
+    <string id="aom_rivendell_male_name_41" text="Анаріndor" />
+    <string id="aom_rivendell_male_name_42" text="Калінор" />
+    <string id="aom_rivendell_male_name_43" text="Суілон" />
+    <string id="aom_rivendell_male_name_44" text="Еларіон" />
+    <string id="aom_rivendell_male_name_45" text="Рілліон" />
+    <string id="aom_rivendell_male_name_46" text="Талорін" />
+    <string id="aom_rivendell_male_name_47" text="Веланор" />
+    <string id="aom_rivendell_male_name_48" text="Катанор" />
+    <string id="aom_rivendell_male_name_49" text="Араніон" />
+    <string id="aom_rivendell_male_name_5" text="Таліон" />
+    <string id="aom_rivendell_male_name_50" text="Латіон" />
+    <string id="aom_rivendell_male_name_51" text="Маедрос" />
+    <string id="aom_rivendell_male_name_52" text="Маґлор" />
+    <string id="aom_rivendell_male_name_53" text="Куруфін" />
+    <string id="aom_rivendell_male_name_54" text="Карантір" />
+    <string id="aom_rivendell_male_name_55" text="Целегорм" />
+    <string id="aom_rivendell_male_name_56" text="Амрас" />
+    <string id="aom_rivendell_male_name_57" text="Амрод" />
+    <string id="aom_rivendell_male_name_58" text="Фінве" />
+    <string id="aom_rivendell_male_name_59" text="Феанор" />
+    <string id="aom_rivendell_male_name_6" text="Ліндір" />
+    <string id="aom_rivendell_male_name_7" text="Сараніон" />
+    <string id="aom_rivendell_male_name_8" text="Ітраліон" />
+    <string id="aom_rivendell_male_name_9" text="Валенділ" />
+    <string id="aom_rivendell_name" text="Ельфи нолдорів" />
+    <string id="aom_shaghana_clan_1" text="Езаркія" />
+    <string id="aom_shaghana_clan_2" text="Кумара́кніс" />
+    <string id="aom_shaghana_clan_3" text="Тайїмака" />
+    <string id="aom_shaghana_clan_4" text="Заякнурі" />
+    <string id="aom_shaghana_clan_5" text="Селаркес" />
+    <string id="aom_shaghana_clan_6" text="Узареш" />
+    <string id="aom_shaghana_clan_7" text="Аларанін" />
+    <string id="aom_shaghana_clan_8" text="Бануґанд" />
+    <string id="aom_shaghana_clan_9" text="Акамес" />
+    <string id="aom_shaghana_female_name_1" text="Заркха" />
+    <string id="aom_shaghana_female_name_10" text="Заріма" />
+    <string id="aom_shaghana_female_name_11" text="Халіма" />
+    <string id="aom_shaghana_female_name_12" text="Фаділа" />
+    <string id="aom_shaghana_female_name_13" text="Назіра" />
+    <string id="aom_shaghana_female_name_14" text="Саміра" />
+    <string id="aom_shaghana_female_name_15" text="Рахіма" />
+    <string id="aom_shaghana_female_name_16" text="Таніра" />
+    <string id="aom_shaghana_female_name_17" text="Марзука" />
+    <string id="aom_shaghana_female_name_18" text="Зулфа" />
+    <string id="aom_shaghana_female_name_19" text="Юсра" />
+    <string id="aom_shaghana_female_name_2" text="Тасіра" />
+    <string id="aom_shaghana_female_name_20" text="Халіда" />
+    <string id="aom_shaghana_female_name_21" text="Ташіма" />
+    <string id="aom_shaghana_female_name_22" text="Бакіра" />
+    <string id="aom_shaghana_female_name_23" text="Назіма" />
+    <string id="aom_shaghana_female_name_24" text="Саміха" />
+    <string id="aom_shaghana_female_name_25" text="Джаліла" />
+    <string id="aom_shaghana_female_name_26" text="Разіна" />
+    <string id="aom_shaghana_female_name_27" text="Каріма" />
+    <string id="aom_shaghana_female_name_28" text="Шальгун" />
+    <string id="aom_shaghana_female_name_29" text="Ясміра" />
+    <string id="aom_shaghana_female_name_3" text="Накіма" />
+    <string id="aom_shaghana_female_name_30" text="Зафіра" />
+    <string id="aom_shaghana_female_name_4" text="Саліма" />
+    <string id="aom_shaghana_female_name_5" text="Язіра" />
+    <string id="aom_shaghana_female_name_6" text="Марза" />
+    <string id="aom_shaghana_female_name_7" text="Джаліла" />
+    <string id="aom_shaghana_female_name_8" text="Рашіма" />
+    <string id="aom_shaghana_female_name_9" text="Хадра" />
+    <string id="aom_shaghana_male_name_1" text="Заркан" />
+    <string id="aom_shaghana_male_name_10" text="Галуз" />
+    <string id="aom_shaghana_male_name_11" text="Фарун" />
+    <string id="aom_shaghana_male_name_12" text="Язур" />
+    <string id="aom_shaghana_male_name_13" text="Ташім" />
+    <string id="aom_shaghana_male_name_14" text="Бакрім" />
+    <string id="aom_shaghana_male_name_15" text="Зулхан" />
+    <string id="aom_shaghana_male_name_16" text="Намір" />
+    <string id="aom_shaghana_male_name_17" text="Рашун" />
+    <string id="aom_shaghana_male_name_18" text="Кареем" />
+    <string id="aom_shaghana_male_name_19" text="Мазхар" />
+    <string id="aom_shaghana_male_name_2" text="Рахім" />
+    <string id="aom_shaghana_male_name_20" text="Тарек" />
+    <string id="aom_shaghana_male_name_21" text="Салуз" />
+    <string id="aom_shaghana_male_name_22" text="Юсуф" />
+    <string id="aom_shaghana_male_name_23" text="Зафар" />
+    <string id="aom_shaghana_male_name_24" text="Хакеен" />
+    <string id="aom_shaghana_male_name_25" text="Мурак" />
+    <string id="aom_shaghana_male_name_26" text="Тарзан" />
+    <string id="aom_shaghana_male_name_27" text="Ядім" />
+    <string id="aom_shaghana_male_name_28" text="Кармаз" />
+    <string id="aom_shaghana_male_name_29" text="Шальун" />
+    <string id="aom_shaghana_male_name_3" text="Тадеен" />
+    <string id="aom_shaghana_male_name_30" text="Рахім" />
+    <string id="aom_shaghana_male_name_4" text="Марзук" />
+    <string id="aom_shaghana_male_name_5" text="Нахель" />
+    <string id="aom_shaghana_male_name_6" text="Джалім" />
+    <string id="aom_shaghana_male_name_7" text="Азрак" />
+    <string id="aom_shaghana_male_name_8" text="Самір" />
+    <string id="aom_shaghana_male_name_9" text="Казан" />
+    <string id="aom_southrhovanion_clan_1" text="Дім володарів курганів" />
+    <string id="aom_southrhovanion_clan_10" text="Дім Старої лісової дороги" />
+    <string id="aom_southrhovanion_clan_11" text="Народ Коричневих земель" />
+    <string id="aom_southrhovanion_clan_12" text="Вартові Даґораду" />
+    <string id="aom_southrhovanion_clan_2" text="Вершники Східної затоки" />
+    <string id="aom_southrhovanion_clan_3" text="Конярі рівнин" />
+    <string id="aom_southrhovanion_clan_4" text="Народ Південних схилів" />
+    <string id="aom_southrhovanion_clan_5" text="Дім розбивачів возів" />
+    <string id="aom_southrhovanion_clan_6" text="Списники брідів" />
+    <string id="aom_southrhovanion_clan_7" text="Дім білих кобил" />
+    <string id="aom_southrhovanion_clan_8" text="Охоронці кінних полів" />
+    <string id="aom_southrhovanion_clan_9" text="Вершники Селдуїну" />
+    <string id="aom_southrhovanion_desc" text="Північні люди Південного Рованіону їздять широкими рівнинами між південними схилами Морок-лісу та Коричневими землями, вільний народ конярів, які вважають еотед з півночі своїми родичами. Їхні батьки були володарями північних людей за днів старих королів, і кургани тих королів досі стоять на луках. Двічі вайнрайдери вийшли зі Сходу з возами та вогнем і розбили їх, а вершники рівнин цього не забули." />
+    <string id="aom_southrhovanion_female_name_1" text="Відугільда" />
+    <string id="aom_southrhovanion_female_name_10" text="Ансавінта" />
+    <string id="aom_southrhovanion_female_name_11" text="Сіґігільда" />
+    <string id="aom_southrhovanion_female_name_12" text="Ґайзагільдо" />
+    <string id="aom_southrhovanion_female_name_13" text="Вульфагільда" />
+    <string id="aom_southrhovanion_female_name_14" text="Атальґунда" />
+    <string id="aom_southrhovanion_female_name_15" text="Фрітувара" />
+    <string id="aom_southrhovanion_female_name_16" text="Гар'ягільдо" />
+    <string id="aom_southrhovanion_female_name_17" text="Ґунтивінта" />
+    <string id="aom_southrhovanion_female_name_18" text="Тіудавара" />
+    <string id="aom_southrhovanion_female_name_19" text="Аустрагільда" />
+    <string id="aom_southrhovanion_female_name_2" text="Маргавінта" />
+    <string id="aom_southrhovanion_female_name_20" text="Сунджавінта" />
+    <string id="aom_southrhovanion_female_name_21" text="Свінтахільда" />
+    <string id="aom_southrhovanion_female_name_22" text="Відурада" />
+    <string id="aom_southrhovanion_female_name_23" text="Маргамаві" />
+    <string id="aom_southrhovanion_female_name_24" text="Ерманаберґа" />
+    <string id="aom_southrhovanion_female_name_3" text="Маргільдо" />
+    <string id="aom_southrhovanion_female_name_4" text="Фортівінта" />
+    <string id="aom_southrhovanion_female_name_5" text="Гродаґунда" />
+    <string id="aom_southrhovanion_female_name_6" text="Ерманагільда" />
+    <string id="aom_southrhovanion_female_name_7" text="Айвіґунда" />
+    <string id="aom_southrhovanion_female_name_8" text="Ґайзавінта" />
+    <string id="aom_southrhovanion_female_name_9" text="Бальтігільдо" />
+    <string id="aom_southrhovanion_male_name_1" text="Відурік" />
+    <string id="aom_southrhovanion_male_name_10" text="Фортагаст" />
+    <string id="aom_southrhovanion_male_name_11" text="Гродамунд" />
+    <string id="aom_southrhovanion_male_name_12" text="Гродарік" />
+    <string id="aom_southrhovanion_male_name_13" text="Ерманагаст" />
+    <string id="aom_southrhovanion_male_name_14" text="Ерманаммунд" />
+    <string id="aom_southrhovanion_male_name_15" text="Айварік" />
+    <string id="aom_southrhovanion_male_name_16" text="Айвульф" />
+    <string id="aom_southrhovanion_male_name_17" text="Гайсамунд" />
+    <string id="aom_southrhovanion_male_name_18" text="Гайсарік" />
+    <string id="aom_southrhovanion_male_name_19" text="Бальтамар" />
+    <string id="aom_southrhovanion_male_name_2" text="Відухарі" />
+    <string id="aom_southrhovanion_male_name_20" text="Бальтульф" />
+    <string id="aom_southrhovanion_male_name_21" text="Ансамар" />
+    <string id="aom_southrhovanion_male_name_22" text="Ансульф" />
+    <string id="aom_southrhovanion_male_name_23" text="Сіґівіні" />
+    <string id="aom_southrhovanion_male_name_24" text="Сіґірік" />
+    <string id="aom_southrhovanion_male_name_25" text="Гільдімар" />
+    <string id="aom_southrhovanion_male_name_26" text="Гільдівіні" />
+    <string id="aom_southrhovanion_male_name_27" text="Вульфамунд" />
+    <string id="aom_southrhovanion_male_name_28" text="Вульфарік" />
+    <string id="aom_southrhovanion_male_name_29" text="Атальвіні" />
+    <string id="aom_southrhovanion_male_name_3" text="Відумунд" />
+    <string id="aom_southrhovanion_male_name_30" text="Атальгаст" />
+    <string id="aom_southrhovanion_male_name_31" text="Фрітумар" />
+    <string id="aom_southrhovanion_male_name_32" text="Фрітувіні" />
+    <string id="aom_southrhovanion_male_name_33" text="Гарджамунд" />
+    <string id="aom_southrhovanion_male_name_34" text="Гарджарік" />
+    <string id="aom_southrhovanion_male_name_35" text="Ґунтамар" />
+    <string id="aom_southrhovanion_male_name_36" text="Ґунтувіні" />
+    <string id="aom_southrhovanion_male_name_37" text="Тіудавіні" />
+    <string id="aom_southrhovanion_male_name_38" text="Аустровіні" />
+    <string id="aom_southrhovanion_male_name_39" text="Сунджамар" />
+    <string id="aom_southrhovanion_male_name_4" text="Відугаст" />
+    <string id="aom_southrhovanion_male_name_40" text="Свінтамар" />
+    <string id="aom_southrhovanion_male_name_5" text="Мархамунд" />
+    <string id="aom_southrhovanion_male_name_6" text="Мархагаст" />
+    <string id="aom_southrhovanion_male_name_7" text="Мархарік" />
+    <string id="aom_southrhovanion_male_name_8" text="Мархульф" />
+    <string id="aom_southrhovanion_male_name_9" text="Фортарі" />
+    <string id="aom_southrhovanion_name" text="Рованіонці з північних земель" />
+    <string id="aom_umbar_clan_1" text="Чорнопарусний флот" />
+    <string id="aom_umbar_clan_10" text="Південна коаліція" />
+    <string id="aom_umbar_clan_11" text="Клан Морських Вовків" />
+    <string id="aom_umbar_clan_12" text="Розбійники Затоки Бельфаласу" />
+    <string id="aom_umbar_clan_13" text="Вигнанці Пеларґіру" />
+    <string id="aom_umbar_clan_14" text="Кара Дол Амроту" />
+    <string id="aom_umbar_clan_15" text="Клан Владик Вітру" />
+    <string id="aom_umbar_clan_2" text="Братство Корсарів" />
+    <string id="aom_umbar_clan_3" text="Сини Кастаміра" />
+    <string id="aom_umbar_clan_4" text="Союзники Гарадримів" />
+    <string id="aom_umbar_clan_5" text="Змієва Варта" />
+    <string id="aom_umbar_clan_6" text="Владики Бурі" />
+    <string id="aom_umbar_clan_7" text="Розбійники Червоної Хвилі" />
+    <string id="aom_umbar_clan_8" text="Варта Гавані" />
+    <string id="aom_umbar_clan_9" text="Темні Нуменорці" />
+    <string id="aom_umbar_desc" text="Люди Умбару — морські воїни та корсари, володарі морів на південь від Ґондору. Походять з нуменорських вигнанців і відомі своєю хитрістю та жорстокістю в бою. Під чорними вітрилами їхні флотилі грабують узбережжя, вселяючи жах у серця ворогів. Хоч вони й віддані Саурону, корсари Умбару — незалежні воїни, які цінують силу та хитрість понад усе." />
+    <string id="aom_umbar_female_name_1" text="Селара" />
+    <string id="aom_umbar_female_name_10" text="Каліма" />
+    <string id="aom_umbar_female_name_11" text="Ашна" />
+    <string id="aom_umbar_female_name_12" text="Даріра" />
+    <string id="aom_umbar_female_name_13" text="Заріна" />
+    <string id="aom_umbar_female_name_14" text="Фахіра" />
+    <string id="aom_umbar_female_name_15" text="Балія" />
+    <string id="aom_umbar_female_name_16" text="Суліна" />
+    <string id="aom_umbar_female_name_17" text="Мордіра" />
+    <string id="aom_umbar_female_name_18" text="Зулфара" />
+    <string id="aom_umbar_female_name_19" text="Азрія" />
+    <string id="aom_umbar_female_name_2" text="Вазрах" />
+    <string id="aom_umbar_female_name_20" text="Гаріма" />
+    <string id="aom_umbar_female_name_21" text="Ральміра" />
+    <string id="aom_umbar_female_name_22" text="Тазіра" />
+    <string id="aom_umbar_female_name_23" text="Гавіна" />
+    <string id="aom_umbar_female_name_24" text="Зоріна" />
+    <string id="aom_umbar_female_name_25" text="Малая" />
+    <string id="aom_umbar_female_name_26" text="Вотіра" />
+    <string id="aom_umbar_female_name_27" text="Араміра" />
+    <string id="aom_umbar_female_name_28" text="Назірах" />
+    <string id="aom_umbar_female_name_29" text="Селіна" />
+    <string id="aom_umbar_female_name_3" text="Ранія" />
+    <string id="aom_umbar_female_name_30" text="Тазіна" />
+    <string id="aom_umbar_female_name_31" text="Йорана" />
+    <string id="aom_umbar_female_name_32" text="Базіра" />
+    <string id="aom_umbar_female_name_33" text="Гарад'я" />
+    <string id="aom_umbar_female_name_34" text="Шазіра" />
+    <string id="aom_umbar_female_name_35" text="Зафіна" />
+    <string id="aom_umbar_female_name_36" text="Кальзіра" />
+    <string id="aom_umbar_female_name_37" text="Раміна" />
+    <string id="aom_umbar_female_name_38" text="Тарнія" />
+    <string id="aom_umbar_female_name_39" text="Віріна" />
+    <string id="aom_umbar_female_name_4" text="Захара" />
+    <string id="aom_umbar_female_name_40" text="Дорня" />
+    <string id="aom_umbar_female_name_41" text="Марзіла" />
+    <string id="aom_umbar_female_name_42" text="Азрія" />
+    <string id="aom_umbar_female_name_43" text="Сельзіра" />
+    <string id="aom_umbar_female_name_44" text="Зулфара" />
+    <string id="aom_umbar_female_name_45" text="Назхра" />
+    <string id="aom_umbar_female_name_46" text="Рахзара" />
+    <string id="aom_umbar_female_name_47" text="Тальзіра" />
+    <string id="aom_umbar_female_name_48" text="Бардіна" />
+    <string id="aom_umbar_female_name_49" text="Йорвая" />
+    <string id="aom_umbar_female_name_5" text="Маліра" />
+    <string id="aom_umbar_female_name_50" text="Аракара" />
+    <string id="aom_umbar_female_name_6" text="Тазія" />
+    <string id="aom_umbar_female_name_7" text="Йоріна" />
+    <string id="aom_umbar_female_name_8" text="Рахзірах" />
+    <string id="aom_umbar_female_name_9" text="Назіра" />
+    <string id="aom_umbar_male_name_1" text="Харельда" />
+    <string id="aom_umbar_male_name_10" text="Халім" />
+    <string id="aom_umbar_male_name_11" text="Ашкар" />
+    <string id="aom_umbar_male_name_12" text="Даріон" />
+    <string id="aom_umbar_male_name_13" text="Зарит" />
+    <string id="aom_umbar_male_name_14" text="Фарім" />
+    <string id="aom_umbar_male_name_15" text="Багран" />
+    <string id="aom_umbar_male_name_16" text="Сульдір" />
+    <string id="aom_umbar_male_name_17" text="Мордах" />
+    <string id="aom_umbar_male_name_18" text="Зулфар" />
+    <string id="aom_umbar_male_name_19" text="Азрак" />
+    <string id="aom_umbar_male_name_2" text="Вардун" />
+    <string id="aom_umbar_male_name_20" text="Гарум" />
+    <string id="aom_umbar_male_name_21" text="Рамліс" />
+    <string id="aom_umbar_male_name_22" text="Тарніс" />
+    <string id="aom_umbar_male_name_23" text="Гаврім" />
+    <string id="aom_umbar_male_name_24" text="Зорін" />
+    <string id="aom_umbar_male_name_25" text="Мальрід" />
+    <string id="aom_umbar_male_name_26" text="Вотгар" />
+    <string id="aom_umbar_male_name_27" text="Арамдір" />
+    <string id="aom_umbar_male_name_28" text="Назар" />
+    <string id="aom_umbar_male_name_29" text="Сельрад" />
+    <string id="aom_umbar_male_name_3" text="Рашид" />
+    <string id="aom_umbar_male_name_30" text="Тазрін" />
+    <string id="aom_umbar_male_name_31" text="Йорхад" />
+    <string id="aom_umbar_male_name_32" text="Базрін" />
+    <string id="aom_umbar_male_name_33" text="Гарадрім" />
+    <string id="aom_umbar_male_name_34" text="Шазур" />
+    <string id="aom_umbar_male_name_35" text="Зафріт" />
+    <string id="aom_umbar_male_name_36" text="Калзар" />
+    <string id="aom_umbar_male_name_37" text="Рамір" />
+    <string id="aom_umbar_male_name_38" text="Тарнід" />
+    <string id="aom_umbar_male_name_39" text="Вірдак" />
+    <string id="aom_umbar_male_name_4" text="Зараш" />
+    <string id="aom_umbar_male_name_40" text="Дорнак" />
+    <string id="aom_umbar_male_name_41" text="Марзун" />
+    <string id="aom_umbar_male_name_42" text="Азріл" />
+    <string id="aom_umbar_male_name_43" text="Селькар" />
+    <string id="aom_umbar_male_name_44" text="Зулрін" />
+    <string id="aom_umbar_male_name_45" text="Назрах" />
+    <string id="aom_umbar_male_name_46" text="Рахзір" />
+    <string id="aom_umbar_male_name_47" text="Талмір" />
+    <string id="aom_umbar_male_name_48" text="Бардум" />
+    <string id="aom_umbar_male_name_49" text="Йорвім" />
+    <string id="aom_umbar_male_name_5" text="Малькір" />
+    <string id="aom_umbar_male_name_50" text="Араказ" />
+    <string id="aom_umbar_male_name_6" text="Таразін" />
+    <string id="aom_umbar_male_name_7" text="Йорвін" />
+    <string id="aom_umbar_male_name_8" text="Рохзар" />
+    <string id="aom_umbar_male_name_9" text="Назрін" />
+    <string id="aom_umbar_name" text="Умбар" />
+  </strings>
+</base>

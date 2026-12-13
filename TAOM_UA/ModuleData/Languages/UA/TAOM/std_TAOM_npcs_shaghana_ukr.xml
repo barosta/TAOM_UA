@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_sh_headman_1" text="Староста села Шагани" />
+    <string id="aom_sh_headman_2" text="Старійшина старости Шагани" />
+    <string id="aom_sh_headman_3" text="Старійшина села Шагани" />
+    <string id="aom_sh_notable_0" text="Хитрий торговець із Шаган" />
+    <string id="aom_sh_notable_0b" text="Торговець спеціями з Шаган" />
+    <string id="aom_sh_notable_1" text="Власник каравану з Шаган" />
+    <string id="aom_sh_notable_10" text="Кримінальний авторитет із Шаган" />
+    <string id="aom_sh_notable_11" text="Бос нападників із Шаган" />
+    <string id="aom_sh_notable_12" text="Вуличний бос з Шаган" />
+    <string id="aom_sh_notable_13" text="Торговець чорного ринку з Шаган" />
+    <string id="aom_sh_notable_1b" text="Купець зі східних степів" />
+    <string id="aom_sh_notable_2" text="Торговець шовком із Шаган" />
+    <string id="aom_sh_notable_21" text="Землевласник з Шаган" />
+    <string id="aom_sh_notable_22" text="Господар худоби з Шаган" />
+    <string id="aom_sh_notable_2b" text="Торговець зі степів Гараду" />
+    <string id="aom_sh_notable_3" text="Міняйло грошей із Шаган" />
+    <string id="aom_sh_notable_3b" text="Посередник східних товарів" />
+    <string id="aom_sh_notable_4" text="Господар базару з Шаган" />
+    <string id="aom_sh_notable_4b" text="Підступний торговець із Шаган" />
+    <string id="aom_sh_notable_5" text="Сонцепоклонник із Шаган" />
+    <string id="aom_sh_notable_6" text="Старійшина племені з Шаган" />
+    <string id="aom_sh_notable_7" text="Бережець традицій Шагани" />
+    <string id="aom_sh_notable_8" text="Металург із Шаган" />
+    <string id="aom_sh_notable_9" text="Зброяр з Шаган" />
+    <string id="aom_sh_notable_gl1" text="Виконавець волі з Шаган" />
+    <string id="aom_sh_notable_gl4" text="Ватажок банди з Шаган" />
+    <string id="aom_shaghana_lord_1" text="Сміливий вождь Шагани" />
+    <string id="aom_shaghana_lord_2" text="Обережний вождь Шагани" />
+  </strings>
+</base>

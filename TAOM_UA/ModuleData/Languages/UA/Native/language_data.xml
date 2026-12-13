@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Українська" name="Українська" supported_iso="ua,ukr,ua-ua" subtitle_extension="ua" text_processor="TaleWorlds.Localization.TextProcessor.LanguageProcessors.UkrainianTextProcessor" under_development="false">
+  <LanguageFile xml_path="UA/Native/std_common_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_crafting_pieces_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_functions_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_global_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_item_modifiers_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_module_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_mpbadges_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_mpcharacters_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_mpclassdivisions_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_mpitems_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_multiplayer_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_native_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_photo_mode_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_siegeengines_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_Core_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_MountAndBlade_GauntletUI_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_MountAndBlade_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_MountAndBlade_View_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_MountAndBlade_ViewModelCollection_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_PlatformService_Epic_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_PlatformService_GDK_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/std_TaleWorlds_PlatformService_PS_ukr.xml" />
+  <LanguageFile xml_path="UA/Native/NoTranslation/std_consoles_xml_ukr.xml" />
+</LanguageData>

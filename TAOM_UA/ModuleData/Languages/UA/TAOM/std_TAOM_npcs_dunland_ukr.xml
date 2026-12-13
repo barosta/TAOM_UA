@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dn_arena" text="Борець на арені" />
+    <string id="aom_dn_armed_trader" text="Збройний торговець Дунланду" />
+    <string id="aom_dn_armorer" text="Зброяр" />
+    <string id="aom_dn_barber" text="Цирульник" />
+    <string id="aom_dn_beggar" text="Жебрак" />
+    <string id="aom_dn_blacksmith" text="Коваль" />
+    <string id="aom_dn_caravan_guard" text="Вартовий каравану Дунланду" />
+    <string id="aom_dn_caravan_master" text="Керівник каравану Дунланду" />
+    <string id="aom_dn_dancer" text="Танцюрист" />
+    <string id="aom_dn_female_beggar" text="Жебрак" />
+    <string id="aom_dn_gamehost" text="Господар гри" />
+    <string id="aom_dn_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_dn_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_dn_guard" text="Вартовий" />
+    <string id="aom_dn_headman_1" text="Гордий голова клану дунлендінгів" />
+    <string id="aom_dn_headman_2" text="Обережний голова клану" />
+    <string id="aom_dn_headman_3" text="Хитрий голова пагорб'янина" />
+    <string id="aom_dn_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_dn_merchant" text="Торговець" />
+    <string id="aom_dn_musician" text="Музикант" />
+    <string id="aom_dn_notable_0" text="Кмітливий торговець з гір" />
+    <string id="aom_dn_notable_0b" text="Підступний дунлендінгський торгівець" />
+    <string id="aom_dn_notable_1" text="Жорстокий торговець клану" />
+    <string id="aom_dn_notable_10" text="Кпинівний голова банди пагорб'янина" />
+    <string id="aom_dn_notable_11" text="Брутальний дунлендінгський примушувач" />
+    <string id="aom_dn_notable_12" text="Хитрий дунлендінгський контрабандист" />
+    <string id="aom_dn_notable_13" text="Погрозливий голова банди клану" />
+    <string id="aom_dn_notable_1b" text="Торговець з гір із холодним поглядом" />
+    <string id="aom_dn_notable_2" text="Тихий дунлендінгський торговець" />
+    <string id="aom_dn_notable_21" text="Змучений часом землевласник з гір" />
+    <string id="aom_dn_notable_22" text="Шанований старійшина дунлендінгів" />
+    <string id="aom_dn_notable_2b" text="Обережний постачальник з гір" />
+    <string id="aom_dn_notable_3" text="Дунлендінгський торговець, що зробив себе сам" />
+    <string id="aom_dn_notable_3b" text="Веселий торговець з гір" />
+    <string id="aom_dn_notable_4" text="Досвідчений клановий торговець гострим язиком." />
+    <string id="aom_dn_notable_4b" text="Хитрий дунландський купець." />
+    <string id="aom_dn_notable_5" text="Дикий проповідник з гір." />
+    <string id="aom_dn_notable_6" text="Суворий старійшина дунландців." />
+    <string id="aom_dn_notable_7" text="Знавець стежок Дунланду." />
+    <string id="aom_dn_notable_8" text="Буркотливий дунландський коваль." />
+    <string id="aom_dn_notable_9" text="Вправний гірський майстер." />
+    <string id="aom_dn_notable_gl1" text="Підступний ватажок клану." />
+    <string id="aom_dn_notable_gl4" text="Дикий головоріз з гір." />
+    <string id="aom_dn_practice_1" text="Боєць для тренування" />
+    <string id="aom_dn_practice_2" text="Боєць для тренування" />
+    <string id="aom_dn_practice_3" text="Боєць для тренування" />
+    <string id="aom_dn_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_dn_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_dn_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_dn_shop_worker" text="Працівник крамниці" />
+    <string id="aom_dn_tavern_wench" text="Тавернянка" />
+    <string id="aom_dn_tavernkeeper" text="Господар таверни" />
+    <string id="aom_dn_townsman" text="Міщанин" />
+    <string id="aom_dn_townsman_child" text="Міщанин" />
+    <string id="aom_dn_townsman_infant" text="Міщанин" />
+    <string id="aom_dn_townsman_teen" text="Міщанин" />
+    <string id="aom_dn_townswoman" text="Міщанка" />
+    <string id="aom_dn_townswoman_child" text="Міщанка" />
+    <string id="aom_dn_townswoman_infant" text="Міщанка" />
+    <string id="aom_dn_townswoman_teen" text="Міщанка" />
+    <string id="aom_dn_vet_caravan_guard" text="Ветерани-охоронці караванів Дунланду." />
+    <string id="aom_dn_village_woman" text="Селючка" />
+    <string id="aom_dn_village_woman_child" text="Дитина села" />
+    <string id="aom_dn_village_woman_teen" text="Підліток із села" />
+    <string id="aom_dn_villager" text="Селянин" />
+    <string id="aom_dn_villager_child" text="Дитина села" />
+    <string id="aom_dn_villager_teen" text="Підліток із села" />
+    <string id="aom_dn_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

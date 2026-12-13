@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dor_arena" text="Борець на арені" />
+    <string id="aom_dor_armed_trader" text="Збройний торговець Дорвініону" />
+    <string id="aom_dor_armorer" text="Зброяр" />
+    <string id="aom_dor_barber" text="Цирульник" />
+    <string id="aom_dor_beggar" text="Жебрак" />
+    <string id="aom_dor_blacksmith" text="Коваль" />
+    <string id="aom_dor_caravan_guard" text="Охоронець каравану Дорвініону" />
+    <string id="aom_dor_caravan_master" text="Караван-майстер Дорвініону" />
+    <string id="aom_dor_dancer" text="Танцюрист" />
+    <string id="aom_dor_edu_1" text="Юнак з Дорвініону" />
+    <string id="aom_dor_edu_2" text="Юнак з Дорвініону" />
+    <string id="aom_dor_edu_3" text="Юнак з Дорвініону" />
+    <string id="aom_dor_edu_4" text="Юнак з Дорвініону" />
+    <string id="aom_dor_edu_5" text="Юнак з Дорвініону" />
+    <string id="aom_dor_edu_6" text="Юнак з Дорвініону" />
+    <string id="aom_dor_female_beggar" text="Жебрак" />
+    <string id="aom_dor_gamehost" text="Господар гри" />
+    <string id="aom_dor_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_dor_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_dor_guard" text="Вартовий" />
+    <string id="aom_dor_headman_1" text="Непохитний голова громади Дорвініону" />
+    <string id="aom_dor_headman_2" text="Обережний голова громади Дорвініону" />
+    <string id="aom_dor_headman_3" text="Кмітливий голова громади Дорвініону" />
+    <string id="aom_dor_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_dor_merchant" text="Торговець" />
+    <string id="aom_dor_musician" text="Музикант" />
+    <string id="aom_dor_notable_0" text="Обережний торговець з Дорвініону" />
+    <string id="aom_dor_notable_0b" text="Досвідчений річковий купець" />
+    <string id="aom_dor_notable_1" text="Безжальний хутроторговець з Дорвініону" />
+    <string id="aom_dor_notable_10" text="Зловтішний розбійник з Дорвініону" />
+    <string id="aom_dor_notable_11" text="Грізний примусник з Дорвініону" />
+    <string id="aom_dor_notable_12" text="Хитрий контрабандист з Дорвініону" />
+    <string id="aom_dor_notable_13" text="Похмурий річковий інтриган" />
+    <string id="aom_dor_notable_1b" text="Безпристрасний купець з Дорвініону" />
+    <string id="aom_dor_notable_2" text="Торговець коштовним камінням з Дорвініону" />
+    <string id="aom_dor_notable_21" text="Змучений землевласник з Дорвініону" />
+    <string id="aom_dor_notable_22" text="Приємний старійшина Дорвініону" />
+    <string id="aom_dor_notable_2b" text="Мудрий купець з Дорвініону" />
+    <string id="aom_dor_notable_3" text="Саморобний купець з Дорвініону" />
+    <string id="aom_dor_notable_3b" text="Веселий річковий купець" />
+    <string id="aom_dor_notable_4" text="Кмітливий купець з Дорвініону" />
+    <string id="aom_dor_notable_4b" text="Підступний купець з Дорвініону" />
+    <string id="aom_dor_notable_5" text="Відданий старійшина Дорвініону" />
+    <string id="aom_dor_notable_6" text="Суворий хранитель знань з Дорвініону" />
+    <string id="aom_dor_notable_7" text="Хранитель традицій Дорвініону" />
+    <string id="aom_dor_notable_8" text="Вправний дорвінійський коваль" />
+    <string id="aom_dor_notable_9" text="Обдарований дорвінійський майстер" />
+    <string id="aom_dor_notable_gl1" text="Сміливий ватажок на березі річки" />
+    <string id="aom_dor_notable_gl4" text="Безжальний дорвінійський головоріз" />
+    <string id="aom_dor_practice_1" text="Боєць для тренування" />
+    <string id="aom_dor_practice_2" text="Боєць для тренування" />
+    <string id="aom_dor_practice_3" text="Боєць для тренування" />
+    <string id="aom_dor_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_dor_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_dor_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_dor_shop_worker" text="Працівник крамниці" />
+    <string id="aom_dor_tavern_wench" text="Тавернянка" />
+    <string id="aom_dor_tavernkeeper" text="Господар таверни" />
+    <string id="aom_dor_townsman" text="Міщанин" />
+    <string id="aom_dor_townsman_child" text="Міщанин" />
+    <string id="aom_dor_townsman_infant" text="Міщанин" />
+    <string id="aom_dor_townsman_teen" text="Міщанин" />
+    <string id="aom_dor_townswoman" text="Міщанка" />
+    <string id="aom_dor_townswoman_child" text="Міщанка" />
+    <string id="aom_dor_townswoman_infant" text="Міщанка" />
+    <string id="aom_dor_townswoman_teen" text="Міщанка" />
+    <string id="aom_dor_vet_caravan_guard" text="Ветеран-охоронець каравану з Дорвініону" />
+    <string id="aom_dor_village_woman" text="Селючка" />
+    <string id="aom_dor_village_woman_child" text="Дитина села" />
+    <string id="aom_dor_village_woman_teen" text="Підліток із села" />
+    <string id="aom_dor_villager" text="Селянин" />
+    <string id="aom_dor_villager_child" text="Дитина села" />
+    <string id="aom_dor_villager_teen" text="Підліток із села" />
+    <string id="aom_dor_weaponsmith" text="Зброяр" />
+    <string id="aom_dorwinion_lord_1" text="Сміливий дорвінійський лорд" />
+    <string id="aom_dorwinion_lord_2" text="Обережний дорвінійський лорд" />
+  </strings>
+</base>

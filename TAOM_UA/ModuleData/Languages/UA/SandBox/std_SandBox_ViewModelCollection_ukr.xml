@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="1QAEyN2V" text="Використано чит: {CHEAT}"/>
+    <string id="1tiF5JhE" text="{TITLE} &gt; {SUBTITLE}"/>
+    <string id="2zD7LFSj" text="Кораблі у власності"/>
+    <string id="5zeL8sa9" text="Ти {?PLAYER.GENDER}отримала{?}отримав{\?} {A0} впливу."/>
+    <string id="6qYaQkDD" text="{COUNT} + {PRISONER_COUNT}p"/>
+    <string id="7AI8jA0b" text="Введений текст не може бути порожнім."/>
+    <string id="7AZYcnV4" text="Використання розширених параметрів початку може вплинути на баланс гри, розвиток, поведінку ШІ, складність тощо. Рекомендовано лише досвідченим гравцям."/>
+    <string id="7WdWK2Dt" text="Зберегти гру"/>
+    <string id="AdgAJbAP" text="Повернутися на мапу"/>
+    <string id="aG6XMhA1" text="Файл збереження з такою назвою вже існує."/>
+    <string id="Ahy035gM" text="Вартість будівництва"/>
+    <string id="ANoYN1yZ" text="Ти розблокував носову фігуру {A0}."/>
+    <string id="azJulvrp" text="{?IS_BETTING}Ти втратиш {BET_AMOUNT}{GOLD_ICON}, якщо здасися.{newline}{?}{\?}Ти справді хочеш здатися?"/>
+    <string id="B3W6fcQX" text="Введений текст не може бути довшим за {MAX_LENGTH} символів."/>
+    <string id="CiIWjF3f" text="+{PRISONERAMOUNT}p"/>
+    <string id="cp2XDjeq" text="Збереження..."/>
+    <string id="CqAhj27p" text=" {ITEM_NAME} x{ITEM_NUMBER}"/>
+    <string id="deleteaction" text="Видалити"/>
+    <string id="DeXfSjgY" text="Не вдається створити нове збереження. Досягнуто ліміту збережень."/>
+    <string id="eiWQoW9j" text="Ти {?PLAYER.GENDER}отримала{?}отримав{\?} {A0} слави."/>
+    <string id="eL8nhkhQ" text="Створити новий слот збереження"/>
+    <string id="FFiPLPbs" text="Оновити збереження"/>
+    <string id="Fm0rjkH7" text="Ironman"/>
+    <string id="GaOE4bdd" text="Пропустити всі раунди"/>
+    <string id="gDKhs4lD" text="На полі бою загинув {A0}."/>
+    <string id="GmjiZk9P" text="Скликати воїнів"/>
+    <string id="gZIOG0wl" text="Вплив кінного лучника"/>
+    <string id="GZWPHmAw" text="День: {DAY}"/>
+    <string id="HH2mZq8J" text="Справді видалити це збереження?"/>
+    <string id="hiCxFj4E" text="Збережені кампанії"/>
+    <string id="hUSmlhNh" text="{CURRENT_PAGE}/{TOTAL_PAGES}"/>
+    <string id="hYL3CFHX" text="Перезаписати це збереження?"/>
+    <string id="hZrwUIaq" text="Здоров'я"/>
+    <string id="IwhpeT8C" text="Рівень: {PLAYER_LEVEL}"/>
+    <string id="KdT0PM8Y" text="Вартовий"/>
+    <string id="KgTFCWG8" text="Ти викликаєш підозру"/>
+    <string id="kXRdeawC" text="Введений текст не може містити спеціальних символів."/>
+    <string id="kXy4R7ca" text="Ти ось-ось втратиш ціль."/>
+    <string id="L9GnQvsq" text="Ставка: {BETTED_DENARS}"/>
+    <string id="lPMYSSAa" text="Потрібні інструменти"/>
+    <string id="M1AEHJ76" text="Зверни увагу: це збереження створено для сеансу з увімкненим режимом Ironman. Для цього сеансу немає інших файлів збереження. Справді видалити це збереження?"/>
+    <string id="M4WMKyE1" text="Введений текст містить зарезервований текст."/>
+    <string id="nvemmBZz" text="Ти {?PLAYER.GENDER}отримала{?}отримав{\?} {AMOUNT}% здобичі та полонених"/>
+    <string id="nVGqjtaa" text="Кампанія {ID}"/>
+    <string id="O9nwLrYp" text="+{WOUNDEDAMOUNT}w"/>
+    <string id="o9PIe7am" text="Пошкоджено"/>
+    <string id="OYtysXzk" text="Чити"/>
+    <string id="PY00wRz4" text="Не вдалося видалити файл збереження."/>
+    <string id="pY8lnL11" text="Завдання буде провалено через: {SEC}"/>
+    <string id="Q1HIlJxe" text="Перезаписати"/>
+    <string id="QHV8aeEg" text="Видалити збереження"/>
+    <string id="qIeDZoSx" text="Куплено{ITEMS}"/>
+    <string id="R3Zn7x07" text="Потрібно вибрати варіант"/>
+    <string id="RoYPofhK" text="Пошкоджене збереження"/>
+    <string id="Rtakaivj" text="Введений текст має містити принаймні один непробільний символ."/>
+    <string id="SRjrhb0A" text="Кількість володінь"/>
+    <string id="str_save_text_ps4" text="Збереження. Будь ласка, не вимикайте консоль."/>
+    <string id="str_save_text_ps5" text="Збереження. Будь ласка, не вимикайте консоль."/>
+    <string id="TFJTOYea" text="Проблему вирішено"/>
+    <string id="uncategorized_save" text="Без категорії"/>
+    <string id="vjhkoUFS" text="Збереження. Будь ласка, не вимикайте консоль."/>
+    <string id="WAKz9xX8" text="Ти {?PLAYER.GENDER}отримала{?}отримав{\?} {A0} бойового духу."/>
+    <string id="WcSky2KB" text="Зона скритності"/>
+    <string id="WDlVhNuq" text="Назви файл збереження"/>
+    <string id="X8i3jZn8" text="Вплив кінноти"/>
+    <string id="xlEZ02Qw" text="Візуал персонажа вимкнено під час «Зберегти як» на мапі кампанії."/>
+    <string id="xu5NA6AW" text="Ти {?PLAYER.GENDER}отримала{?}отримав{\?} {A0}% здобичі."/>
+    <string id="xzzSaN4b" text="Очікувано: {OVERALL_EXPECTED_DENARS}"/>
+    <string id="yF5fpwNE" text="Разом: {TOTAL}"/>
+    <string id="YgyHVu8S" text="Продано{ITEMS}"/>
+    <string id="ZDPIq4hi" text="Завантаж вибране збереження, перезапиши його поточною версією гри та повернися на цей екран."/>
+  </strings>
+</base>

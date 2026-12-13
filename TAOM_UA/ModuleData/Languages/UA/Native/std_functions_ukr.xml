@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <functions>
+    <function functionName="PLURAL" functionBody="{?$0.Plural}{$0.Plural}{?}{$0}{\?}"/>
+    <function functionName="ABS" functionBody="{?$0&gt;0}{$0}{?}{0 - $0}{\?}"/>
+
+    <function functionName="personalPronounNominative" functionBody="{?$0!.FI}вона{:?$0!.FA}вона{:?$0!.NI}воно{:?$0!.NA}воно{:}він{\?}"/>
+    <function functionName="personalPronounGenitive" functionBody="{?$0!.FI}її{:?$0!.FA}її{:}його{\?}"/>
+    <function functionName="personalShortPronounGenitive" functionBody="{?$0!.FI}її{:?$0!.FA}її{:}його{\?}"/>
+    <function functionName="prepositionalPersonalPronounGenitive" functionBody="{?$0!.FI}неї{:?$0!.FA}неї{:}нього{\?}"/>
+
+    <function functionName="personalPronounDative" functionBody="{?$0!.FI}їй{:?$0!.FA}їй{:}йому{\?}"/>
+    <function functionName="personalShortPronounDative" functionBody="{?$0!.FI}їй{:?$0!.FA}їй{:}йому{\?}"/>
+    <function functionName="prepositionalPersonalPronounDative" functionBody="{?$0!.FI}ній{:?$0!.FA}ній{:}ньому{\?}"/>
+
+    <function functionName="personalPronounAccusative" functionBody="{?$0!.FI}її{:?$0!.FA}її{:}його{\?}"/>
+    <function functionName="personalShortPronounAccusative" functionBody="{?$0!.FI}її{:?$0!.FA}її{:}його{\?}"/>
+    <function functionName="prepositionalPersonalPronounAccusative" functionBody="{?$0!.FI}неї{:?$0!.FA}неї{:}нього{\?}"/>
+
+    <function functionName="personalPronounInstrumental" functionBody="{?$0!.FI}нею{:?$0!.FA}нею{:}ним{\?}"/>
+    <function functionName="prepositionalPersonalPronounInstrumental" functionBody="{?$0!.FI}нею{:?$0!.FA}нею{:}ним{\?}"/>
+    <function functionName="personalPronounLocative" functionBody="{?$0!.FI}ній{:?$0!.FA}ній{:}ньому{\?}"/>
+
+    <function functionName="demonstrativeNominative" functionBody="{?$0!.FI}ця{:?$0!.FA}ця{:?$0!.NI}це{:?$0!.NA}це{:}цей{\?}"/>
+    <function functionName="demonstrativeAccusative" functionBody="{?$0!.MI}цей{:?$0!.MA}цього{:?$0!.NI}це{:?$0!.NA}це{:}цю{\?}"/>
+    <function functionName="demonstrativeInstrumental" functionBody="{?$0!.FI}цією{:?$0!.FA}цією{:}цим{\?}"/>
+    <function functionName="demonstrativeLocative" functionBody="{?$0!.FI}цій{:?$0!.FA}цій{:}цьому{\?}"/>
+    <function functionName="demonstrativeGenitive" functionBody="{?$0!.FI}цієї{:?$0!.FA}цієї{:}цього{\?}"/>
+    <function functionName="demonstrativeDative" functionBody="{?$0!.FI}цій{:?$0!.FA}цій{:}цьому{\?}"/>
+    <function functionName="demonstrativeAccusativePlural" functionBody="{?$0!.MA}цих{:?$0!.FA}цих{:?$0!.NA}цих{:}ці{\?}"/>
+
+    <function functionName="adjectiveGenderCreator" functionBody="{?$0!.MA}{.MACreator}{:?$0!.MI}{.MICreator}{:?$0!.FA}{.FACreator}{:?$0!.FI}{.FICreator}{:?$0!.NA}{.NACreator}{:?$0!.NI}{.NICreator}{:}{.MICreator}{\?}"/>
+    <function functionName="IS_PLURAL_WORD_GROUP" functionBody="{?$0!.ajp}1{:?$0!.nnp}1{:?$0!.aj}0{:?$0!.nn}0{:}0{\?}"/>
+  </functions>
+</base>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_lindon_lord_1" text="Сміливий ельфійський лорд Мітлонду" />
+    <string id="aom_lindon_lord_2" text="Обережний ельфійський лорд Мітлонду" />
+    <string id="aom_ln_armed_trader" text="Збройний торговець Ліндону" />
+    <string id="aom_ln_caravan_guard" text="Вартовий каравану Ліндону" />
+    <string id="aom_ln_caravan_master" text="Господар каравану Ліндону" />
+    <string id="aom_ln_vet_caravan_guard" text="Ветера́н-вартовий каравану Ліндону" />
+    <string id="aom_rv_arena" text="Борець на арені" />
+    <string id="aom_rv_armorer" text="Зброяр" />
+    <string id="aom_rv_barber" text="Цирульник" />
+    <string id="aom_rv_beggar" text="Жебрак" />
+    <string id="aom_rv_blacksmith" text="Коваль" />
+    <string id="aom_rv_dancer" text="Танцюрист" />
+    <string id="aom_rv_female_beggar" text="Жебрак" />
+    <string id="aom_rv_gamehost" text="Господар гри" />
+    <string id="aom_rv_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_rv_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_rv_guard" text="Вартовий" />
+    <string id="aom_rv_headman_1" text="Бунтівний ельфійський староста" />
+    <string id="aom_rv_headman_2" text="Консервативний ельфійський староста" />
+    <string id="aom_rv_headman_3" text="Підступний ельфійський староста" />
+    <string id="aom_rv_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_rv_merchant" text="Торговець" />
+    <string id="aom_rv_musician" text="Музикант" />
+    <string id="aom_rv_notable_0" text="Обережний ельфійський купець" />
+    <string id="aom_rv_notable_0b" text="Ельфійський винороб" />
+    <string id="aom_rv_notable_1" text="Суворий ельфійський торговець" />
+    <string id="aom_rv_notable_10" text="Зловтішний ельфійський розбійник" />
+    <string id="aom_rv_notable_11" text="Погрозливий ельфійський пристав" />
+    <string id="aom_rv_notable_12" text="Хитрий ельфійський контрабандист" />
+    <string id="aom_rv_notable_13" text="Небезпечний ельфійський інтриган" />
+    <string id="aom_rv_notable_1b" text="Відсторонений ельфійський купець" />
+    <string id="aom_rv_notable_2" text="Ельфійський торговець коштовностями" />
+    <string id="aom_rv_notable_21" text="Суворий ельфійський землевласник" />
+    <string id="aom_rv_notable_22" text="Приємний ельфійський старійшина" />
+    <string id="aom_rv_notable_2b" text="Мудрий ельфійський купець" />
+    <string id="aom_rv_notable_3" text="Ельфійський купець, що зробив себе сам" />
+    <string id="aom_rv_notable_3b" text="Ельфійський охоронець торгівлі" />
+    <string id="aom_rv_notable_4" text="Кмітливий ельфійський купець" />
+    <string id="aom_rv_notable_4b" text="Підступний ельфійський купець." />
+    <string id="aom_rv_notable_5" text="Завзятий ельфійський знавець історії" />
+    <string id="aom_rv_notable_6" text="Суворий ельфійський старійшина" />
+    <string id="aom_rv_notable_7" text="Ельфійський охоронець традицій" />
+    <string id="aom_rv_notable_8" text="Педантичний ельфійський коваль" />
+    <string id="aom_rv_notable_9" text="Обдарований ельфійський майстер" />
+    <string id="aom_rv_notable_gl1" text="Захисний ельфійський ватажок" />
+    <string id="aom_rv_notable_gl4" text="Безжальний ельфійський вигнанець" />
+    <string id="aom_rv_practice_1" text="Боєць для тренування" />
+    <string id="aom_rv_practice_2" text="Боєць для тренування" />
+    <string id="aom_rv_practice_3" text="Боєць для тренування" />
+    <string id="aom_rv_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_rv_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_rv_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_rv_shop_worker" text="Працівник крамниці" />
+    <string id="aom_rv_tavern_wench" text="Тавернянка" />
+    <string id="aom_rv_tavernkeeper" text="Господар таверни" />
+    <string id="aom_rv_town_child" text="Міська дитина" />
+    <string id="aom_rv_town_teen" text="Міський підліток" />
+    <string id="aom_rv_townsman" text="Міщанин" />
+    <string id="aom_rv_townsman_child" text="Міщанин" />
+    <string id="aom_rv_townsman_infant" text="Міщанин" />
+    <string id="aom_rv_townsman_teen" text="Міщанин" />
+    <string id="aom_rv_townswoman" text="Міщанка" />
+    <string id="aom_rv_townswoman_child" text="Міщанка" />
+    <string id="aom_rv_townswoman_infant" text="Міщанка" />
+    <string id="aom_rv_townswoman_teen" text="Міщанка" />
+    <string id="aom_rv_village_child" text="Дитина села" />
+    <string id="aom_rv_village_teen" text="Підліток із села" />
+    <string id="aom_rv_village_woman" text="Селючка" />
+    <string id="aom_rv_village_woman_child" text="Дитина села" />
+    <string id="aom_rv_village_woman_teen" text="Підліток із села" />
+    <string id="aom_rv_villager" text="Селянин" />
+    <string id="aom_rv_villager_child" text="Дитина села" />
+    <string id="aom_rv_villager_teen" text="Підліток із села" />
+    <string id="aom_rv_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

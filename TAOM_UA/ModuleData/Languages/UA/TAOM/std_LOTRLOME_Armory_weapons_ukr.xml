@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_hr_st_arrows_a_name" text="Стріли Гаруану" />
+    <string id="aom_hr_st_longbow_heavy_name" text="Довгий лук III Гаруану" />
+    <string id="aom_hr_st_longbow_light_name" text="Довгий лук I Гаруану" />
+    <string id="aom_hr_st_longbow_med_name" text="Довгий лук II Гаруану" />
+    <string id="aom_hr_st_mace_light_a_name" text="Легка булава Гаруану" />
+    <string id="aom_hr_st_mace_med_a_name" text="Булава I Гаруану" />
+    <string id="aom_hr_st_mace_med_b_name" text="Булава II Гаруану" />
+    <string id="aom_hr_st_spear_heavy_a_name" text="Важкий спис I Гаруану" />
+    <string id="aom_hr_st_spear_heavy_b_name" text="Важкий спис II Гаруану" />
+    <string id="aom_hr_st_spear_light_a_name" text="Легкий спис I Гаруану" />
+    <string id="aom_hr_st_spear_light_b_name" text="Легкий спис II Гаруану" />
+    <string id="aom_hr_st_spear_med_a_name" text="Спис I Гаруану" />
+    <string id="aom_hr_st_spear_med_b_name" text="Спис II Гаруану" />
+    <string id="aom_hr_st_sword_a_name" text="Кавалерійський меч Гаруану" />
+    <string id="aom_sg_st_javelin_light_a_name" text="Легке дротикове спис Шаґани" />
+    <string id="aom_sg_st_javelin_med_a_name" text="Дротик I Шаґани" />
+    <string id="aom_sg_st_javelin_med_b_name" text="Дротик II Шаґани" />
+    <string id="aom_sm_hr_st_shield_cav_heavy_a_name" text="[Харуан] Важкий щит кінноти I" />
+    <string id="aom_sm_hr_st_shield_cav_heavy_b_name" text="[Харуан] Важкий щит кінноти II" />
+    <string id="aom_sm_hr_st_shield_cav_light_a_name" text="[Харуан] Легкий щит кінноти I" />
+    <string id="aom_sm_hr_st_shield_cav_light_b_name" text="[Харуан] Легкий щит кінноти II" />
+    <string id="aom_sm_hr_st_shield_cav_med_a_name" text="[Харуан] Середній щит кінноти I" />
+    <string id="aom_sm_hr_st_shield_cav_med_b_name" text="[Харуан] Середній щит кінноти II" />
+    <string id="aom_sm_hr_st_shield_large_heavy_a_name" text="[Харуан] Важкий великий щит I" />
+    <string id="aom_sm_hr_st_shield_large_heavy_b_name" text="[Харуан] Важкий великий щит II" />
+    <string id="aom_sm_hr_st_shield_large_light_a_name" text="[Харуан] Легкий великий щит I" />
+    <string id="aom_sm_hr_st_shield_large_light_b_name" text="[Харуан] Легкий великий щит II" />
+    <string id="aom_sm_hr_st_shield_large_med_a_name" text="[Харуан] Середній великий щит I" />
+    <string id="aom_sm_hr_st_shield_large_med_b_name" text="[Харуан] Середній великий щит II" />
+    <string id="aom_sm_sg_st_shield_cav_heavy_a_name" text="[Шаґана] Щит важкої кавалерії I" />
+    <string id="aom_sm_sg_st_shield_cav_heavy_b_name" text="[Шаґана] Щит важкої кавалерії II" />
+    <string id="aom_sm_sg_st_shield_cav_light_a_name" text="[Шаґана] Щит легкої кавалерії I" />
+    <string id="aom_sm_sg_st_shield_cav_light_b_name" text="[Шаґана] Щит легкої кавалерії II" />
+    <string id="aom_sm_sg_st_shield_cav_med_a_name" text="[Шаґана] Щит середньої кавалерії I" />
+    <string id="aom_sm_sg_st_shield_cav_med_b_name" text="[Шаґана] Щит середньої кавалерії II" />
+    <string id="aom_sm_sg_st_shield_large_heavy_a_name" text="[Шаґана] Великий щит важкої піхоти I" />
+    <string id="aom_sm_sg_st_shield_large_heavy_b_name" text="[Шаґана] Великий щит важкої піхоти II" />
+    <string id="aom_sm_sg_st_shield_large_light_a_name" text="[Шаґана] Великий щит легкої піхоти I" />
+    <string id="aom_sm_sg_st_shield_large_light_b_name" text="[Шаґана] Великий щит легкої піхоти II" />
+    <string id="aom_sm_sg_st_shield_large_med_a_name" text="[Шаґана] Великий щит середньої піхоти I" />
+    <string id="aom_sm_sg_st_shield_large_med_b_name" text="[Шаґана] Великий щит середньої піхоти II" />
+  </strings>
+</base>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_lothlorien_lord_1" text="Сміливий ельфійський лорд Лотлорієну" />
+    <string id="aom_lothlorien_lord_2" text="Обережний ельфійський лорд Лотлорієну" />
+    <string id="aom_lt_headman_1" text="Бунтівливий голова родини з Лорену" />
+    <string id="aom_lt_headman_2" text="Консервативний голова родини з Лорену" />
+    <string id="aom_lt_headman_3" text="Хитрий голова родини з Лорену" />
+    <string id="aom_lt_notable_0" text="Обережний торговець Золотого Лісу" />
+    <string id="aom_lt_notable_0b" text="Ґаладримський винороб" />
+    <string id="aom_lt_notable_1" text="Вправний лоренський торгівець шовком" />
+    <string id="aom_lt_notable_10" text="Іронічний прикордонник Лорену" />
+    <string id="aom_lt_notable_11" text="Погрозливий ґаладримський прибічник." />
+    <string id="aom_lt_notable_12" text="Хитрий розвідник з тіні Ло́рієну." />
+    <string id="aom_lt_notable_13" text="Страхітливий ґаладримський прибічник." />
+    <string id="aom_lt_notable_1b" text="Холодний ельфійський купець." />
+    <string id="aom_lt_notable_2" text="Ґаладримський торговець коштовностями." />
+    <string id="aom_lt_notable_21" text="Буркотливий землевласник з Ло́рієну." />
+    <string id="aom_lt_notable_22" text="Привітний старійшина з Ло́рієну." />
+    <string id="aom_lt_notable_2b" text="Обережний торговець травами з Ло́рієну." />
+    <string id="aom_lt_notable_3" text="Торговець, що зробив себе сам у Ло́рієні." />
+    <string id="aom_lt_notable_3b" text="Жартівливий ґаладримський купець." />
+    <string id="aom_lt_notable_4" text="Хитрий постачальник з Золотого Лісу." />
+    <string id="aom_lt_notable_4b" text="Підступний ельфійський купець." />
+    <string id="aom_lt_notable_5" text="Мудрий ельф з Карас Ґаладону." />
+    <string id="aom_lt_notable_6" text="Суворий хранитель знань Ло́рієну." />
+    <string id="aom_lt_notable_7" text="Хранитель маллорнових гаїв." />
+    <string id="aom_lt_notable_8" text="Буркотливий ґаладримський лучник." />
+    <string id="aom_lt_notable_9" text="Майстер маллорну." />
+    <string id="aom_lt_notable_gl1" text="Охоронний ґаладримський вартовий." />
+    <string id="aom_lt_notable_gl4" text="Безжальний чатовий з Ло́рієну." />
+    <string id="aom_lt_practice_dummy" text="Тренувальний манекен" />
+  </strings>
+</base>

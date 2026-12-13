@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_hd_arena" text="Борець на арені" />
+    <string id="aom_hd_armed_trader" text="Гарадський озброєний торговець" />
+    <string id="aom_hd_armorer" text="Зброяр" />
+    <string id="aom_hd_barber" text="Цирульник" />
+    <string id="aom_hd_beggar" text="Жебрак" />
+    <string id="aom_hd_blacksmith" text="Коваль" />
+    <string id="aom_hd_caravan_guard" text="Охоронець каравану Гараду" />
+    <string id="aom_hd_caravan_master" text="Господар каравану Гараду" />
+    <string id="aom_hd_dancer" text="Танцюрист" />
+    <string id="aom_hd_female_beggar" text="Жебрак" />
+    <string id="aom_hd_gamehost" text="Господар гри" />
+    <string id="aom_hd_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_hd_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_hd_guard" text="Вартовий" />
+    <string id="aom_hd_headman_1" text="Гордий гарадримський староста" />
+    <string id="aom_hd_headman_2" text="Обережний пустельний староста" />
+    <string id="aom_hd_headman_3" text="Підступний гарадримський староста" />
+    <string id="aom_hd_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_hd_merchant" text="Торговець" />
+    <string id="aom_hd_musician" text="Музикант" />
+    <string id="aom_hd_notable_0" text="Хитрий пустельний торговець" />
+    <string id="aom_hd_notable_0b" text="Гарадримський продавець спецій" />
+    <string id="aom_hd_notable_1" text="Підступний гарадримський купець" />
+    <string id="aom_hd_notable_10" text="Безжальний гарадримський контрабандист" />
+    <string id="aom_hd_notable_11" text="Грізний пустельний примус" />
+    <string id="aom_hd_notable_12" text="Підступний гарадримський перекупник" />
+    <string id="aom_hd_notable_13" text="Загрозливий ватажок банди гарадримів" />
+    <string id="aom_hd_notable_1b" text="Холодноокий гарадримський торговець" />
+    <string id="aom_hd_notable_2" text="Гарадримський продавець шовку" />
+    <string id="aom_hd_notable_21" text="Змучений землевласник оазису" />
+    <string id="aom_hd_notable_22" text="Привітний гарадримський старійшина" />
+    <string id="aom_hd_notable_2b" text="Обережний гарадримський торговець коштовностями" />
+    <string id="aom_hd_notable_3" text="Саморобний гарадримський купець" />
+    <string id="aom_hd_notable_3b" text="Веселий пустельний купець" />
+    <string id="aom_hd_notable_4" text="Досвідчений ватажок гарадримського каравану" />
+    <string id="aom_hd_notable_4b" text="Підступний гарадримський купець" />
+    <string id="aom_hd_notable_5" text="Суворий сонячний жрець" />
+    <string id="aom_hd_notable_6" text="Строгий старійшина гарадримів" />
+    <string id="aom_hd_notable_7" text="Бережець пустельних традицій" />
+    <string id="aom_hd_notable_8" text="Вправний гарадримський металороб" />
+    <string id="aom_hd_notable_9" text="Винахідливий гарадримський майстер" />
+    <string id="aom_hd_notable_gl1" text="Захисний ватажок гарадримів" />
+    <string id="aom_hd_notable_gl4" text="Звірячий гарадримський головоріз" />
+    <string id="aom_hd_practice_1" text="Боєць для тренування" />
+    <string id="aom_hd_practice_2" text="Боєць для тренування" />
+    <string id="aom_hd_practice_3" text="Боєць для тренування" />
+    <string id="aom_hd_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_hd_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_hd_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_hd_shop_worker" text="Працівник крамниці" />
+    <string id="aom_hd_tavern_wench" text="Тавернянка" />
+    <string id="aom_hd_tavernkeeper" text="Господар таверни" />
+    <string id="aom_hd_townsman" text="Міщанин" />
+    <string id="aom_hd_townsman_child" text="Міщанин" />
+    <string id="aom_hd_townsman_infant" text="Міщанин" />
+    <string id="aom_hd_townsman_teen" text="Міщанин" />
+    <string id="aom_hd_townswoman" text="Міщанка" />
+    <string id="aom_hd_townswoman_child" text="Міщанка" />
+    <string id="aom_hd_townswoman_infant" text="Міщанка" />
+    <string id="aom_hd_townswoman_teen" text="Міщанка" />
+    <string id="aom_hd_vet_caravan_guard" text="Ветерани-охоронці каравану Гараду" />
+    <string id="aom_hd_village_woman" text="Селючка" />
+    <string id="aom_hd_villager" text="Селянин" />
+    <string id="aom_hd_villager_f_child" text="Дитина села" />
+    <string id="aom_hd_villager_f_teen" text="Підліток із села" />
+    <string id="aom_hd_villager_m_child" text="Дитина села" />
+    <string id="aom_hd_villager_m_teen" text="Підліток із села" />
+    <string id="aom_hd_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

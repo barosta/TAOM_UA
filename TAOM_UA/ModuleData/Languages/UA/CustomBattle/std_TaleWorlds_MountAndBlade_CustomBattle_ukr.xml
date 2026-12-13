@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0s52GQJt" text="Рівень сцени"/>
+    <string id="AiNXIt5N" text="Подвійний пролом"/>
+    <string id="AmfIfeIc" text="Виберіть облогові машини нападників"/>
+    <string id="bKg8Mmwb" text="Тип гравця"/>
+    <string id="dsMeB3vi" text="Суцільний"/>
+    <string id="EcKMGoFv" text="Вилазка"/>
+    <string id="Kvxo2jzJ" text="Один пролом"/>
+    <string id="MVOWsP48" text="Виберіть машину ближнього бою"/>
+    <string id="RZyk1LZy" text="Наземна користувацька битва"/>
+    <string id="SLZzfNPr" text="Виберіть далекобійну машину"/>
+    <string id="UoiSWe87" text="Виберіть облогові машини захисників"/>
+  </strings>
+</base>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_fui_azog_name" text="Азог Осквернитель" />
+    <string id="taom_fui_bard_name" text="Бард Лучник" />
+    <string id="taom_fui_brand_name" text="Бранд" />
+    <string id="taom_fui_gandalf_name" text="Ґандальф" />
+    <string id="taom_fui_gilgalad_name" text="Гіль-ґалад" />
+    <string id="taom_fui_isildur_name" text="Ісільдур" />
+    <string id="taom_fui_tauriel_name" text="Тауріель" />
+    <string id="taom_fui_thorin_name" text="Торін Дубощит" />
+  </strings>
+</base>

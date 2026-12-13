@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_taom_dale_castle_001_forceatmo_name" text="Замок Вестофт (Дейл)" />
+    <string id="aom_taom_dwarven_moria_e_forceatmo_name" text="Східна Морія (Імлисті гори)" />
+    <string id="aom_taom_dwarven_moria_w_forceatmo_name" text="Західна Морія (Імлисті гори)" />
+    <string id="aom_taom_gondor_battle_001_forceatmo_name" text="Руїни форпосту (Ґондор)" />
+    <string id="aom_taom_gondor_castle_001_forceatmo_name" text="Замок Барад-Фаен (Ґондор)" />
+    <string id="aom_taom_gondor_castle_002_forceatmo_name" text="Замок Берґрав (Ґондор)" />
+    <string id="aom_taom_gondor_castle_003_forceatmo_name" text="Замок Мелгобас (Ґондор)" />
+    <string id="aom_taom_gondor_pelennor_fields_forceatmo_name" text="Поля Пеленнор (Ґондор)" />
+    <string id="aom_taom_gondor_town_dolamroth_forceatmo_name" text="Дол-Амрот (Ґондор)" />
+    <string id="aom_taom_gondor_town_lossarnach_forceatmo_name" text="Містечко Лоссарнач (Ґондор)" />
+    <string id="aom_taom_gondor_town_minas_tirith_forceatmo_name" text="Мінас-Тіріт (Ґондор)" />
+    <string id="aom_taom_gondor_town_osgiliath_e_forceatmo_name" text="Осґіліат (Схід) (Ґондор)" />
+    <string id="aom_taom_gondor_town_osgiliath_w_forceatmo_name" text="Осґіліат (Захід) (Ґондор)" />
+    <string id="aom_taom_gondor_town_pelargir_forceatmo_name" text="Пеларгір (Ґондор)" />
+    <string id="aom_taom_gondor_town_serelond_forceatmo_name" text="Серелонд (Ґондор)" />
+    <string id="aom_taom_gondor_village_001_forceatmo_name" text="Село Ґондору А (Ґондор)" />
+    <string id="aom_taom_gondor_village_002_forceatmo_name" text="Село Камлот (Ґондор)" />
+    <string id="aom_taom_gondor_village_003_forceatmo_name" text="Село Дінадаб (Ґондор)" />
+    <string id="aom_taom_gondor_village_004_forceatmo_name" text="Село Мерегам (Ґондор)" />
+    <string id="aom_taom_gondor_village_amongelin_forceatmo_name" text="Село Амон-Ґелін (Ґондор)" />
+    <string id="aom_taom_gondor_village_lothgobel_forceatmo_name" text="Село Лотґобель (Ґондор)" />
+    <string id="aom_taom_isengard_town_orthanc_forceatmo_name" text="Орфентал (Ізенґард)" />
+    <string id="aom_taom_mordor_battle_001_forceatmo_name" text="Рівнини Мордору I (Мордор)" />
+    <string id="aom_taom_mordor_battle_002_forceatmo_name" text="Рівнини Мордору II (Мордор)" />
+    <string id="aom_taom_mordor_battle_003_forceatmo_name" text="Рівнини Мордору III (Мордор)" />
+    <string id="aom_taom_mordor_battle_004_forceatmo_name" text="Рівнини Мордору IV (Мордор)" />
+    <string id="aom_taom_mordor_battle_black_gates_forceatmo_name" text="Чорна Брама (Мордор)" />
+    <string id="aom_taom_mordor_battle_dead_marshes_forceatmo_name" text="Марші Мертвих (Мордор)" />
+    <string id="aom_taom_mordor_town_01_forceatmo_name" text="Містечко Мордору (Мордор)" />
+    <string id="aom_taom_mordor_town_goblin_town_forceatmo_name" text="Гоблінське Місто (Мордор)" />
+    <string id="aom_taom_mordor_town_minas_forceatmo_name" text="Мінас-Морґул (Мордор)" />
+    <string id="aom_taom_rohan_battle_001_forceatmo_name" text="Рівнини Рогану (Рохан)" />
+    <string id="aom_taom_rohan_battle_002_forceatmo_name" text="Рівнини Рогану II (Рохан)" />
+    <string id="aom_taom_rohan_battle_fords_of_isen_forceatmo_name" text="Брід Ізену (Рохан)" />
+    <string id="aom_taom_rohan_castle_helms_deep_forceatmo_name" text="Гельмова Падь - Нічний Дощ (Рохан)" />
+    <string id="aom_taom_rohan_edoras_town_forceatmo_name" text="Едораc (Рохан)" />
+  </strings>
+</base>

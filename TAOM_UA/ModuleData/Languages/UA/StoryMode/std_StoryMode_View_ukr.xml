@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="75nwCTEn" text="Екран клану недоступний під час навчання."/>
+    <string id="sf_menu_storymode_new_game" text="Нова кампанія"/>
+    <string id="WFNLizqL" text="Ви підтримали королівство в основній сюжетній лінії. Якщо покинете це королівство, ваше завдання буде провалено.{newline}{newline}Ви впевнені?"/>
+  </strings>
+</base>

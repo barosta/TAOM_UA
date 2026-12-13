@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_lotr_issue_combat_expl" text="Знищ наших ворогів — і ти отримаєш винагороду." />
+    <string id="taom_lotr_issue_combat_fallback_accept" text="Що потрібно зробити?" />
+    <string id="taom_lotr_issue_combat_fallback_brief" text="Нас оточили вороги, подорожній." />
+    <string id="taom_lotr_issue_combat_fallback_desc" text="З ворогом треба розібратися." />
+    <string id="taom_lotr_issue_combat_soln" text="Я з ними покінчу." />
+    <string id="taom_lotr_issue_combat_task_capture" text="Захопіть ворожих лордів ({COUNT})" />
+    <string id="taom_lotr_issue_combat_task_defeat" text="Переможіть нападників ({COUNT})" />
+    <string id="taom_lotr_issue_combat_task_tourney" text="Виграйте турніри ({COUNT})" />
+    <string id="taom_lotr_issue_combat_timeout" text="Вам не вдалося вчасно розібратися з загрозою." />
+    <string id="taom_lotr_issue_common_accepted" text="Принесіть {COUNT} {ITEM} до {QUEST_SETTLEMENT}." />
+    <string id="taom_lotr_issue_common_await" text="Ми чекаємо на ваше повернення." />
+    <string id="taom_lotr_issue_common_cancel" text="Угоду скасовано." />
+    <string id="taom_lotr_issue_common_have_you" text="Ви принесли те, що нам потрібно?" />
+    <string id="taom_lotr_issue_common_not_enough" text="Вам ще не вистачає." />
+    <string id="taom_lotr_issue_common_offer_accept" text="Дякую. Я цього вам не забуду." />
+    <string id="taom_lotr_issue_common_ready" text="Ви зібрали достатньо, щоб виконати завдання. Поверніться до {QUEST_SETTLEMENT} і передайте його." />
+    <string id="taom_lotr_issue_common_task" text="Збирайте товари" />
+    <string id="taom_lotr_issue_common_thanks" text="Благословіть вас, мандрівнику. Ви врятували нас." />
+    <string id="taom_lotr_issue_common_timeout" text="Вам не вдалося доставити товари вчасно." />
+    <string id="taom_lotr_issue_common_turnin" text="Так. Ось воно." />
+    <string id="taom_lotr_issue_common_working" text="Ще ні — я працюю над цим." />
+    <string id="taom_lotr_issue_fallback_accept" text="Чим я можу допомогти?" />
+    <string id="taom_lotr_issue_fallback_brief" text="Ми в біді, мандрівнику." />
+    <string id="taom_lotr_issue_fallback_desc" text="Місцевому потрібна доставка товарів." />
+    <string id="taom_lotr_issue_fallback_expl" text="Принесіть нам {COUNT} {ITEM}, і ми будемо врятовані." />
+    <string id="taom_lotr_issue_fallback_soln" text="Я принесу вам необхідне." />
+    <string id="taom_lotr_issue_fallback_title" text="Прохання про допомогу" />
+    <string id="taom_lotr_issue_pers_accepted" text="Приведи {COUNT} бранців до {QUEST_SETTLEMENT}." />
+    <string id="taom_lotr_issue_pers_expl" text="Мені потрібні {COUNT} бранців, і я добре за це заплачу." />
+    <string id="taom_lotr_issue_pers_fallback_brief" text="Мене цікавлять сильні руки, мандрівнику." />
+    <string id="taom_lotr_issue_pers_fallback_desc" text="Комусь потрібно доставити бранців." />
+    <string id="taom_lotr_issue_pers_have" text="Ти приніс бранців?" />
+    <string id="taom_lotr_issue_pers_not_enough" text="У тебе ще недостатньо бранців." />
+    <string id="taom_lotr_issue_pers_ready" text="У тебе достатньо бранців. Повернися до {QUEST_SETTLEMENT} і передай їх." />
+    <string id="taom_lotr_issue_pers_soln" text="Я принесу тобі бранців." />
+    <string id="taom_lotr_issue_pers_task" text="Візьми бранців." />
+    <string id="taom_lotr_issue_pers_thanks" text="Вони підійдуть. Ти маєш мою подяку." />
+    <string id="taom_lotr_issue_pers_timeout" text="Ти не встиг доставити бранців вчасно." />
+    <string id="taom_lotr_issue_pers_turnin" text="Так. Ось вони." />
+  </strings>
+</base>

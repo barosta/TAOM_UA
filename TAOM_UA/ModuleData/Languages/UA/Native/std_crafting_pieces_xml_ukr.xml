@@ -1,0 +1,737 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="03YrcAtx" text="Дворучне руків’я зі шкіряною обмоткою"/>
+    <string id="0gteBOD7" text="Лезо бердиша"/>
+    <string id="0kP9bf7n" text="Руків’я серпа"/>
+    <string id="0LJtoZtW" text="Гравійована гарда гакуватого скімітара"/>
+    <string id="0Y0kaTwm" text="Простий клинок спати"/>
+    <string id="13lb5at6" text="Руків’я з махагоні з обмоткою із сиром’яті"/>
+    <string id="19a3jJ1s" text="Ребристий клинок великої шаблі"/>
+    <string id="1ajbJdao" text="Навершя-планка"/>
+    <string id="1auabxxv" text="Округлена пласка гарда"/>
+    <string id="1e9OaUWk" text="Східна голівка легкої булави"/>
+    <string id="1Ia3Wxbf" text="Клинок фалькса з доброї сталі"/>
+    <string id="1nGcpiom" text="Округле оздоблене навершя"/>
+    <string id="1NLsucbu" text="Важка ребриста голівка булави"/>
+    <string id="1NSafswc" text="Лезо галлогайської сокири"/>
+    <string id="1pvLe1Mh" text="Просте навершя Ільд"/>
+    <string id="1rGNXUaJ" text="Тонкий наконечник рубального списа з доброї сталі"/>
+    <string id="1T0XBYlc" text="Загартоване дубове руків’я дворучної сокири"/>
+    <string id="1yEQNTG1" text="Довга голівка шестопера"/>
+    <string id="1zRo3td4" text="Скріплене болтами рогове дворучне руків’я"/>
+    <string id="22f2NR2N" text="Довге сучкувате ясеневе древко"/>
+    <string id="26KZ6S7F" text="Східне оздоблене навершя"/>
+    <string id="27Oaoras" text="Довгий тупий клинок сакса"/>
+    <string id="29OXRdZu" text="Вузька звужена гарда"/>
+    <string id="2FLWuksh" text="Батаннійське руків’я"/>
+    <string id="2Fq1t169" text="Північне обв’язане дворучне руків’я"/>
+    <string id="2LrkLq5M" text="Північна гарда довгого кинджала"/>
+    <string id="2MNfdGZQ" text="Підсилене рогове руків’я довгого меча, обтягнуте тонкою шкірою"/>
+    <string id="2mo4gsuh" text="Клинок бойової бритви"/>
+    <string id="2noNmMPc" text="Імперська широка розкішна гарда"/>
+    <string id="2OWBegq6" text="Товста гарда бойового меча з гравіюванням"/>
+    <string id="2XBuTBru" text="Довге північне руків’я у формі пісочного годинника"/>
+    <string id="35tXR29a" text="Просте східне дворучне руків’я"/>
+    <string id="37DVF96v" text="Півмісяцева гарда кинджала з кульками"/>
+    <string id="38vt2VVz" text="Широке навершя"/>
+    <string id="3aXHbrFV" text="Довге бамбукове руків’я з металевим наконечником"/>
+    <string id="3cIsT4ZK" text="Широкорога гарда кинджала"/>
+    <string id="3ged5Ozt" text="Виняткова східна глефа"/>
+    <string id="3Q3FFqu0" text="Голівка легкої королівської булави"/>
+    <string id="3tCye4Iw" text="Просте навершя довгого списа"/>
+    <string id="3uUaFQ9Y" text="Гарда у формі молота з гравіюванням"/>
+    <string id="3VCyUu2h" text="Тонка східна гарда кинджала"/>
+    <string id="3VoW9qZs" text="Руків’я лицарського меча в золотій оправі"/>
+    <string id="3wn1WbIx" text="Ребристий клинок довгої каскари"/>
+    <string id="3wXjMEwI" text="Сегментоване руків’я лицарського меча, обтягнуте шкірою"/>
+    <string id="3Y7plSBX" text="Залізний клинок палаша"/>
+    <string id="3ZyRhmke" text="Коротке руків’я шаблі"/>
+    <string id="45k6EEUu" text="Наконечник білла"/>
+    <string id="47UEgMpD" text="Дубове руків’я з загостреним кінцем"/>
+    <string id="4FnOKgB6" text="Імперська півмісяцева гарда кинджала"/>
+    <string id="4Ilo91CO" text="Лезо західної бойової сокири"/>
+    <string id="4MZvoVyI" text="Навершя списа з круглим торцем, на заклепках"/>
+    <string id="4OefdTD1" text="Ребристий короткий клинок гладіуса"/>
+    <string id="4Olvmpen" text="Грубе шкіряне одноручне руків’я у формі пісочного годинника"/>
+    <string id="4t0EyE1B" text="Дворучне руків’я з плетеної шкіри"/>
+    <string id="4TvA6YaC" text="Мармурове руків’я лицарського меча"/>
+    <string id="4VIUHmbP" text="Оздоблене сталеве руків’я булави"/>
+    <string id="4XytssVk" text="Півмісяцева гарда"/>
+    <string id="4z3U5ubo" text="Золота гарда бойового меча"/>
+    <string id="57DBqJd1" text="Товсте руків’я булави, обмотане шкірою"/>
+    <string id="5ALE9Joh" text="Лезо бойової коси"/>
+    <string id="5GR6xb8a" text="Руків’я інструмента"/>
+    <string id="5KvdG6ep" text="Лицарська золота гарда у формі півмісяця"/>
+    <string id="5l0PBFAe" text="Тупий залізний клинок фліси"/>
+    <string id="5NeanDJM" text="Кільцеве навершя"/>
+    <string id="5o5DaSHZ" text="Широкий клинок кинджала"/>
+    <string id="5V0QR20o" text="Потовщене одноручне руків’я з грубої шкіри з заклепками"/>
+    <string id="5Xoa1EFa" text="Гравійований клинок бексуорда"/>
+    <string id="61A1VUw8" text="Бронзова гарда з кульками"/>
+    <string id="61hjmt0T" text="Трикутне навершя"/>
+    <string id="62biJ5O5" text="Гірське одноручне руків’я з тонкої шкіри"/>
+    <string id="6BMAGMRu" text="Пласка гарда"/>
+    <string id="6Da4uzZO" text="Гравійована широка лицарська гарда"/>
+    <string id="6HybYLtu" text="Північне одноручне руків’я, обтягнуте грубою шкірою"/>
+    <string id="6I4lZs47" text="Навершя у формі наконечника списа"/>
+    <string id="6PD2rBbf" text="Звужене одноручне рогове руків’я, обтягнуте шкірою"/>
+    <string id="6uyVChLK" text="Прямокутний прапор"/>
+    <string id="6xkt7bxz" text="Голівка важкої королівської булави"/>
+    <string id="6ZW9fOUJ" text="Золота гарда каскари"/>
+    <string id="71588OX7" text="Бамбукове древко"/>
+    <string id="7EZbFRaG" text="Підсилене соснове древко"/>
+    <string id="7JjctWr3" text="Лицарська гарда у формі молота з гравіюванням"/>
+    <string id="7lRnhAgf" text="Північне дворучне руків’я у формі пісочного годинника"/>
+    <string id="7ZWtiHKj" text="Довгий клинок бойового меча"/>
+    <string id="85bQmjWX" text="Клинок ножа"/>
+    <string id="85jApGfe" text="Гарда кинджала з кульками"/>
+    <string id="87BmkiMO" text="Сучкувате руків’я булави"/>
+    <string id="89QyC7eD" text="Вузька північна гарда"/>
+    <string id="8gW1o7iH" text="Західне лопатеве навершя"/>
+    <string id="8OaZSfaZ" text="Розщеплене руків’я лицарського меча з грубої шкіри"/>
+    <string id="8olqutaL" text="Північне розщеплене дворучне руків’я"/>
+    <string id="8S6ZYPFD" text="Кругле лезо сокири з доброї сталі"/>
+    <string id="8T7gNbfM" text="Просвердлений широкий листоподібний наконечник списа"/>
+    <string id="8x9klENe" text="Сегментоване заклепане підсилення древка"/>
+    <string id="8yb60cDi" text="Древко довгого списа з махагоні"/>
+    <string id="8ZbL3exH" text="Лопатеве навершя"/>
+    <string id="9aYBy1RN" text="Листоподібний наконечник списа з доброї сталі"/>
+    <string id="9HgtH0Nb" text="Хвиляста гарда списа"/>
+    <string id="9HMxA4AU" text="Залізне руків’я булави"/>
+    <string id="9JMatUNQ" text="Грубе північне дворучне руків’я"/>
+    <string id="9JxsngjD" text="Гравійована срібна гарда каскари"/>
+    <string id="9PgS5SzW" text="Одноручне рогове руків’я, підсилене залізом"/>
+    <string id="9phikaHT" text="Західна півмісяцева гарда кинджала"/>
+    <string id="9qaanOpL" text="Просте північне навершя"/>
+    <string id="9T2KA9sk" text="Оздоблене сталеве руків’я в золотій оправі"/>
+    <string id="9Y1zUaE7" text="Імперське кругле навершя"/>
+    <string id="A06HEqvF" text="Прив’язане крило списа"/>
+    <string id="a0erBuF1" text="Гакувате лезо сокири"/>
+    <string id="A1m12E8N" text="Довгорога гарда кинджала"/>
+    <string id="a4qSDsmb" text="Імперська золота гарда великого меча"/>
+    <string id="a860bQ4f" text="Пласке навершя"/>
+    <string id="AA4WhCGw" text="Пласка гарда кинджала"/>
+    <string id="aaEv3sBU" text="Дубове древко дротика"/>
+    <string id="aalvbENh" text="Пустельне навершя"/>
+    <string id="aaYy1btG" text="Прапор ластівчиним хвостом"/>
+    <string id="abLXJ3L3" text="Навершя у формі булави"/>
+    <string id="aBnaaaHv" text="Довгий клинок сакса"/>
+    <string id="Ac4kblsm" text="Північне дворучне руків’я з сиром’яті"/>
+    <string id="aFxc3ZVL" text="Увігнута дискова гарда"/>
+    <string id="AGfMPOWB" text="Кутове руків’я булави з доброї сталі з кульками"/>
+    <string id="aGtEhibt" text="Північне кругле навершя"/>
+    <string id="aj59KGOS" text="Дворучне руків’я з грубої шкіри"/>
+    <string id="ajVcY9v6" text="Лезо невеликої сокири-молота"/>
+    <string id="AkfEFzkk" text="Чашоподібна гарда"/>
+    <string id="AKJzOQkF" text="Східний клинок бексуорда"/>
+    <string id="aKpVHE2g" text="Подвійні гакуваті крила з китицями"/>
+    <string id="AlIRh9mz" text="Звужений тупий північний клинок"/>
+    <string id="ALO9gw69" text="Лезо дворучної сокири з квадратним обухом"/>
+    <string id="AlRRkKut" text="Важка голівка моргенштерна"/>
+    <string id="alti0PsZ" text="Загострений клинок бойового меча"/>
+    <string id="AM6iuDAv" text="Ромбоподібна гарда кинджала з кульками"/>
+    <string id="AO2BfABx" text="Грибоподібне навершя"/>
+    <string id="Ao7c1VrC" text="Північне трикутне навершя"/>
+    <string id="AObgGzg9" text="Скріплене болтами одноручне рогове руків’я"/>
+    <string id="aPr8NPdo" text="Західний залізний наконечник держакової зброї"/>
+    <string id="aQa3tp6Q" text="Оздоблене довге соснове древко"/>
+    <string id="artqaNEi" text="Залізна гарда з кульками"/>
+    <string id="aS56bF5s" text="Короткий рубальний ніж"/>
+    <string id="ASGZJW85" text="Сегментоване залізне одноручне руків’я спати"/>
+    <string id="aTnuOUCC" text="Клинок каскари з дамаської сталі"/>
+    <string id="AtNVVwTF" text="Коротке соснове древко"/>
+    <string id="aUJaQmN1" text="Підсилене дворучне руків’я з коштовним камінням"/>
+    <string id="aVBGVt7N" text="Звужене рогове руків’я"/>
+    <string id="avR3lEd9" text="Довге сталеве руків’я булави"/>
+    <string id="Aw7Veoaa" text="Кутове руків’я з грубої шкіри в залізній оправі"/>
+    <string id="aYnTt86Y" text="Крилата бронзова гарда кинджала"/>
+    <string id="az6t2tOm" text="Ребриста західна гарда"/>
+    <string id="azjW7lAg" text="Гравійована гарда Ільд"/>
+    <string id="aZp1ur9Q" text="Чашоподібне навершя"/>
+    <string id="b1KGhVwD" text="Увігнута північна гарда"/>
+    <string id="b30mn7KF" text="Клинок ханджара"/>
+    <string id="b9bboB3v" text="Голівка південної піхотної булави"/>
+    <string id="baQ99nza" text="Довге ясеневе древко"/>
+    <string id="bCCYhnbY" text="Зелене шкіряне руків’я"/>
+    <string id="bCZ6V3uY" text="Гарда кинджала з головою змії"/>
+    <string id="bEbyObu7" text="Золоте одноручне руків’я, оздоблене коштовним камінням"/>
+    <string id="Bej5R7tP" text="Короноподібна гарда кинджала"/>
+    <string id="bEQETxjB" text="Ребристе навершя"/>
+    <string id="bfE00BnK" text="Руків’я булави із залізним навершям"/>
+    <string id="bfueDx6s" text="Сильно підсилене дубове руків’я великої сокири"/>
+    <string id="bGaOu7rO" text="Східна пласка гарда кинджала"/>
+    <string id="bGfs8gNv" text="Північний клинок бексуорда"/>
+    <string id="bjQ8J71a" text="Довгий наконечник глефи"/>
+    <string id="BKHKQ15N" text="Бірюзове навершя"/>
+    <string id="bki9u9FW" text="Клинок лицарського меча із золотим відбитком кола"/>
+    <string id="BL96pnde" text="Одноручне руків’я тесака з грубої шкіри"/>
+    <string id="blaVlvm2" text="Оздоблений короткий клинок бойового меча"/>
+    <string id="bM8kSewD" text="Ребриста північна гарда"/>
+    <string id="booEob1z" text="Дискове навершя"/>
+    <string id="bP6SBz4s" text="Імперська гарда із золотим тисненням"/>
+    <string id="bPUXlfs8" text="Оздоблене східне руків’я Ільд"/>
+    <string id="BQ3hMy9D" text="Навершя у формі кінської голови"/>
+    <string id="bQkJSHCt" text="Бронзове дворучне руків’я зі срібною спіраллю"/>
+    <string id="bQzz8mc3" text="Просте соснове руків’я метальної сокири"/>
+    <string id="BtXFrrVj" text="Товста увігнута гарда"/>
+    <string id="BXW4LeQT" text="Короткий клинок з широким долом"/>
+    <string id="bZbW2UEE" text="Широка східна гарда кинджала"/>
+    <string id="bzr1DEgS" text="Південна зірчаста гарда кинджала"/>
+    <string id="c1YI2Nxt" text="Залізний клинок спати"/>
+    <string id="C2hTDlWq" text="Важкий клинок шаблі"/>
+    <string id="c6aNuaDP" text="Зубчастий тупий наконечник списа"/>
+    <string id="C89rbAz6" text="Клинок лицарського меча"/>
+    <string id="cag70E1F" text="Голівка пернача"/>
+    <string id="cbHjFPEb" text="Гірське руків’я півтораручного меча з тонкої шкіри"/>
+    <string id="CdBAvJdP" text="Наконечник контоса"/>
+    <string id="CE1IQiEU" text="Спіральне руків’я лицарського меча з тонкої шкіри"/>
+    <string id="CeeJmlSq" text="Голівка важкого шішпара"/>
+    <string id="cEU66ABf" text="Лезо північної бойової сокири"/>
+    <string id="cFTzptut" text="Руків’я з махагоні"/>
+    <string id="CiZRwdet" text="Східна пласка гарда"/>
+    <string id="cK6D7cyn" text="Велике лезо франциски"/>
+    <string id="CKKaarrY" text="Руків’я, обтягнуте шкірою та обвите дротом"/>
+    <string id="CODGBskg" text="Довгий клинок шаблі"/>
+    <string id="cuxuEx40" text="Фасетована овальна гарда"/>
+    <string id="CYVjEcPQ" text="Довгий прапор-фаніон"/>
+    <string id="czhTpYo8" text="Залізний клинок шаблі"/>
+    <string id="d2kOHsY7" text="Оздоблене руків’я палаша"/>
+    <string id="d4aLa7tz" text="Верхнє навершя"/>
+    <string id="d4bVwnK8" text="Дворучне руків’я з м’ятої шкіри"/>
+    <string id="dafrn0mR" text="Клинок спати з дамаської сталі"/>
+    <string id="dbmuyJcf" text="Південне фасетоване навершя"/>
+    <string id="dBVMNui8" text="Дворучне рогове руків’я, підсилене залізом"/>
+    <string id="dCco8dRt" text="Дискова гарда кинджала"/>
+    <string id="Dd7fJ9aL" text="Розщеплене руків’я довгого меча з грубої шкіри"/>
+    <string id="DEpwMMql" text="Перфорована південна гарда кинджала"/>
+    <string id="dgjXkbuA" text="Навершя «Совине око»"/>
+    <string id="DiAHIRxm" text="Гравійована гарда шаблі"/>
+    <string id="DID87A6l" text="Руків’я з плетеної шкіри"/>
+    <string id="Dix4EYD8" text="Голівка киянки"/>
+    <string id="DkhuNoTH" text="Дерев’яне одноручне руків’я"/>
+    <string id="dlnciENS" text="Дерев’яна гарда"/>
+    <string id="DLvSnz8U" text="Травлена гірська гарда"/>
+    <string id="dnd2hafw" text="Просте руків’я з грубою обмоткою"/>
+    <string id="dNk7UZVD" text="Вузький тупий клинок лицарського меча з долом"/>
+    <string id="do4vZhh4" text="Тонка звужена гарда"/>
+    <string id="DPa0JB1U" text="Кутове дворучне руків’я з бронзовими заклепками"/>
+    <string id="dpft1I1B" text="Тонка західна гарда"/>
+    <string id="Dsf9JE8N" text="Дерев’яний гак"/>
+    <string id="dTkiV4i6" text="Навершя у формі рибальського човна"/>
+    <string id="dtSrK9bs" text="Широкий клинок сакса"/>
+    <string id="DVe5SkQA" text="Подвійні лопатеві крила"/>
+    <string id="dvm8sTr9" text="Дерев’яне навершя"/>
+    <string id="DXLlcbf9" text="Ясеневе древко дротика"/>
+    <string id="dXRt8jY4" text="Наконечник менавліона"/>
+    <string id="DzncFcGk" text="Навершя кешигів"/>
+    <string id="e1DF7wbz" text="Загартована ясенова палиця"/>
+    <string id="E7cNp0rF" text="Заклепане навершя списа"/>
+    <string id="eapPaDKi" text="Товста посріблена гарда бойового меча"/>
+    <string id="EBlx3VId" text="Гірський клинок із грубого заліза"/>
+    <string id="EbucFMZq" text="Широка увігнута гарда кинджала"/>
+    <string id="eBxzZ1SW" text="Підсилене одноручне руків’я, оздоблене коштовним камінням"/>
+    <string id="edg8bnXX" text="Ребриста північна гарда кинджала"/>
+    <string id="eeFrva8L" text="Навершя з отвором"/>
+    <string id="EjJl6bA4" text="Тупий наконечник білла"/>
+    <string id="ELpWa0K5" text="Витримане дубове древко піки"/>
+    <string id="eLrbkvTV" text="Північна гарда великого меча"/>
+    <string id="emryrbYV" text="Плетене навершя"/>
+    <string id="emUoygLE" text="Наконечник гарпуна"/>
+    <string id="euI3vluL" text="Широка гарда шаблі"/>
+    <string id="f0syWNR7" text="Клинок поньярда"/>
+    <string id="f3zHQAs9" text="Незвичайний прапор-пеннон"/>
+    <string id="f4GSe3UB" text="Наконечник лопати"/>
+    <string id="faZasq1G" text="Східне кільцеве навершя"/>
+    <string id="fd6Lnv1l" text="Золота гарда гладіуса"/>
+    <string id="fdR6zYiP" text="Лезо франциски"/>
+    <string id="FDscHYmZ" text="Прапор-орифлама"/>
+    <string id="fEkKXof4" text="Крило, скріплене наскрізними болтами"/>
+    <string id="feVbf7sb" text="Ребристий короткий клинок каскари"/>
+    <string id="fhbGCsdC" text="Східна голівка важкої булави"/>
+    <string id="fHKHwvsW" text="Бронзове навершя з обручами"/>
+    <string id="finesteelbladecraftingpiece" text="{.MI}Гірський клинок{.nn} з доброї сталі"/>
+    <string id="fnz6wUVy" text="Кругле навершя списа зі шипами"/>
+    <string id="fo040lyg" text="Просте руків’я з обмоткою"/>
+    <string id="fOrRdtNK" text="Лезо малої сокири зі шпорою"/>
+    <string id="fRVQzcoY" text="Одноручне руків’я, обмотане грубою товстою шкірою"/>
+    <string id="Ft5A2Eb4" text="Східне підсилене дворучне руків’я, обтягнуте шкірою"/>
+    <string id="ftwNaFZh" text="Подвійні гакуваті крила"/>
+    <string id="fuIxmJ2g" text="Важкий дерев’яний клинок"/>
+    <string id="FURnbmjc" text="Ясеневе древко"/>
+    <string id="FxCfO3zN" text="Руків’я булави, підсилене залізом"/>
+    <string id="g2r3QKOB" text="Лезо південної малої сокири"/>
+    <string id="g5Va1lfk" text="Звужена пустельна гарда"/>
+    <string id="g60SQjOR" text="Рогове руків’я довгого меча, обмотане шкірою"/>
+    <string id="G8Fb2RPa" text="Загострений клинок фальшіона"/>
+    <string id="G9cBw5sV" text="Гірське кругле навершя"/>
+    <string id="GA4AaQQk" text="Підсилене одноручне дерев’яне руків’я"/>
+    <string id="gdVNxGZU" text="Ребристий короткий клинок"/>
+    <string id="Gewh8Bzr" text="Обв’язане хутром дворучне руків’я"/>
+    <string id="GFBFgA7R" text="Широкий тупий клинок кинджала"/>
+    <string id="GI6XD77j" text="Імперське оздоблене навершя"/>
+    <string id="gIm5Lnh8" text="Древко дротика з махагоні"/>
+    <string id="GJYbHthS" text="Ластівчин хвіст із двома язиками"/>
+    <string id="GLnI8ozz" text="Руків’я з червоного дерева"/>
+    <string id="gM8zaQ8l" text="Прапор-гонфалон"/>
+    <string id="GMwWb6SE" text="Дерев’яний наконечник списа"/>
+    <string id="gPXRnvas" text="Дискова гарда"/>
+    <string id="GQ9JwKBt" text="Дворучне руків’я тесака з грубої шкіри"/>
+    <string id="GqwD99cu" text="Прикрашене навершя"/>
+    <string id="GsBQCQEF" text="Підсилене довге соснове древко"/>
+    <string id="gSdybwMN" text="Велике просвердлене бородате норвезьке лезо"/>
+    <string id="gslVqEud" text="Довге руків’я булави зі сталевою п’ятою"/>
+    <string id="gsNbyLjV" text="Коротке руків’я з червоного дерева"/>
+    <string id="gTMThdRJ" text="Вельможне навершя"/>
+    <string id="gTzMtKYu" text="Зірчастий наконечник клинка фальшіона"/>
+    <string id="gwkR6TZL" text="Оздоблений клинок каскари"/>
+    <string id="GXhZ8NKv" text="Широкий північний клинок з долом"/>
+    <string id="gXUXjtuL" text="Клинок ками"/>
+    <string id="GyOxvJpB" text="Кулеподібне навершя"/>
+    <string id="gZzEkk5t" text="Гірське дворучне руків’я з тонкої шкіри"/>
+    <string id="H2xibh6p" text="Імперське руків’я із заклепками"/>
+    <string id="h4DmfRfb" text="Лицарське навершя"/>
+    <string id="H6hlPsgV" text="Одноручне руків’я з сиром’яті"/>
+    <string id="HA4O76ri" text="Стрічка"/>
+    <string id="HaNPlFBt" text="Обмотане довге древко з твердої деревини"/>
+    <string id="HbCb0T6W" text="Тупий клинок палаша"/>
+    <string id="hbv5aCRX" text="Короткий простий тупий наконечник списа"/>
+    <string id="hD5LzC6b" text="Кутове одноручне руків’я в залізній оправі"/>
+    <string id="he3725oa" text="Конічне навершя списа"/>
+    <string id="HF2WJagx" text="Оздоблене руків’я бойового меча, обмотане шкірою"/>
+    <string id="HHVH0IoH" text="Загартоване руків’я з червоного дерева з хутряною обмоткою"/>
+    <string id="Hj151a5b" text="Звужена півмісяцева гарда"/>
+    <string id="hk3d4d35" text="Руків’я булави з червоного дерева"/>
+    <string id="hKKIijPr" text="Увігнута дискова гарда кинджала"/>
+    <string id="HlFpG5xw" text="Крилата бронзова гарда"/>
+    <string id="HmsEarnz" text="Краплеподібне навершя"/>
+    <string id="hN0kTfhB" text="Руків’я з м’ятої шкіри, підсилене залізом"/>
+    <string id="hRfqLq4V" text="Клинок фальшіона"/>
+    <string id="hRtzRR6C" text="Імперська голівка легкої булави"/>
+    <string id="hSSk6tTn" text="Лезо метальної сокири"/>
+    <string id="huaGi2zw" text="Увігнута північна гарда кинджала"/>
+    <string id="HuYwPEmh" text="Декоративне навершя"/>
+    <string id="hvCj5TID" text="Загострена півмісяцева гарда"/>
+    <string id="HwCYBWq2" text="Клинок спати з гострим вістрям"/>
+    <string id="hWTFaw0E" text="Сталева п’ятка"/>
+    <string id="hX6YZ5GJ" text="Важка велика голівка шипастої палиці"/>
+    <string id="HysmKS5a" text="Ребристий широкий клинок кинджала"/>
+    <string id="i7d3En7L" text="Гакуватий клинок фальшіона"/>
+    <string id="i9Ja7Uib" text="Товста гарда кинджала з гравіюванням"/>
+    <string id="I9yrLqPc" text="Східна ребриста сталева голівка булави"/>
+    <string id="IAltuLvf" text="Звужене північне одноручне руків’я"/>
+    <string id="Ibaju3oe" text="Навершя у формі голови орла"/>
+    <string id="ibU7mZKx" text="Ясеневе руків’я великої сокири"/>
+    <string id="iFhr5nGq" text="Імперське лезо сокири"/>
+    <string id="IftwekS7" text="Бронзова гарда бойового меча з гравіюванням"/>
+    <string id="il1M66Z8" text="Одноручне руків’я, обмотане шкірою"/>
+    <string id="iMbT3L4I" text="Лезо коси"/>
+    <string id="In69b7aL" text="Металеве оздоблене одноручне руків’я, наполовину обтягнуте шкірою"/>
+    <string id="indl9fEW" text="Грубо обв’язане одноручне руків’я з товстої шкіри"/>
+    <string id="IR8UeIRp" text="Голівка булави катафрактів"/>
+    <string id="ittUjlRb" text="Ромбоподібна гарда"/>
+    <string id="IUlApNGp" text="Довгий клинок фалькса"/>
+    <string id="iuQE1xwL" text="Вузький клинок спати з долом"/>
+    <string id="IvUO8nJc" text="Широка увігнута гарда кинджала"/>
+    <string id="IWrTsX3V" text="Одноручне руків’я з червоної шкіри"/>
+    <string id="IxCaIvUk" text="Великий північний широкий наконечник з оздобленою шийкою"/>
+    <string id="iznpu0ih" text="Одноручне руків’я каскари з м’ятої шкіри"/>
+    <string id="Izstbt9y" text="Оздоблений гірський клинок"/>
+    <string id="IZw8FnwW" text="Велике лезо асції"/>
+    <string id="j2pkA2Yr" text="Південна коронована гарда"/>
+    <string id="J3ADekEw" text="Дубове руків’я великої сокири"/>
+    <string id="J5Tu73Mb" text="Загартоване соснове древко довгого списа"/>
+    <string id="JabA2SWF" text="Підсилене ясеневе руків’я"/>
+    <string id="JanWod6k" text="Вузька гарда бойового меча"/>
+    <string id="Jbaj33wV" text="Довгий прямокутний прапор"/>
+    <string id="JbP7zdes" text="Зубчаста південна гарда"/>
+    <string id="JCYmlrKF" text="Руків’я булави, підсилене сталлю"/>
+    <string id="JfRydy7M" text="Ребриста гарда тесака"/>
+    <string id="jfyCVJya" text="Дворучне руків’я з темненої сталі"/>
+    <string id="JIj91e96" text="Дворучне руків’я, обв’язане сиром’яттю"/>
+    <string id="jMRMazLr" text="Оздоблене соснове руків’я булави"/>
+    <string id="jN4PPWjp" text="Півмісяцева гарда з кульками"/>
+    <string id="jqiXcEyD" text="Довге обв’язане руків’я"/>
+    <string id="jre8aFdB" text="Загострена західна гарда кинджала"/>
+    <string id="Js1FKwrL" text="Наконечник дротика"/>
+    <string id="JSba9OCN" text="Залізна гарда кинджала з кульками"/>
+    <string id="jupH2NfE" text="Кутове руків’я півтораручного меча з золотою інкрустацією"/>
+    <string id="jZnVKvJN" text="Трирозгалужене навершя"/>
+    <string id="jzzZDEw7" text="Довге руків’я, обвите дротом"/>
+    <string id="k2HEOuHV" text="Руків’я півтораручного меча в бронзовій оправі"/>
+    <string id="k2MQ9kL0" text="Сталеве руків’я булави"/>
+    <string id="k66YIIWR" text="Вузький клинок каскари з доброї сталі"/>
+    <string id="kaoSz0Cx" text="Дворучне шкіряне руків’я зі скошеними гранями"/>
+    <string id="kbh6i0M7" text="Вишукане навершя гладіуса"/>
+    <string id="KeTioaJE" text="Руків’я великої сокири з махагоні, обмотане шкірою"/>
+    <string id="KFqa2uF1" text="Широкий клинок дворучного меча"/>
+    <string id="Kh7AB6a4" text="Північне одноручне руків’я у формі пісочного годинника"/>
+    <string id="KhHXgQJb" text="Звичайне коване залізне лезо сокири"/>
+    <string id="khO8Li1D" text="Наддовге руків’я з сиром’яті"/>
+    <string id="kIbtwQRF" text="Клинок спати з доброї сталі"/>
+    <string id="kiEZmxjT" text="Дворучне руків’я з доброї сталі з вузькою шийкою"/>
+    <string id="kjw9c4M2" text="Кутове сталеве руків’я булави"/>
+    <string id="kNhcSC6i" text="Північне бородате лезо"/>
+    <string id="KNisROi1" text="Широкий клинок скаена"/>
+    <string id="knobbedclubcraftingpiece" text="{.FI}Палиця{.nn} з кульками"/>
+    <string id="Knv8oS4x" text="Товсте одноручне руків’я, обмотане шкірою"/>
+    <string id="kp8hUsXA" text="Оздоблена прямокутна північна гарда"/>
+    <string id="kuROzU1J" text="Простий клинок бойового меча"/>
+    <string id="KyKh5jCE" text="Бамбукове руків’я"/>
+    <string id="l13RibeF" text="Руків’я великої сокири, підсилене сталлю"/>
+    <string id="l1YxVZil" text="Бронзова гарда кинджала з кульками"/>
+    <string id="L3vLdPJT" text="Удосконалена голівка шипастої палиці"/>
+    <string id="L4PDF4MY" text="Гарда бойового меча із золотим гравіюванням"/>
+    <string id="L9wMZ9HB" text="Гарда списа моргенштерна"/>
+    <string id="LbnJhG2R" text="Важка голівка шипастої палиці"/>
+    <string id="lcjkq4bA" text="Південне оздоблене навершя"/>
+    <string id="Ld1nfdj4" text="Клинок шаблі з доброї сталі"/>
+    <string id="LddmrrGM" text="Високе східне дворучне руків’я"/>
+    <string id="Ldq6AOrb" text="Дворучне руків’я з грубої шкіри, обв’язане залізним кільцем"/>
+    <string id="LDRnfLRh" text="Оздоблене північне навершя"/>
+    <string id="ldvppRXj" text="Візерунчасте навершя"/>
+    <string id="LEdJzFrZ" text="Кутове одноручне руків’я зі скошеними гранями"/>
+    <string id="lF10mZnb" text="Одноручне руків’я, обвите дротом"/>
+    <string id="Lh1E9EsS" text="Імперське дворучне руків’я, підсилене сталлю"/>
+    <string id="lLZfWq7i" text="Пустельне руків’я з вузькою шийкою"/>
+    <string id="lmxaWsmn" text="Довге дворучне руків’я зі шкіряною обмоткою"/>
+    <string id="LNDbMUK0" text="Наконечник вульжа"/>
+    <string id="lOiyLjqK" text="Імперська півмісяцева гарда"/>
+    <string id="lpqDjWsL" text="Одноручне руків’я з тонкої шкіри, підсилене залізними скобами"/>
+    <string id="lpVGz11R" text="Північне одноручне хутряне руків’я"/>
+    <string id="LryUJnu7" text="Гладеньке навершя"/>
+    <string id="LSOXMCAW" text="Соснове древко"/>
+    <string id="LSrJljDL" text="Лезо тешла"/>
+    <string id="ltbHzq5B" text="Заклепане підсилення наконечника списа"/>
+    <string id="lv9oJyKJ" text="Східне пласке навершя"/>
+    <string id="LwM5byQG" text="Просте залізне навершя списа"/>
+    <string id="lYEaqL9y" text="Одноручне руків’я, обв’язане хутром"/>
+    <string id="LYSMiV6V" text="Довге руків’я з сиром’яті"/>
+    <string id="lz8rSkzE" text="Товстий тупий клинок шаблі"/>
+    <string id="LzHkkphU" text="Одноручне руків’я з грубої шкіри з кульками"/>
+    <string id="lZoqaYmx" text="Голівка шипастої палиці"/>
+    <string id="M08i7S6M" text="Звужена пустельна гарда кинджала"/>
+    <string id="m0uOH4el" text="Вигнута імперська гарда кинджала"/>
+    <string id="m2Xz2K5v" text="Північне дворучне хутряне руків’я"/>
+    <string id="m6CVEgTU" text="Шипасте лезо бойової сокири"/>
+    <string id="m8eUrnVj" text="Тонка західна гарда кинджала"/>
+    <string id="M9ACQeD6" text="Велике тупе лезо асції"/>
+    <string id="mak3naEe" text="Широкий клинок дворучного меча з долом"/>
+    <string id="MCRppfbZ" text="Соснове древко дротика"/>
+    <string id="mcYSvJfA" text="Гілка дерева"/>
+    <string id="MDL2CcCH" text="Обтяжені довгі шипи"/>
+    <string id="MGD7zTLf" text="Фасетоване навершя-колесо"/>
+    <string id="Mh5MDpsk" text="Південне дворучне руків’я з м’ятої шкіри"/>
+    <string id="MJRzaazz" text="Обкладене пластинами дворучне руків’я в сталевій оправі"/>
+    <string id="MKtMbBJD" text="Високе східне одноручне руків’я"/>
+    <string id="mm24JNyb" text="Північне руків’я у формі пісочного годинника"/>
+    <string id="mm6b54ZD" text="Широка увігнута гарда"/>
+    <string id="MpVC0RXl" text="Північний трикутний спис"/>
+    <string id="mQCQF6TL" text="Вузька північна гарда кинджала"/>
+    <string id="MQEuR8Yz" text="Довга важка голівка булави із заклепками"/>
+    <string id="MRqIJXqv" text="Південна ромбоподібна гарда кинджала"/>
+    <string id="mrTkURKV" text="Зазубрений наконечник-вилка"/>
+    <string id="mSNaSLiC" text="Клинок бойового меча з дамаської сталі"/>
+    <string id="mSplbvgI" text="Подвійні гаки"/>
+    <string id="mTDuVvVN" text="Високе руків’я з пластинами"/>
+    <string id="mU8oVsFW" text="Голівка моргенштерна"/>
+    <string id="muv8N0Wo" text="Бронзова гарда кинджала з гравіюванням"/>
+    <string id="mVjshtzg" text="Навершя у формі конусного капелюха"/>
+    <string id="mYP1ovEy" text="Перфорована пустельна гарда"/>
+    <string id="N1qLYlxF" text="Клинок каскари з доброї сталі"/>
+    <string id="N3VXsh2z" text="Сталевий клинок парамеріона"/>
+    <string id="n55UtbGg" text="Тренувальний наконечник менавліона"/>
+    <string id="NAHHwS3G" text="Широкий листоподібний наконечник списа"/>
+    <string id="nazL7Z3e" text="Південне дворучне руків’я, скріплене болтами"/>
+    <string id="NehOioZp" text="Дворучне руків’я булави, підсилене залізом"/>
+    <string id="NfPgejKk" text="Просвердлений клинок спарта"/>
+    <string id="nGP3FlHm" text="Довге древко з махагоні"/>
+    <string id="Nhhmj7bz" text="Древко піки з твердого клена"/>
+    <string id="Nk924YlG" text="Оздоблене одноручне руків’я з доброї сталі"/>
+    <string id="nKb9goqQ" text="Тонка гарда"/>
+    <string id="NkV2CAmL" text="Залізний тупий клинок скімітара"/>
+    <string id="NLs9M1D6" text="Східна проста овальна гарда"/>
+    <string id="NmkDgmWW" text="Сталеве руків’я булави кавалериста"/>
+    <string id="NO6FhjbJ" text="Руків’я, обтягнуте помаранчевою шкірою"/>
+    <string id="NQb8boHt" text="Загартоване ясеневе древко"/>
+    <string id="nr3K4od2" text="Наконечник пілума"/>
+    <string id="NRhAqB5a" text="Довгий степовий тупий спис"/>
+    <string id="nRKOX66b" text="Зазубрений наконечник списа з доброї сталі"/>
+    <string id="NS83CCvb" text="Звичайне залізне лезо сокири"/>
+    <string id="nsjbWcmp" text="Вузький тупий клинок спарта"/>
+    <string id="ntIEIQ0N" text="Голівка легкого шішпара"/>
+    <string id="Num2tkFb" text="Довге руків’я з пластинами"/>
+    <string id="NuXH8rip" text="Багатошарова бронзова гарда"/>
+    <string id="nVrg9Uda" text="Рогове руків’я лицарського меча, обмотане шкірою"/>
+    <string id="nxyf3OHZ" text="Руків’я лицарського меча з тонкої шкіри в бронзовій оправі"/>
+    <string id="Nz4mg7JT" text="Золота гарда скімітара"/>
+    <string id="nZ5e678J" text="Просте навершя-колесо"/>
+    <string id="NzjHzhwC" text="Ромбоподібна гарда з кульками"/>
+    <string id="o2kFafbu" text="Східна сталева голівка булави"/>
+    <string id="O2kPKeuK" text="Клинок лицарського меча із золотим гравіюванням"/>
+    <string id="OBeOZ27b" text="Наконечник глефи"/>
+    <string id="oeELDZRo" text="Горизонтальний прямокутний прапор"/>
+    <string id="oGPHQt1J" text="Високе дворучне руків’я тесака"/>
+    <string id="OHHpwD0F" text="Прямий клинок шаблі"/>
+    <string id="OHl66gsX" text="Бронзова гарда кинджала «Боллок»"/>
+    <string id="OJ7iPw5M" text="Підсилене загартоване ясеневе руків’я великої сокири"/>
+    <string id="OlnvawN6" text="Бронзова гарда великого меча"/>
+    <string id="OlUuoUBe" text="Східне руків’я з тонкої шкіри в залізній оправі"/>
+    <string id="ooBWHpxP" text="Кутове східне руків’я, обтягнуте шкірою"/>
+    <string id="OPfm5y7W" text="Золота лицарська гарда з головами левів"/>
+    <string id="OphcYYyN" text="Заклепане навершя списа з доброї сталі"/>
+    <string id="opUK4WmL" text="Округлена пласка гарда кинджала"/>
+    <string id="orwoyDlX" text="Лезо великої сокири спарта"/>
+    <string id="OryiZr9d" text="Контаріон"/>
+    <string id="OTtMvvJK" text="Ребристий клинок лицарського меча"/>
+    <string id="ow1aK4DJ" text="Обмотане дубове довге древко"/>
+    <string id="oW5N04JL" text="Гірський сталевий клинок"/>
+    <string id="OW7w3Mth" text="Навершя фіана"/>
+    <string id="OwA6LLeY" text="Руків’я дворучної булави, обмотане шкірою"/>
+    <string id="Oxew9WCe" text="Імперський простий наконечник списа"/>
+    <string id="oXXWEUYY" text="Залізний тупий клинок палаша"/>
+    <string id="Oz6xANFb" text="Гірське декоративне навершя"/>
+    <string id="p1Uz3dqs" text="Заклепане оздоблене червоне руків’я каскари"/>
+    <string id="p2aqirUu" text="Руків’я фліси з тонкої шкіри"/>
+    <string id="p2xjr5Bp" text="Дерев’яний клинок"/>
+    <string id="p3jlcHNo" text="Довге просте навершя списа"/>
+    <string id="P5dUGIl7" text="Оздоблений клинок бойового меча"/>
+    <string id="pAqWQWJs" text="Тупий контаріон"/>
+    <string id="pb4zUxzA" text="Клинок махайри"/>
+    <string id="PbxZzhZx" text="Вузька гарда сакса"/>
+    <string id="PjMeZcwO" text="Гарда кинджала з бортиком"/>
+    <string id="pkmy6zB2" text="Південна зірчаста гарда"/>
+    <string id="PmPxx2gK" text="Вигнутий наконечник бритви"/>
+    <string id="pnS90zg8" text="Плаский ребристий тупий клинок спати"/>
+    <string id="pocRP9dq" text="Довгий ясеневий держак"/>
+    <string id="PQ8rR13R" text="Довгий клинок скімітара з доброї сталі"/>
+    <string id="PqoJ1ZeB" text="Оздоблений клинок шаблі"/>
+    <string id="PQThPvP6" text="Оздоблений короткий клинок спати"/>
+    <string id="PsKP5j6A" text="Гарда з кульками"/>
+    <string id="pT5C12yT" text="Ясеневе древко дворучної сокири із заклепками"/>
+    <string id="PUAi75mb" text="Імперське кільцеве навершя"/>
+    <string id="PuRJZS03" text="Дворучне руків’я південного зразка"/>
+    <string id="PvB0pW1Q" text="Широкий тупий клинок з долом"/>
+    <string id="pX4nTZOI" text="Широка каскара з доброї сталі"/>
+    <string id="pXxv7YJv" text="Довге руків’я з махагоні зі шкіряною обмоткою"/>
+    <string id="PZYq0hBO" text="Багатошарова бронзова гарда кинджала"/>
+    <string id="Q6kGQNzP" text="Сегментоване дворучне залізне руків’я"/>
+    <string id="q7jHkLam" text="Вузький клинок лицарського меча з долом"/>
+    <string id="Q9Gfv68h" text="Дворучне руків’я шаблі"/>
+    <string id="q9K7Y2pZ" text="Тканинний прапор"/>
+    <string id="qbYoAvs6" text="Одноручне руків’я, обв’язане сиром’яттю"/>
+    <string id="QCE1sAu3" text="Клинок палаша"/>
+    <string id="QH0oIiIz" text="Довгий широкий клинок кинджала"/>
+    <string id="QIo60ZKh" text="Довгий клинок бойового меча з долом"/>
+    <string id="qjxXq3P5" text="Травлена гірська гарда кинджала"/>
+    <string id="QNe7mQlZ" text="Наконечник грабель"/>
+    <string id="Qqb0VZ1a" text="Ясеневе дворучне древко зі шкіряною обмоткою"/>
+    <string id="qQrmuHQ9" text="Голівка важкої булави кавалериста"/>
+    <string id="qQtLUC7Q" text="Бронзова гарда фалькса"/>
+    <string id="qSV6C2tp" text="Наконечник меча-держака"/>
+    <string id="qtZNUUqG" text="Північне дерев’яне одноручне руків’я"/>
+    <string id="Qw9HWSY7" text="Залізний клинок фліси"/>
+    <string id="QwfDN06p" text="Наконечник лицарського списа"/>
+    <string id="qyaS75Gr" text="Широкий клинок з долом"/>
+    <string id="qYxzdFAa" text="Довге дубове руків’я зі шкіряною обмоткою"/>
+    <string id="qZYeu55z" text="Довге руків’я булави із залізним торцем"/>
+    <string id="r3R6RM9G" text="Короткий простий наконечник піки"/>
+    <string id="R3zJaL72" text="Малий незвичайний прапор-пеннон"/>
+    <string id="R62maL2H" text="Наконечник білла"/>
+    <string id="R7OBSozV" text="Короткий товстий клинок Ільд"/>
+    <string id="R8hEAwUZ" text="Руків’я з грубою обмоткою"/>
+    <string id="r8KoZCBy" text="Фасетована овальна гарда кинджала"/>
+    <string id="r9NcHImd" text="Потрійний прапор-гонфалон"/>
+    <string id="RB3oxhaV" text="Довгорога гарда"/>
+    <string id="RBoqow67" text="Яйцеподібне навершя"/>
+    <string id="RdVX1jC0" text="Гравійований клинок каскари"/>
+    <string id="reHxxC6K" text="Руків’я ковалського молота"/>
+    <string id="Rh3h5NIg" text="Загартоване коротке руків’я метальної сокири з твердої деревини"/>
+    <string id="rkEbLbYf" text="Східне підсилене шкіряне довге руків’я"/>
+    <string id="rKnBJPfp" text="Клинок кавалерійського палаша з доброї сталі"/>
+    <string id="rL2zMQ2l" text="Широкорога гарда"/>
+    <string id="rn6tttI2" text="Південне декоративне навершя"/>
+    <string id="rSs1M2EJ" text="Спіральна голівка булави"/>
+    <string id="RWljioj5" text="Одноручне рогове руків’я, обв’язане залізом і шкірою"/>
+    <string id="RWm1h40B" text="Гірське навершя"/>
+    <string id="RXjhTS9s" text="Довге дубове древко з обмоткою"/>
+    <string id="S2MYKoII" text="Високе східне навершя"/>
+    <string id="s50O60ed" text="Вигнута імперська гарда"/>
+    <string id="S75vUGzK" text="Наконечник рубального списа з доброї сталі"/>
+    <string id="S9zZO7qJ" text="Наконечник піки з доброї сталі"/>
+    <string id="SaPaeTr4" text="Дерев’яне дворучне руків’я"/>
+    <string id="saYgR9C6" text="Високоякісне гірське дворучне руків’я"/>
+    <string id="SEsx3kZz" text="Важке лезо бердиша"/>
+    <string id="SgJH5KtP" text="Клинок сіки"/>
+    <string id="SgknWcu2" text="Одноручне руків’я з сиром’яті"/>
+    <string id="sHwhgRzK" text="Півмісяцеве навершя"/>
+    <string id="SJiam61q" text="Коротке сучкувате руків’я"/>
+    <string id="SJssgxmf" text="Оздоблений клинок Ільд"/>
+    <string id="sNJNDDKN" text="Лезо малої сокири"/>
+    <string id="sq7G99xP" text="Короноподібна гарда"/>
+    <string id="SqR5K74b" text="Вишукане гірське руків’я"/>
+    <string id="SR7a3qlO" text="Кругле лезо бойової сокири"/>
+    <string id="SraI0yxb" text="Загартоване довге дубове руків’я"/>
+    <string id="sUlksgjL" text="Прибита цвяхами й обмотана гарда списа"/>
+    <string id="SVBYn9KW" text="Залізна вилка"/>
+    <string id="sw5rAz73" text="Голівка легкої південної булави"/>
+    <string id="swb45HVS" text="Гірський клинок"/>
+    <string id="T1aiDuOp" text="Вузький наконечник менавлона"/>
+    <string id="T1xFTaOf" text="Оздоблений довгий клинок скімітара"/>
+    <string id="T62Cmrrh" text="Фасетоване навершя"/>
+    <string id="tgJ3dSOx" text="Дубове древко довгого списа"/>
+    <string id="TKQl9boE" text="Оздоблене золоте вишукане руків’я лицарського меча"/>
+    <string id="TKVxb6QD" text="Листоподібний наконечник списа з дамаської сталі"/>
+    <string id="tLa3nYAQ" text="Фасетоване чашоподібне навершя"/>
+    <string id="tnaGywrE" text="Дворучне руків’я у формі пісочного годинника з грубої шкіри"/>
+    <string id="tNtulHAv" text="Широкий великий норвезький наконечник"/>
+    <string id="tooJPhpa" text="Тонкий прапор ластівчиним хвостом"/>
+    <string id="tq0eDwck" text="Чашоподібна гарда кинджала"/>
+    <string id="tq5XGebt" text="Руків’я дворучного меча, обтягнуте тонкою шкірою в бронзовій оправі"/>
+    <string id="TqXFwLYL" text="Тупий наконечник глефи"/>
+    <string id="trGnmFsh" text="Калрадійська голівка булави"/>
+    <string id="tRJC72Qh" text="Одноручне руків’я зі шкіряними перехрестями"/>
+    <string id="tSaAzzYe" text="Ребристий вузький клинок"/>
+    <string id="tSgZoxsu" text="Дерев’яне одноручне руків’я, підсилене залізом"/>
+    <string id="tSQbGb4m" text="Наддовге древко з махагоні"/>
+    <string id="TUbTwW9U" text="Плаский ребристий клинок спати"/>
+    <string id="Tui9qvOZ" text="Наконечник цікуріона"/>
+    <string id="U30HpvtI" text="Трикутний залізний північний наконечник списа"/>
+    <string id="u89rP5qY" text="Навершя з широким вінцем"/>
+    <string id="uAfTaa3p" text="Східне одноручне руків’я з тонкої шкіри"/>
+    <string id="ubnADEGb" text="Ластівчин хвіст із язиком"/>
+    <string id="Udo97SZC" text="Західне оздоблене навершя"/>
+    <string id="ueCf3sde" text="Тонке одноручне руків’я, обмотане шкірою"/>
+    <string id="ugQrq53t" text="Навершя-віяло"/>
+    <string id="Uhc0KIdz" text="Соснове древко списа"/>
+    <string id="uIciSK8t" text="Оздоблене кругле південне вельможне руків’я"/>
+    <string id="uKu7rTrW" text="Вузьке одноручне руків’я з тугою обмоткою"/>
+    <string id="UKWwPPkx" text="Клинок лицарського меча із золотим відбитком пелюсток"/>
+    <string id="ukYW8FVm" text="Кулясте навершя шаблі"/>
+    <string id="uLqEw8LB" text="Імперське довге руків’я із заклепками"/>
+    <string id="UqNbbdKN" text="Простий клинок ножа"/>
+    <string id="uQsJQLJH" text="Коротке північне руків’я з сиром’яті"/>
+    <string id="usVYZYYD" text="Північне вельможне навершя"/>
+    <string id="USWfzbuW" text="Північне широке лезо великої сокири"/>
+    <string id="uuover9F" text="Короткий клинок лицарського меча"/>
+    <string id="uvmvs2SP" text="Високе руків’я тесака"/>
+    <string id="uwG8iwBc" text="Довгий степовий спис"/>
+    <string id="V0khEGns" text="Пласке навершя"/>
+    <string id="v22onVb2" text="Ледь ребристий клинок фліси"/>
+    <string id="V3JMuFEg" text="Зв’язане руків’я булави"/>
+    <string id="V6YQykoc" text="Загострена півмісяцева гарда кинджала"/>
+    <string id="V9Kbq6vj" text="Тупий тренувальний наконечник"/>
+    <string id="VbpiYB68" text="Оздоблений короткий клинок з широким долом"/>
+    <string id="VccYBtB0" text="Північне лезо сокири"/>
+    <string id="VeHazKzb" text="Руків’я з твердої деревини зі шкіряною обмоткою"/>
+    <string id="Vf2wKojF" text="Тупі крила"/>
+    <string id="VfzFTGd8" text="Малий круглий наконечник"/>
+    <string id="vGda3CNV" text="Руків’я півтораручного меча зі шкіри з золотим оздобленням"/>
+    <string id="VgMDYLje" text="Дворучне руків’я з грубої шкіри з кульками"/>
+    <string id="vh9AlAru" text="Прапор-фаніон"/>
+    <string id="vJieQpnH" text="Південне одноручне руків’я, скріплене болтами"/>
+    <string id="VJmu4Yag" text="Декоративна скоба списа"/>
+    <string id="vJtBlaeS" text="Наддовге дворучне руків’я меча, обмотане шкірою"/>
+    <string id="VL00fQvj" text="Підсилене руків’я сокири"/>
+    <string id="vPMsDf85" text="Дубове руків’я зі шкіряною обмоткою"/>
+    <string id="vx2VIbmb" text="Оздоблений довгий клинок бойового меча"/>
+    <string id="vxqrW5GN" text="Лезо серпа"/>
+    <string id="vYS4m95c" text="Руків’я півтораручного меча зі шкіри з бронзовими кільцями"/>
+    <string id="W5tvNbjY" text="Східне оздоблене навершя"/>
+    <string id="wait0O6m" text="Наконечник бойової бритви"/>
+    <string id="WAtAGKhV" text="Подвійні шипасті крила"/>
+    <string id="Wd3bU57P" text="Бронзове півмісяцеве навершя"/>
+    <string id="we4ykbNe" text="Одноручне шкіряне руків’я в залізній оправі з потовщенням"/>
+    <string id="weIT4gUP" text="Вузький клинок бойового меча з долом"/>
+    <string id="wfK63ZQn" text="Навершя шаблі"/>
+    <string id="wgWSJzGD" text="Дворучне шкіряне руків’я зі скошеними гранями"/>
+    <string id="wHMdRIl6" text="Сегментоване одноручне руків’я з грубої шкіри"/>
+    <string id="Wkhv9ESv" text="Загартоване дубове руків’я метальної сокири"/>
+    <string id="wKJM541b" text="Гранчаста загострена гарда"/>
+    <string id="WkLj6xAo" text="Трапецієподібне навершя"/>
+    <string id="WkTkxQfw" text="Клинок із прямокутним обухом"/>
+    <string id="Wl1m0LbL" text="Підсилене руків’я з гравіюванням і срібною інкрустацією"/>
+    <string id="Wn4GjoXY" text="Тупе лезо дворучної сокири з квадратним обухом"/>
+    <string id="WNch6azL" text="Залізний клинок скімітара"/>
+    <string id="wQGWxeCc" text="Товстий клинок шаблі"/>
+    <string id="WrvDoYKa" text="Важка довга ребриста голівка булави"/>
+    <string id="wsVbMK6L" text="Плаский турнірний клинок"/>
+    <string id="wTSBQduq" text="Кінський хвіст із китицями"/>
+    <string id="wVcrqv4p" text="Дерев’яне руків’я"/>
+    <string id="wvLoXrFV" text="Західне велике навершя"/>
+    <string id="WXBkfAbb" text="Оздоблена прямокутна північна гарда кинджала"/>
+    <string id="WxnqOG8s" text="Широка увігнута гарда"/>
+    <string id="wXUjru6o" text="Широка гарда шаблі з кульками"/>
+    <string id="X1FY4VYe" text="Голівка ковалського молота"/>
+    <string id="X7OrRebK" text="Вузький клинок спарта"/>
+    <string id="xa3vFv52" text="Дворучне руків’я булави із залізним навершям"/>
+    <string id="xb6e2YaV" text="Східна проста овальна гарда кинджала"/>
+    <string id="XbaFle0M" text="Східні подвійні крила списа"/>
+    <string id="xbazdytG" text="Південне дворучне руків’я в сталевій оправі"/>
+    <string id="xbB9Ga5X" text="Звужений північний клинок"/>
+    <string id="XetKl5yO" text="Золота гарда шаблі"/>
+    <string id="XI5QgznO" text="Звужена гарда тесака"/>
+    <string id="xJaVK4D0" text="Крила вепра"/>
+    <string id="xKGpbQjJ" text="Довге древко з махагоні зі шкіряною обмоткою"/>
+    <string id="Xo7l8eae" text="Тупий клинок"/>
+    <string id="xoSaQWhX" text="Західна півмісяцева гарда"/>
+    <string id="XSabsFbx" text="Обтяжений наконечник піки «Шило»"/>
+    <string id="XtneitaD" text="Клинок бойового меча з доброї сталі"/>
+    <string id="xVHbBpb9" text="Сегментоване сталеве руків’я скімітара"/>
+    <string id="xWZuE1aE" text="Товста увігнута гарда кинджала"/>
+    <string id="XxhFx0yw" text="Коротке руків’я великої сокири, обмотане шкірою"/>
+    <string id="xYgJN0Ja" text="Оздоблений клинок скімітара"/>
+    <string id="xZ70rbRt" text="Кругле дерев’яне навершя"/>
+    <string id="Y0gbKTgZ" text="Наконечник стургійської військової вилки"/>
+    <string id="Y4tIQnS4" text="Короткий простий наконечник списа"/>
+    <string id="y5A3HGua" text="Клинок парамеріона з доброї сталі"/>
+    <string id="ybjDbw8p" text="Довге дубове руків’я булави"/>
+    <string id="yD9v5GS0" text="Оздоблене соснове древко"/>
+    <string id="YDG2spCf" text="Східне вельможне руків’я, обтягнуте шкірою"/>
+    <string id="YFkEsUhn" text="Червоний кінський хвіст із китицями"/>
+    <string id="yFm0f44p" text="Загострена західна гарда"/>
+    <string id="YFy0t1NY" text="Західна голівка булави з долом"/>
+    <string id="Yi2PlMln" text="Заклепане навершя довгого списа"/>
+    <string id="yilLfxCc" text="Гарда з бортиком"/>
+    <string id="ykTYTbek" text="Клинок метального ножа"/>
+    <string id="YkWqmDEK" text="Широкий наконечник клинка фальшіона"/>
+    <string id="YKXNxxvY" text="Північне дворучне руків’я"/>
+    <string id="ylUAAsQt" text="Одноручне руків’я, обмотане грубою шкірою"/>
+    <string id="yMWzpgjz" text="Кутове дворучне руків’я, обмотане ниткою"/>
+    <string id="YQLEkXb7" text="Одинарне гакувате крило"/>
+    <string id="yrdrYLA9" text="Тупе лезо метальної сокири"/>
+    <string id="ysby6FNF" text="Заклепане навершя списа з дамаської сталі"/>
+    <string id="YTZblGJ0" text="Підсилене рогове дворучне руків’я, обтягнуте шкірою"/>
+    <string id="YUDKID1R" text="Підсилене довге ясеневе руків’я булави"/>
+    <string id="yUyJ39ot" text="Руків’я спати в сталевій оправі"/>
+    <string id="YwKrIR6s" text="Подвійні величезні гаки з хутряним покриттям"/>
+    <string id="yWvSjlnb" text="Східна голівка булави з доброї сталі"/>
+    <string id="YxoUpPRb" text="Заклепані гакуваті крила"/>
+    <string id="yzsneaL6" text="Навершя-колесо з ободом"/>
+    <string id="Z98LPAz7" text="Руків’я півтораручного меча, обтягнуте шкірою з бронзовими заклепками"/>
+    <string id="zAdloN6Y" text="Широкий ребристий клинок короткого меча"/>
+    <string id="ZAoWK9Gt" text="Округлений імперський наконечник списа"/>
+    <string id="Zc2Mb991" text="Голівка шестопера"/>
+    <string id="ZCJ0aNYt" text="Гарда з головою змії"/>
+    <string id="ZcUNAfKT" text="Наддовгий наконечник списа з доброї сталі"/>
+    <string id="zCYuj3yr" text="Ребристий клинок лицарського меча з вістрям"/>
+    <string id="ZfEiEOsK" text="Південна коронована гарда кинджала"/>
+    <string id="ZgCUNieQ" text="Наконечник-вилка"/>
+    <string id="Zgy40Qc4" text="Довге руків’я з махагоні"/>
+    <string id="zIbAD527" text="Клиноподібне навершя"/>
+    <string id="ZJrqEfBF" text="Звужений клинок каскари"/>
+    <string id="zKaNmT8r" text="Півмісяцева гарда кинджала"/>
+    <string id="ZKrpvDu6" text="Півобмотане руків’я півтораручного меча, підсилене сталлю"/>
+    <string id="ZKsIpbg6" text="Дворучне руків’я, наполовину обтягнуте шкірою та обвите дротом"/>
+    <string id="ZmFx0XvN" text="Північне розщеплене одноручне руків’я"/>
+    <string id="Zmtfwmh1" text="Тонка звужена гарда кинджала"/>
+    <string id="zoQhOBku" text="Кругле шипасте навершя"/>
+    <string id="zoxF4ikz" text="Довге ясеневе руків’я зі шкіряною обмоткою"/>
+    <string id="Zp625kEP" text="Північне дерев’яне дворучне руків’я"/>
+    <string id="ZUp9mm79" text="Зубчастий наконечник списа"/>
+    <string id="ZxZ7AJ1r" text="Лезо південної бойової сокири"/>
+  </strings>
+</base>

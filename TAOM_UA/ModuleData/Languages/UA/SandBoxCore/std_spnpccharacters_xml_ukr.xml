@@ -1,0 +1,244 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0gi5Fp8c" text="Сестра меча-ветеранка"/>
+    <string id="0GkJB08d" text="Стургійський ветеран караванної охорони"/>
+    <string id="1gAasy1t" text="Ветеран «Озерних щурів»"/>
+    <string id="1PsLlMaQ" text="{.MA}Імперський{.aj} {.MA}еквіт{.n}"/>
+    <string id="1WfDVpya" text="Стургійський лучник"/>
+    <string id="1zObCG2o" text="Баттанський фіан-чемпіон"/>
+    <string id="2gUjKT5H" text="Баттанський вершник"/>
+    <string id="2HDPaohZ" text="Досвідчений лісник"/>
+    <string id="5b6KjY5b" text="Вландійський алебардник"/>
+    <string id="5JFkQn5U" text="Лучник-ветеран хузаїтського ополчення"/>
+    <string id="5VBPoGYO" text="Асерайський легкий лучник"/>
+    <string id="6C3OMP1X" text="Баттанський розвідник"/>
+    <string id="6hhspFvz" text="Хузаїтський ветеран караванної охорони"/>
+    <string id="6j9iJMRr" text="Новобранець «Озерних щурів»"/>
+    <string id="6oc7CXbI" text="Асерайський фаріс-ветеран"/>
+    <string id="6UFEfIJV" text="Хузаїтський списник-піхотинець"/>
+    <string id="7aRhhGAs" text="Умілий головоріз"/>
+    <string id="7EUhAv8b" text="Гулям"/>
+    <string id="7WV17e5Q" text="Елітний найманий пікінер"/>
+    <string id="7WWUxI6y" text="Стургійський лучник-ветеран"/>
+    <string id="8bA4PvdG" text="Імперський лучник-ветеран"/>
+    <string id="8Gh8q1PX" text="Королівський гвардієць Бені Зілаль"/>
+    <string id="8PLgCsiR" text="Вландійський авангардник"/>
+    <string id="8TdbKFa9" text="Асерайський озброєний торговець"/>
+    <string id="96pj2wxH" text="Стургійський воїн"/>
+    <string id="9Bw85Elg" text="Новак «Вепрів»"/>
+    <string id="9Ylw5Spz" text="Ветеран «Вепрів»"/>
+    <string id="9zXXes9i" text="Воїн Бені Зілаль"/>
+    <string id="abFIj4ZW" text="{.MA}Баттанський{.aj} {.MA}кінний{.aj} {.MA}застрільник{.n}"/>
+    <string id="ac8MZYne" text="Баттанський герой"/>
+    <string id="acubGB3g" text="Вландійський загартований арбалетник"/>
+    <string id="Ah4XG5Fp" text="Арбалетник вландійського ополчення"/>
+    <string id="AlmaRAib" text="Сільський достойник-писар"/>
+    <string id="AloMryIU" text="Вландійський легкий вершник"/>
+    <string id="AoFZUbun" text="Асерайський фаріс авангарду"/>
+    <string id="arb5nRri" text="Асерайський племінний воїн"/>
+    <string id="aseraipeasantwoman" text="{.FA}Асерайська{.aj} {.FA}селянка{.n}"/>
+    <string id="aUHtqC9o" text="Списоносець вландійського ополчення"/>
+    <string id="B4ls6R2b" text="Асерайський лучник-майстер"/>
+    <string id="b4QPaEnA" text="Лучник баттанського ополчення"/>
+    <string id="B7oI7AZG" text="Гвардієць хузаїтського хана"/>
+    <string id="battaniapeasantwoman" text="{.FA}Баттанська{.aj} {.FA}селянка{.n}"/>
+    <string id="BBJKgKj2" text="Стургійський новобранець"/>
+    <string id="BblMuWZx" text="Солдат Незримих"/>
+    <string id="BC5YGna3" text="Громила «Озерних щурів»"/>
+    <string id="bKBvFcVf" text="Асерайський мамлюк-сокирник"/>
+    <string id="bLMGbLF8" text="Проповідник-писар"/>
+    <string id="bLq2HXMo" text="Імперський ветеран караванної охорони"/>
+    <string id="BlZK3wDN" text="Полум'я"/>
+    <string id="bNZXcw3q" text="Баттанський присяжник"/>
+    <string id="brlJJW5I" text="Стургійський воїн"/>
+    <string id="bTApMxWr" text="Вландійський рицар-прапороносець"/>
+    <string id="Btb7p3mD" text="Баттанський фіан"/>
+    <string id="byPNCb5e" text="Стургійський важкий списник"/>
+    <string id="c5rVdg75" text="Списник-ветеран імперського ополчення"/>
+    <string id="cDgsaaRB" text="Каракергітський кочівник"/>
+    <string id="CDUvlu4d" text="Імперський палатинський гвардієць"/>
+    <string id="cEKbOxRA" text="Елефтерой-ветеран"/>
+    <string id="CfO7eDsv" text="Стургійський списник"/>
+    <string id="CJxF6fky" text="Стургійський геройський проломник"/>
+    <string id="CKoq1wQa" text="Лучник хузаїтського ополчення"/>
+    <string id="cOt1onbR" text="Тріарії"/>
+    <string id="cP1bu5GK" text="Хузаїтський важкий улан"/>
+    <string id="CPcJ2gRF" text="Лучник асерайського ополчення"/>
+    <string id="cPQx1RXt" text="Стургійський озброєний торговець"/>
+    <string id="CRzrHomf" text="Стургійський дружинник"/>
+    <string id="cSdSSXsO" text="Чемпіон «Вепрів»"/>
+    <string id="cZms8Ivb" text="Баттанський юнак шляхетного роду"/>
+    <string id="dfv7E49q" text="Асерайський племінний вершник"/>
+    <string id="DIt9SuMb" text="Паросток"/>
+    <string id="DlIU2vJB" text="Хузаїтський влучник"/>
+    <string id="DNsbKR7B" text="Баттанський лісовий скороход"/>
+    <string id="DxtSIxyZ" text="Елітний найманий арбалетник"/>
+    <string id="e8qbF7Ey" text="Імперський менавліат"/>
+    <string id="ehACDRBk" text="Пішак «Незримих»"/>
+    <string id="eHVgfyPH" text="{.MA}Хузаїтський{.aj} {.MA}кінний{.aj} {.MA}лучник{.n}"/>
+    <string id="empirepeasantwoman" text="{.FA}Імперська{.aj} {.FA}селянка{.n}"/>
+    <string id="eYIMQafj" text="Імперський важкий вершник"/>
+    <string id="f2a1fPca" text="Списник-ветеран хузаїтського ополчення"/>
+    <string id="fdaZ3tri" text="Стургійський лісоруб"/>
+    <string id="fHQ8ifKM" text="Імперський вишколений лучник"/>
+    <string id="FrTTT0G1" text="Стургійський дружинник-чемпіон"/>
+    <string id="g1zvdEE3" text="Асерайський піхотинець-ветеран"/>
+    <string id="G9ByT85b" text="Гастати"/>
+    <string id="Gd0y7SxJ" text="Вландійський списник"/>
+    <string id="GEnwDYp1" text="Вландійський новобранець"/>
+    <string id="ghilmanUnit" text="Гільмани"/>
+    <string id="GUQ3zfg2" text="Баттанський доброволець"/>
+    <string id="Gvy2b4fa" text="Асерайський юнак"/>
+    <string id="Gwba5yPA" text="Стургійський важкий сокирник"/>
+    <string id="gyvXsXs8" text="Баттанський дикун"/>
+    <string id="gZ4JeEw4" text="Лучник-ветеран стургійського ополчення"/>
+    <string id="H5HJUejD" text="Асерайський новобранець"/>
+    <string id="h7nGFImt" text="Лісник-новобранець"/>
+    <string id="HMHzTNqJ" text="Баттанський вишколений воїн"/>
+    <string id="HsboF2mR" text="Лучник-ветеран імперського ополчення"/>
+    <string id="HYx5NZSk" text="Стургійський отрок"/>
+    <string id="i5DfUz6D" text="Лучник-ветеран баттанського ополчення"/>
+    <string id="IfjWyWjc" text="Імперський піхотинець"/>
+    <string id="ifL3F7E2" text="Звитяжна сестра меча"/>
+    <string id="IHczn7ti" text="Баттанський воїн шляхетного роду"/>
+    <string id="IKvwsCaJ" text="Баттанський грабіжник"/>
+    <string id="IxcCmtxz" text="Списоносець-ветеран баттанського ополчення"/>
+    <string id="iXjMfCyp" text="Хузаїтський вершник"/>
+    <string id="IZ8OmByJ" text="Імперський вишколений піхотинець"/>
+    <string id="J4k9mg65" text="Найманий списник"/>
+    <string id="jaK1A7CI" text="Асерайський фаріс"/>
+    <string id="JGsUtBT3" text="Імперський легіонер"/>
+    <string id="jRFfRZv2" text="Лучник стургійського ополчення"/>
+    <string id="juBPAThy" text="Баттанський ветеран караванної охорони"/>
+    <string id="KAJKOooN" text="{.MA}Хузаїтський{.aj} {.MA}важкий{.aj} {.MA}кінний{.aj} {.MA}лучник{.n}"/>
+    <string id="KbyRj9b3" text="Каракергітський старійшина"/>
+    <string id="khuzaitpeasantwoman" text="{.FA}Хузаїтська{.aj} {.FA}селянка{.n}"/>
+    <string id="kih9DwL4" text="Вландійський арбалетник"/>
+    <string id="KnhpjA7Y" text="Колеман"/>
+    <string id="kPCcelVX" text="Торговець"/>
+    <string id="kppseK3N" text="Хузаїтський племінний воїн"/>
+    <string id="kyt087eN" text="Грабіжник-ветеран"/>
+    <string id="L0cGAnWw" text="Списоносець баттанського ополчення"/>
+    <string id="l6NFOl8c" text="Хузаїтський озброєний торговець"/>
+    <string id="LbjxH9yp" text="Імперський лучник"/>
+    <string id="LEJukldW" text="Імперський озброєний торговець"/>
+    <string id="LKb8DXby" text="Керівник баттанського каравану"/>
+    <string id="lkrV8jZa" text="Хузаїтський лучник"/>
+    <string id="Loc1XOIk" text="Хузаїтський мисливець"/>
+    <string id="LsHFY6p5" text="Асерайський регулярний мамлюк"/>
+    <string id="lumFaIud" text="Хузаїтський улан"/>
+    <string id="LVEU4se3" text="Списоносець-ветеран стургійського ополчення"/>
+    <string id="lxU4pWsS" text="Баттанський застрільник-ветеран"/>
+    <string id="LXybWXde" text="Воїн Скольдерброда"/>
+    <string id="Mcbjdntz" text="Джавал на верблюді"/>
+    <string id="MDIuyBHP" text="Списоносець хузаїтського ополчення"/>
+    <string id="mrBbsiPN" text="Юний вовк"/>
+    <string id="MYwUFMsz" text="Імперський елітний катафракт"/>
+    <string id="n41jlEa3" text="Новобранець імперської вігли"/>
+    <string id="n89z19Dv" text="Найманий пікінер"/>
+    <string id="nDoENDqD" text="Керівник асерайського каравану"/>
+    <string id="nPyqHxmf" text="Вландійський сержант"/>
+    <string id="NRvuCvMN" text="Найманий мечник"/>
+    <string id="o1jvmi9P" text="Хузаїтський грабіжник"/>
+    <string id="OQPDvtpk" text="Вландійський звитяжець"/>
+    <string id="oseSwa56" text="Вландійський лицар"/>
+    <string id="P4lcbA0b" text="Асерайський важкий вершник-мамлюк"/>
+    <string id="P8EATvn8" text="Лучник імперського ополчення"/>
+    <string id="Pd9qAiOu" text="Списник-ветеран асерайського ополчення"/>
+    <string id="PJNW1UWK" text="Крамар"/>
+    <string id="pooybAKI" text="Вландійський мечник"/>
+    <string id="pRbbJHkU" text="Імперський букеларій"/>
+    <string id="PU2zIMu0" text="Ляльковод"/>
+    <string id="pzmgMODE" text="Стургійський охоронець каравану"/>
+    <string id="q7b4pQc9" text="Бувалий вовк"/>
+    <string id="q7VeZazL" text="Баттанський застрільник"/>
+    <string id="qAsnj7vU" text="Імперський елітний менавліат"/>
+    <string id="qAvxmnav" text="Джавал-бедуїн"/>
+    <string id="QbSjMefR" text="Керівник вландійського каравану"/>
+    <string id="qBVNIhme" text="Досвідчений елефтерой"/>
+    <string id="qfaTMEBw" text="Баттанський охоронець каравану"/>
+    <string id="QfVe3IVw" text="Найманий арбалетник"/>
+    <string id="QGPAEtj7" text="Варяг-ветеран"/>
+    <string id="QgQfYcSw" text="Вландійський вершник"/>
+    <string id="QhNpvW0Y" text="Хузаїтський торгуд"/>
+    <string id="QlVeZvbv" text="Асерайський ветеран караванної охорони"/>
+    <string id="qMYpZKWo" text="Принципи"/>
+    <string id="QvSmhaAV" text="Обраний вовк"/>
+    <string id="r8npO8hG" text="Послідовниця сестринства"/>
+    <string id="rIqwYlSK" text="Хузаїтський кочівник"/>
+    <string id="riT39wKu" text="Юнець"/>
+    <string id="RJNNsaSP" text="Стургійський розбійник"/>
+    <string id="rQ0t0Wws" text="Вландійський охоронець каравану"/>
+    <string id="s3IJIFUw" text="Імперський новобранець"/>
+    <string id="S6BosJUq" text="Елефтерой-новобранець"/>
+    <string id="SAILNYbu" text="Вландійський піхотинець"/>
+    <string id="Sc1d2lsH" text="Стургійський ратник"/>
+    <string id="SDRIahK8" text="Безумець"/>
+    <string id="Si5ZCb1O" text="Вландійський пікінер"/>
+    <string id="sNXtQchk" text="Асерайський солдат-мамлюк"/>
+    <string id="strAI" text="ШІ"/>
+    <string id="sturgianhuntertroop" text="Стургійський мисливець"/>
+    <string id="sturgiapeasantwoman" text="{.FA}Стургійська{.aj} {.FA}селянка{.n}"/>
+    <string id="SvAADOwm" text="Вландійський арбалетник-призовник"/>
+    <string id="TbBnWiao" text="Імперський охоронець каравану"/>
+    <string id="TCuNAyPG" text="Асерайський вершник-мамлюк"/>
+    <string id="THOfB9DZ" text="Хузаїтський охоронець каравану"/>
+    <string id="THyv3q9f" text="Імперський сержант-арбалетник"/>
+    <string id="tIDOJvId" text="Асерайський мамлюк-гвардієць"/>
+    <string id="tke6VCV6" text="Асерайський піхотинець"/>
+    <string id="tL6aGah4" text="Лучник-ветеран асерайського ополчення"/>
+    <string id="TpECDErA" text="Керівник імперського каравану"/>
+    <string id="tSc0mHy7" text="Баттанський пікінер"/>
+    <string id="u0UNwnw2" text="Імперський катафракт"/>
+    <string id="u3K1SozQ" text="Лісовий житель"/>
+    <string id="UBHngTIf" text="Найманий булавоносець"/>
+    <string id="uca778lM" text="Новобранець Бені Зілаль"/>
+    <string id="uDseaKcb" text="Керівник стургійського каравану"/>
+    <string id="UdTc1PGo" text="Імперський арбалетник"/>
+    <string id="ueasbGtd" text="Лісник-ветеран"/>
+    <string id="ULaNn3pp" text="Списоносець асерайського ополчення"/>
+    <string id="uPypJHlm" text="Елітний найманий булавоносець"/>
+    <string id="UrSjhs4x" text="Вландійський вульж'єр"/>
+    <string id="UsvCnAS7" text="Спалах"/>
+    <string id="uViDMxLC" text="Скольдерброд-новобранець"/>
+    <string id="UvK3XaZ6" text="Каракергітський вершник"/>
+    <string id="UYPaQP2j" text="Хузаїтський кангли"/>
+    <string id="uzwfybTH" text="Хузаїтський піший воїн"/>
+    <string id="V1hoeBch" text="Майстерний головоріз"/>
+    <string id="v8hRrmY2" text="Баттанський озброєний торговець"/>
+    <string id="VbWtdAWn" text="Загартований стургійський розбійник"/>
+    <string id="vGFdbjFC" text="Списоносець-ветеран вландійського ополчення"/>
+    <string id="vlandiapeasantwoman" text="{.FA}Вландійська{.aj} {.FA}селянка{.n}"/>
+    <string id="VqrQ096u" text="Хузаїтський кешик"/>
+    <string id="VtlvxEs7" text="Воїн баттанського клану"/>
+    <string id="vxlAJIiU" text="Джавал-новобранець"/>
+    <string id="w6YwFaG7" text="Хузаїтський списник"/>
+    <string id="WEHDGbEE" text="Керівник хузаїтського каравану"/>
+    <string id="wrYJBc4g" text="Асерайський палацовий гвардієць-мамлюк"/>
+    <string id="wtmCSMrC" text="Асерайський піший воїн"/>
+    <string id="X12lazIs" text="Вландійський озброєний торговець"/>
+    <string id="X4GvzDdW" text="Баттанський воїн із фальксом"/>
+    <string id="X6CQ9CMZ" text="Вландійський влучний стрілець"/>
+    <string id="xJ4koSsx" text="Іскра"/>
+    <string id="xl6QstMW" text="Дозорець"/>
+    <string id="xnzpQbwQ" text="Стургійський кінний грабіжник"/>
+    <string id="XzDObEiH" text="Вландійський зброєносець"/>
+    <string id="YE4RGuzU" text="Вландійський ветеран караванної охорони"/>
+    <string id="yG42k5GC" text="Асерайський охоронець каравану"/>
+    <string id="YGexslSX" text="Скольдерброд-ветеран"/>
+    <string id="yhBagy1Y" text="Асерайський лучник"/>
+    <string id="yMqWnBfT" text="Баттанський ветеран із фальксом"/>
+    <string id="yPF32fbh" text="Вландійський піший воїн"/>
+    <string id="yrGYZsQ7" text="Імперський піхотинець-ветеран"/>
+    <string id="ZhKoCVby" text="Списоносець імперського ополчення"/>
+    <string id="ZK0GXYCx" text="Сестра меча"/>
+    <string id="ZKuabzhK" text="Син хузаїтського вельможі"/>
+    <string id="Zmajp2o1" text="Списоносець стургійського ополчення"/>
+    <string id="zqaGJBYZ" text="Арбалетник-ветеран вландійського ополчення"/>
+    <string id="ZSU7sMYX" text="Хузаїтський дархан"/>
+  </strings>
+</base>

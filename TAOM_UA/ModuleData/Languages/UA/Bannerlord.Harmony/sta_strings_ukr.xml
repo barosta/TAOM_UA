@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+      xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/ModuleLanguage.xsd" >
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="qZXqV8GzUH" text="Попередження від Bannerlord.Harmony!" />
+    <string id="EEVJa5azpB" text="Модуль Bannerlord.Harmony не знайдено!" />
+    <string id="NxkNTUUV32" text="Bannerlord.Harmony стоїть не першим у порядку завантаження!{EXPECT_ISSUES_WARNING}" />
+    <string id="Z4d2nSD38a" text="Завантажено неправильну версію 0Harmony.dll!{NL}Очікувана: {P_VERSION}, виявлена: {E_VERSION}!{EXPECT_ISSUES_WARNING}" />
+    <string id="ASjx7sqkJs" text="0Harmony.dll завантажено з іншого розташування: {LOCATION}!{NL}Причиною може бути користувацький лаунчер або інший мод!{EXPECT_ISSUES_WARNING}" />
+    <string id="xTeLdSrXk4" text="{NL}Це не рекомендовано. Можливі проблеми!{NL}Якщо гра вилетить і ви бачили це попередження, згадайте про нього у звіті про помилку!" />
+    <string id="jhD6BVx78D" text="Поточна версія гри {GAME_VERSION} не підтримується! Оновіть гру до версії {MIN_GAME_VERSION} або новішої!{EXPECT_ISSUES_WARNING}" />
+  </strings>
+</base>

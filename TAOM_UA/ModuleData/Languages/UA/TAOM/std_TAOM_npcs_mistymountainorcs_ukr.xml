@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_mistymountainorcs_lord_1" text="Сміливий капітан орків Імлистих гір" />
+    <string id="aom_mistymountainorcs_lord_2" text="Обережний капітан орків Імлистих гір" />
+    <string id="aom_mmo_arena" text="Борець на арені" />
+    <string id="aom_mmo_armed_trader" text="Озброєний оркський торговець" />
+    <string id="aom_mmo_armorer" text="Зброяр" />
+    <string id="aom_mmo_barber" text="Цирульник" />
+    <string id="aom_mmo_beggar" text="Жебрак" />
+    <string id="aom_mmo_blacksmith" text="Коваль" />
+    <string id="aom_mmo_caravan_guard" text="Оркські охоронці каравану" />
+    <string id="aom_mmo_caravan_master" text="Ватажок орківського каравану" />
+    <string id="aom_mmo_dancer" text="Танцюрист" />
+    <string id="aom_mmo_female_beggar" text="Жебрак" />
+    <string id="aom_mmo_gamehost" text="Господар гри" />
+    <string id="aom_mmo_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_mmo_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_mmo_guard" text="Вартовий" />
+    <string id="aom_mmo_headman_1" text="Заколотний капітан орків" />
+    <string id="aom_mmo_headman_2" text="Обережний старий орк" />
+    <string id="aom_mmo_headman_3" text="Хитрий ватажок орків" />
+    <string id="aom_mmo_merchant" text="Торговець" />
+    <string id="aom_mmo_musician" text="Музикант" />
+    <string id="aom_mmo_notable_0" text="Обережний торговець-орк" />
+    <string id="aom_mmo_notable_0b" text="Кмітливий торгаш-орк" />
+    <string id="aom_mmo_notable_1" text="Безжальний орк-постачальник" />
+    <string id="aom_mmo_notable_10" text="Рикаючий орк-пристав" />
+    <string id="aom_mmo_notable_11" text="Грізний варвар-орк" />
+    <string id="aom_mmo_notable_12" text="Хитрий орк-рекетир" />
+    <string id="aom_mmo_notable_13" text="Похмурий головоріз-орк" />
+    <string id="aom_mmo_notable_1b" text="Холодний чвертьмайстер орків" />
+    <string id="aom_mmo_notable_2" text="Розумний майстер постачання орків" />
+    <string id="aom_mmo_notable_21" text="Грубий наглядач-орк" />
+    <string id="aom_mmo_notable_22" text="Приємний польовий командир орків" />
+    <string id="aom_mmo_notable_23" text="Жорстокий примушувач рабів-орк" />
+    <string id="aom_mmo_notable_2b" text="Обережний скарбник орків" />
+    <string id="aom_mmo_notable_3" text="Саморобний орк-торговець" />
+    <string id="aom_mmo_notable_3b" text="Веселий торговець-орк" />
+    <string id="aom_mmo_notable_4" text="Підступний наживач-орк" />
+    <string id="aom_mmo_notable_4b" text="Хитрий торговець орків" />
+    <string id="aom_mmo_notable_5" text="Завзятий воєнний співак орків" />
+    <string id="aom_mmo_notable_6" text="Суворий майстер-наставник орків" />
+    <string id="aom_mmo_notable_7" text="Похмурий орк-містик" />
+    <string id="aom_mmo_notable_8" text="Грубий коваль-орк" />
+    <string id="aom_mmo_notable_9" text="Комунікабельний зброяр-орк" />
+    <string id="aom_mmo_notable_gl1" text="Охоронний володар ями орків" />
+    <string id="aom_mmo_notable_gl4" text="Звірячий головоріз-орк" />
+    <string id="aom_mmo_practice_1" text="Боєць для тренування" />
+    <string id="aom_mmo_practice_2" text="Боєць для тренування" />
+    <string id="aom_mmo_practice_3" text="Боєць для тренування" />
+    <string id="aom_mmo_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_mmo_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_mmo_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_mmo_shop_worker" text="Працівник крамниці" />
+    <string id="aom_mmo_tavern_wench" text="Тавернянка" />
+    <string id="aom_mmo_tavernkeeper" text="Господар таверни" />
+    <string id="aom_mmo_townsman" text="Міщанин" />
+    <string id="aom_mmo_townsman_child" text="Міщанин" />
+    <string id="aom_mmo_townsman_infant" text="Міщанин" />
+    <string id="aom_mmo_townsman_teen" text="Міщанин" />
+    <string id="aom_mmo_townswoman" text="Міщанка" />
+    <string id="aom_mmo_townswoman_child" text="Міщанка" />
+    <string id="aom_mmo_townswoman_infant" text="Міщанка" />
+    <string id="aom_mmo_townswoman_teen" text="Міщанка" />
+    <string id="aom_mmo_vet_caravan_guard" text="Ветерани охорони каравану орків" />
+    <string id="aom_mmo_village_woman" text="Селючка" />
+    <string id="aom_mmo_village_woman_child" text="Дитина села" />
+    <string id="aom_mmo_village_woman_teen" text="Підліток із села" />
+    <string id="aom_mmo_villager" text="Раб" />
+    <string id="aom_mmo_villager_child" text="Дитина села" />
+    <string id="aom_mmo_villager_teen" text="Підліток із села" />
+    <string id="aom_mmo_warg_merchant" text="Торговець варгами" />
+    <string id="aom_mmo_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

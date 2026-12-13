@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_easterling_shield_name" text="[Рун] Щит руна" />
+    <string id="aom_gond_shield_four_black_name" text="Щит IV — Чорний" />
+    <string id="aom_gond_shield_four_mustard_name" text="Щит IV — Долина Рінґло" />
+    <string id="aom_gond_shield_one_greyscale_name" text="Щит I" />
+    <string id="aom_gond_shield_one_red_name" text="Щит I — Ламедон" />
+    <string id="aom_gond_shield_three_green_name" text="Щит III — Пінат Гелін" />
+    <string id="aom_gond_shield_two_black_name" text="Щит II" />
+    <string id="aom_gond_shld2_lrg_name" text="Вежа-щит" />
+    <string id="aom_gond_shld2_name" text="Щит I" />
+    <string id="aom_gond_shld4_name" text="Щит III" />
+    <string id="aom_rhun_tournament_sparring_shield_name" text="Тренувальний щит для турнірів [Рун]" />
+    <string id="aom_wm_gondor_shield_a02_name" text="Звичайний щит [Ґондор]" />
+    <string id="aom_wm_gondor_shield_a_cair_andros" text="Щит І - Каїр Андрос [Ґондор]" />
+    <string id="aom_wm_gondor_shield_a_minas_ithil" text="Щит І - Мінас Ітіл [Ґондор]" />
+    <string id="aom_wm_gondor_shield_d_new_minas_ithil" text="Щит IV - Мінас Ітіл [Ґондор]" />
+  </strings>
+</base>

@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dunland_caerdh_axe_blade_1h_a_name" text="Лезо сокири Арф-люта в одній руці A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_blade_1h_b_name" text="Лезо сокири Арф-люта в одній руці B (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_blade_2h_a_name" text="Лезо дворучної сокири Арф-люта A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_blade_2h_b_name" text="Лезо дворучної сокири Арф-люта B (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_handle_1h_a_name" text="Руків'я сокири Арф-люта в одній руці A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_handle_1h_b_name" text="Руків'я сокири Арф-люта в одній руці B (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_handle_2h_a_name" text="Руків'я дворучної сокири Арф-люта A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_handle_2h_b_name" text="Руків'я дворучної сокири Арф-люта B (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_pommel_1h_a_name" text="Наконечник сокири Арф-люта в одній руці A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_pommel_1h_b_name" text="Наконечник сокири Арф-люта в одній руці B (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_pommel_2h_a_name" text="Наконечник дворучної сокири Арф-люта A (Дунланд)" />
+    <string id="aom_dunland_caerdh_axe_pommel_2h_b_name" text="Наконечник дворучної сокири Арф-люта B (Дунланд)" />
+    <string id="aom_dunland_caerdh_short_spear_handle_b_name" text="Руків'я короткого списа Каердха (Б) з Дунланду" />
+    <string id="aom_dunland_caerdh_short_spear_handle_c_name" text="Руків'я короткого списа Каердха (В) з Дунланду" />
+    <string id="aom_dunland_caerdh_short_spear_handle_d_name" text="Руків'я короткого списа Каердха (Г) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_a_name" text="Руків'я списа Каердха (А) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_b_name" text="Руків'я списа Каердха (Б) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_c_name" text="Руків'я списа Каердха (В) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_d_name" text="Руків'я списа Каердха (Г) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_e_name" text="Руків'я списа Каердха (Д) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_f_name" text="Руків'я списа Каердха (Е) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_g_name" text="Руків'я списа Каердха (Є) з Дунланду" />
+    <string id="aom_dunland_caerdh_spear_handle_h_name" text="Дунландське руків'я списа Каердх (чол.)" />
+    <string id="aom_dunland_caerdh_spear_handle_i_name" text="Дунландське руків'я списа Каердх (жін.)" />
+    <string id="aom_dunland_caerdh_spear_head_a_name" text="Лезо списа Дунланду Каердх А" />
+    <string id="aom_dunland_caerdh_spear_head_b_name" text="Лезо списа Дунланду Каердх Б" />
+    <string id="aom_dunland_caerdh_spear_head_c_name" text="Лезо списа Дунланду Каердх В" />
+    <string id="aom_dunland_caerdh_spear_head_d_name" text="Лезо списа Дунланду Каердх Г" />
+    <string id="aom_dunland_caerdh_spear_head_e_name" text="Лезо списа Дунланду Каердх Д" />
+    <string id="aom_dunland_caerdh_sword_blade_2h_a_name" text="Лезо дворучної шаблі Дунланду Каердх А" />
+    <string id="aom_dunland_caerdh_sword_guard_2h_a_name" text="Ефес дворучної шаблі Дунланду Каердх А" />
+    <string id="aom_dunland_caerdh_sword_handle_2h_a_name" text="Руків'я дворучної шаблі Дунланду Каердх А" />
+    <string id="aom_dunland_caerdh_sword_pommel_2h_a_name" text="Верхівка дворучної шаблі Дунланду Каердх А" />
+    <string id="aom_numenorean_sword_blade_a_name" text="Клинок нуменорського меча A" />
+    <string id="aom_numenorean_sword_blade_b_name" text="Клинок нуменорського меча B" />
+    <string id="aom_numenorean_sword_blade_c_name" text="Клинок нуменорського меча C" />
+    <string id="aom_numenorean_sword_blade_d_elite_name" text="Клинок нуменорського меча D (Елітний)" />
+    <string id="aom_numenorean_sword_blade_d_name" text="Клинок нуменорського меча D" />
+    <string id="aom_numenorean_sword_blade_e_name" text="Клинок нуменорського меча E" />
+    <string id="aom_numenorean_sword_blade_e_royal_name" text="Клинок нуменорського меча E (Королівський)" />
+    <string id="aom_numenorean_sword_guard_a_name" text="Ефес нуменорського меча A" />
+    <string id="aom_numenorean_sword_guard_b_name" text="Ефес нуменорського меча B" />
+    <string id="aom_numenorean_sword_guard_c_name" text="Ефес нуменорського меча C" />
+    <string id="aom_numenorean_sword_guard_d_name" text="Ефес нуменорського меча D" />
+    <string id="aom_numenorean_sword_guard_e_name" text="Ефес нуменорського меча E" />
+    <string id="aom_numenorean_sword_handle_a_name" text="Руків'я нуменорського меча A" />
+    <string id="aom_numenorean_sword_handle_b_name" text="Руків'я нуменорського меча B" />
+    <string id="aom_numenorean_sword_handle_c_name" text="Руків'я нуменорського меча C" />
+    <string id="aom_numenorean_sword_handle_d_name" text="Руків'я нуменорського меча D" />
+    <string id="aom_numenorean_sword_pommel_a_name" text="Верхівка руків'я нуменорського меча A" />
+    <string id="aom_numenorean_sword_pommel_b_name" text="Верхівка руків'я нуменорського меча B" />
+    <string id="aom_numenorean_sword_pommel_c_name" text="Верхівка руків'я нуменорського меча C" />
+    <string id="aom_numenorean_sword_pommel_d_name" text="Верхівка руків'я нуменорського меча D" />
+    <string id="aom_sk_hr_st_sword_blade_a_name" text="Клинок меча Гарану" />
+    <string id="aom_sk_hr_st_sword_guard_a_name" text="Ефес меча Гарану" />
+    <string id="aom_sk_hr_st_sword_handle_a_name" text="Руків'я меча Гарану" />
+    <string id="aom_sk_hr_st_sword_pommel_a_name" text="Наголовник меча Гарану" />
+    <string id="aom_sm_ar_art_poleaxe_blade_a_name" text="Клинок арнорського алебарди (важкий)" />
+    <string id="aom_sm_ar_art_poleaxe_blade_b_name" text="Клинок арнорського алебарди (середній)" />
+    <string id="aom_sm_ar_art_poleaxe_handle_a_name" text="Дерев'яна частина арнорської алебарди" />
+    <string id="aom_sm_ar_art_poleaxe_pommel_a_name" text="Верхівка арнорської алебарди" />
+    <string id="aom_sm_dg_khml_axe_blade_1h_a_name" text="Клинок сокири Хамула (одноручної) A" />
+    <string id="aom_sm_dg_khml_axe_blade_1h_b_name" text="Клинок сокири Хамула (одноручної) B" />
+    <string id="aom_sm_dg_khml_axe_blade_2h_a_name" text="Клинок дворучної сокири Хамула A" />
+    <string id="aom_sm_dg_khml_axe_blade_2h_b_name" text="Клинок дворучної сокири Хамула B" />
+    <string id="aom_sm_dg_khml_axe_blade_2h_c_name" text="Клинок дворучної сокири Хамула C" />
+    <string id="aom_sm_dg_khml_axe_blade_2h_d_name" text="Клинок дворучної сокири Хамула D" />
+    <string id="aom_sm_dg_khml_axe_handle_a_name" text="Дерев'яна частина дворучної сокири Хамула A" />
+    <string id="aom_sm_dg_khml_axe_handle_b_name" text="Дерев'яна частина дворучної сокири Хамула B" />
+    <string id="aom_sm_dg_khml_axe_handle_c_name" text="Дерев'яна частина одноручної сокири Хамула C" />
+    <string id="aom_sm_dg_khml_axe_handle_d_name" text="Дерев'яна частина одноручної сокири Хамула D" />
+    <string id="aom_sm_dg_khml_mace_blade_1h_a_name" text="Головка булави Хамула (одноручної) A" />
+    <string id="aom_sm_dg_khml_mace_blade_1h_b_name" text="Головка булави Хамула (одноручної) B" />
+    <string id="aom_sm_dg_khml_mace_blade_1h_c_name" text="Головка булави Хамула (одноручної) C" />
+    <string id="aom_sm_dg_khml_mace_blade_2h_a_name" text="Головка дворучної булави Хамула A" />
+    <string id="aom_sm_dg_khml_mace_blade_2h_b_name" text="Головка дворучної булави Хамула B" />
+    <string id="aom_sm_dg_khml_mace_blade_2h_c_name" text="Головка дворучної булави Хамула C" />
+    <string id="aom_sm_dg_khml_spear_blade_a_name" text="Клинок списа Хамула (середній)" />
+    <string id="aom_sm_dg_khml_spear_blade_b_name" text="Клинок списа Хамула (елітний)" />
+    <string id="aom_sm_dg_khml_sword_2h_blade_a_name" text="Клинок дворучного меча Хамула (середній)" />
+    <string id="aom_sm_dg_khml_sword_2h_blade_b_name" text="Клинок дворучного меча Хамула (важкий)" />
+    <string id="aom_sm_dg_khml_sword_2h_blade_c_name" text="Клинок дворучного меча Хамула (елітний)" />
+    <string id="aom_sm_dg_khml_sword_2h_guard_a_name" text="Дворучний меч Хамула (вартовий)" />
+    <string id="aom_sm_dg_khml_sword_2h_handle_a_name" text="Руків'я дворучного меча Хамула" />
+    <string id="aom_sm_dg_khml_sword_2h_pommel_a_name" text="Верхівка дворучного меча Хамула (легка)" />
+    <string id="aom_sm_dg_khml_sword_2h_pommel_b_name" text="Верхівка дворучного меча Хамула (важка)" />
+    <string id="aom_sm_dg_khml_sword_blade_a_name" text="Клинок одноручного меча Хамула (середній)" />
+    <string id="aom_sm_dg_khml_sword_blade_b_name" text="Клинок одноручного меча Хамула (елітний)" />
+    <string id="aom_sm_dg_khml_sword_guard_a_name" text="Руків'я одноручного меча Хамула" />
+    <string id="aom_sm_dg_khml_sword_handle_a_name" text="Ефес одноручного меча Хамула" />
+    <string id="aom_sm_dg_khml_sword_pommel_a_name" text="Верхівка одноручного меча Хамула А" />
+    <string id="aom_sm_dg_khml_sword_pommel_b_name" text="Верхівка одноручного меча Хамула Б" />
+    <string id="aom_sm_dwarf_dain_axe_blade_a_name" text="Клинок сокири Даїна А" />
+    <string id="aom_sm_dwarf_dain_axe_handle_a_name" text="Руків'я сокири Даїна А" />
+    <string id="aom_sm_dwarf_dain_axe_pommel_a_name" text="Верхівка сокири Даїна А" />
+    <string id="aom_sm_dwarf_dain_hammer_blade_a_name" text="Клинок молотка Даїна А" />
+    <string id="aom_sm_dwarf_dain_hammer_handle_a_name" text="Руків'я молотка Даїна А" />
+    <string id="aom_sm_dwarf_dain_hammer_pommel_a_name" text="Верхівка молотка Даїна А" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_1h_a_name" text="Клинок одноручної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_1h_b_name" text="Клинок одноручної сокири Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_a2_name" text="Клинок дворучної сокири А2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_a_name" text="Клинок дворучної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_b2_name" text="Клинок дворучної сокири Б2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_b_name" text="Клинок дворучної сокири Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_c2_name" text="Клинок дворучної сокири С2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_c_name" text="Клинок дворучної сокири С [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_d2_name" text="Клинок дворучної сокири D2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_blade_2h_d_name" text="Клинок дворучної сокири D [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_1h_a_name" text="Руків'я одноручної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_1h_b_name" text="Руків'я одноручної сокири Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_2h_a2_name" text="Руків'я дворучної сокири А2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_2h_a_name" text="Руків'я дворучної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_2h_b2_name" text="Руків'я дворучної сокири Б2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_handle_2h_b_name" text="Руків'я дворучної сокири Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_pommel_1h_a_name" text="Наконечник одноручної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_pommel_2h_a2_name" text="Наконечник дворучної сокири А2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_pommel_2h_a_name" text="Наконечник дворучної сокири А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_pommel_2h_b2_name" text="Наконечник дворучної сокири Б2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_axe_pommel_2h_b_name" text="Наконечник дворучної сокири Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_hammer_blade_2h_a2_name" text="Клинок дворучної булави А2 [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_hammer_blade_2h_a_name" text="Клинок дворучної булави А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_spear_blade_a_name" text="Клинок списа А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_spear_blade_b_name" text="Клинок списа Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_spear_handle_a_name" text="Руків'я списа А [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_spear_handle_b_name" text="Руків'я списа Б [Еребор]" />
+    <string id="aom_sm_dwarf_erebor_spear_pommel_a_name" text="Наконечник списа Еребору А" />
+    <string id="aom_sm_dwarf_erebor_spear_pommel_b_name" text="Наконечник списа Еребору Б" />
+    <string id="aom_sm_dwarf_iron_axe_blade_a_name" text="Клинок сокири Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_axe_blade_b_name" text="Клинок сокири Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_axe_handle_a_name" text="Руків'я сокири Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_axe_handle_b_name" text="Руків'я сокири Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_axe_pommel_a_name" text="Наконечник сокири Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_hammer_blade_a_name" text="Клинок молота Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_hammer_blade_b_name" text="Клинок молота Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_hammer_blade_c_name" text="Клинок молота Залізних Пагорбів В" />
+    <string id="aom_sm_dwarf_iron_hammer_blade_d_name" text="Клинок молота Залізних Пагорбів Г" />
+    <string id="aom_sm_dwarf_iron_hammer_blade_e_name" text="Клинок молота Залізних Пагорбів Д" />
+    <string id="aom_sm_dwarf_iron_mattock_blade_a_name" text="Клинок мотики Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_mattock_blade_b_name" text="Клинок мотики Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_mattock_blade_c_name" text="Клинок мотики Залізних Пагорбів В" />
+    <string id="aom_sm_dwarf_iron_mattock_blade_d_name" text="Клинок мотики Залізних Пагорбів Г" />
+    <string id="aom_sm_dwarf_iron_mattock_handle_a_name" text="Руків'я мотики Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_mattock_handle_b_name" text="Руків'я мотики Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_mattock_pommel_a_name" text="Наконечник мотики Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_mattock_pommel_b_name" text="Наконечник мотики Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_mattock_pommel_c_name" text="Наконечник мотики Залізних Пагорбів В" />
+    <string id="aom_sm_dwarf_iron_sword_blade_a_name" text="Клинок меча Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_sword_blade_b_name" text="Клинок меча Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_sword_handle_a_name" text="Руків'я меча Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_sword_handle_b_name" text="Руків'я меча Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_iron_sword_pommel_a_name" text="Наконечник меча Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_iron_sword_pommel_b_name" text="Наконечник меча Залізних Пагорбів Б" />
+    <string id="aom_sm_dwarf_sword_guard_a_name" text="Ефес меча Залізних Пагорбів А" />
+    <string id="aom_sm_dwarf_sword_guard_b_name" text="Ефес меча Залізних Пагорбів Б" />
+    <string id="aom_sm_hr_st_jav_blade_light_a_name" text="Гарадське вістря списа (легке)" />
+    <string id="aom_sm_hr_st_jav_blade_med_a_name" text="Гарадське вістря списа (середнє)" />
+    <string id="aom_sm_hr_st_jav_guard_med_a_name" text="Гарадський комір для списа" />
+    <string id="aom_sm_hr_st_jav_handle_light_a_name" text="Гарадська древко списа (легке)" />
+    <string id="aom_sm_hr_st_jav_handle_med_a_name" text="Гарадська древко списа (середнє)" />
+    <string id="aom_sm_hr_st_jav_pommel_a_name" text="Гарадський хвостовик для списа" />
+    <string id="aom_sm_hr_st_mace_1h_blade_light_a_name" text="Гарадське вістря булави (легке)" />
+    <string id="aom_sm_hr_st_mace_1h_blade_med_a_name" text="Гарадське вістря булави (середнє) I" />
+    <string id="aom_sm_hr_st_mace_1h_blade_med_b_name" text="Гарадське вістря булави (середнє) II" />
+    <string id="aom_sm_hr_st_mace_1h_handle_light_a_name" text="Гарадська рукоятка булави (легке)" />
+    <string id="aom_sm_hr_st_mace_1h_handle_med_a_name" text="Гарадська рукоятка булави (середнє)" />
+    <string id="aom_sm_hr_st_mace_1h_pommel_med_a_name" text="Гарадський набалдашник для булави" />
+    <string id="aom_sm_hr_st_spear_blade_heavy_a_name" text="Гарадське вістря списа (важке)" />
+    <string id="aom_sm_hr_st_spear_blade_light_a_name" text="Гарадське вістря списа (легке) I" />
+    <string id="aom_sm_hr_st_spear_blade_light_b_name" text="Гарадське вістря списа (легке) II" />
+    <string id="aom_sm_hr_st_spear_blade_med_a_name" text="Гарадське вістря списа (середнє)" />
+    <string id="aom_sm_hr_st_spear_handle_heavy_a_name" text="Гарадська древко списа (важке) I" />
+    <string id="aom_sm_hr_st_spear_handle_heavy_b_name" text="Гарадська древко списа (важке) II" />
+    <string id="aom_sm_hr_st_spear_handle_light_a_name" text="Гарадська древко списа (легке) I" />
+    <string id="aom_sm_hr_st_spear_handle_light_b_name" text="Гарадська древко списа (легке) II" />
+    <string id="aom_sm_hr_st_spear_handle_med_a_name" text="Гарадська древко списа (середнє) I" />
+    <string id="aom_sm_hr_st_spear_handle_med_b_name" text="Гарадська древко списа (середнє) II" />
+    <string id="aom_sm_hr_st_spear_pommel_a_name" text="Гарадський хвостовик для списа" />
+    <string id="aom_sm_md_num_lance_blade_a_name" text="Лезо списа чорного нуменорця" />
+    <string id="aom_sm_md_num_lance_handle_a_name" text="Древко списа чорного нуменорця" />
+    <string id="aom_sm_md_num_sword_1h_blade_a_name" text="Лезо меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_1h_blade_b_name" text="Лезо меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_1h_blade_c_name" text="Лезо меча чорного нуменорця III" />
+    <string id="aom_sm_md_num_sword_1h_guard_a_name" text="Ефес меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_1h_guard_b_name" text="Ефес меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_1h_handle_a_name" text="Руків'я меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_1h_handle_b_name" text="Руків'я меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_1h_pommel_a_name" text="Верхівка руків'я меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_1h_pommel_b_name" text="Верхівка руків'я меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_2h_blade_a_name" text="Лезо дворучного меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_2h_blade_b_name" text="Лезо дворучного меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_2h_blade_c_name" text="Лезо дворучного меча чорного нуменорця III" />
+    <string id="aom_sm_md_num_sword_2h_guard_a_name" text="Ефес дворучного меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_2h_guard_b_name" text="Ефес дворучного меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_2h_guard_c_name" text="Ефес дворучного меча чорного нуменорця III" />
+    <string id="aom_sm_md_num_sword_2h_handle_a_name" text="Руків'я дворучного меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_2h_handle_b_name" text="Руків'я дворучного меча чорного нуменорця II" />
+    <string id="aom_sm_md_num_sword_2h_handle_c_name" text="Руків'я дворучного меча чорного нуменорця III" />
+    <string id="aom_sm_md_num_sword_2h_pommel_a_name" text="Верхівка руків'я дворучного меча чорного нуменорця I" />
+    <string id="aom_sm_md_num_sword_2h_pommel_b_name" text="Верхівка руків'я дворучного меча чорного нуменорця II" />
+    <string id="aom_sm_rh_drag_axe_blade_1h_a_name" text="Драконяча Сокира 1H Лезо А" />
+    <string id="aom_sm_rh_drag_axe_blade_1h_b_name" text="Драконяча Сокира 1H Лезо Б" />
+    <string id="aom_sm_rh_drag_axe_blade_2h_a_name" text="Драконяча Сокира 2H Лезо А" />
+    <string id="aom_sm_rh_drag_axe_blade_2h_b_name" text="Драконяча Сокира 2H Лезо Б" />
+    <string id="aom_sm_rh_drag_axe_blade_2h_c_name" text="Драконяча Сокира 2H Лезо В" />
+    <string id="aom_sm_rh_drag_axe_blade_2h_d_name" text="Драконяча Сокира 2H Лезо Г" />
+    <string id="aom_sm_rh_drag_axe_handle_a_name" text="Драконяча Сокира 2H Руків'я А" />
+    <string id="aom_sm_rh_drag_axe_handle_b_name" text="Драконяча Сокира 2H Руків'я Б" />
+    <string id="aom_sm_rh_drag_axe_handle_c_name" text="Драконяча Сокира 1H Руків'я В" />
+    <string id="aom_sm_rh_drag_axe_handle_d_name" text="Драконяча Сокира 1H Руків'я Г" />
+    <string id="aom_sm_rh_drag_mace_blade_1h_a_name" text="Драконяча Булава 1H Голівка А" />
+    <string id="aom_sm_rh_drag_mace_blade_1h_b_name" text="Драконяча Булава 1H Голівка Б" />
+    <string id="aom_sm_rh_drag_mace_blade_1h_c_name" text="Драконяча Булава 1H Голівка В" />
+    <string id="aom_sm_rh_drag_mace_blade_2h_a_name" text="Драконяча Булава 2H Голівка А" />
+    <string id="aom_sm_rh_drag_mace_blade_2h_b_name" text="Драконяча Булава 2H Голівка Б" />
+    <string id="aom_sm_rh_drag_mace_blade_2h_c_name" text="Драконяча Булава 2H Голівка В" />
+    <string id="aom_sm_rh_drag_spear_blade_a_name" text="Драконяче Лезо для Середньої Списи" />
+    <string id="aom_sm_rh_drag_spear_blade_b_name" text="Драконяче Лезо для Елітної Списи" />
+    <string id="aom_sm_rh_drag_sword_2h_blade_a_name" text="Драконяче Лезо для Середнього Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_2h_blade_b_name" text="Драконяче Лезо для Важкого Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_2h_blade_c_name" text="Драконяче Лезо для Елітного Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_2h_guard_a_name" text="Драконячий Великий Меч Вартовий" />
+    <string id="aom_sm_rh_drag_sword_2h_handle_a_name" text="Драконяче Руків'я для Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_2h_pommel_a_name" text="Драконячий Накінечник для Легкого Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_2h_pommel_b_name" text="Драконячий Накінечник для Важкого Великого Меча" />
+    <string id="aom_sm_rh_drag_sword_blade_a_name" text="Драконяче Лезо для Середнього Меча" />
+    <string id="aom_sm_rh_drag_sword_blade_b_name" text="Драконяче Лезо для Елітного Меча" />
+    <string id="aom_sm_rh_drag_sword_guard_a_name" text="Драконячий Захист для Меча" />
+    <string id="aom_sm_rh_drag_sword_handle_a_name" text="Драконяче Руків'я для Меча" />
+    <string id="aom_sm_rh_drag_sword_pommel_a_name" text="Драконячий Накінечник А для Меча" />
+    <string id="aom_sm_rh_drag_sword_pommel_b_name" text="Драконячий Накінечник Б для Меча" />
+    <string id="aom_sm_rh_loke_axe_blade_1h_a_name" text="Сокира Локе (одноручний клинок) А" />
+    <string id="aom_sm_rh_loke_axe_blade_1h_b_name" text="Сокира Локе (одноручний клинок) Б" />
+    <string id="aom_sm_rh_loke_axe_blade_2h_a_name" text="Сокира Локе (дворучний клинок) А" />
+    <string id="aom_sm_rh_loke_axe_blade_2h_b_name" text="Сокира Локе (дворучний клинок) Б" />
+    <string id="aom_sm_rh_loke_axe_blade_2h_c_name" text="Сокира Локе (дворучний клинок) В" />
+    <string id="aom_sm_rh_loke_axe_blade_2h_d_name" text="Сокира Локе (дворучний клинок) Г" />
+    <string id="aom_sm_rh_loke_axe_handle_a_name" text="Руків'я сокири Локе (дворучне) А" />
+    <string id="aom_sm_rh_loke_axe_handle_b_name" text="Руків'я сокири Локе (дворучне) Б" />
+    <string id="aom_sm_rh_loke_axe_handle_c_name" text="Руків'я сокири Локе (одноручне) В" />
+    <string id="aom_sm_rh_loke_axe_handle_d_name" text="Руків'я сокири Локе (одноручне) Г" />
+    <string id="aom_sm_rh_loke_mace_blade_1h_a_name" text="Головка булави Локе (одноручна) А" />
+    <string id="aom_sm_rh_loke_mace_blade_1h_b_name" text="Головка булави Локе (одноручна) Б" />
+    <string id="aom_sm_rh_loke_mace_blade_1h_c_name" text="Головка булави Локе (одноручна) В" />
+    <string id="aom_sm_rh_loke_mace_blade_2h_a_name" text="Головка булави Локе (дворучна) А" />
+    <string id="aom_sm_rh_loke_mace_blade_2h_b_name" text="Головка булави Локе (дворучна) Б" />
+    <string id="aom_sm_rh_loke_mace_blade_2h_c_name" text="Головка булави Локе (дворучна) В" />
+    <string id="aom_sm_rh_loke_spear_blade_a_name" text="Клинок списа Локе (середній)" />
+    <string id="aom_sm_rh_loke_spear_blade_b_name" text="Клинок списа Локе (елітний)" />
+    <string id="aom_sm_rh_loke_sword_2h_blade_a_name" text="Клинок великого меча Локе (середній)" />
+    <string id="aom_sm_rh_loke_sword_2h_blade_b_name" text="Клинок великого меча Локе (важкий)" />
+    <string id="aom_sm_rh_loke_sword_2h_blade_c_name" text="Клинок великого меча Локе (елітний)" />
+    <string id="aom_sm_rh_loke_sword_2h_guard_a_name" text="Вартовий великого меча Локе" />
+    <string id="aom_sm_rh_loke_sword_2h_handle_a_name" text="Руків'я великого меча Локе" />
+    <string id="aom_sm_rh_loke_sword_2h_pommel_a_name" text="Навершник великого меча Локе (Легкий)" />
+    <string id="aom_sm_rh_loke_sword_2h_pommel_b_name" text="Навершник великого меча Локе (Важкий)" />
+    <string id="aom_sm_rh_loke_sword_blade_a_name" text="Клинок великого меча Локе (Середній)" />
+    <string id="aom_sm_rh_loke_sword_blade_b_name" text="Клинок великого меча Локе (Елітний)" />
+    <string id="aom_sm_rh_loke_sword_guard_a_name" text="Вартовий великого меча Локе" />
+    <string id="aom_sm_rh_loke_sword_handle_a_name" text="Руків'я великого меча Локе" />
+    <string id="aom_sm_rh_loke_sword_pommel_a_name" text="Навершник великого меча Локе А" />
+    <string id="aom_sm_rh_loke_sword_pommel_b_name" text="Навершник великого меча Локе Б" />
+    <string id="aom_sm_ro_rohan_spear_blade_a_name" text="Головка списа Рохану А" />
+    <string id="aom_sm_ro_rohan_spear_blade_b_name" text="Головка списа Рохану Б" />
+    <string id="aom_sm_ro_rohan_spear_handle_a_name" text="Древко списа Рохану А" />
+    <string id="aom_sm_ro_rohan_spear_handle_b_name" text="Древко списа Рохану Б" />
+    <string id="aom_sm_uruk_halberd_blade_a1_name" text="Клинок алебарди урука А1" />
+    <string id="aom_sm_uruk_halberd_blade_a2_name" text="Клинок алебарди урука А2" />
+    <string id="aom_sm_uruk_halberd_blade_a3_name" text="Клинок алебарди урука А3" />
+    <string id="aom_sm_uruk_halberd_guard_a1_name" text="Вартовий алебарди урука А" />
+    <string id="aom_sm_uruk_halberd_guard_a2_name" text="Вартовий алебарди урука Б" />
+    <string id="aom_sm_uruk_halberd_handle_a1_name" text="Руків'я алебарди урука А" />
+    <string id="aom_sm_uruk_halberd_handle_a2_name" text="Руків'я алебарди урука Б" />
+    <string id="aom_sm_uruk_halberd_pommel_a1_name" text="Навершник алебарди урука А" />
+    <string id="aom_sm_uruk_halberd_pommel_a2_name" text="Навершник алебарди урука Б" />
+    <string id="aom_sm_uruk_halberd_pommel_a3_name" text="Навершник алебарди урука В" />
+    <string id="aom_sm_uruk_sword_blade_a1_name" text="Клинок урукського меча A1" />
+    <string id="aom_sm_uruk_sword_blade_a2_name" text="Клинок урукського меча A2" />
+    <string id="aom_sm_uruk_sword_blade_a3_name" text="Клинок урукського меча A3" />
+    <string id="aom_sm_uruk_sword_guard_a1_name" text="Охорона урукського меча A" />
+    <string id="aom_sm_uruk_sword_guard_a2_name" text="Охорона урукського меча B" />
+    <string id="aom_sm_uruk_sword_guard_a3_name" text="Охорона урукського меча C" />
+    <string id="aom_sm_uruk_sword_handle_a1_name" text="Руків'я урукського меча A" />
+    <string id="aom_sm_uruk_sword_handle_a2_name" text="Руків'я урукського меча B" />
+    <string id="aom_sm_uruk_sword_pommel_a1_name" text="Верхівка урукського меча A" />
+    <string id="aom_sm_uruk_sword_pommel_a2_name" text="Верхівка урукського меча B" />
+    <string id="aom_wm_anduril_sword_blade_name" text="Клинок Меча Андуріл" />
+    <string id="aom_wm_anduril_sword_guard_name" text="Охорона Меча Андуріл" />
+    <string id="aom_wm_anduril_sword_handle_name" text="Руків'я Меча Андуріл" />
+    <string id="aom_wm_anduril_sword_pommel_name" text="Верхівка Меча Андуріл" />
+    <string id="aom_wm_aranruth_sword_blade_name" text="Клинок Меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_guard_name" text="Охорона Меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_handle_name" text="Руків'я меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_pommel_name" text="Верхівка руків'я меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_ruby_blade_name" text="Рубін на лезі меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_ruby_guard_name" text="Рубін на перехресті меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_ruby_handle_name" text="Рубін на руків'ї меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_ruby_pommel_name" text="Рубін на верхівці руків'я меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_topaz_blade_name" text="Топаз на лезі меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_topaz_guard_name" text="Топаз на перехресті меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_topaz_handle_name" text="Топаз на руків'ї меча Аранрут" />
+    <string id="aom_wm_aranruth_sword_topaz_pommel_name" text="Топаз на верхівці руків'я меча Аранрут" />
+    <string id="aom_wm_boromir_sword_blade_name" text="Лезо меча Бороміра" />
+    <string id="aom_wm_boromir_sword_guard_name" text="Перехрестя меча Бороміра" />
+    <string id="aom_wm_boromir_sword_hilt_name" text="Руків'я меча Бороміра" />
+    <string id="aom_wm_boromir_sword_pommel_name" text="Верхівка руків'я меча Бороміра" />
+    <string id="aom_wm_cave_troll_1h_mace_a01_handle_name" text="Рукоятка булави печерного троля Мордору (А)" />
+    <string id="aom_wm_cave_troll_1h_mace_a01_head_name" text="Головка одноручної булави печерного троля Мордору (А)" />
+    <string id="aom_wm_cave_troll_1h_mace_a02_handle_name" text="Рукоятка булави печерного троля Мордору (Б)" />
+    <string id="aom_wm_cave_troll_1h_mace_a02_head_name" text="Головка одноручної булави печерного троля Мордору (Б)" />
+    <string id="aom_wm_cave_troll_1h_mace_a03_handle_name" text="Рукоятка булави печерного троля Мордору (В)" />
+    <string id="aom_wm_cave_troll_1h_mace_a03_head_name" text="Головка одноручної булави печерного троля Мордору (В)" />
+    <string id="aom_wm_cave_troll_2h_mace_handle_name" text="Рукоятка дворучної булави печерного троля Мордору (А)" />
+    <string id="aom_wm_cave_troll_2h_mace_head_name" text="Головка дворучної булави печерного троля Мордору (А)" />
+    <string id="aom_wm_cave_troll_spear_a01_blade_name" text="Лезо списа печерного троля Мордору (А01)" />
+    <string id="aom_wm_cave_troll_spear_a01_handle_name" text="Рукоятка одноручного списа печерного троля Мордору (А)" />
+    <string id="aom_wm_celegorm_sword_blade_name" text="Лезо меча Целегорма" />
+    <string id="aom_wm_celegorm_sword_guard_name" text="Перехрестя меча Целегорма" />
+    <string id="aom_wm_celegorm_sword_handle_name" text="Руків'я меча Целегорма" />
+    <string id="aom_wm_celegorm_sword_pommel_name" text="Верхівка руків'я меча Целегорма" />
+    <string id="aom_wm_dale_ws_1h_axe_a01_blade_name" text="Головка сокири Дейла I" />
+    <string id="aom_wm_dale_ws_1h_axe_a02_blade_name" text="Головка сокири Дейла II" />
+    <string id="aom_wm_dale_ws_1h_axe_a02_handle_name" text="Рукоятка сокири Дейла I" />
+    <string id="aom_wm_dale_ws_1h_axe_a03_blade_name" text="Головка сокири Дейла III" />
+    <string id="aom_wm_dale_ws_1h_axe_a03_handle_name" text="Рукоятка сокири Дейла II" />
+    <string id="aom_wm_dale_ws_2h_axe_a01_blade_name" text="Головка великої сокири Дейла" />
+    <string id="aom_wm_dale_ws_2h_axe_a01_handle_name" text="Рукоятка великої сокири Дейла" />
+    <string id="aom_wm_dale_ws_polearm_a01_handle_name" text="Древко списа (довге) Дейла" />
+    <string id="aom_wm_dale_ws_polearm_head_a01_name" text="Головка алебарди Дейла I" />
+    <string id="aom_wm_dale_ws_polearm_head_a02_name" text="Головка алебарди Дейла II" />
+    <string id="aom_wm_dale_ws_polearm_head_a03_name" text="Головка бойового топірця Дейла" />
+    <string id="aom_wm_dale_ws_polearm_head_a04_name" text="Лезо військового списа Дейла" />
+    <string id="aom_wm_dale_ws_polearm_head_a05_name" text="Кривий спис Дейлу I" />
+    <string id="aom_wm_dale_ws_polearm_head_a06_name" text="Кривий спис Дейлу II" />
+    <string id="aom_wm_dale_ws_spear_a01_blade_name" text="Спис Дейлу I" />
+    <string id="aom_wm_dale_ws_spear_a01_handle_name" text="Древко списа Дейлу I" />
+    <string id="aom_wm_dale_ws_spear_a02_blade_name" text="Спис Дейлу II" />
+    <string id="aom_wm_dale_ws_spear_a02_handle_name" text="Древко списа Дейлу II" />
+    <string id="aom_wm_dale_ws_sword_a01_blade_name" text="Клинок меча Дейлу I" />
+    <string id="aom_wm_dale_ws_sword_a01_guard_name" text="Хрестовина меча Дейлу I" />
+    <string id="aom_wm_dale_ws_sword_a01_handle_name" text="Руків'я меча Дейлу I" />
+    <string id="aom_wm_dale_ws_sword_a01_pommel_name" text="Наконечник руків'я меча Дейлу I" />
+    <string id="aom_wm_dale_ws_sword_a02_blade_name" text="Клинок меча Дейлу II" />
+    <string id="aom_wm_dale_ws_sword_a02_guard_name" text="Хрестовина меча Дейлу II" />
+    <string id="aom_wm_dale_ws_sword_a02_handle_name" text="Руків'я меча Дейлу II" />
+    <string id="aom_wm_dale_ws_sword_a02_pommel_name" text="Наконечник руків'я меча Дейлу II" />
+    <string id="aom_wm_dale_ws_sword_a03_blade_name" text="Клинок меча Дейлу III" />
+    <string id="aom_wm_dale_ws_sword_a03_guard_name" text="Хрестовина меча Дейлу III" />
+    <string id="aom_wm_dale_ws_sword_a03_handle_name" text="Руків'я меча Дейлу III" />
+    <string id="aom_wm_dale_ws_sword_a03_pommel_name" text="Наконечник руків'я меча Дейлу III" />
+    <string id="aom_wm_dol_goldur_1h_mace_a01_blade_name" text="Бойова булавка орка Дол-Ґулдуру 1H I" />
+    <string id="aom_wm_dol_goldur_1h_mace_a01_handle_name" text="Руків'я бойової булавки орка Дол-Ґулдуру 1H I" />
+    <string id="aom_wm_dol_goldur_1h_mace_a02_blade_name" text="Бойова булавка орка Дол-Ґулдуру 1H II" />
+    <string id="aom_wm_dol_goldur_1h_mace_a02_handle_name" text="Руків'я бойової булавки орка Дол-Ґулдуру 1H II" />
+    <string id="aom_wm_dol_goldur_1h_mace_a03_blade_name" text="Бойова булавка орка Дол-Ґулдуру 1H III" />
+    <string id="aom_wm_dol_goldur_1h_mace_a03_handle_name" text="Руків'я бойової булавки орка Дол-Ґулдуру 1H III" />
+    <string id="aom_wm_dol_goldur_1h_sword_a01_blade_name" text="Клинок меча орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_1h_sword_a01_guard_name" text="Хрестовина меча орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_1h_sword_a01_handle_name" text="Руків'я меча орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_1h_sword_a01_pommel_name" text="Наконечник руків'я меча орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_1h_sword_a02_blade_name" text="Клинок меча орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_1h_sword_a02_guard_name" text="Хрестовина меча орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_1h_sword_a02_handle_name" text="Руків'я меча орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_1h_sword_a02_pommel_name" text="Наконечник руків'я меча орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_1h_sword_a03_blade_name" text="Клинок меча орка Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_1h_sword_a03_guard_name" text="Хрестовина меча орка Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_1h_sword_a03_handle_name" text="Руків'я меча орка Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_1h_sword_a03_pommel_name" text="Наконечник руків'я меча орка Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_2h_axe_a01_blade_name" text="Клинок дворучної сокири орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_axe_a01_handle_name" text="Руків'я дворучної сокири орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_axe_a02_blade_name" text="Клинок дворучної сокири орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_axe_a02_handle_name" text="Руків'я дворучної сокири орка Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_axe_a03_blade_name" text="Клинок дворучної сокири орка Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_2h_axe_a04_blade_name" text="Клинок дворучної сокири орка Дол-Ґулдуру IV" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a01_blade_name" text="Клинок списа орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a01_handle_name" text="Руків'я алебарди орка Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a02_blade_name" text="Клинок списа орка з Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a02_handle_name" text="Руків'я алебарди орка з Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a03_blade_name" text="Клинок списа орка з Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_2h_halberd_a04_blade_name" text="Клинок списа орка з Дол-Ґулдуру IV" />
+    <string id="aom_wm_dol_goldur_2h_mace_a01_blade_name" text="Головка дворучної булави орка з Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_mace_a01_handle_name" text="Руків'я дворучної булави орка з Дол-Ґулдуру I" />
+    <string id="aom_wm_dol_goldur_2h_mace_a02_blade_name" text="Головка дворучної булави орка з Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_mace_a02_handle_name" text="Руків'я дворучної булави орка з Дол-Ґулдуру II" />
+    <string id="aom_wm_dol_goldur_2h_mace_a03_blade_name" text="Головка дворучної булави орка з Дол-Ґулдуру III" />
+    <string id="aom_wm_dol_goldur_2h_mace_a04_blade_name" text="Головка дворучної булави орка з Дол-Ґулдуру IV" />
+    <string id="aom_wm_elven_spear_blade_name" text="Клинок списа високого ельфа" />
+    <string id="aom_wm_elven_spear_shaft_name" text="Древко списа високого ельфа" />
+    <string id="aom_wm_elven_sword_a_blade_name" text="Клинок меча високого ельфа" />
+    <string id="aom_wm_elven_sword_a_handguard_name" text="Високоельфійський меч-охоронець" />
+    <string id="aom_wm_elven_sword_a_hilt_name" text="Руків'я високоельфійського меча" />
+    <string id="aom_wm_elven_sword_a_pommel_name" text="Верхівка високоельфійського меча" />
+    <string id="aom_wm_eomer_blade_name" text="Клинок Еомера" />
+    <string id="aom_wm_eomer_guard_name" text="Охоронець Еомера" />
+    <string id="aom_wm_eomer_handle_name" text="Руків'я Еомера" />
+    <string id="aom_wm_eomer_pommel_name" text="Верхівка Еомера" />
+    <string id="aom_wm_eowyn_blade_name" text="Клинок Еовін" />
+    <string id="aom_wm_eowyn_guard_name" text="Охоронець Еовін" />
+    <string id="aom_wm_eowyn_handle_name" text="Руків'я Еовін" />
+    <string id="aom_wm_eowyn_pommel_name" text="Верхівка Еовін" />
+    <string id="aom_wm_faramir_sword_blade_name" text="Клинок Фарамира" />
+    <string id="aom_wm_faramir_sword_guard_name" text="Охоронець Фарамира" />
+    <string id="aom_wm_faramir_sword_hilt_name" text="Руків'я Фарамира" />
+    <string id="aom_wm_faramir_sword_pommel_name" text="Верхівка Фарамира" />
+    <string id="aom_wm_finarin_sword_blade_name" text="Клинок Фінарфіна" />
+    <string id="aom_wm_finarin_sword_guard_name" text="Охоронець Фінарфіна" />
+    <string id="aom_wm_finarin_sword_handle_name" text="Руків'я Фінарфіна" />
+    <string id="aom_wm_finarin_sword_pommel_name" text="Верхівка Фінарфіна" />
+    <string id="aom_wm_fingon_sword_blade_name" text="Клинок Фінґона" />
+    <string id="aom_wm_fingon_sword_guard_name" text="Охоронець Фінґона" />
+    <string id="aom_wm_fingon_sword_handle_name" text="Руків'я Фінґона" />
+    <string id="aom_wm_fingon_sword_pommel_name" text="Верхівка Фінґона" />
+    <string id="aom_wm_finwe_sword_blade_name" text="Клинок Фінаве" />
+    <string id="aom_wm_finwe_sword_guard_name" text="Охоронець Фінаве" />
+    <string id="aom_wm_finwe_sword_handle_name" text="Руків'я Фінаве" />
+    <string id="aom_wm_finwe_sword_pommel_name" text="Верхівка Фінаве" />
+    <string id="aom_wm_galadriel_sword_blade_name" text="Клинок Ґаладріелі" />
+    <string id="aom_wm_galadriel_sword_guard_name" text="Охоронець Ґаладріелі" />
+    <string id="aom_wm_galadriel_sword_handle_name" text="Руків'я Ґаладріелі" />
+    <string id="aom_wm_galadriel_sword_pommel_name" text="Верхівка Ґаладріелі" />
+    <string id="aom_wm_gf_knight_broadsword_blade_name" text="Клинок широкого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_broadsword_guard_name" text="Охоронець широкого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_broadsword_handle_name" text="Руків'я широкого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_broadsword_pommel_name" text="Верхівка широкого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_longsword_blade_name" text="Клинок довгого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_longsword_guard_name" text="Охоронець довгого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_longsword_handle_name" text="Руків'я довгого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_longsword_pommel_name" text="Верхівка довгого меча Золотої Квітки" />
+    <string id="aom_wm_gf_knight_spear_blade_name" text="Клинок списа Золотої Квітки" />
+    <string id="aom_wm_gf_knight_spear_handle_name" text="Руків'я списа Золотої Квітки" />
+    <string id="aom_wm_glamdring_blade_name" text="Клинок Ґламдрінґа" />
+    <string id="aom_wm_glamdring_guard_name" text="Варта Ґламдрінґа" />
+    <string id="aom_wm_glamdring_handle_name" text="Руків'я Ґламдрінґа" />
+    <string id="aom_wm_glamdring_pommel_name" text="Верхівка Ґламдрінґа" />
+    <string id="aom_wm_gondor_light_spear_blade_name" text="Легке вістря списа Ґондору" />
+    <string id="aom_wm_gondor_light_spear_shaft_name" text="Руків'я легкого списа Ґондору" />
+    <string id="aom_wm_gondor_spear_a_blade_name" text="Вістря списа Ґондору D" />
+    <string id="aom_wm_gondor_spear_a_shaft_name" text="Руків'я списа Ґондору D" />
+    <string id="aom_wm_gondor_spear_b_blade_name" text="Вістря списа Ґондору C" />
+    <string id="aom_wm_gondor_spear_b_shaft_name" text="Руків'я списа Ґондору C" />
+    <string id="aom_wm_gondor_spear_flag_cardolan_name" text="Прапор спису - Кардолан" />
+    <string id="aom_wm_gondor_spear_flag_gondor_name" text="Прапор спису - Ґондор" />
+    <string id="aom_wm_gondor_spear_flag_pg_name" text="Прапор спису - Пінат Гелін" />
+    <string id="aom_wm_gondor_spear_flag_swan_name" text="Прапор спису - Лицар Лебедя" />
+    <string id="aom_wm_gondor_sword_a01_blade_name" text="Ґондорський клинок для меча середній A" />
+    <string id="aom_wm_gondor_sword_a01_guard_name" text="Ґондорська гарда для меча A01" />
+    <string id="aom_wm_gondor_sword_a01_hilt_name" text="Ґондорське руків'я для меча A01" />
+    <string id="aom_wm_gondor_sword_a01_pommel_name" text="Ґондорська навершниця для меча A01" />
+    <string id="aom_wm_gondor_sword_a02_blade_name" text="Ґондорський клинок для меча середній B" />
+    <string id="aom_wm_gondor_sword_a02_guard_name" text="Ґондорська гарда для меча A02" />
+    <string id="aom_wm_gondor_sword_a02_hilt_name" text="Ґондорське руків'я для меча A02" />
+    <string id="aom_wm_gondor_sword_a02_pommel_name" text="Ґондорська навершниця для меча A02" />
+    <string id="aom_wm_gondor_sword_a03_blade_name" text="Ґондорський клинок для елітного меча A" />
+    <string id="aom_wm_gondor_sword_a03_guard_name" text="Ґондорська гарда для меча A03" />
+    <string id="aom_wm_gondor_sword_a03_hilt_name" text="Ґондорське руків'я для меча A03" />
+    <string id="aom_wm_gondor_sword_a03_pommel_name" text="Ґондорська навершниця для меча A03" />
+    <string id="aom_wm_gondor_sword_a07_blade_name" text="Ґондорський клинок для елітного меча B" />
+    <string id="aom_wm_gondor_sword_a07_guard_name" text="Ґондорська гарда для меча A07" />
+    <string id="aom_wm_gondor_sword_a07_hilt_name" text="Ґондорське руків'я для меча A07" />
+    <string id="aom_wm_gondor_sword_a07_pommel_name" text="Ґондорська навершниця для меча A07" />
+    <string id="aom_wm_gundabad_axe_a01_blade_name" text="Клинок одноручної сокири орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_axe_a01_handle_name" text="Руків'я одноручної сокири орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_axe_a02_blade_name" text="Клинок одноручної сокири орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_axe_a02_handle_name" text="Руків'я одноручної сокири орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_axe_a03_blade_name" text="Клинок одноручної сокири орка з Ґундабаду III" />
+    <string id="aom_wm_gundabad_axe_a03_handle_name" text="Руків'я одноручної сокири орка з Ґундабаду III" />
+    <string id="aom_wm_gundabad_javelin_a01_blade_name" text="Наконечник списа орка з Ґундабаду" />
+    <string id="aom_wm_gundabad_javelin_a01_handle_name" text="Древко списа I з Ґундабаду" />
+    <string id="aom_wm_gundabad_javelin_a02_blade_name" text="Наконечник списа орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_javelin_a02_handle_name" text="Древко списа II з Ґундабаду" />
+    <string id="aom_wm_gundabad_mace_a01_blade_name" text="Клинок одноручної сокири орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_mace_a01_handle_name" text="Руків'я булави орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_mace_a02_blade_name" text="Клинок одноручної сокири орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_mace_a02_handle_name" text="Руків'я булави орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_mace_b01_blade_name" text="Клинок дворучної сокири орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_mace_b01_handle_name" text="Руків'я дворучної булави орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_mace_b02_blade_name" text="Клинок дворучної сокири орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_mace_b02_handle_name" text="Руків'я дворучної булави орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_spear_a01_blade_name" text="Клинок списа орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_spear_a01_handle_name" text="Древко списа I орка з Ґундабаду" />
+    <string id="aom_wm_gundabad_spear_a02_blade_name" text="Клинок списа орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_spear_a02_handle_name" text="Древко списа II орка з Ґундабаду" />
+    <string id="aom_wm_gundabad_spear_a03_blade_name" text="Клинок списа орка з Ґундабаду III" />
+    <string id="aom_wm_gundabad_spear_a03_handle_name" text="Древко списа III орка з Ґундабаду" />
+    <string id="aom_wm_gundabad_sword_a01_blade_name" text="Клинок одноручного меча орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_sword_a01_guard_name" text="Ефес одноручного меча орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_sword_a01_handle_name" text="Руків'я одноручного меча орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_sword_a01_pommel_name" text="Наконечник одноручного меча орка з Ґундабаду I" />
+    <string id="aom_wm_gundabad_sword_a02_blade_name" text="Клинок одноручного меча орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_sword_a02_guard_name" text="Ефес одноручного меча орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_sword_a02_handle_name" text="Руків'я одноручного меча орка з Ґундабаду II" />
+    <string id="aom_wm_gundabad_sword_a02_pommel_name" text="Рукоятка меча орків Ґундабаду II" />
+    <string id="aom_wm_gundabad_sword_a03_blade_name" text="Клинок меча орків Ґундабаду III" />
+    <string id="aom_wm_gundabad_sword_a03_guard_name" text="Ефес меча орків Ґундабаду III" />
+    <string id="aom_wm_gundabad_sword_a03_handle_name" text="Рукоятка меча орків Ґундабаду III" />
+    <string id="aom_wm_gundabad_sword_a03_pommel_name" text="Рукоятка меча орків Ґундабаду III" />
+    <string id="aom_wm_gundabad_sword_a04_blade_name" text="Клинок меча орків Ґундабаду IV" />
+    <string id="aom_wm_gundabad_sword_a04_guard_name" text="Ефес меча орків Ґундабаду IV" />
+    <string id="aom_wm_gundabad_sword_a04_handle_name" text="Рукоятка меча орків Ґундабаду IV" />
+    <string id="aom_wm_gundabad_sword_a04_pommel_name" text="Рукоятка меча орків Ґундабаду IV" />
+    <string id="aom_wm_harad_glaive_a01_blade_name" text="Клинок алебарди Гараду I" />
+    <string id="aom_wm_harad_glaive_a01_handle_name" text="Рукоятка алебарди Гараду I" />
+    <string id="aom_wm_harad_spear_a01_handle_name" text="Рукоятка списа Гараду I" />
+    <string id="aom_wm_harad_spear_a01_head_name" text="Вістря списа Гараду I" />
+    <string id="aom_wm_harad_spear_a02_handle_name" text="Рукоятка списа Гараду II" />
+    <string id="aom_wm_harad_spear_a02_head_name" text="Вістря списа Гараду II" />
+    <string id="aom_wm_harad_spear_b01_head_name" text="Вістря списа Гараду III" />
+    <string id="aom_wm_harad_spear_b02_head_name" text="Вістря списа Гараду IV" />
+    <string id="aom_wm_harad_sword_a01_blade_name" text="Клинок шаблі Гараду I" />
+    <string id="aom_wm_harad_sword_a01_guard_name" text="Ефес меча Гараду I" />
+    <string id="aom_wm_harad_sword_a01_handle_name" text="Рукоятка меча Гараду I" />
+    <string id="aom_wm_harad_sword_a01_pommel_name" text="Навершя меча Гараду I" />
+    <string id="aom_wm_harad_sword_a02_blade_name" text="Клинок шаблі Гараду II" />
+    <string id="aom_wm_harad_sword_a02_guard_name" text="Ефес меча Гараду II" />
+    <string id="aom_wm_harad_sword_a02_handle_name" text="Рукоятка меча Гараду II" />
+    <string id="aom_wm_hill_troll_2h_hammer_handle_name" text="Рукоятка бойової сокири пагорбного троля Мордору А" />
+    <string id="aom_wm_hill_troll_2h_hammer_head_name" text="Бойова головка сокири пагорбного троля Мордору А" />
+    <string id="aom_wm_ingwe_sword_blade_name" text="Клинок меча Інгве" />
+    <string id="aom_wm_ingwe_sword_guard_name" text="Ефес меча Інгве" />
+    <string id="aom_wm_ingwe_sword_handle_name" text="Рукоятка меча Інгве" />
+    <string id="aom_wm_ingwe_sword_pommel_name" text="Навершя меча Інгве" />
+    <string id="aom_wm_isengard_1h_pike_a01_blade_name" text="Клинок піки Ізенґарду А01" />
+    <string id="aom_wm_isengard_1h_pike_a01_handle_name" text="Рукоятка піки Ізенґарду А" />
+    <string id="aom_wm_isengard_1h_pike_b01_blade_name" text="Клинок піки Ізенґарду Б" />
+    <string id="aom_wm_isengard_1h_pike_b01_handle_name" text="Рукоятка піки Ізенґарду Б" />
+    <string id="aom_wm_isengard_1h_spear_a01_blade_name" text="Клинок списа Ізенґарду А01" />
+    <string id="aom_wm_isengard_1h_spear_a01_handle_name" text="Рукоятка одноручного списа Ізенґарду А01" />
+    <string id="aom_wm_isengard_1h_spear_b01_blade_name" text="Лезо списа Ізенґарду B01" />
+    <string id="aom_wm_isengard_1h_spear_b01_handle_name" text="Руків'я списа 1H Ізенґарду B01" />
+    <string id="aom_wm_isengard_1h_sword_a01_blade_name" text="Лезо меча Ізенґарду A" />
+    <string id="aom_wm_isengard_1h_sword_a01_guard_name" text="Ефес меча Ізенґарду A" />
+    <string id="aom_wm_isengard_1h_sword_a01_handle_name" text="Руків'я меча Ізенґарду A" />
+    <string id="aom_wm_isengard_1h_sword_a01_pommel_name" text="Верхівка руків'я меча Ізенґарду A" />
+    <string id="aom_wm_isengard_1h_sword_a02_blade_name" text="Лезо меча Ізенґарду B" />
+    <string id="aom_wm_isengard_1h_sword_a02_guard_name" text="Ефес меча Ізенґарду B" />
+    <string id="aom_wm_isengard_1h_sword_a02_handle_name" text="Руків'я меча Ізенґарду B" />
+    <string id="aom_wm_isengard_1h_sword_a02_pommel_name" text="Верхівка руків'я меча Ізенґарду B" />
+    <string id="aom_wm_isengard_2h_axe_a01_blade_name" text="Лезо дворучного сокири Ізенґарду A01" />
+    <string id="aom_wm_isengard_2h_axe_a01_handle_name" text="Руків'я дворучної сокири Ізенґарду A01" />
+    <string id="aom_wm_isengard_2h_axe_b01_blade_name" text="Лезо дворучного сокири Ізенґарду B01" />
+    <string id="aom_wm_isengard_2h_axe_b01_handle_name" text="Руків'я дворучної сокири Ізенґарду B01" />
+    <string id="aom_wm_isengard_2h_axe_c01_blade_name" text="Лезо дворучного сокири Ізенґарду C01" />
+    <string id="aom_wm_isengard_2h_axe_c01_handle_name" text="Руків'я дворучної сокири Ізенґарду C01" />
+    <string id="aom_wm_isengard_berserker_sword_a01_blade_name" text="Лезо берсерк-меча Ізенґарду A" />
+    <string id="aom_wm_isengard_berserker_sword_a01_guard_name" text="Ефес берсерк-меча Ізенґарду A" />
+    <string id="aom_wm_isengard_berserker_sword_a01_handle_name" text="Руків'я берсерк-меча Ізенґарду A" />
+    <string id="aom_wm_lamedon_1h_sword_a_blade_name" text="Лезо одноручного меча Ламедона A" />
+    <string id="aom_wm_lamedon_1h_sword_a_guard_name" text="Ефес одноручного меча Ламедона A" />
+    <string id="aom_wm_lamedon_1h_sword_a_hilt_name" text="Руків'я одноручного меча Ламедона A" />
+    <string id="aom_wm_lamedon_1h_sword_a_pommel_name" text="Верхівка руків'я одноручного меча Ламедона A" />
+    <string id="aom_wm_lamedon_2h_sword_a_blade_name" text="Лезо дворучного меча Ламедона A" />
+    <string id="aom_wm_lamedon_2h_sword_a_guard_name" text="Ефес дворучного меча Ламедона A" />
+    <string id="aom_wm_lamedon_2h_sword_a_hilt_name" text="Руків'я дворучного меча Ламедона A" />
+    <string id="aom_wm_lamedon_2h_sword_a_pommel_name" text="Верхівка руків'я дворучного меча Ламедона A" />
+    <string id="aom_wm_legolas_sword_blade_name" text="Лезо меча Леґоласа" />
+    <string id="aom_wm_legolas_sword_guard_name" text="Ефес меча Леґоласа" />
+    <string id="aom_wm_legolas_sword_handle_name" text="Руків'я меча Леґоласа" />
+    <string id="aom_wm_legolas_sword_pommel_name" text="Верхівка руків'я меча Леґоласа" />
+    <string id="aom_wm_lossarnach_1h_axe_black_ash_blade_name" text="Лезо одноручної чорнолистої сокири Лоссарнаху Ґондору A" />
+    <string id="aom_wm_lossarnach_1h_axe_black_ash_handle_name" text="Ґондорський топірець Лоссарнаха з чорної вільхи (рукоятка) А" />
+    <string id="aom_wm_lossarnach_1h_axe_black_ash_pommel_name" text="Ґондорський топірець Лоссарнаха з чорної вільхи (набалдашник) А" />
+    <string id="aom_wm_lossarnach_2h_axe_black_ash_blade_name" text="Ґондорський дворучний топірець Лоссарнаха з чорної вільхи (лезо) А" />
+    <string id="aom_wm_lossarnach_2h_axe_black_ash_handle_name" text="Дворучний топірець Лоссарнаха з чорної вільхи (рукоятка) А" />
+    <string id="aom_wm_lossarnach_2h_axe_black_ash_pommel_name" text="Ґондорський дворучний топірець Лоссарнаха з чорної вільхи (набалдашник) А" />
+    <string id="aom_wm_mirkwood_glaive_a01_blade_name" text="[Морок-ліс] Лезо глефи" />
+    <string id="aom_wm_mirkwood_glaive_a01_handle_name" text="[Морок-ліс] Рукоятка глефи" />
+    <string id="aom_wm_mirkwood_glaive_a01_pommel_name" text="[Морок-ліс] Набалдашник глефи" />
+    <string id="aom_wm_mirkwood_spear_a01_blade_name" text="[Морок-ліс] Лезо списа I" />
+    <string id="aom_wm_mirkwood_spear_a01_handle_name" text="[Морок-ліс] Рукоятка списа I" />
+    <string id="aom_wm_mirkwood_spear_a02_blade_name" text="[Морок-ліс] Лезо списа II" />
+    <string id="aom_wm_mirkwood_spear_a02_handle_name" text="[Морок-ліс] Рукоятка списа II" />
+    <string id="aom_wm_mirkwood_sword_a01_blade_name" text="[Морок-ліс] Лезо меча" />
+    <string id="aom_wm_mirkwood_sword_a01_guard_name" text="[Морок-ліс] Гарда меча" />
+    <string id="aom_wm_mirkwood_sword_a01_handle_name" text="[Морок-ліс] Рукоятка меча" />
+    <string id="aom_wm_mirkwood_sword_a01_pommel_name" text="[Морок-ліс] Набалдашник меча" />
+    <string id="aom_wm_mordor_set1_axe_a01_blade_name" text="Лезо ординського топірця з Мордору А" />
+    <string id="aom_wm_mordor_set1_axe_a01_handle_name" text="Рукоятка ординського топірця з Мордору А" />
+    <string id="aom_wm_mordor_set1_axe_a02_blade_name" text="Лезо ординського топірця з Мордору B" />
+    <string id="aom_wm_mordor_set1_axe_a02_handle_name" text="Рукоятка ординського топірця з Мордору B" />
+    <string id="aom_wm_mordor_set1_mace_a01_blade_name" text="Голівка ординського топірця з Мордору А" />
+    <string id="aom_wm_mordor_set1_mace_a01_handle_name" text="Рукоятка ординської булави з Мордору А" />
+    <string id="aom_wm_mordor_set1_mace_a02_blade_name" text="Голівка ординського топірця з Мордору B" />
+    <string id="aom_wm_mordor_set1_mace_a02_handle_name" text="Рукоятка ординської булави з Мордору B" />
+    <string id="aom_wm_mordor_set1_polearm_a01_blade_name" text="Лезо ординської алебарди з Мордору А" />
+    <string id="aom_wm_mordor_set1_polearm_a01_handle_name" text="Рукоятка ординської алебарди з Мордору А" />
+    <string id="aom_wm_mordor_set1_polearm_a02_blade_name" text="Лезо ординської алебарди з Мордору B" />
+    <string id="aom_wm_mordor_set1_polearm_a02_handle_name" text="Рукоятка ординської алебарди з Мордору B" />
+    <string id="aom_wm_mordor_set1_polearm_a03_blade_name" text="Лезо ординської алебарди з Мордору C" />
+    <string id="aom_wm_mordor_set1_polearm_a03_handle_name" text="Руків'я списа орка Мордору C" />
+    <string id="aom_wm_mordor_set1_polearm_a04_blade_name" text="Клинок списа орка Мордору D" />
+    <string id="aom_wm_mordor_set1_polearm_a04_handle_name" text="Руків'я списа орка Мордору D" />
+    <string id="aom_wm_mordor_set1_sword_a01_blade_name" text="Клинок меча орка Мордору A" />
+    <string id="aom_wm_mordor_set1_sword_a01_guard_name" text="Ефес меча орка Мордору A" />
+    <string id="aom_wm_mordor_set1_sword_a01_handle_name" text="Руків'я меча орка Мордору A" />
+    <string id="aom_wm_mordor_set1_sword_a01_pommel_name" text="Навершник меча орка Мордору A" />
+    <string id="aom_wm_mordor_set1_sword_a02_blade_name" text="Клинок меча орка Мордору B" />
+    <string id="aom_wm_mordor_set1_sword_a02_guard_name" text="Ефес меча орка Мордору B" />
+    <string id="aom_wm_mordor_set1_sword_a02_handle_name" text="Руків'я меча орка Мордору B" />
+    <string id="aom_wm_mordor_set1_sword_a02_pommel_name" text="Навершник меча орка Мордору B" />
+    <string id="aom_wm_nazgul_sword_blade_name" text="Клинок меча назгула" />
+    <string id="aom_wm_nazgul_sword_guard_name" text="Ефес меча назгула" />
+    <string id="aom_wm_nazgul_sword_hilt_name" text="Руків'я меча назгула" />
+    <string id="aom_wm_nazgul_sword_pommel_name" text="Навершник меча назгула" />
+    <string id="aom_wm_pelagir_spear_blade_name" text="Клинок списа Пелагару A" />
+    <string id="aom_wm_pelagir_spear_cloth_name" text="Прапор лицаря Пелагару з Ґондору A" />
+    <string id="aom_wm_pelagir_spear_handle_name" text="Руків'я списа Пелагару A" />
+    <string id="aom_wm_pelagir_sword_a01_blade_name" text="Клинок меча А01 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a01_guard_name" text="Ефес меча А01 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a01_handle_name" text="Руків'я меча А01 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a01_pommel_name" text="Навершник меча А01 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a02_blade_name" text="Клинок меча А02 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a02_guard_name" text="Ефес меча А02 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a02_handle_name" text="Руків'я меча А02 з Пелагару" />
+    <string id="aom_wm_pelagir_sword_a02_pommel_name" text="Навершник меча А02 з Пелагару" />
+    <string id="aom_wm_rivendell_spear_a01_black_blade_name" text="Клинок списа Рівенділу I Чорний" />
+    <string id="aom_wm_rivendell_spear_a01_black_handle_name" text="Руків'я списа Рівенділу I Чорний" />
+    <string id="aom_wm_rivendell_spear_a01_blade_name" text="Клинок списа Рівенділу I" />
+    <string id="aom_wm_rivendell_spear_a01_handle_name" text="Руків'я списа Рівенділу I" />
+    <string id="aom_wm_rivendell_spear_a01_silver_blade_name" text="Клинок списа Рівенділу I Срібний" />
+    <string id="aom_wm_rivendell_spear_a01_silver_handle_name" text="Руків'я списа Рівенділу I Срібний" />
+    <string id="aom_wm_rivendell_sword_a01_black_blade_name" text="Клинок меча Рівенділу Чорний" />
+    <string id="aom_wm_rivendell_sword_a01_black_guard_name" text="Ефес меча Рівенділу Чорний" />
+    <string id="aom_wm_rivendell_sword_a01_black_handle_name" text="Руків'я меча Рівенділу Чорний" />
+    <string id="aom_wm_rivendell_sword_a01_black_pommel_name" text="Навершник меча Рівенділу Чорний" />
+    <string id="aom_wm_rivendell_sword_a01_blade_name" text="Клинок меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_guard_name" text="Вартовий меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_handle_name" text="Руків'я меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_pommel_name" text="Верхівка меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_silver_blade_name" text="Срібний клинок меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_silver_guard_name" text="Срібний вартовий меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_silver_handle_name" text="Срібне руків'я меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a01_silver_pommel_name" text="Срібна верхівка меча Рівенділу" />
+    <string id="aom_wm_rivendell_sword_a02_black_blade_name" text="Клинок срібного меча Рівенділу II чорний" />
+    <string id="aom_wm_rivendell_sword_a02_black_guard_name" text="Вартовий чорного меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_black_handle_name" text="Руків'я чорного меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_black_pommel_name" text="Верхівка чорного меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_blade_name" text="Клинок меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_guard_name" text="Вартовий меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_handle_name" text="Руків'я меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_pommel_name" text="Верхівка меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_silver_blade_name" text="Срібний клинок меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_silver_guard_name" text="Срібний вартовий меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_silver_handle_name" text="Срібне руків'я меча Рівенділу II" />
+    <string id="aom_wm_rivendell_sword_a02_silver_pommel_name" text="Срібна верхівка меча Рівенділу II" />
+    <string id="aom_wm_rohan_ws_axe_1h_a01_blade_name" text="Лезо однорукого сокири А роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_1h_a01_handle_name" text="Руків'я однорукої сокири А роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_2h_a01_blade_name" text="Лезо дворукої сокири А роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_2h_a01_handle_name" text="Руків'я дворукої сокири А роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_2h_b01_blade_name" text="Лезо дворукої сокири B роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_2h_b01_handle_name" text="Руків'я дворукої сокири B роганського виробництва" />
+    <string id="aom_wm_rohan_ws_axe_2h_b01_pommel_name" text="Руків'я роганської дворучної сокири" />
+    <string id="aom_wm_rohan_ws_spear_a01_blade_name" text="Лезо роганської списа WS A" />
+    <string id="aom_wm_rohan_ws_spear_a01_handle_name" text="Руків'я роганського списа WS A" />
+    <string id="aom_wm_rohan_ws_spear_a02_blade_name" text="Лезо роганського списа WS B" />
+    <string id="aom_wm_rohan_ws_spear_a02_handle_name" text="Руків'я роганського списа WS B" />
+    <string id="aom_wm_rohan_ws_spear_a03_blade_name" text="Лезо роганського списа WS C" />
+    <string id="aom_wm_rohan_ws_spear_a03_handle_name" text="Руків'я роганського списа WS C" />
+    <string id="aom_wm_rohan_ws_sword_a01_blade_name" text="Лезо роганського меча A" />
+    <string id="aom_wm_rohan_ws_sword_a01_guard_name" text="Ефес роганського меча A" />
+    <string id="aom_wm_rohan_ws_sword_a01_handle_name" text="Руків'я роганського меча A" />
+    <string id="aom_wm_rohan_ws_sword_a01_pommel_name" text="Наголовник роганського меча A" />
+    <string id="aom_wm_rohan_ws_sword_a02_blade_name" text="Лезо роганського меча B" />
+    <string id="aom_wm_rohan_ws_sword_a02_guard_name" text="Ефес роганського меча B" />
+    <string id="aom_wm_rohan_ws_sword_a02_handle_name" text="Руків'я роганського меча B" />
+    <string id="aom_wm_rohan_ws_sword_a02_pommel_name" text="Наголовник роганського меча B" />
+    <string id="aom_wm_rohan_ws_sword_a03_blade_name" text="Лезо роганського меча C" />
+    <string id="aom_wm_rohan_ws_sword_a03_guard_name" text="Ефес роганського меча C" />
+    <string id="aom_wm_rohan_ws_sword_a03_handle_name" text="Руків'я роганського меча C" />
+    <string id="aom_wm_rohan_ws_sword_a03_pommel_name" text="Наголовник роганського меча C" />
+    <string id="aom_wm_sauron_mace_blade_name" text="Голівка буздугана Саурона" />
+    <string id="aom_wm_sauron_mace_handle_name" text="Руків'я буздугана Саурона" />
+    <string id="aom_wm_strider_sword_blade_name" text="Лезо меча Стрідера" />
+    <string id="aom_wm_strider_sword_guard_name" text="Ефес меча Стрідера" />
+    <string id="aom_wm_strider_sword_handle_name" text="Руків'я меча Стрідера" />
+    <string id="aom_wm_strider_sword_pommel_name" text="Наголовник меча Стрідера" />
+    <string id="aom_wm_swan_knight_sword_a_blade_name" text="Лезо меча лицаря-лебедя A" />
+    <string id="aom_wm_swan_knight_sword_a_guard_name" text="Ефес меча лицаря-лебедя" />
+    <string id="aom_wm_swan_knight_sword_a_hilt_name" text="Руків'я меча лицаря-лебедя" />
+    <string id="aom_wm_swan_knight_sword_a_pommel_name" text="Наголовник меча лицаря-лебедя" />
+    <string id="aom_wm_swan_knight_sword_b_blade_name" text="Лезо меча лицаря-лебедя B" />
+    <string id="aom_wm_swan_knight_sword_b_guard_name" text="Ефес меча лицаря-лебедя B" />
+    <string id="aom_wm_swan_knight_sword_b_hilt_name" text="Руків'я меча лицаря-лебедя B" />
+    <string id="aom_wm_swan_knight_sword_b_pommel_name" text="Наголовник меча лицаря-лебедя B" />
+    <string id="aom_wm_theoden_sword_blade_name" text="Клинок меча Теодена" />
+    <string id="aom_wm_theoden_sword_guard_name" text="Охорона меча Теодена" />
+    <string id="aom_wm_theoden_sword_handle_name" text="Руків'я меча Теодена" />
+    <string id="aom_wm_theoden_sword_pommel_name" text="Навершшя меча Теодена" />
+    <string id="aom_wm_turin_sword_blade_name" text="Клинок меча Туріна" />
+    <string id="aom_wm_turin_sword_guard_name" text="Охорона меча Туріна" />
+    <string id="aom_wm_turin_sword_handle_name" text="Руків'я меча Туріна" />
+    <string id="aom_wm_turin_sword_pommel_name" text="Навершшя меча Туріна" />
+    <string id="aom_wm_voronwe_sword_blade_name" text="Клинок меча Воронве" />
+    <string id="aom_wm_voronwe_sword_guard_name" text="Охорона меча Воронве" />
+    <string id="aom_wm_voronwe_sword_handle_name" text="Руків'я меча Воронве" />
+    <string id="aom_wm_voronwe_sword_pommel_name" text="Навершшя меча Воронве" />
+    <string id="aom_wm_witch_king_sword_blade_name" text="Клинок меча Володаря Надь" />
+    <string id="aom_wm_witch_king_sword_guard_name" text="Охорона меча Володаря Надь" />
+    <string id="aom_wm_witch_king_sword_hilt_name" text="Руків'я меча Володаря Надь" />
+    <string id="aom_wm_witch_king_sword_pommel_name" text="Навершшя меча Володаря Надь" />
+    <string id="starter_aserai_blade_2" text="Легкоребристий клинок Флісси (Початковий)" />
+    <string id="starter_aserai_blade_8" text="Довгий тонкий сталевий шаблюк (Початковий)" />
+    <string id="starter_axe_craft_20_head" text="Вузький клинок Спарти (Початковий)" />
+    <string id="starter_dunland_caerdh_spear_head_a" text="Дунландське списак Каердх А (Початковий)" />
+    <string id="starter_empire_blade_4" text="Плоскоребристий клинок Спати (Початковий)" />
+    <string id="starter_khuzait_blade_7" text="Товстий шабельний клинок (Початковий)" />
+    <string id="starter_sm_dwarf_erebor_axe_blade_1h_a" text="Сокира Еребору 1H А (Початковий)" />
+    <string id="starter_sm_dwarf_erebor_spear_blade_a" text="Списак Еребору А (Початковий)" />
+    <string id="starter_sm_dwarf_iron_sword_blade_a" text="Залізногорський меч А (Початковий)" />
+    <string id="starter_sm_rh_loke_spear_blade_a" text="Локське списак (Середній) (Початковий)" />
+    <string id="starter_spear_blade_15" text="Короткий простий спис (Початковий)" />
+    <string id="starter_spear_blade_27" text="Тонкий сталевий спис (початковий)" />
+    <string id="starter_spear_blade_42" text="Сталеве листяне списак (Початковий)" />
+    <string id="starter_wm_dale_ws_1h_axe_a01_blade" text="Сокира Дейлу I (Початковий)" />
+    <string id="starter_wm_dale_ws_1h_axe_a03_blade" text="Сокира Дейлу III (Початковий)" />
+    <string id="starter_wm_dale_ws_spear_a01_blade" text="Спис Дейлу I (Початковий)" />
+    <string id="starter_wm_dale_ws_sword_a02_blade" text="Меч Дейлу II (Початковий)" />
+    <string id="starter_wm_dale_ws_sword_a03_blade" text="Меч Дейлу III (Початковий)" />
+    <string id="starter_wm_dol_goldur_1h_mace_a01_blade" text="Булава орка Дол-Ґулдура 1H I (Початковий)" />
+    <string id="starter_wm_dol_goldur_1h_sword_a01_blade" text="Меч орка Дол-Ґулдура I (Початковий)" />
+    <string id="starter_wm_dol_goldur_2h_axe_a01_blade" text="Сокира 2H орка Дол-Ґулдура I (Початковий)" />
+    <string id="starter_wm_dol_goldur_2h_halberd_a01_blade" text="Спис орка Дол-Ґулдура I (Початковий)" />
+    <string id="starter_wm_gondor_light_spear_blade" text="Легке списак Ґондору (Початковий)" />
+    <string id="starter_wm_gondor_spear_a_blade" text="Списак Ґондору D (Початковий)" />
+    <string id="starter_wm_gondor_sword_a01_blade" text="Меч середній А Ґондору (Початковий)" />
+    <string id="starter_wm_gundabad_axe_a01_blade" text="Сокира орка Гундабаду 1H I (Початковий)" />
+    <string id="starter_wm_gundabad_javelin_a01_blade" text="Дротик орка Гундабаду (Початковий)" />
+    <string id="starter_wm_gundabad_spear_a01_blade" text="Спис орка Гундабаду I (Початковий)" />
+    <string id="starter_wm_gundabad_sword_a01_blade" text="Меч орка Гундабаду I (Початковий)" />
+    <string id="starter_wm_harad_spear_a01_head" text="[Гарад] Списак I (Початковий)" />
+    <string id="starter_wm_harad_sword_a01_blade" text="[Гарад] Шаблюк I (Початковий)" />
+    <string id="starter_wm_isengard_1h_spear_a01_blade" text="Спис Ізенгарду A01 (Початковий)" />
+    <string id="starter_wm_isengard_1h_sword_a01_blade" text="Меч Ізенгарду А (Початковий)" />
+    <string id="starter_wm_isengard_2h_axe_a01_blade" text="Сокира 2H Ізенгарду A01 (Початковий)" />
+    <string id="starter_wm_lossarnach_1h_axe_black_ash_blade" text="Чорнопопельна сокира Лоссарнаху Ґондору 1H А (Початковий)" />
+    <string id="starter_wm_mirkwood_spear_a01_blade" text="[Морок-ліс] Списак I (Початковий)" />
+    <string id="starter_wm_mirkwood_sword_a01_blade" text="Меч Морок-лісу (початковий)" />
+    <string id="starter_wm_mordor_set1_axe_a01_blade" text="Сокира орка Мордору 1H A (початкова)" />
+    <string id="starter_wm_mordor_set1_polearm_a01_blade" text="Спис орка Мордору A (початковий)" />
+    <string id="starter_wm_mordor_set1_sword_a01_blade" text="Меч орка Мордору A (початковий)" />
+    <string id="starter_wm_mordor_set1_sword_a02_blade" text="Меч орка Мордору B (початковий)" />
+    <string id="starter_wm_rivendell_spear_a01_blade" text="Спис Рівенділу I A (початковий)" />
+    <string id="starter_wm_rivendell_sword_a01_blade" text="Меч Рівенділу (початковий)" />
+    <string id="starter_wm_rohan_ws_spear_a01_blade" text="Спис Рохану WS A (початковий)" />
+    <string id="starter_wm_rohan_ws_sword_a01_blade" text="Меч А Рохану (початковий)" />
+    <string id="wm_swan_knight_lance_blade_a" text="[Ґондор] Головка списа лицаря Лебедя I" />
+    <string id="wm_swan_knight_lance_blade_b" text="[Ґондор] Головка списа лицаря Лебедя II" />
+    <string id="wm_swan_knight_lance_handle_a" text="[Ґондор] Руків'я списа лицаря Лебедя I" />
+    <string id="wm_thranduil_sword_blade" text="[Тест] Клинок меча Трандуїла" />
+    <string id="wm_thranduil_sword_guard" text="[Тест] Перехрестя меча Трандуїла" />
+    <string id="wm_thranduil_sword_handle" text="[Тест] Руків'я меча Трандуїла" />
+    <string id="wm_tuors_axe_1h_handle" text="[Арнор] Руків'я одноручного сокири Туора I" />
+    <string id="wm_tuors_axe_blade" text="[Арнор] Клинок сокири Туора" />
+    <string id="wm_tuors_axe_handle" text="[Арнор] Руків'я дворучної сокири Туора" />
+  </strings>
+</base>

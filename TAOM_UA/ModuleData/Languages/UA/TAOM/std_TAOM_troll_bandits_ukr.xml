@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_troll_bandit_cave_name" text="Печерний троль" />
+    <string id="taom_troll_bandit_hill_name" text="Гірський троль" />
+  </strings>
+</base>

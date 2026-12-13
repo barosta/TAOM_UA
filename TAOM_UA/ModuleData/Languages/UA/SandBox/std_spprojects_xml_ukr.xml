@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="6WbkldyD" text="Лісопилка"/>
+    <string id="7dW5m6Xa" text="Скотарська ферма"/>
+    <string id="dIBuwAhe" text="Поле пряних рослин"/>
+    <string id="EBO1FIC9" text="Вівцеферма"/>
+    <string id="hopZmzBi" text="Степова конюшня"/>
+    <string id="hPq4vD4Z" text="Зупинити проєкт"/>
+    <string id="NWUTYDQ0" text="Храм"/>
+    <string id="OSron4OZ" text="Рибне господарство"/>
+    <string id="pYY1UNgS" text="Глиняний кар’єр"/>
+    <string id="vPt1OF30" text="Пустельна конюшня"/>
+    <string id="Xj8gsFrW" text="Шовкова плантація"/>
+    <string id="zzQdNpXw" text="Конюшня"/>
+  </strings>
+</base>

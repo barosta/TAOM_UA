@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_ig_arena" text="Борець на арені" />
+    <string id="aom_ig_armed_trader" text="Ізенґардський озброєний торговець" />
+    <string id="aom_ig_armorer" text="Зброяр" />
+    <string id="aom_ig_barber" text="Цирульник" />
+    <string id="aom_ig_beggar" text="Жебрак" />
+    <string id="aom_ig_blacksmith" text="Коваль" />
+    <string id="aom_ig_caravan_guard" text="Охоронці каравану Ізенгарду" />
+    <string id="aom_ig_caravan_master" text="Ватажок каравану з Ізенгарду" />
+    <string id="aom_ig_dancer" text="Танцюрист" />
+    <string id="aom_ig_female_beggar" text="Жебрак" />
+    <string id="aom_ig_gamehost" text="Господар гри" />
+    <string id="aom_ig_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_ig_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_ig_guard" text="Вартовий" />
+    <string id="aom_ig_headman_1" text="Заколотний урук-капітан ями" />
+    <string id="aom_ig_headman_2" text="Консервативний старійшина уруків" />
+    <string id="aom_ig_headman_3" text="Підступний ватажок уруків" />
+    <string id="aom_ig_merchant" text="Торговець" />
+    <string id="aom_ig_musician" text="Музикант" />
+    <string id="aom_ig_notable_0" text="Обережний торговець-урук" />
+    <string id="aom_ig_notable_0b" text="Хитрий наглядач уруків" />
+    <string id="aom_ig_notable_1" text="Безжальний постачальник уруків" />
+    <string id="aom_ig_notable_10" text="Іронічний рекетир-урук" />
+    <string id="aom_ig_notable_11" text="Загрозливий примушувач уруків" />
+    <string id="aom_ig_notable_12" text="Підступний головоріз з Ізенгарду" />
+    <string id="aom_ig_notable_13" text="Похмурий найманець-урук" />
+    <string id="aom_ig_notable_1b" text="Холодний урук-квартирмейстер" />
+    <string id="aom_ig_notable_2" text="Кмітливий урук-начальник постачання" />
+    <string id="aom_ig_notable_21" text="Буркотливий урук-наглядач" />
+    <string id="aom_ig_notable_22" text="Приємний урук-полковник" />
+    <string id="aom_ig_notable_23" text="Суворий урук-інструктор" />
+    <string id="aom_ig_notable_2b" text="Обережний ізенґардський зберігач запасів" />
+    <string id="aom_ig_notable_3" text="Саморобний урук-продавець" />
+    <string id="aom_ig_notable_3b" text="Веселий урук-торговець" />
+    <string id="aom_ig_notable_4" text="Підступний урук-скупий" />
+    <string id="aom_ig_notable_4b" text="Хитрий урук-спекулянт" />
+    <string id="aom_ig_notable_5" text="Завзятий урук-воїнський співак" />
+    <string id="aom_ig_notable_6" text="Суворий урук-наглядач" />
+    <string id="aom_ig_notable_7" text="Похмурий урук-містик" />
+    <string id="aom_ig_notable_8" text="Буркотливий урук-коваль" />
+    <string id="aom_ig_notable_9" text="Комунікабельний урук-головний коваль" />
+    <string id="aom_ig_notable_gl1" text="Захисний урук-начальник ями" />
+    <string id="aom_ig_notable_gl10" text="Жорстокий урук-володар" />
+    <string id="aom_ig_notable_gl11" text="Розрахунковий урук-стратег" />
+    <string id="aom_ig_notable_gl12" text="Залізний урук-капітан" />
+    <string id="aom_ig_notable_gl4" text="Звірячий урук-велетень" />
+    <string id="aom_ig_notable_gl5" text="Жорстокий урук-работорговець" />
+    <string id="aom_ig_notable_gl6" text="Садистський урук-наглядач" />
+    <string id="aom_ig_notable_gl7" text="Крижаносердий урук-лейтенант" />
+    <string id="aom_ig_notable_gl8" text="Безжальний урук-майстер ями" />
+    <string id="aom_ig_notable_gl9" text="Хитрий урук-воєначальник" />
+    <string id="aom_ig_practice_1" text="Боєць для тренування" />
+    <string id="aom_ig_practice_2" text="Боєць для тренування" />
+    <string id="aom_ig_practice_3" text="Боєць для тренування" />
+    <string id="aom_ig_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_ig_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_ig_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_ig_shop_worker" text="Працівник крамниці" />
+    <string id="aom_ig_tavern_wench" text="Тавернянка" />
+    <string id="aom_ig_tavernkeeper" text="Господар таверни" />
+    <string id="aom_ig_townsman" text="Міщанин" />
+    <string id="aom_ig_townsman_child" text="Міщанин" />
+    <string id="aom_ig_townsman_infant" text="Міщанин" />
+    <string id="aom_ig_townsman_teen" text="Міщанин" />
+    <string id="aom_ig_townswoman" text="Міщанка" />
+    <string id="aom_ig_townswoman_child" text="Міщанка" />
+    <string id="aom_ig_townswoman_infant" text="Міщанка" />
+    <string id="aom_ig_townswoman_teen" text="Міщанка" />
+    <string id="aom_ig_vet_caravan_guard" text="Ізенґардський ветеран-охоронець каравану" />
+    <string id="aom_ig_village_woman" text="Селючка" />
+    <string id="aom_ig_villager" text="Селянин" />
+    <string id="aom_ig_villager_f_child" text="Дитина села" />
+    <string id="aom_ig_villager_f_teen" text="Підліток із села" />
+    <string id="aom_ig_villager_m_child" text="Дитина села" />
+    <string id="aom_ig_villager_m_teen" text="Підліток із села" />
+    <string id="aom_ig_warg_merchant" text="Торговець варгами" />
+    <string id="aom_ig_weaponsmith" text="Зброяр" />
+    <string id="aom_isengard_lord_1" text="Сміливий капітан урук-хаїв" />
+    <string id="aom_isengard_lord_2" text="Обережний капітан урук-хаїв" />
+  </strings>
+</base>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_angbor_body_name" text="Зброя Анґбора" />
+    <string id="aom_angbor_boots_name" text="Чоботи Анґбора" />
+    <string id="aom_angbor_gloves_name" text="Наручі Анґбора" />
+    <string id="aom_angbor_helmet_name" text="Шолом Анґбора" />
+    <string id="aom_angbor_shoulder_name" text="Наплічники Анґбора" />
+    <string id="aom_boromir_armor_name" text="[Ґондор] Зброя Бороміра" />
+    <string id="aom_boromir_boots_name" text="[Ґондор] Чоботи Бороміра" />
+    <string id="aom_boromir_gloves_name" text="[Ґондор] Рукавиці Бороміра" />
+    <string id="aom_boromir_pauldrons_name" text="[Ґондор] Наплічники Бороміра" />
+    <string id="aom_citidel_guard_armor1_name" text="Броня IV [Ґондор]" />
+    <string id="aom_citidel_guard_armor2_name" text="Броня I [Ґондор]" />
+    <string id="aom_citidel_guard_armor3_name" text="Броня III [Ґондор]" />
+    <string id="aom_citidel_guard_armor4_name" text="Цитадельна броня IV [Ґондор]" />
+    <string id="aom_citidel_guard_armor_pauldrons_light_name" text="Легкі наплічники [Ґондор]" />
+    <string id="aom_citidel_guard_armor_pauldrons_name" text="Наплічники [Ґондор]" />
+    <string id="aom_citidel_guard_boots_light_name" text="Чоботи зі шкіри Ґондору" />
+    <string id="aom_citidel_guard_boots_name" text="Наколінники з пластинчастої броні Ґондору" />
+    <string id="aom_citidel_guard_bracers_name" text="Нарукавники I (Ґондор)" />
+    <string id="aom_citidel_guard_bracers_shield_name" text="Нарукавники I з щитом (Ґондор)" />
+    <string id="aom_citidel_guard_gloves_name" text="Шкіряні рукавиці Ґондору" />
+    <string id="aom_citidel_guard_helmet1_name" text="Шолом зі срібла без крил (Ґондор)" />
+    <string id="aom_citidel_guard_helmet2_name" text="Шолом зі срібла з розгорнутими крилами (Ґондор, один варіант)" />
+    <string id="aom_citidel_guard_helmet3_name" text="Шолом зі срібла з розгорнутими крилами (Ґондор, другий варіант)" />
+    <string id="aom_citidel_guard_helmet4_name" text="Шолом зі срібла з відкинутими назад крилами (Ґондор)" />
+    <string id="aom_citidel_guard_helmet5_name" text="Золотий шолом без крил (Ґондор)" />
+    <string id="aom_citidel_guard_helmet6_name" text="Золотий шолом з розгорнутими крилами (Ґондор, один варіант)" />
+    <string id="aom_citidel_guard_helmet7_name" text="Золотий шолом з розгорнутими крилами (Ґондор, другий варіант)" />
+    <string id="aom_citidel_guard_helmet8_name" text="Золотий шолом з відкинутими назад крилами (Ґондор)" />
+    <string id="aom_cts_gondor_armor1_name" text="[Ґондор] Лямедонський ла́нцюговий обладунок" />
+    <string id="aom_cts_gondor_armor2_name" text="[Ґондор] Лямедонський шкіряний обладунок" />
+    <string id="aom_cts_gondor_armor3_name" text="[Ґондор] Лямедонський тканинний обладунок" />
+    <string id="aom_cts_gondor_boot_name" text="[Ґондор] Лямедонські шкіряні чоботи" />
+    <string id="aom_cts_gondor_pauldrons_name" text="[Ґондор] Лямедонські наплічники I" />
+    <string id="aom_dol_amroth_armor_a2_name" text="[Ґондор] Доль-Амротський нагрудний позумент II" />
+    <string id="aom_dol_amroth_armor_a3_name" text="[Ґондор] Доль-Амротський нагрудний позумент III" />
+    <string id="aom_dol_amroth_armor_b1_name" text="[Ґондор] Доль-Амротський нагрудник I" />
+    <string id="aom_dol_amroth_armor_b2_name" text="[Ґондор] Доль-Амротський нагрудник II" />
+    <string id="aom_dol_amroth_armor_b3_name" text="[Ґондор] Доль-Амротський нагрудник III" />
+    <string id="aom_dol_amroth_helmet_basic_mask_name" text="[Ґондор] Доль-Амротська маска для шолома I" />
+    <string id="aom_dol_amroth_helmet_basic_name" text="[Ґондор] Доль-Амротський шолом I" />
+    <string id="aom_dol_amroth_helmet_elite_mask_name" text="[Ґондор] Доль-Амротська елітна маска для шолома" />
+    <string id="aom_dol_amroth_helmet_elite_name" text="[Ґондор] Доль-Амротський елітний шолом" />
+    <string id="aom_dol_amroth_helmet_swan_mask_name" text="[Ґондор] Доль-Амротська маска для шолома «Лебідь»" />
+    <string id="aom_dol_amroth_helmet_swan_name" text="[Ґондор] Доль-Амротський шолом «Лебідь»" />
+    <string id="aom_faramir_armor_slim_name" text="Броня Фараміра (що облягає) [Ґондор]" />
+    <string id="aom_forlong_body_name" text="Броня Форлонга [Ґондор]" />
+    <string id="aom_forlong_boots_name" text="Чоботи Форлонга [Ґондор]" />
+    <string id="aom_forlong_gloves_name" text="Рукавиці Форлонга [Ґондор]" />
+    <string id="aom_forlong_helmet_name" text="Шолом Форлонга [Ґондор]" />
+    <string id="aom_forlong_shoulder_name" text="Плащ Форлонга [Ґондор]" />
+    <string id="aom_fountain_armor1_name" text="Броня Вартових Фонтану III [Ґондор]" />
+    <string id="aom_fountain_armor2_name" text="Броня Вартових Фонтану II [Ґондор]" />
+    <string id="aom_fountain_armor3_name" text="Броня Вартових Фонтану I [Ґондор]" />
+    <string id="aom_fountain_guard_boots_name" text="Наколінники з пластинчастої броні Ґондору" />
+    <string id="aom_fountain_guard_helmet_name" text="Шолом Вартових Фонтану (Золотий) [Ґондор]" />
+    <string id="aom_fountain_guard_pauldrons_name" text="Наплічники Вартових Фонтану [Ґондор]" />
+    <string id="aom_fountain_helm10_name" text="Шолом Вартових Фонтану X [Ґондор]" />
+    <string id="aom_fountain_helm11_name" text="Шолом Вартових Фонтану XI [Ґондор]" />
+    <string id="aom_fountain_helm12_name" text="Шолом Вартових Фонтанів Ґондору XII" />
+    <string id="aom_fountain_helm13_name" text="Шолом Вартових Фонтанів Ґондору XIII" />
+    <string id="aom_fountain_helm14_name" text="Шолом Вартових Фонтанів Ґондору XIV" />
+    <string id="aom_fountain_helm15_name" text="Шолом Вартових Фонтанів Ґондору XV" />
+    <string id="aom_fountain_helm16_name" text="Шолом Вартових Фонтанів Ґондору XVI" />
+    <string id="aom_fountain_helm17_name" text="Шолом Вартових Фонтанів Ґондору XVII" />
+    <string id="aom_fountain_helm18_name" text="Шолом Вартових Фонтанів Ґондору XVIII" />
+    <string id="aom_fountain_helm19_name" text="Шолом Вартових Фонтанів Ґондору XIX" />
+    <string id="aom_fountain_helm1_name" text="Шолом Вартових Фонтанів Ґондору I" />
+    <string id="aom_fountain_helm2_name" text="Шолом Вартових Фонтанів Ґондору II" />
+    <string id="aom_fountain_helm3_name" text="Шолом Вартових Фонтанів Ґондору III" />
+    <string id="aom_fountain_helm4_name" text="Шолом Вартових Фонтанів Ґондору IV" />
+    <string id="aom_fountain_helm5_name" text="Шолом Вартових Фонтанів Ґондору V" />
+    <string id="aom_fountain_helm6_name" text="Шолом Вартових Фонтанів Ґондору VI" />
+    <string id="aom_fountain_helm7_name" text="Шолом Вартових Фонтанів Ґондору VII" />
+    <string id="aom_fountain_helm8_name" text="Шолом Вартових Фонтанів Ґондору VIII" />
+    <string id="aom_fountain_helm9_name" text="Шолом Вартових Фонтанів Ґондору IX" />
+    <string id="aom_fountain_shoulders1_name" text="Наплічники Вартових Фонтанів Ґондору III" />
+    <string id="aom_fountain_shoulders2_name" text="Наплічники Вартових Фонтанів Ґондору I" />
+    <string id="aom_fountain_shoulders3_name" text="Наплічники Вартових Фонтанів Ґондору II" />
+    <string id="aom_ga_helmet021_name" text="Звичайний шолом Ґондору" />
+    <string id="aom_ga_helmet022_name" text="Офіцерський шолом Ґондору" />
+    <string id="aom_golasgil_body_name" text="Броня Ґоласґіла" />
+    <string id="aom_golasgil_boots_name" text="Чоботи Ґоласґіла" />
+    <string id="aom_golasgil_gloves_name" text="Наручі Ґоласґіла" />
+    <string id="aom_golasgil_helment_name" text="Шолом Ґоласґіла" />
+    <string id="aom_golasgil_shoulder_name" text="Наплічники Ґоласґіла" />
+    <string id="aom_gond_bts_lth_ld_name" text="Чоботи зі шкіри Ґондору" />
+    <string id="aom_gond_bts_plt_b_ld_name" text="Чоботи з пластинами (другі)" />
+    <string id="aom_gond_hlm_b_ld_name" text="Шолом I" />
+    <string id="aom_gond_hlm_ld_name" text="Шолом II" />
+    <string id="aom_gond_hlm_mask_b_ld_name" text="Шолом-маска" />
+    <string id="aom_gond_tab_9ld_name" text="Кольчуга з плащем" />
+    <string id="aom_gondor_boots_name" text="Наколінники з пластинчастої броні Ґондору" />
+    <string id="aom_gondor_chainmail_helmeta_name" text="Шолом з ланцюгової броні I" />
+    <string id="aom_gondor_chainmaila_name" text="Ланцюгова броня I" />
+    <string id="aom_gondor_generic_helmet_5_a_coif_name" text="[Ґондор] Звичайний шолом I - Ковпак" />
+    <string id="aom_gondor_generic_helmet_5_a_name" text="[Ґондор] Звичайний шолом I" />
+    <string id="aom_gondor_generic_helmet_5_b_coif_name" text="[Ґондор] Звичайний шолом I - Ковпак" />
+    <string id="aom_gondor_generic_helmet_5_b_name" text="[Ґондор] Звичайний шолом II" />
+    <string id="aom_gondor_helmet_name" text="[Ґондор] Пластинчастий шолом" />
+    <string id="aom_gondor_king_armor_name" text="[Ґондор] Королівська кіраса" />
+    <string id="aom_gondor_king_boots_name" text="[Ґондор] Королівські чоботи" />
+    <string id="aom_gondor_king_bracers_name" text="[Ґондор] Королівські наручі" />
+    <string id="aom_gondor_king_pauldrons_name" text="[Ґондор] Королівські наплічники" />
+    <string id="aom_gondor_lamedon_helmet_4_b_name" text="[Ґондор] Шолом Лямедону IV - Бічні пір'їни" />
+    <string id="aom_gondor_lamedon_helmet_4_c_name" text="[Ґондор] Шолом Лямедону IV - Задні пір'їни" />
+    <string id="aom_gondor_lamedon_helmet_4_name" text="[Ґондор] Шолом Лямедону IV" />
+    <string id="aom_gondor_nobke_armor_name" text="Шляхетні обладунки Ґондору" />
+    <string id="aom_gondor_nobke_boots_name" text="Шляхетні чоботи Ґондору" />
+    <string id="aom_gondor_nobke_bracers_name" text="Шляхетні нарукавники Ґондору" />
+    <string id="aom_gondor_nobke_helmet1_name" text="Шляхетний шолом II Ґондору" />
+    <string id="aom_gondor_nobke_helmet_name" text="Шляхетний шолом I Ґондору" />
+    <string id="aom_gondor_nobke_pauldrons_name" text="Шляхетні наплічники Ґондору" />
+    <string id="aom_gondor_noble_coat_a_slim_name" text="Шляхетний плащ А (що облягає) Ґондору" />
+    <string id="aom_gondor_noble_coat_b_slim_name" text="Шляхетний плащ Б (що облягає) Ґондору" />
+    <string id="aom_gondor_noble_jerkin_a_slim_name" text="Шляхетна жилетка А (що облягає) Ґондору" />
+    <string id="aom_gondor_noble_jerkin_b_slim_name" text="Шляхетна жилетка Б (що облягає) Ґондору" />
+    <string id="aom_gondor_pauldrons_name" text="Наплічні обладунки Ґондору" />
+    <string id="aom_gondor_shldr_plt_ld_name" text="Наплічники та плащ Ґондору" />
+    <string id="aom_gondor_solider_helm_gold_name" text="Сталева шолом III Ґондору" />
+    <string id="aom_gondor_solider_helm_name" text="Сталевий шолом II Ґондору" />
+    <string id="aom_hirluin_body_name" text="Броня Гірлуїна Ґондору" />
+    <string id="aom_hirluin_boots_name" text="Чоботи Гірлуїна Ґондору" />
+    <string id="aom_hirluin_gloves_name" text="Наручі Гірлуїна Ґондору" />
+    <string id="aom_hirluin_helmet_name" text="Шолом Гірлуїна Ґондору" />
+    <string id="aom_hirluin_shoulder_name" text="Наплічники Гірлуїна Ґондору" />
+    <string id="aom_imrahil_body_name" text="Броня Імрагіла Ґондору" />
+    <string id="aom_imrahil_boot_name" text="Чоботи Імрагіла Ґондору" />
+    <string id="aom_imrahil_gloves_name" text="Наручі Імрагіла Ґондору" />
+    <string id="aom_imrahil_helmet_name" text="Шолом Імрагіла Ґондору" />
+    <string id="aom_imrahil_shoulder_name" text="Наплічники Імрагіла з Ґондору" />
+    <string id="aom_ithilien_jerkin_long_slim_name" text="Тонка довга жилетка Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_jerkin_long_var_slim_name" text="Тонка довга жилетка Ітілієну (другий) [Ґондор]" />
+    <string id="aom_ithilien_jerkin_short_slim_name" text="Тонка коротка жилетка Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_jerkin_short_var_slim_name" text="Тонка коротка жилетка Ітілієну (другий) [Ґондор]" />
+    <string id="aom_lossarnach_armor_heavy_name" text="[Ґондор] Важкі обладунки Лоссарнаху I" />
+    <string id="aom_lossarnach_coat_name" text="[Ґондор] Плащ Лоссарнаху I" />
+    <string id="aom_lossarnach_helm_name" text="[Ґондор] Шолом Лоссарнаху II" />
+    <string id="aom_lossarnach_light_name" text="[Ґондор] Легкі обладунки Лоссарнаху I" />
+    <string id="aom_lossarnach_medium_armor_name" text="[Ґондор] Середні обладунки Лоссарнаху I" />
+    <string id="aom_lossarnach_pauldrons_name" text="[Ґондор] Наплічники Лоссарнаху I" />
+    <string id="aom_lrd_gondor_marines_1_armour_name" text="[Ґондор] Броня Пеларгіру I" />
+    <string id="aom_lrd_gondor_marines_1_helmet_name" text="[Ґондор] Шолом морського піхотинця Пеларгіру I" />
+    <string id="aom_lrd_gondor_marines_2_helmet_name" text="[Ґондор] Шолом морського піхотинця Пеларгіру II" />
+    <string id="aom_lrd_gondor_marines_3_armour_name" text="[Ґондор] Броня Пеларгіру III" />
+    <string id="aom_lrd_gondor_marines_3_helmet_name" text="[Ґондор] Шолом морського піхотинця Пеларгіру III" />
+    <string id="aom_lrd_marines_gondor_1_boots_name" text="[Ґондор] Шкіряні чоботи морського піхотинця Пеларгіру" />
+    <string id="aom_lrd_marines_gondor_1_gloves_name" text="[Ґондор] Шкіряні рукавиці Пеларгіру I" />
+    <string id="aom_lrd_marines_gondor_2_armour_name" text="[Ґондор] Броня Пеларгіру II" />
+    <string id="aom_lrd_marines_gondor_2_gloves_name" text="[Ґондор] Шкіряні рукавиці Пеларгіру II" />
+    <string id="aom_lrd_marines_gondor_3_gloves_name" text="[Ґондор] Шкіряні рукавиці Пеларгіру III" />
+    <string id="aom_pelargirmarine_helmet_1_a_coif_name" text="Шолом Анфаласу I - Наголовник" />
+    <string id="aom_pelargirmarine_helmet_1_a_coif_plume_name" text="Шолом Анфаласу I - Пір'я - Наголовник" />
+    <string id="aom_pelargirmarine_helmet_1_a_name" text="Шолом Анфаласу I" />
+    <string id="aom_pelargirmarine_helmet_1_a_plume_name" text="Шолом Анфаласу I - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_1_b_coif_name" text="Шолом Анфаласу II - Наголовник" />
+    <string id="aom_pelargirmarine_helmet_1_b_coif_plume_name" text="Шолом Анфаласу II - Наголовник - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_1_b_name" text="Шолом Анфаласу II" />
+    <string id="aom_pelargirmarine_helmet_1_b_plume_name" text="Шолом Анфаласу II - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_6_a_coif_name" text="Морський шолом Пеларгіру I - Наголовник" />
+    <string id="aom_pelargirmarine_helmet_6_a_coif_plume_name" text="Шолом Пеларгіру I - Наголовник - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_6_a_name" text="Шолом Пеларгіру I" />
+    <string id="aom_pelargirmarine_helmet_6_a_plume_name" text="Шолом Пеларгіру I - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_6_b_coif_name" text="Шолом Пеларгіру II - Наголовник" />
+    <string id="aom_pelargirmarine_helmet_6_b_coif_plume_name" text="Шолом Пеларгіру II - Наголовник - Пір'я" />
+    <string id="aom_pelargirmarine_helmet_6_b_name" text="Шолом Пеларгіру II" />
+    <string id="aom_pelargirmarine_helmet_6_b_plume_name" text="Шолом Пеларгіру II - Пір'я" />
+    <string id="aom_pg_helmet_4_coif_name" text="Шолом Піннат Гелін I - Наголовник" />
+    <string id="aom_pg_helmet_4_name" text="Шолом Піннат Гелін I" />
+    <string id="aom_pg_spearman_armor_01_name" text="Броня Піннет Гелін I" />
+    <string id="aom_pg_spearman_armor_02_name" text="Броня Піннет Гелін II" />
+    <string id="aom_pg_spearman_armor_03_name" text="Броня Піннет Гелін III" />
+    <string id="aom_pg_spearman_boots_name" text="Шкіряні чоботи Піннет Гелін" />
+    <string id="aom_pg_spearman_glove_name" text="Шкіряні рукавиці Піннет Гелін" />
+    <string id="aom_rgva_chest_ver1_name" text="Броня Ринґло Вейл I" />
+    <string id="aom_rgva_chest_ver2_name" text="Броня Ринґло Вейл II" />
+    <string id="aom_rgva_chest_ver3_name" text="Броня Ринґло Вейл III" />
+    <string id="aom_sk_gd_lam_inf_chainmail_b_name" text="Кольчуга Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chest_heavy_b_name" text="Важкі обладунки Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_chest_med_b_name" text="Обладунки Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_a1_name" text="Важкий шолом Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_a2_name" text="Важкий шолом Ламедону A (Золотий) (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_b1_name" text="Важкий шолом Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_b2_name" text="Важкий шолом Ламедону B (Золотий) (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_c1_name" text="Важкий шолом Ламедону C (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_c2_name" text="Важкий шолом Ламедону C (Золотий) (Ґондор)" />
+    <string id="aom_sk_gondor_lossarnach_boots_a_name" text="Чоботи зі шкіри Ґондору" />
+    <string id="aom_sk_gondor_lossarnach_chest_a_name" text="Ланцюгова броня Лоссарнаху Ґондору" />
+    <string id="aom_sk_gondor_lossarnach_helmet_a_name" text="Шолом Лоссарнаху Ґондору" />
+    <string id="aom_swan_bracer_a_name" text="Нарукавник Лебедя А" />
+    <string id="aom_swan_bracer_b_name" text="Нарукавник Лебедя Б" />
+    <string id="aom_swan_bracer_reinforced_a_name" text="Посилений Нарукавник Лебедя А" />
+    <string id="aom_swan_bracer_reinforced_b_name" text="Посилений Нарукавник Лебедя Б" />
+    <string id="aom_swan_gauntlet_a_name" text="Рукавичка Лебедя А" />
+    <string id="aom_swan_gauntlet_b_name" text="Рукавичка Лебедя Б" />
+    <string id="aom_swan_knight_armor_1a_t1_name" text="Броня Лицаря Лебедя 1А Т1" />
+    <string id="aom_swan_knight_armor_1a_t2_name" text="Броня Лицаря Лебедя 1А Т2" />
+    <string id="aom_swan_knight_armor_1a_t3_name" text="Броня Лицаря Лебедя 1А Т3" />
+    <string id="aom_swan_knight_armor_1b_t1_name" text="Броня Лицаря Лебедя 1Б Т1" />
+    <string id="aom_swan_knight_armor_1b_t2_name" text="Броня Лицаря Лебедя 1Б Т2" />
+    <string id="aom_swan_knight_armor_1b_t3_name" text="Броня Лицаря Лебедя 1Б Т3" />
+    <string id="aom_swan_knight_armor_2a_t1_name" text="Броня Лицаря Лебедя 2А Т1" />
+    <string id="aom_swan_knight_armor_2a_t2_name" text="Броня Лицаря Лебедя 2А Т2" />
+    <string id="aom_swan_knight_armor_2a_t3_name" text="Броня Лицаря Лебедя 2А Т3" />
+    <string id="aom_swan_knight_armor_2b_t1_name" text="Броня Лицаря Лебедя 2Б Т1" />
+    <string id="aom_swan_knight_armor_2b_t2_name" text="Броня Лицаря Лебедя 2Б Т2" />
+    <string id="aom_swan_knight_armor_2b_t3_name" text="Броня Лицаря Лебедя 2Б Т3" />
+    <string id="aom_swan_knight_armor_tabard1_t1_name" text="Поножі Бронї Лицаря Лебедя I Т1" />
+    <string id="aom_swan_knight_armor_tabard1_t2_name" text="Поножі Бронї Лицаря Лебедя I Т2" />
+    <string id="aom_swan_knight_armor_tabard1_t3_name" text="Поножі Бронї Лицаря Лебедя I Т3" />
+    <string id="aom_swan_knight_armor_tabard2_t1_name" text="Поножі Бронї Лицаря Лебедя II Т1" />
+    <string id="aom_swan_knight_armor_tabard2_t2_name" text="Поножі Бронї Лицаря Лебедя II Т2" />
+    <string id="aom_swan_knight_armor_tabard2_t3_name" text="Поножі Бронї Лицаря Лебедя II Т3" />
+    <string id="aom_swan_knight_basic_boots_name" text="Чоботи Лицаря Лебедя" />
+    <string id="aom_swan_knight_greaves_a_full_name" text="Набедреники Лицаря Лебедя А Повні" />
+    <string id="aom_swan_knight_greaves_a_name" text="Набедреники Лицаря Лебедя А" />
+    <string id="aom_swan_knight_greaves_a_sabatons_name" text="Набедреники Лицаря Лебедя А з Наколінниками" />
+    <string id="aom_swan_knight_greaves_b_full_name" text="Набедреники Лицаря Лебедя Б Повні" />
+    <string id="aom_swan_knight_greaves_b_sabatons_name" text="Набедреники Лицаря Лебедя Б з Наколінниками" />
+    <string id="aom_swan_knight_helmet_winged_mask_name" text="Шолом Лицаря Лебедя з Маскою Крилами" />
+    <string id="aom_swan_knight_helmet_winged_name" text="Шолом Лицаря Лебедя з Крилами" />
+    <string id="aom_swan_knight_pauldrons_a1_name" text="Наплічники Лицаря Лебедя I" />
+    <string id="aom_swan_knight_pauldrons_a2_name" text="Наплічники Лицаря Лебедя II" />
+    <string id="aom_swan_knight_pauldrons_a3_name" text="Наплічники Лицаря Лебедя III" />
+    <string id="aom_swan_knight_pauldrons_b1_name" text="Наплічники Лицаря Лебедя B1" />
+    <string id="aom_swan_knight_pauldrons_b2_name" text="Наплічники Лицаря Лебедя B2" />
+    <string id="aom_swan_knight_pauldrons_c1_name" text="Наплічники Лицаря Лебедя C1" />
+    <string id="aom_swan_knight_pauldrons_c2_name" text="Наплічники Лицаря Лебедя C2" />
+    <string id="aom_swanknight_boots_a_name" text="Чоботи з Шкіри Лицаря Лебедя" />
+    <string id="aom_swanknight_boots_b_name" text="Пластинчасті Чоботи Лицаря Лебедя" />
+    <string id="aom_swanknight_cuirass_a_name" text="Нагрудник Лицаря Лебедя I" />
+    <string id="aom_swanknight_cuirass_c_name" text="Броня Лицаря Лебедя I" />
+    <string id="aom_swanknight_cuirass_e_name" text="Броня Лицаря Лебедя III (Ґондор)" />
+    <string id="aom_swanknight_gloves_name" text="Наручі Лицаря Лебедя (Ґондор)" />
+    <string id="aom_swanknight_helmet_a_name" text="Шолом Лицаря Лебедя I (Ґондор)" />
+    <string id="aom_swanknight_helmet_b_name" text="Шолом Лицаря Лебедя II (Ґондор)" />
+    <string id="aom_swanknight_helmet_c_name" text="Шолом Лицаря Лебедя III (Ґондор)" />
+    <string id="aom_swanknight_shoulders_a_name" text="Наплічники Лицаря Лебедя (Ґондор)" />
+    <string id="aom_swanknight_shoulders_b_name" text="Наплічники Лицаря Лебедя II" />
+  </strings>
+</base>

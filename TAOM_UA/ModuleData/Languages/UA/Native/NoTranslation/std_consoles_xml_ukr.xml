@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="ovqtG4LS" text="Показати профіль PlayStation™Network" />
+    <string id="zZeDwVbv" text="Налаштувати чутливість функції розпізнавання руху під час прицілювання з дальньобійної зброї. 0 — вимкнено." />
+    <string id="xboxStartButton" text="кнопка меню" />
+    <string id="xboxRightTrigger" text="права кнопка-тригер (RT)" />
+    <string id="xboxRightStickUp" text="правий аналоговий стік (RS) вгору" />
+    <string id="xboxRightStickRight" text="правий аналоговий стік (RS) праворуч" />
+    <string id="xboxRightStickLeft" text="правий аналоговий стік (RS) ліворуч" />
+    <string id="xboxRightStickDown" text="правий аналоговий стік (RS) вниз" />
+    <string id="xboxRightStick" text="правий аналоговий стік (RS)" />
+    <string id="xboxRightBumper" text="права верхня кнопка (RB)" />
+    <string id="xboxLeftTrigger" text="ліва кнопка-тригер (LT)" />
+    <string id="xboxLeftStickUp" text="лівий аналоговий стік (LS) вгору" />
+    <string id="xboxLeftStickRight" text="лівий аналоговий стік (LS) праворуч" />
+    <string id="xboxLeftStickLeft" text="лівий аналоговий стік (LS) ліворуч" />
+    <string id="xboxLeftStickDown" text="лівий аналоговий стік (LS) вниз" />
+    <string id="xboxLeftStick" text="лівий аналоговий стік (LS)" />
+    <string id="xboxLeftBumper" text="ліва верхня кнопка (LB)" />
+    <string id="xboxDpadUp" text="кнопка напрямку вгору" />
+    <string id="xboxDpadRight" text="кнопка напрямку праворуч" />
+    <string id="xboxDpadLeft" text="кнопка напрямку ліворуч" />
+    <string id="xboxDpadDown" text="кнопка напрямку вниз" />
+    <string id="xboxBackButton" text="кнопка перегляду" />
+    <string id="wXuZKLkk" text="Змінює спосіб прицілювання з дальньобійної зброї. Якщо ввімкнено, {?IS_PLAYSTATION}кнопка L2{?}лівий тригер{\?} відповідає за прицілювання, а {?IS_PLAYSTATION}кнопка R2{?}правий тригер{\?} — за атаку зброєю." />
+    <string id="pvit1VDX" text="Увімкнути керування курсором через сенсорну панель." />
+    <string id="psXButton" text="кнопка «X»" />
+    <string id="psTriangleButton" text="кнопка «трикутник»" />
+    <string id="psTouchpadButton" text="кнопка сенсорної панелі" />
+    <string id="psSquareButton" text="кнопка «квадрат»" />
+    <string id="psR2Button" text="кнопка R2" />
+    <string id="psR1Button" text="кнопка R1" />
+    <string id="psOptionsButton" text="кнопка OPTIONS" />
+    <string id="psL2Button" text="кнопка L2" />
+    <string id="psL1Button" text="кнопка L1" />
+    <string id="psCircleButton" text="кнопка «коло»" />
+    <string id="NbiZd9up" text="Прицілювання з підтримкою функції розпізнавання руху" />
+    <string id="m0NJf3BU" text="Використовувати вхід функції розпізнавання руху для напрямків атаки й блокування в ближньому бою." />
+    <string id="jA2D1Rgt" text="Цю функцію вимкнено, оскільки функцію розпізнавання руху вимкнено." />
+    <string id="gLlM7pQw" text="Увімкнути використання сенсорної панелі як миші" />
+    <string id="bIuDbdVB" text="Використовувати альтернативне прицілювання {?IS_PLAYSTATION}бездротовим {?}{\?}контролером" />
+    <string id="aLAtopse" text="Використовувати вхід функції розпізнавання руху як допомогу прицілювання." />
+    <string id="aCVTu5AJ" text="Використовувати функцію розпізнавання руху для напрямків атаки й захисту" />
+    <string id="7UqxMUHr" text="Цю функцію вимкнено, оскільки ввімкнено параметр &quot;Використовувати функцію розпізнавання руху для напрямків атаки й захисту&quot;." />
+    <string id="5mBbS0mb" text="Визначати напрямки атаки й захисту за допомогою входу функції розпізнавання руху." />
+    <string id="136P0uC5" text="Чутливість прицілювання для функції розпізнавання руху" />
+    <string id="UhUvwvkh" text="Ви не підключені до PlayStation™Network. Мережеві функції недоступні." />
+    <string id="8yk50Ba5" text="Для гри в мережевому режимі потрібна підписка PlayStation®Plus." />
+    <string id="3rcPHq9a" text="Ви не ввійшли в PlayStation™Network. Щоб користуватися мережевими функціями, увійдіть у систему." />
+    <string id="controllerDisconnectedTitlePS" text="З’єднання з бездротовим контролером розірвано" />
+    <string id="controllerDisconnectedDescriptionPS" text="Щоб продовжити, знову під’єднайте бездротовий контролер" />
+    <string id="MceLT3Zg" text="Бездротовий контролер" />
+    <string id="NyA57ke1" text="Сеанс у PlayStation™Network завершено" />
+    <string id="i6x93YjL" text="Меню читів також можна відкрити на мапі, утримуючи &quot;L1 + R2 + кнопку напрямку вниз&quot;." />
+    <string id="tHGHDaFH" text="Запис з консолі PS4™ успішно перенесено" />
+    <string id="PJK980ka" text="Виберіть файл збереження консолі PS4™, який потрібно перенести" />
+    <string id="ifkdZmxr" text="Не знайдено жодного запису з консолі PS4™" />
+    <string id="6WHz63af" text="Перенести запис з консолі PS4™" />
+    <string id="dlcInstallComplete" text="Завантаження DLC завершено" />
+    <string id="psDlcInstallComplete" text="Завантаження доповнення завершено" />
+    <string id="dlcInstalledDescription" text="Завантаження вмісту DLC завершено. Щоб отримати доступ до нового вмісту, потрібно повернутися до головного меню." />
+    <string id="psDlcInstalledDescription" text="Завантаження вмісту доповнення завершено. Щоб отримати доступ до нового вмісту, потрібно повернутися до головного меню." />
+    <string id="c3I1AjcF" text="Вібрація {?IS_PLAYSTATION}бездротового {?}{\?}контролера ввімкнена" />
+    <string id="rightstickabbreviated" text="RS" />
+    <string id="rightstickabbreviatedps" text="R" />
+  </strings>
+</base>

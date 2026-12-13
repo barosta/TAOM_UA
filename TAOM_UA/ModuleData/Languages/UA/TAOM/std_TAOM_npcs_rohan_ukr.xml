@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_roh_armed_trader" text="Збройний торговець" />
+    <string id="aom_roh_armorer" text="Зброяр" />
+    <string id="aom_roh_barber" text="Цирульник" />
+    <string id="aom_roh_beggar" text="Жебрак" />
+    <string id="aom_roh_blacksmith" text="Коваль" />
+    <string id="aom_roh_caravan_guard" text="Вартовий каравану" />
+    <string id="aom_roh_caravan_master" text="Керівник каравану" />
+    <string id="aom_roh_female_beggar" text="Жебрак" />
+    <string id="aom_roh_female_dancer" text="Танцюрист" />
+    <string id="aom_roh_gangleader_bg" text="Тілоохоронець" />
+    <string id="aom_roh_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_roh_gear_practice_dummy" text="Манекен для тренування спорядження" />
+    <string id="aom_roh_guard" text="Вартовий" />
+    <string id="aom_roh_headman_1" text="Непохитний рогірський староста" />
+    <string id="aom_roh_headman_2" text="Обережний риддермаркський староста" />
+    <string id="aom_roh_headman_3" text="Хитрий голова коня-лорда" />
+    <string id="aom_roh_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_roh_merchant" text="Купець" />
+    <string id="aom_roh_musician" text="Музикант" />
+    <string id="aom_roh_notable_0" text="Обережний риддермаркський торговець" />
+    <string id="aom_roh_notable_0b" text="Рогірський виноторговець" />
+    <string id="aom_roh_notable_1" text="Гордий купець-лорд коней" />
+    <string id="aom_roh_notable_10" text="Знущальний рогірський ватажок банди" />
+    <string id="aom_roh_notable_11" text="Жорстокий риддермаркський прибічник" />
+    <string id="aom_roh_notable_12" text="Хитрий рогірський контрабандист" />
+    <string id="aom_roh_notable_13" text="Погрозливий риддермаркський ватажок банди" />
+    <string id="aom_roh_notable_1b" text="Холодний рогірський торговець" />
+    <string id="aom_roh_notable_2" text="Тихий риддермаркський постачальник" />
+    <string id="aom_roh_notable_21" text="Змучений рогірський землевласник" />
+    <string id="aom_roh_notable_22" text="Шанований риддермаркський старійшина" />
+    <string id="aom_roh_notable_2b" text="Обережний рогірський торговець зерном" />
+    <string id="aom_roh_notable_3" text="Саморобний рогірський купець" />
+    <string id="aom_roh_notable_3b" text="Веселий риддермаркський торговець" />
+    <string id="aom_roh_notable_4" text="Кмітливий рогірський торговець" />
+    <string id="aom_roh_notable_4b" text="Підступний володар коней-торговець" />
+    <string id="aom_roh_notable_5" text="Побожний рогірський старійшина" />
+    <string id="aom_roh_notable_6" text="Суворий мудрець з Ріддермарку" />
+    <string id="aom_roh_notable_7" text="Бережець рогірських традицій" />
+    <string id="aom_roh_notable_8" text="Вправний рогірський коваль" />
+    <string id="aom_roh_notable_9" text="Обдарований майстер з Ріддермарку" />
+    <string id="aom_roh_notable_gl1" text="Сміливий ватажок з Ріддермарку" />
+    <string id="aom_roh_notable_gl4" text="Дикий головоріз-власник коней" />
+    <string id="aom_roh_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_roh_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_roh_shop_worker" text="Працівник крамниці" />
+    <string id="aom_roh_tavern_wench" text="Тавернянка" />
+    <string id="aom_roh_taverngamehost" text="Ведучий таверняних ігор" />
+    <string id="aom_roh_tavernkeeper" text="Власник таверни" />
+    <string id="aom_roh_tournament_master" text="Майстер турніру" />
+    <string id="aom_roh_townsman" text="Міщанин" />
+    <string id="aom_roh_townsman_child" text="Міщанин" />
+    <string id="aom_roh_townsman_infant" text="Міщанин" />
+    <string id="aom_roh_townsman_teen" text="Міщанин" />
+    <string id="aom_roh_townswoman" text="Міщанка" />
+    <string id="aom_roh_townswoman_child" text="Міщанка" />
+    <string id="aom_roh_townswoman_infant" text="Міщанка" />
+    <string id="aom_roh_townswoman_teen" text="Міщанка" />
+    <string id="aom_roh_vet_caravan_guard" text="Досвідчений охоронець каравану" />
+    <string id="aom_roh_village_woman" text="Селючка" />
+    <string id="aom_roh_village_woman_child" text="Селючка" />
+    <string id="aom_roh_village_woman_teen" text="Селючка" />
+    <string id="aom_roh_villager" text="Селянин" />
+    <string id="aom_roh_villager_child" text="Селянин" />
+    <string id="aom_roh_villager_teen" text="Селянин" />
+    <string id="aom_roh_weaponsmith" text="Зброяр" />
+    <string id="aom_roh_wpractice_1" text="Манекен для тренування зброї, етап 1" />
+    <string id="aom_roh_wpractice_2" text="Манекен для тренування зброї, етап 2" />
+    <string id="aom_roh_wpractice_3" text="Манекен для тренування зброї, етап 3" />
+  </strings>
+</base>

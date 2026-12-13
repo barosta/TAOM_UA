@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_career_choose_count" text="Обери {COUNT}" />
+    <string id="taom_career_choose_one" text="Виберіть одне" />
+    <string id="taom_career_passive_label" text="Пасивний" />
+    <string id="taom_career_tier_word" text="Рівень" />
+  </strings>
+</base>

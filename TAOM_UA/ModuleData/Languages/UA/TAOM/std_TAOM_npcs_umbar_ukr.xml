@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_um_headman_1" text="Заколотний голова Умбару" />
+    <string id="aom_um_headman_2" text="Поміркований голова Умбару" />
+    <string id="aom_um_headman_3" text="Підступний голова Умбару" />
+    <string id="aom_um_notable_0" text="Хитрий купець-пірат" />
+    <string id="aom_um_notable_0b" text="Постачальник гавані Умбару" />
+    <string id="aom_um_notable_1" text="Безжальний контрабандист-пірат" />
+    <string id="aom_um_notable_10" text="Бос піратської пристані" />
+    <string id="aom_um_notable_11" text="Грізний прибічник піратів" />
+    <string id="aom_um_notable_12" text="Хитрий контрабандист-пірат" />
+    <string id="aom_um_notable_13" text="Похмурий вождь піратів" />
+    <string id="aom_um_notable_1b" text="Холодноокий торговець Умбару" />
+    <string id="aom_um_notable_2" text="Торговець спеціями з Умбару" />
+    <string id="aom_um_notable_21" text="Буркотливий землевласник з Умбару" />
+    <string id="aom_um_notable_22" text="Приємний старійшина Умбару" />
+    <string id="aom_um_notable_2b" text="Обережний постачальник з Умбару" />
+    <string id="aom_um_notable_3" text="Торговець-пірат, що зробив себе сам" />
+    <string id="aom_um_notable_3b" text="Підступний купець з Умбару" />
+    <string id="aom_um_notable_4" text="Кмітливий начальник гавані Умбару" />
+    <string id="aom_um_notable_4b" text="Підступний контрабандист-пірат з чорного ринку" />
+    <string id="aom_um_notable_5" text="Капітан-священик Чорної Кораблі" />
+    <string id="aom_um_notable_6" text="Суворий морський священик Умбару" />
+    <string id="aom_um_notable_7" text="Зберігач піратських традицій" />
+    <string id="aom_um_notable_8" text="Буркотливий корабельний майстер з Умбару" />
+    <string id="aom_um_notable_9" text="Піратський канатник" />
+    <string id="aom_um_notable_gl1" text="Капітан Чорної Кораблі" />
+    <string id="aom_um_notable_gl4" text="Звірячий головоріз Умбару" />
+    <string id="aom_umbar_lord_1" text="Сміливий лорд-корсар Умбару" />
+    <string id="aom_umbar_lord_2" text="Обережний лорд-корсар Умбару" />
+  </strings>
+</base>

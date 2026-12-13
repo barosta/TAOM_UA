@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dl_arena" text="Борець на арені" />
+    <string id="aom_dl_armed_trader" text="Озброєний торговець Дейлу." />
+    <string id="aom_dl_armorer" text="Зброяр" />
+    <string id="aom_dl_barber" text="Цирульник" />
+    <string id="aom_dl_beggar" text="Жебрак" />
+    <string id="aom_dl_blacksmith" text="Коваль" />
+    <string id="aom_dl_caravan_guard" text="Вартовий Дейлу" />
+    <string id="aom_dl_caravan_master" text="Керівник каравану Дейлу" />
+    <string id="aom_dl_dancer" text="Танцюрист" />
+    <string id="aom_dl_edu_1" text="Молодь Дейлу" />
+    <string id="aom_dl_edu_2" text="Молодь Дейлу" />
+    <string id="aom_dl_edu_3" text="Молодь Дейлу" />
+    <string id="aom_dl_edu_4" text="Молодь Дейлу" />
+    <string id="aom_dl_edu_5" text="Молодь Дейлу" />
+    <string id="aom_dl_edu_6" text="Молодь Дейлу" />
+    <string id="aom_dl_female_beggar" text="Жебрак" />
+    <string id="aom_dl_gamehost" text="Господар гри" />
+    <string id="aom_dl_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_dl_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_dl_guard" text="Вартовий" />
+    <string id="aom_dl_headman_1" text="Непохитний староста Дейлу" />
+    <string id="aom_dl_headman_2" text="Обережний староста Бардінга" />
+    <string id="aom_dl_headman_3" text="Кмітливий староста Дейлу" />
+    <string id="aom_dl_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_dl_merchant" text="Торговець" />
+    <string id="aom_dl_musician" text="Музикант" />
+    <string id="aom_dl_notable_0" text="Обережний торговець Бардінга" />
+    <string id="aom_dl_notable_0b" text="Хитрий купець з Озерного Міста" />
+    <string id="aom_dl_notable_1" text="Безжальний хутроторговець Дейлу" />
+    <string id="aom_dl_notable_10" text="Зловтішний розбійник Бардінга" />
+    <string id="aom_dl_notable_11" text="Грізний примушувач Дейлу" />
+    <string id="aom_dl_notable_12" text="Хитрий контрабандист Дейлу" />
+    <string id="aom_dl_notable_13" text="Підступний інтриган з Озерного Міста" />
+    <string id="aom_dl_notable_1b" text="Холодний торговець Бардінга" />
+    <string id="aom_dl_notable_2" text="Торговець коштовностями Дейлу" />
+    <string id="aom_dl_notable_21" text="Змучений землевласник Бардінга" />
+    <string id="aom_dl_notable_22" text="Привітний старійшина Дейлу" />
+    <string id="aom_dl_notable_2b" text="Мудрий торговець Бардінга" />
+    <string id="aom_dl_notable_3" text="Саморобний купець Дейлу" />
+    <string id="aom_dl_notable_3b" text="Веселий купець з Озерного Міста" />
+    <string id="aom_dl_notable_4" text="Хитрий торговець Бардінга" />
+    <string id="aom_dl_notable_4b" text="Підступний купець Дейлу" />
+    <string id="aom_dl_notable_5" text="Відданий старійшина Дейлу" />
+    <string id="aom_dl_notable_6" text="Суворий знавець історії Бардінга" />
+    <string id="aom_dl_notable_7" text="Хранитель традицій Дейлу" />
+    <string id="aom_dl_notable_8" text="Вправний коваль обладунків" />
+    <string id="aom_dl_notable_9" text="Обдарований майстер Дейлу" />
+    <string id="aom_dl_notable_gl1" text="Сміливий ватажок з Лаку-Міста" />
+    <string id="aom_dl_notable_gl4" text="Безжальний головоріз з Дейлу" />
+    <string id="aom_dl_practice_1" text="Боєць для тренування" />
+    <string id="aom_dl_practice_2" text="Боєць для тренування" />
+    <string id="aom_dl_practice_3" text="Боєць для тренування" />
+    <string id="aom_dl_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_dl_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_dl_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_dl_shop_worker" text="Працівник крамниці" />
+    <string id="aom_dl_tavern_wench" text="Тавернянка" />
+    <string id="aom_dl_tavernkeeper" text="Господар таверни" />
+    <string id="aom_dl_townsman" text="Міщанин" />
+    <string id="aom_dl_townsman_child" text="Міщанин" />
+    <string id="aom_dl_townsman_infant" text="Міщанин" />
+    <string id="aom_dl_townsman_teen" text="Міщанин" />
+    <string id="aom_dl_townswoman" text="Міщанка" />
+    <string id="aom_dl_townswoman_child" text="Міщанка" />
+    <string id="aom_dl_townswoman_infant" text="Міщанка" />
+    <string id="aom_dl_townswoman_teen" text="Міщанка" />
+    <string id="aom_dl_vet_caravan_guard" text="Досвідчений вартовий каравану Дейлу" />
+    <string id="aom_dl_village_woman" text="Селючка" />
+    <string id="aom_dl_village_woman_child" text="Дитина села" />
+    <string id="aom_dl_village_woman_teen" text="Підліток із села" />
+    <string id="aom_dl_villager" text="Селянин" />
+    <string id="aom_dl_villager_child" text="Дитина села" />
+    <string id="aom_dl_villager_teen" text="Підліток із села" />
+    <string id="aom_dl_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

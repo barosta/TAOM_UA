@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_enc_bandit_greet_dunland_raiders_foe_1" text="Тож хтось направляє своїх воїнів у наші гори. Нумо ж, і навчіться, як воюють клани." />
+    <string id="taom_enc_bandit_greet_dunland_raiders_foe_2" text="Не витрачай на нас свої гарні слова. Ми знаємо, чого ти прийшов, а верес так само сховає твої кістки, як і будь-що інше." />
+    <string id="taom_enc_bandit_greet_dunland_raiders_kin_1" text="Затримай свій меч! Ми лише голодні гірські клани, ми не зробили тобі нічого поганого. Залиш нас у спокої та йди своєю дорогою." />
+    <string id="taom_enc_bandit_greet_dunland_raiders_kin_2" text="Чого ви на нас обернулися? Нас мучить одна і та ж зима, одні короткі роки, і тут немає нічого вартого вбивства." />
+    <string id="taom_enc_bandit_greet_dunland_raiders_side_1" text="Ви нападаєте на тих, хто воює за вас самих? Вожді війни почують про цю зраду." />
+    <string id="taom_enc_bandit_greet_dunland_raiders_side_2" text="Відступіть! Ми відповідаємо на ті ж самі бойові сурми, що й ви. Поверніть свої мечі проти кінних володарів замість цього." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_foe_1" text="Нумо тоді. У кожному клані є сокира з образою на серці, і ти її отримаєш." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_foe_2" text="Бийте, якщо насмілитеся. Чорношкірі вистояли проти більших армій, ніж ваша, і все ще тут стоять." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_kin_1" text="Затримай руку! Ми з одного каменю та однієї крові, хай що кажуть наші знамена." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_kin_2" text="Подумайте про це перед тим, як вдарити. Зали палаців вигнали нас, але ми все ще махаємо сокирами так само добре, як і ті, хто залишився там." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_side_1" text="Відступіть. Ми не маємо господаря та ні з ким із вас не сваримося, і вам буде краще, якщо ви залишите це так." />
+    <string id="taom_enc_bandit_greet_erebor_warriors_side_2" text="Ви прийшли до наших гір? Добре. У цих горах пила кров краща за вашу." />
+    <string id="taom_enc_bandit_greet_feral_orcs_foe_1" text="Ага, Тінь посилає своїх псів на нас тепер? Ми не схиляємося перед жодною вежею. Приходьте і проливайте кров." />
+    <string id="taom_enc_bandit_greet_feral_orcs_foe_2" text="Залиште лігво в спокої! Ми брали лише овець, лише тих, хто відставав." />
+    <string id="taom_enc_bandit_greet_feral_orcs_kin_1" text="Ні, ні! Однакова кров, однаковий голод. Навіщо полювати на своїх, коли долини повні жирної здобичі?" />
+    <string id="taom_enc_bandit_greet_feral_orcs_kin_2" text="Чекайте! Чекайте! Візьміть кістки, блискучі речі, що завгодно! Лише не паліть лігво!" />
+    <string id="taom_enc_bandit_greet_feral_orcs_side_1" text="Ні, ні! Одна кров, один голод! Навіщо полювати на своїх, коли долини повні жирної здобичі?" />
+    <string id="taom_enc_bandit_greet_feral_orcs_side_2" text="Поклади це! Ми втекли від батогів і ям, так само як будь-хто з нас. Залиш лігво." />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_foe_1" text="Тож тепер чужинці прийшли за нами. Ми вистояли проти гіршого на річці, і ми зможемо витримати й тут." />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_foe_2" text="Залиште лігво в спокої! Ми брали лише овець, лише тих, хто відставав." />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_kin_1" text="Чекайте! Ми пролили кров за ті ж землі, якими ви їдете. Чи має це закінчитися тим, що ми вбиваємо один одного?" />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_kin_2" text="Опустіть свої мечі. Ми стомлені, голодні та малочисельні, і ніхто з нас не хоче померти на брудній дорозі задарма." />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_side_1" text="Стійте! Ми колись билися пліч-о-пліч з такими ж союзниками, як ви, проти Темного Володаря. Хіба так вільні народи віддячують нам?" />
+    <string id="taom_enc_bandit_greet_gondor_soldiers_side_2" text="Обернися назад. Ми ще знаємо, як тримати щитову стіну, і ви розіб'єтесь об неї перш ніж нас." />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_foe_1" text="Тоді піднімайтеся схилом, пацюку з долини. Кожен камінь тут ховає ще одного з нас." />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_foe_2" text="Ха! Він думає, що може битися проти Ґундабаду. Ми їли за вечерею воїнів міцніших за тебе." />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_kin_1" text="Затримай зброю! Нас обох породили ті самі печери, то чому годувати нашими кров'ю круків?" />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_kin_2" text="Легше, легше. Ми взяли лише кілька овець із долини. Поділіться м'ясом, і нікому не треба буде проливати кров." />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_side_1" text="Зачекайте! Ми відповідаємо перед тими ж темними володарями. Ударте нас, і Гора почує про це." />
+    <string id="taom_enc_bandit_greet_gundabad_raiders_side_2" text="Ви обертаєте свої леза проти Ґундабаду? Ваші власні пани повісять вас за порушення угоди, дурню." />
+    <string id="taom_enc_bandit_greet_harad_raiders_foe_1" text="Ви виступаєте проти списів Гараду? Багато хто пробував, і пісок тримає кожного з них." />
+    <string id="taom_enc_bandit_greet_harad_raiders_foe_2" text="Обернися назад, поки в тебе ще є вода. Наші вершники знають кожне джерело й западину в цій пустелі, а ти не знаєш жодної з них." />
+    <string id="taom_enc_bandit_greet_harad_raiders_kin_1" text="Затримай руку! Ми лише голодні мандрівники по пісках, такі ж як і ви, і нічого в наших мішках не варте твоєї крові." />
+    <string id="taom_enc_bandit_greet_harad_raiders_kin_2" text="Подумай перш ніж кидатися. Ми обидва проливали кров під одним сонцем, і на цьому шляху є легша здобич, ніж ми." />
+    <string id="taom_enc_bandit_greet_harad_raiders_side_1" text="Ти здурів? Ми боремося за те саме Око. Поверни свої леза проти його ворогів і дай нам спокій." />
+    <string id="taom_enc_bandit_greet_harad_raiders_side_2" text="Ну що ж, тоді рубайте нас. Вежа буде вам вдячна. Грабіжники Гараду не гинуть тихо." />
+    <string id="taom_enc_bandit_greet_looters_foe_1" text="Відступіть! Ваші армії забрали наш урожай, і ви не заберете й наших життів." />
+    <string id="taom_enc_bandit_greet_looters_foe_2" text="Ідіть далі, тоді. Рубайте нас. Це швидше, ніж голод." />
+    <string id="taom_enc_bandit_greet_looters_kin_1" text="Пощади! Ми лише голодні люди, які втратили свої ферми, такі самі, як і половини королівства." />
+    <string id="taom_enc_bandit_greet_looters_kin_2" text="Зачекайте, ми не грабіжники! Просто бідні селяни, яких вигнали з їхньої землі, і ми воліли б втекти, ніж битися з вами." />
+    <string id="taom_enc_bandit_greet_looters_side_1" text="У нас немає нічого цінного для вас, лише лахміття та порожній горщик. Залиште нас у спокої й ідіть своєю дорогою." />
+    <string id="taom_enc_bandit_greet_looters_side_2" text="Не наближайтеся! Ми вже пережили одну зиму голоду, і ми не помремо легко в цій." />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_foe_1" text="Ідіть тоді. Ми билися з гіршими за вас у цьому мороці й вижили всіх." />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_foe_2" text="Ударте, якщо наважитесь. Цей ліс проковтнув армії, і він ледве помітить тобі." />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_kin_1" text="Ви будете полювати своїх під деревами? Опустіть зброю, і ми забудемо, що ви тут були." />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_kin_2" text="Нас уже одного разу вигнали з королівських залів. Невже ти маєш завершити те, що почав король?" />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_side_1" text="Ми не маємо до вас жодних претензій і ніякого господаря, який би послав когось у погоню. Їдьте далі та залиште нас напризволяще темряві." />
+    <string id="taom_enc_bandit_greet_mirkwood_stalkers_side_2" text="Обережно. Ми знаємо кожен корінь і вибоїну цього лісу, а ти — жодної з них." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_foe_1" text="Тож прийшов полювати на нашій землі? Добре, мій лук надто довго був без діла." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_foe_2" text="Довга дорога заради короткого життя, незнайомцю. Кожен вершник тут поклявся принести твою голову воєводі." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_kin_1" text="Стійте! Ми — пастухи коней з худими поні та порожніми животами, як і всі ті, хто живе біля дороги. Дозвольте нам пройти." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_kin_2" text="Навіщо на нас кидатися? Нас палить одне й те саме сонце та виснажують однакові зими. У цьому немає ніякої слави." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_side_1" text="Опустіть зброю! Ми їдемо під одним Тіньовим знаком, і воєвода почує про того, хто порушив віру." />
+    <string id="taom_enc_bandit_greet_rhun_raiders_side_2" text="Ти хочеш пролити кров власних вершників Темного Володаря? Поверни назад, поки це не переросло у ворожнечу." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_foe_1" text="Приходь і спробуй! Кожен корсар тут навчився битися на хисткому палубі, а тверда земля робить його легким." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_foe_2" text="Сміливий наступ проти корсарів Умбару. Море вже втопило сміливіших за вас, і ми відправили більшість з них туди." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_kin_1" text="Трохи почекайте! Ми лише моряки на суші з порожніми животами. Залиште свої мечі в піхвах, і ми зробимо те саме." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_kin_2" text="Двічі подумай, друже. Обидва ми знаємо важкі дороги та ще гірших капітанів, а тут немає золота, вартого пролитої крові." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_side_1" text="Ти нападаєш на нас? Ми не служимо жодній Вежі й жодному Білому Місту, і ти також. Збережи свою сталь для тих, хто хотів би закувати нас обох у кайдани." />
+    <string id="taom_enc_bandit_greet_umbar_corsairs_side_2" text="Прицілюйся! У вільних воїнів цього узбережжя й так мало друзів без того, щоб рубати один одного." />
+    <string id="taom_enc_caravan_defy_dunlendings_foe" text="Ще один злодій на наших дорогах. Бери все, що зможеш нести, і клани відберуть це назад кров'ю." />
+    <string id="taom_enc_caravan_defy_dunlendings_friend" text="Тож ці твої гарні слова були брехнею? Візьми тоді й знай, що Дунланд рахує кожну крадіжку." />
+    <string id="taom_enc_caravan_defy_dunlendings_kin" text="Ти хочеш обікрасти своїх родичів? Клани почують про це, і вони більше не скажуть твоє ім'я лагідно." />
+    <string id="taom_enc_caravan_defy_dwarves_foe" text="Бери товари, якщо зможеш їх донести. Кожен злиток, який ти вкрадеш, буде повернутий кров'ю ще до кінця року." />
+    <string id="taom_enc_caravan_defy_dwarves_friend" text="То ось як ти відплачуєш за чесну торгівлю? Бери тоді й знай, що борг буде стягнуто з процентами." />
+    <string id="taom_enc_caravan_defy_dwarves_kin" text="Ти хочеш обікрасти своїх родичів? Клани почують про це, і жоден коваль у горах більше не служитиме тобі." />
+    <string id="taom_enc_caravan_defy_easterlings_foe" text="Ви віддасте вози лише тоді, коли стоїть хоч один вартовий. Приходь і забирай їх, якщо зможеш." />
+    <string id="taom_enc_caravan_defy_easterlings_friend" text="Отже, ваш мир був брехнею. Беріть що хочете, але той, кому ми служимо, прийде вимагати кожну монету з цього." />
+    <string id="taom_enc_caravan_defy_easterlings_kin" text="Від моря Рун до далекого степу клани почують про те, як ти ставишся до власних возів." />
+    <string id="taom_enc_caravan_defy_elves_foe" text="Беріть що хочете. Наші вартові дізнаються про це, і вони й швидкі, й терплячі." />
+    <string id="taom_enc_caravan_defy_elves_friend" text="Ми думали краще про тебе. Ви можете забрати наші товари, але довіра, втрачена сьогодні, вже ніколи не повернеться." />
+    <string id="taom_enc_caravan_defy_elves_kin" text="Це від одного з наших? Візьми це тоді й носи сором цього довше, ніж можеш уявити." />
+    <string id="taom_enc_caravan_defy_northmen_foe" text="Візьми це тоді й вдавись ним. Наші родичі прийдуть за цим ще до снігів." />
+    <string id="taom_enc_caravan_defy_northmen_friend" text="Ми справедливо поводилися з тобою, і ось як ти відплачуєш? Беріть що хочете тоді й будьте названі злодієм у кожному залі Півночі." />
+    <string id="taom_enc_caravan_defy_northmen_kin" text="Кожен ринок від Озера до моря Рун почує, хто обікрав їхніх власних." />
+    <string id="taom_enc_caravan_defy_orcs_foe" text="Візьми це, але хай воно тобі буде гірко. На кожному ящику є знак, і господарі ніколи не забувають крадіжку." />
+    <string id="taom_enc_caravan_defy_orcs_friend" text="Візьми це тоді, злодію. Коли господарі порахують данину коротшою, вони прийдуть на полювання за тим, хто її зменшив." />
+    <string id="taom_enc_caravan_defy_orcs_kin" text="Грабувати власну ватагу? Наглядачі про це дізнаються, і ми обом буде несолодко." />
+    <string id="taom_enc_caravan_defy_rohirrim_foe" text="Візьми це, злодію. Вершники Марки поженуться за тобою до того, як ти досягнеш Ізенських Бродів." />
+    <string id="taom_enc_caravan_defy_rohirrim_friend" text="Ми довіряли тобі на цій дорозі. Беріть що хочете, але Ріддермарк почує про це." />
+    <string id="taom_enc_caravan_defy_rohirrim_kin" text="Гнобити власних сусідів дорогою? Візьми це тоді й неси сором цього назад до свого залу." />
+    <string id="taom_enc_caravan_defy_southrons_foe" text="Візьміть товари та вдавись ними. Зміїний стяг отримає свою частку за кожну монету, яку ви вкрадете." />
+    <string id="taom_enc_caravan_defy_southrons_friend" text="Отже, ось чого варта ваша дружба. Візьми це тоді, але кожен купець від гаваней Умбара до далеких джунглів знатиме твоє обличчя." />
+    <string id="taom_enc_caravan_defy_southrons_kin" text="Весь Південь почує про це, і жодна криниця не дасть тобі води." />
+    <string id="taom_enc_caravan_defy_west_foe" text="Візьми товари та будь проклятий за це. Наші капітани знайдуть тебе до того, як зміниться сезон." />
+    <string id="taom_enc_caravan_defy_west_friend" text="Це законний караван держави. Беріть що хочете, але кожен лорд між цим місцем і морем дізнається твоє ім'я." />
+    <string id="taom_enc_caravan_defy_west_kin" text="Ти грабуєш власних? Візьми це тоді й нехай сором цього їздить з тобою весь шлях додому." />
+    <string id="taom_enc_caravan_greet_dunlendings_foe" text="Тримайся на відстані та тримай руки там, де ми їх бачимо. Ми веземо небагато того, що варте взяття, і маємо менше терпіння." />
+    <string id="taom_enc_caravan_greet_dunlendings_friend" text="Вовна, хутра й добра гірська руда, чужинцю. Справедливі монети купують справедливі товари, і ми не торгуємося довго." />
+    <string id="taom_enc_caravan_greet_dunlendings_kin" text="Радісно бачити обличчя на цій дорозі. Ми веземо вовну та шкіри до ринків у долині, тож беріть те, що вам потрібно для подорожі." />
+    <string id="taom_enc_caravan_greet_dwarves_foe" text="Відійдіть. Ми знаємо чиє знамено ви несете, і кожен вартовий тут прагне причини." />
+    <string id="taom_enc_caravan_greet_dwarves_friend" text="Доброго дня, подорожній. Ці вози везуть кований метал та срібло з гір — чесні товари за чесну монету." />
+    <string id="taom_enc_caravan_greet_dwarves_kin" text="Вітаю, кузене! Залізо з глибоких рудників і гарна робота від ковалів, прямує на чесні ринки. Їдьте з нами трохи, якщо бажаєте." />
+    <string id="taom_enc_caravan_greet_easterlings_foe" text="Тримайте руки подалі від зброї. Мої вартові — вершники Сходу, і вони вбивали за менше." />
+    <string id="taom_enc_caravan_greet_easterlings_friend" text="Вітання, подорожній. Ми веземо бронзу, шкіри та степових коней, і торгуємо чесно з тими, хто зберігає мир." />
+    <string id="taom_enc_caravan_greet_easterlings_kin" text="Добре зустрітися на дорозі! Заходьте, огляньте вози й випийте першу чарку напою як гість мого роду." />
+    <string id="taom_enc_caravan_greet_elves_foe" text="Ми знаємо чиє знамено ти несеш. Тримай руки подалі від зброї, і ми пройдемо повз тебе в мовчанні." />
+    <string id="taom_enc_caravan_greet_elves_friend" text="Вітання, подорожній. Наші товари небагато, але виготовлені з любов'ю: тканини, вино та клинки старої майстерності — якщо щось сподобається." />
+    <string id="taom_enc_caravan_greet_elves_kin" text="Знайоме обличчя на втомленій дорозі. Ми веземо вино, гарні тканини й вироби наших ковалів за ціною, яку ми тримаємо для своїх." />
+    <string id="taom_enc_caravan_greet_northmen_foe" text="Досить близько. Мої вартові натягнули луки, і сьогодні торгівлі тобі не буде." />
+    <string id="taom_enc_caravan_greet_northmen_friend" text="Доброго дня вам. Ми веземо чесні товари річковими дорогами й нам непотрібні неприємності, хоча ми охоче торгуватимемо." />
+    <string id="taom_enc_caravan_greet_northmen_kin" text="Гей там, сусіде! Гарна тканина, в'ялена риба та бочка чи дві з півдня — і чесна ціна для одного із своїх." />
+    <string id="taom_enc_caravan_greet_orcs_foe" text="Відійди геть, а то візники повернули б батоги на тебе замість рабів." />
+    <string id="taom_enc_caravan_greet_orcs_friend" text="Стій. Ці вози тягнуть данину для панів, тому скажи свою справу та рухайся далі." />
+    <string id="taom_enc_caravan_greet_orcs_kin" text="Не торкайся вантажу — кожен мішок є даниною й кожен порахований. Їдьте з нами трохи, на дорозі безпечніше в юрбі." />
+    <string id="taom_enc_caravan_greet_rohirrim_foe" text="Тримайтеся від нас подалі. Дорога до Едораса охороняється еоредами Марки, і вони їздять швидко." />
+    <string id="taom_enc_caravan_greet_rohirrim_friend" text="Вітання, вершнику. Ми прямуємо до Едораса з шкірами та гарним сідлом, і нам непотрібні неприємності на шляху." />
+    <string id="taom_enc_caravan_greet_rohirrim_kin" text="Добре зустрітися на дорозі. Ми веземо вовну й шкіру до Альдурга, і приємно бачити одного із своїх дорогою." />
+    <string id="taom_enc_caravan_greet_southrons_foe" text="Не підходь ближче. Наші вартові добре оплачуються, і вони знають свої списи." />
+    <string id="taom_enc_caravan_greet_southrons_friend" text="Вітаю, подорожній. Ми торгуємо чесно і мандруємо мирно, і сподіваємося, що ви дозволите нам робити обидва." />
+    <string id="taom_enc_caravan_greet_southrons_kin" text="Мир тобі, друже з дому. Наші тварини перевозять спеції та шовк, а дорога легша в добрій компанії." />
+    <string id="taom_enc_caravan_greet_west_foe" text="Тримайтеся на відстані. Ці товари призначені для наших міст, і наші вартові добре платять за те, щоб вони прибули." />
+    <string id="taom_enc_caravan_greet_west_friend" text="Вітаю, подорожній. Наша торгівля чесна під захистом держави, і якщо ви нам не ворог, ми бажаємо вам щасливої дороги." />
+    <string id="taom_enc_caravan_greet_west_kin" text="Дружня особа на дорозі — рідкісне явище в наш час. Ми перевозимо зерно та хорошу тканину до ринків вниз по річці, і ви ласкаво просимо до нашого вогнища сьогодні." />
+    <string id="taom_enc_hideout_boss_dunland_raiders_foe" text="Ви зайшли глибоко в Дунланд померти. Вийдіть вперед і зустріньте вождя цього клану сам-на-сам, якщо маєте сміливість." />
+    <string id="taom_enc_hideout_boss_dunland_raiders_kin" text="Сьогодні загинуло достатньо моїх одноплемінників. Зустрінь мене один на один, клинок до клинка, і нехай переможець забере те, що залишилося." />
+    <string id="taom_enc_hideout_boss_dunland_raiders_side" text="Ми воюємо в одній війні, але тут ви стоїте у моєму володінні з кров'ю мого клану на вашому клинку. Побийте мене один на один і вирішіть це." />
+    <string id="taom_enc_hideout_boss_erebor_warriors_foe" text="Ви прорвалися до останньої зали, якою володіють Чорношкірі. Станьте переді мною сам-на-сам і завоюйте право її взяти." />
+    <string id="taom_enc_hideout_boss_erebor_warriors_kin" text="Ти знайшов наш дім, родичу. Тож нехай це буде вирішено по-старому: ти й я один на один, сокира до сокири, з кланом як свідком." />
+    <string id="taom_enc_hideout_boss_erebor_warriors_side" text="Досить. Я вождь Чорношкірих і зустріну тебе сам-на-сам перед моїм кланом, якщо маєш сміливість на це." />
+    <string id="taom_enc_hideout_boss_feral_orcs_foe" text="Найбільший у норі я. Хочеш нору — побий мене один на один, зубами й залізом." />
+    <string id="taom_enc_hideout_boss_feral_orcs_kin" text="Ти пахнеш сильно. Нора належить найсильнішому, тож бийся зі мною сам-на-сам, і хто встоїть — той тримає нору." />
+    <string id="taom_enc_hideout_boss_feral_orcs_side" text="Жоден мій пан не послав тебе сюди. Побий мене, тільки ти й я, і програвший стане здобиччю нори." />
+    <string id="taom_enc_hideout_boss_gondor_soldiers_foe" text="Ти зайшов далеко в наш табір, чужинце. Я зустріну тебе сам-на-сам, клинок до клинка, і покажу тобі, чого вартий був капітан Вежі." />
+    <string id="taom_enc_hideout_boss_gondor_soldiers_kin" text="Досить цього побоїща між солдатами. Зустрінь мене один на один, меч до меча, і нехай життя або смерть моєї роти вирішить це, як було в старих війнах." />
+    <string id="taom_enc_hideout_boss_gondor_soldiers_side" text="Я колись був капітаном з прапором і доброю славою. Зустрінь мене один на один і нехай результат вирішить це, як робилося у старих війнах." />
+    <string id="taom_enc_hideout_boss_gundabad_raiders_foe" text="Ти пройшов усю цю дорогу в нутро гірської породи. Побий мене сам-на-сам, і я повішу твою шкуру над дверима." />
+    <string id="taom_enc_hideout_boss_gundabad_raiders_kin" text="Ти пробився крізь мою нору як один з глибокородних. Зустрінь мене сам-на-сам, і сильніший з нас триматиме печеру." />
+    <string id="taom_enc_hideout_boss_gundabad_raiders_side" text="Союзники грабують мої печери? Гаразд. Ти й я, клинок до клинка, і переможець забирає здобич." />
+    <string id="taom_enc_hideout_boss_harad_raiders_foe" text="Пісок поглинув кращих за тебе. Вийди з-за своїх списів і зустрінь мене сам-на-сам." />
+    <string id="taom_enc_hideout_boss_harad_raiders_kin" text="Ти добре б'єшся, для того хто ділить з нами сонце й спрагу. Зійдись зі мною сам на сам і нехай переможець збере табір без зайвих жертв моїх вояків." />
+    <string id="taom_enc_hideout_boss_harad_raiders_side" text="Досить. Око Саурона нічого не виграє, якщо ми переб'ємо один одного. Зійдись зі мною віч-на-віч і хай переможе той, хто залишиться стояти." />
+    <string id="taom_enc_hideout_boss_mirkwood_stalkers_foe" text="Я тримав цю печеру ще задовго до того, як ти зробив свій перший подих. Зійдись зі мною сам на сам, якщо маєш відвагу, і нехай інші спостерігають." />
+    <string id="taom_enc_hideout_boss_mirkwood_stalkers_kin" text="Досить крові пролито в цих коренях. Зійдись зі мною один проти одного, вигнанець на вигнанця, і хай дерева судять між нами." />
+    <string id="taom_enc_hideout_boss_mirkwood_stalkers_side" text="Ти знайшов наш прихисток, що мало хто робить. Зустрінь мене сам під великим дубом, і нехай той, хто впаде, інші підуть вільно." />
+    <string id="taom_enc_hideout_boss_rhun_raiders_foe" text="Твій шлях закінчується біля мого вогнища, чужинцю. Залиш своїх вершників і зйдись зі мною сам на сам, як степ завжди вирішував такі справи." />
+    <string id="taom_enc_hideout_boss_rhun_raiders_kin" text="Ти бився досить добре, щоб заслужити мою повагу. Зійдись зі мною один проти одного, як це робили старі вершники, і переможець збере табір." />
+    <string id="taom_enc_hideout_boss_rhun_raiders_side" text="Ми стоїмо на одному боці цієї війни, а ти все ж таки палиш мій табір. Зійдись зі мною сам на сам і нехай степ вирішить, хто з нас сильніший." />
+    <string id="taom_enc_hideout_boss_umbar_corsairs_foe" text="Отже, ти знайшов нашу бухту. Вихопи меч і зйдись зі мною один на один, і побачимо, хто з нас годуватиме крабів." />
+    <string id="taom_enc_hideout_boss_umbar_corsairs_kin" text="Досить моєї команди лежить у крові. Зійдись зі мною сам на сам, як це роблять корсари, щоб вирішити суперечку, і переможець забирає корабель та все в ньому." />
+    <string id="taom_enc_hideout_boss_umbar_corsairs_side" text="Ми обидва тримаємось осторонь великої війни, тож давайте владнаємо це вільно. Один проти одного, і бухта переходить до того, хто піде звідси живим." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_foe_1" text="Ідіть і скажіть тим, кому служите, що гірські клани ще пам'ятають." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_foe_2" text="Одна торба не покриває старе лихо. Виходьте з пагорбів, поки ми не передумаємо." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_kin_1" text="Цього вистачить, щоб прогодувати клан до відлиги. Ідіть безпечно і якщо коні-лорди запитають, то ви нікого в цих пагорбах не бачили." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_kin_2" text="Ввічливо зроблено. Біля старого кургану є вогнище, якщо холод застане вас у дорозі." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_side_1" text="Зроблено. Повертайтеся до свого табору і тримайте свою ватагу подалі від наших отар." />
+    <string id="taom_enc_robbery_conclusion_dunland_raiders_side_2" text="Оплачено сповна. Коли наші прапори знову рушать цим шляхом, пам'ятай, що гірські клани поводилися з тобою чесно." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_foe_1" text="Записано та внесено до книги. Іди й скажи своїм лордам, що гори сходу не підкоряються нікому." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_foe_2" text="Це оплачує цей шлях і більше нічого. Знову перетнеш наші гори — ціна буде дорожчою." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_kin_1" text="Борг сплачено, а бороди не заплямовано кров'ю. Іди й не згадуй про Чорношкірих у власних залах." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_kin_2" text="Нехай Творець тебе береже, адже Творець забув нас. Йди далі та тримайся подалі від східних перевалів." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_side_1" text="Підраховано й визнано чесним. Іди, і якщо хтось із твоїх воїнів прийде з питанням, ти нікого не зустрічав у цих горах." />
+    <string id="taom_enc_robbery_conclusion_erebor_warriors_side_2" text="Чиста угода. Пам'ятай, що Чорношкірі поводилися з тобою чесно, і вчиняй так само й наступного разу." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_foe_1" text="Тікай, тікай далеко. Наступного разу нора буде голоднішою." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_foe_2" text="Повзи далі. Ми тепер знаємо твій запах і відчуємо тебе наближенням." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_kin_1" text="Іди, йди. Тут немає батогів, тут немає господарів. Повертайся, коли знову зголоднієш." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_kin_2" text="Вже пішов. Скажи іншим втікачам, що нора цього сезону сита." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_side_1" text="Повертайся до своїх господарів. Розкажи їм, що нори нікому не підкоряються." />
+    <string id="taom_enc_robbery_conclusion_feral_orcs_side_2" text="Йди зараз, поки нора зайнята поїданням. Не оглядайся назад." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_foe_1" text="Продовжуй свій шлях і не оглядайся назад. Якщо ми зустрінемось знову, то може й не будемо такими голодними." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_foe_2" text="Зроблено. Їдь далі, поки хтось із нас не вирішить, що монети було недостатньо." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_kin_1" text="Це купує хліба та сухий сарай на тиждень. Йди безпечно, і якщо хтось запитає, дорога була порожньою." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_kin_2" text="Наша вдячність. Коли сядеш до наступного обіду, згадай про побратимів, яких ми залишили на річці, хоча б подумки." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_side_1" text="Вдячність Ґондору, така, яка вона є від таких як ми. Іди з миром і нехай твій шлях буде вільним від орків." />
+    <string id="taom_enc_robbery_conclusion_gondor_soldiers_side_2" text="Це більше, ніж Вежа коли-небудь нам надсилала. Йди у світі та хай твої власні лорди платять своїм воїнам краще, ніж наші." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_foe_1" text="Поповзи геть. Розкажи долинах, що Ґундабад повертається за рештою." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_foe_2" text="Повзай і порахуй свої пальці. Ми можемо повернутися по них." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_kin_1" text="Іди, швидко й тихцем. Розкажи своєму загону, що гірська данина цього разу була справедливою." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_kin_2" text="Проходь далі. Коли почують військові сурми, ми згадаємо, хто заплатив." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_side_1" text="Йди низькою стежкою і дотримуйся її. Високі печери наші." />
+    <string id="taom_enc_robbery_conclusion_gundabad_raiders_side_2" text="Проходь далі, швидко й тихо. Такий самий холод, таке ж голод, і сьогодні ти нагодував нас." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_foe_1" text="Повертайся тією ж дорогою, якою прийшов. Наступного разу, коли багряні стяги знайдуть тебе, не буде місця для торгу." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_foe_2" text="Іди та скажи тим, кому служиш, що Гарад охороняє свої шляхи списами. Наступна данина — твоя голова." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_kin_1" text="Справа зроблена, і без пролиття крові під сонцем. Випий води в оазі на сході та скажи їм, що тебе відправили розбійники." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_kin_2" text="Нехай твої криниці будуть солодкими, а дорога вільною від зміїв. Ми беремо не більше, ніж нам потрібно з власного." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_side_1" text="Іди далі. Якщо капітани Чорної Землі спитають, ми ніколи не перетиналися." />
+    <string id="taom_enc_robbery_conclusion_harad_raiders_side_2" text="Проходь повз і не затримуйся біля наших таборів. Пісок швидко забуває, так само й ми." />
+    <string id="taom_enc_robbery_conclusion_looters_foe_1" text="Забирай свою війну звідси. Нам більше нічого для цього немає." />
+    <string id="taom_enc_robbery_conclusion_looters_foe_2" text="Зникай, поки ми не передумали. Голод робить поганих суддів." />
+    <string id="taom_enc_robbery_conclusion_looters_kin_1" text="Цього вистачить, щоб прогодувати дітей на деякий час. Іди та хай дорога поводиться з тобою краще, ніж із нами." />
+    <string id="taom_enc_robbery_conclusion_looters_kin_2" text="Щиро дякую. Стережися броду попереду — там були інші розбійники." />
+    <string id="taom_enc_robbery_conclusion_looters_side_1" text="Іди далі. Остерігайся спаленого села за пагорбом, у його підземеллях сплять гірші від нас." />
+    <string id="taom_enc_robbery_conclusion_looters_side_2" text="Гаразд. Дороги скрізь зіпсувалися з того часу, як постала Тінь, тож пильнуй очі." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_foe_1" text="Зникай, поки ми не передумали. Якщо твій стяг пройде під цими деревами ще раз, жодне золото тебе не врятує." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_foe_2" text="Геть звідси. Ліс нічого не забуває, і ми теж." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_kin_1" text="Справа зроблена, і без жалю. Якщо вартові короля спитають, ти нікого тут не бачив під цими гілками." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_kin_2" text="Іди та тримайся доріг, де ще сягає світло. Деякі з нас пам'ятають, як бути добрим, хоч це й дається нам важко зараз." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_side_1" text="Досить. Іди своєю дорогою та молися, щоб вартові Ельфійського короля не знайшли тебе — ти бачив лише птахів на гілках." />
+    <string id="taom_enc_robbery_conclusion_mirkwood_stalkers_side_2" text="Цього достатньо. Слідуй за струмком, поки дерева не порідшають, і не відхиляйся від води після заходу сонця." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_foe_1" text="Повертайся тією ж дорогою та скажи їм, що Схід прокидається." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_foe_2" text="Забирай свій порожній гаманець і йди. Коли ми зустрінемось наступного разу, не буде місця для торгу." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_kin_1" text="Справа зроблена. Їдь далі та випий за нас, якщо колись дістанешся до виноградників Дорвініону." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_kin_2" text="Табір поїсть сьогодні завдяки тобі. Іди з миром, поки вітер у спину." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_side_1" text="Сплачено. Веди свою ватагу далі та тримай її подалі від наших стад." />
+    <string id="taom_enc_robbery_conclusion_rhun_raiders_side_2" text="Наша суперечка залагоджена. Зберігай свій гнів для Вільних Народів і їхніх мурів." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_foe_1" text="Геть звідси та молися, щоб наші кораблі ніколи не побачили твого берега." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_foe_2" text="Багата здобич. Скажи своїм друзям, що корсари висаджуються на берег коли їм заманеться." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_kin_1" text="Зроблено, і між нами не буде лихих слів. Якщо тобі колись знадобиться місце на швидкому кораблі, запитай біля причалів Умбару." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_kin_2" text="Це поверне нас до кораблів. Нехай попутний вітер буде з тобою, куди б не завели тебе шляхи." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_side_1" text="Чесна угода між вільними воїнами. Якщо капітану знадобляться найманці, ти знаєш, де стоять кораблі." />
+    <string id="taom_enc_robbery_conclusion_umbar_corsairs_side_2" text="Тоді щасливої дороги суходолом. Корсари пам'ятають тих, хто вів з ними чесні переговори." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_foe_1" text="Коштуватиме тобі дорого. Усі монети у цьому гаманці, і будь ласка, залиш собі решту." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_foe_2" text="Тоді обійдеться тобі дуже дорого. Викладай усі гроші, і будь ласка, залиш собі решту." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_kin_1" text="У цьому є сенс. Половина того, що ти маєш, буде достатньо, а решту залиш собі на власне господарство." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_kin_2" text="Це розумний шлях. Справедлива частка для родинного казана, і нікому не доведеться вихоплювати зброю." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_side_1" text="Добре, ми збережемо мир між собою. Віддай те, що справедливо, і нашим воєначальникам навіть не буде про це відомо." />
+    <string id="taom_enc_robbery_pay_agreement_dunland_raiders_side_2" text="Мудро. Частка за збір, і ми повернемося до ненависті проти спільних ворогів." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_foe_1" text="Отже, горді все ж заплатять. Зважуй, і ми повідомимо тебе, коли буде достатньо." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_foe_2" text="Монета від чужинця — це монета. Викладай її на камінь, щоб ми могли побачити." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_kin_1" text="Добре. Немає потреби в сокирах між тими, хто знає темряву під горами. Зваж справедливу частку." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_kin_2" text="Слова того, хто знає втрату залу. Покажи нам золото, і ми будемо з ним чесні." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_side_1" text="Мудра відповідь. Покажи монету, і не ховай гарні шматки внизу." />
+    <string id="taom_enc_robbery_pay_agreement_erebor_warriors_side_2" text="Розумно. Ті, хто залишається осторонь великої війни, повинні дбати про власні гаманці. Що ти маєш?" />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_foe_1" text="Ти хочеш домовитися? Випорожни торби з їжею, віддай усе блискуче, кожну останню крихту, і ми можемо лише трохи вкусити." />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_foe_2" text="Розумно. Спорожни мішки, кинь зброю, повзи на животі." />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_kin_1" text="Так, так. Кинь м'ясний мішок і жменю монет. Частки для печери, життя в печері." />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_kin_2" text="Так. Половину хліба, все блискуче. Тоді ми дозволимо тобі побігти." />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_side_1" text="М'ясо і монети, багато їх. Кинь це на землю, відступи повільно." />
+    <string id="taom_enc_robbery_pay_agreement_feral_orcs_side_2" text="Залиш тварин-вантажників та гаманець. Ми не жадібні, лише голодні." />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_foe_1" text="Ти хочеш купити собі дорогу повз нас? Добре, чужа монета нічим не відрізняється. Зроби щедру пропозицію." />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_foe_2" text="Отже ти заплатиш замість того, щоб кровоточити. Розумно. Дай нам побачити, скільки твоя шкура коштує тобі." />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_kin_1" text="Я думав, ти отямишся. Ми тримали броди, поки краще нагодовані капітани спали, і не маємо за це нічого. Назви суму, яка буде до лиця обом." />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_kin_2" text="Добре. Ти знаєш, що порожній шлунок робить із втомленими воїнами. Запропонуй справедливу ціну — і ми не будемо довго торгуватися." />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_side_1" text="Ввічливо з твого боку. Намісник ніколи не був багатий. Ми колись воювали за ту саму справу, перш ніж вона перестала нас годувати. Що ти даси?" />
+    <string id="taom_enc_robbery_pay_agreement_gondor_soldiers_side_2" text="Справедливо з твого боку. Назви суму — і ми її послухаємо." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_foe_1" text="Вже благаєш? Добре. Віддай усе золото з цього гаманця та черевики — і ми, можливо, дозволимо тобі повернутися додому на милицях." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_foe_2" text="Ха! Воно верещить про умови. Кожну монету в цьому гаманці — швидко, поки вовки не знудяться." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_kin_1" text="Розумно. Дай жменю срібла нашому ватажкові та трохи нам — і ми промовчимо про те, як ти пройшов повз наші пости." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_kin_2" text="Добре. Половину того, що маєш при собі, — і ми забудемо, як бачили тебе, що прослизаєш повз вартові місця." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_side_1" text="Гаманець срібла буде достатньо. Твої господарі можуть його пожертвувати, а нам ніколи не вистачає їжі." />
+    <string id="taom_enc_robbery_pay_agreement_gundabad_raiders_side_2" text="Справедливості заради. Мішечок золота і харчі в твоїх пакунках — і ми розійдемося слугами тієї самої Тіні." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_foe_1" text="Отже, гордий може схилитися врешті-решт. Дай щедро, бо твоє життя дорого коштує в Гараді." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_foe_2" text="Страх робить усіх розсудливими. Висип це там, де я можу бачити, і не ховай жодної монети." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_kin_1" text="Добре. Між мандрівниками тієї ж важкої дороги немає потреби в списах. Запропонуй справедливе — і ми не будемо довго торгуватися." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_kin_2" text="Я думав, ти зрозумієш. Порахуй це в тіні — і назвемо це справедливою часткою." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_side_1" text="Добре. Ті, хто воює за ту саму справу, не повинні сваритися через дрібниці. Назви суму — і ми назвемо це даниною." />
+    <string id="taom_enc_robbery_pay_agreement_harad_raiders_side_2" text="Отже, ти не дурень. Дай нам щось варте клопоту — і ми забудемо твоє обличчя до заходу сонця." />
+    <string id="taom_enc_robbery_pay_agreement_looters_foe_1" text="Плати, та й плати щедро. Кожна монета, яку ти віддаєш, одна з тих, що твої лорди нам винні." />
+    <string id="taom_enc_robbery_pay_agreement_looters_foe_2" text="Розумно. Все, що маєш при собі, спочатку харчі — потім гроші." />
+    <string id="taom_enc_robbery_pay_agreement_looters_kin_1" text="Ти виглядаєш так, ніби й сам знав суворі зими. Кілька монет і окраєць хліба, якщо маєш його, ось все, що ми просимо." />
+    <string id="taom_enc_robbery_pay_agreement_looters_kin_2" text="Ми не злодії за фахом. Віддай те, що можеш пожертвувати — і ми назвемо це справедливим." />
+    <string id="taom_enc_robbery_pay_agreement_looters_side_1" text="Немає потреби в мечах. Срібло та все харчі, які несеш із собою — і ми дозволимо тобі піти." />
+    <string id="taom_enc_robbery_pay_agreement_looters_side_2" text="Ось це вже краще. Половину того, що дзвенить у твоєму гаманці, а решту залиш собі на власні клопоти." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_foe_1" text="Тоді платіть добре, бо ми не маємо багато жалю для тієї справи, якій ви служите. Усе золото, яке маєте, і швидко." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_foe_2" text="Угода боягуза, але ми її приймемо. Випорожніть свій гаманець до останньої монети й відійдіть від нього." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_kin_1" text="Ви пам'ятаєте, що ліс ділиться тим, що має. Половини того, що ви несете, буде достатньо, і ми не станемо рахувати решту." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_kin_2" text="У старій крові ще є якийсь глузд. Справедлива частка й нічого більше, бо нам не хочеться оббирати одного з наших." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_side_1" text="Розумно. Покладіть справедливу частину на той камінь, і ми судитимемо, чи це справедливо." />
+    <string id="taom_enc_robbery_pay_agreement_mirkwood_stalkers_side_2" text="За нами не стоїть велика сила, тож давайте обмежимося цим. Третина вашого гаманця вирішить справу." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_foe_1" text="Ви торгуєтесь як полонений. Усе з вашого гаманця й найкраща річ у вашому мішку на додачу." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_foe_2" text="Тоді платіть, як переможений: кожну монету і швидко." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_kin_1" text="Ви маєте глузд. Третина вашого гаманця, і ми не будемо турбувати ваших возів." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_kin_2" text="Гарна відповідь. Віддайте те, що віддає пастух сусідові в поганий сезон, і ми вважатимемо це виплаченим." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_side_1" text="Добре. Справедлива десятина, і Око не почує про те, що двоє його слуг посварилися." />
+    <string id="taom_enc_robbery_pay_agreement_rhun_raiders_side_2" text="Звучить як від когось, хто має здоровий глузд. Назвіть суму, варту мого часу, і ми не будемо довго торгуватися." />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_foe_1" text="Вже здаєте кольори? Розумно. Викладіть усе тут і я порахую один раз." />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_foe_2" text="Гей! Навіть бою немає. Викиньте все сюди й я порахую один раз." />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_kin_1" text="Ось, я знав, що ви маєте глузд. Покладіть це на бочку і ми поділимо його справедливо." />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_kin_2" text="Розумно. Назвіть суму." />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_side_1" text="Добре. Я б радше забрав ваше срібло з мертвого тіла. Приступайте!" />
+    <string id="taom_enc_robbery_pay_agreement_umbar_corsairs_side_2" text="Гарно сказано. Віддамо те, що справедливо, і ми вип'ємо за ваше здоров'я сьогодні ввечері." />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_foe_1" text="Добре. Я б волів зняти ваші монети з мерця. На них!" />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_foe_2" text="За Дунланд і старі кривди!" />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_kin_1" text="Так буде. Ми течемо кров'ю так само, як ви, і скоро побачимо, хто проллє її першим." />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_kin_2" text="Упертий, як гірський козел, тоді. Витягніть зброю й нехай верес судить це." />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_side_1" text="Тоді Тінь матиме на одну слугу менше до заходу сонця. На них!" />
+    <string id="taom_enc_robbery_start_fight_dunland_raiders_side_2" text="З прапором чи без, ніхто не осоромить клан на своїй землі. До них!" />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_foe_1" text="Добре. Наші сокири занадто довго були без роботи. Розбийте їх!" />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_foe_2" text="Ми перестали рахувати ворогів у день, коли наші зали були захоплені. І не почнемо знову через тебе." />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_kin_1" text="Тож ти піднімеш сокиру проти власної крові заради золота? Тоді ти нічим не кращий за тих, хто вигнав нас." />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_kin_2" text="Нехай тоді стара ворожнеча між нашими родами подовжиться ще одним рядком. Сокири!" />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_side_1" text="Ми трималися осторонь усіх війн, щоб зберегти своє золото. Не думай, що ми втратимо його через тебе зараз. Щити замкнені, сокири вгору!" />
+    <string id="taom_enc_robbery_start_fight_erebor_warriors_side_2" text="Твоя помилка. Ми пережили королів і черв'яків, а один впертий мандрівник не потурбує нас довго." />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_foe_1" text="Добре! Б'ється! Гаряча кров смакує краще!" />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_foe_2" text="Занадто повільно платити, занадто повільно тікати, повали його!" />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_kin_1" text="Не ділишся? Тоді нора з'їсть тебе кістку й м'ясо разом!" />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_kin_2" text="Вважає себе більшим за нас! Кусайте його! Найбільший обирає першим!" />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_side_1" text="Не платиш? Добре! Монета холодна, а плоть тепла. Бери її!" />
+    <string id="taom_enc_robbery_start_fight_feral_orcs_side_2" text="Тоді ми візьмемо звірів, гаманець і тебе. Роздирайте його!" />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_foe_1" text="Добре. Я скучив за битвою з тим, хто стоїть на своєму. На них!" />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_foe_2" text="Тоді ми закінчимо це так, як робили в старі часи в Ітілієні. Без пощади для тих, хто перетне наш шлях!" />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_kin_1" text="Тоді витягни зброю і нехай той, хто загине, буде прощений. Я сподівався, що людина, яка знає важке життя, пощадить нас від цього." />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_kin_2" text="Тож доходить до битви між такими як ми. Щити разом і закінчуймо швидко." />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_side_1" text="Ти волієш битися зі старими союзниками заради кількох монет? Тоді стережися, і не очікуй від нас ніжності." />
+    <string id="taom_enc_robbery_start_fight_gondor_soldiers_side_2" text="Тоді ми візьмемо це. Ми давно перестали піклуватися про те, на чиєму боці хтось стоїть. Виймайте зброю!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_foe_1" text="Сподівався почути саме це. Переріжте їм горлянки і тягніть тіла до печер!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_foe_2" text="Тоді ми візьмемо його з твого трупа. Варги, годуйтеся!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_kin_1" text="Занадто жадібний щур. Тримай його і витруси всі кишені дочиста!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_kin_2" text="Жадібна пацючка. Вхопи його та витруси всі кишені!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_side_1" text="Немає мита? Тоді можеш пояснити це тролям вождя. На них!" />
+    <string id="taom_enc_robbery_start_fight_gundabad_raiders_side_2" text="Немає мита? Тоді можеш пояснити це тролям вождя. Нападайте!" />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_foe_1" text="Тоді сонце вибілить твої кістки до наступного місяця. На них!" />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_foe_2" text="Тоді сонце вибілить твої кістки до наступного місяця. Нападайте на них!" />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_kin_1" text="Тоді ви зробили поганий вибір. Списи на землю, і нехай буде швидко." />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_kin_2" text="Я запропонував вам пошану дороги, а ви сплюнули їй в обличчя. Тож розберемося з цим так само, як пустеля вирішує все." />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_side_1" text="Тоді поясніть Вежі, чому її слуги повбивали один одного в піску. Списи!" />
+    <string id="taom_enc_robbery_start_fight_harad_raiders_side_2" text="Союзники у війні, а ви все ще наставляєте сталь на нас через кілька срібняків? Тож нехай буде так. Збийте їх." />
+    <string id="taom_enc_robbery_start_fight_looters_foe_1" text="Тоді візьмемо це з вашого трупа! За спалені села!" />
+    <string id="taom_enc_robbery_start_fight_looters_foe_2" text="Краще померти у бою, ніж голодувати в ямі. До них!" />
+    <string id="taom_enc_robbery_start_fight_looters_kin_1" text="Тож ти нічим не відрізняєшся від тих грабіжників, що забрали в нас усе. Кидайтеся до них!" />
+    <string id="taom_enc_robbery_start_fight_looters_kin_2" text="Ми поховали надто багатьох цієї зими, щоб боятися ще однієї могили. Нумо ж тоді!" />
+    <string id="taom_enc_robbery_start_fight_looters_side_1" text="Голод робить тіло хоробрим. До них!" />
+    <string id="taom_enc_robbery_start_fight_looters_side_2" text="Ви вперті? Нам більше нема чого втрачати, окрім власного життя, і воно того вже не варте." />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_foe_1" text="Тоді ліс вас поглине. Вперед!" />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_foe_2" text="Тож дізнайтеся, чому мандрівники бояться темряви під деревами. Стріляйте!" />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_kin_1" text="Тоді хай дерева будуть свідками. Ми заспіваємо після бою." />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_kin_2" text="Тоді хай дерева будуть нашими свідками. Ми заспіваємо вам після бою." />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_side_1" text="Ви торгуєтеся лезами? Ми надто довго живемо, аби боятись чергового ідіота у пітьмі." />
+    <string id="taom_enc_robbery_start_fight_mirkwood_stalkers_side_2" text="Поганий вибір. Ваші кістки будуть зелені від моху до повного місяця." />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_foe_1" text="Добре. Воєвода добре платить за голови і не питає імен. Оточимо їх!" />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_foe_2" text="Тоді барабани говорять за нас. За Рун та воєводу!" />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_kin_1" text="Тоді ми рушаємо в дорогу. Помиріться з небом." />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_kin_2" text="Шкода. Б'ють у барабани, і хай степ вирішить." />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_side_1" text="Тоді Темний Володар матиме на кілька слуг менше до заходу сонця. Вперед!" />
+    <string id="taom_enc_robbery_start_fight_rhun_raiders_side_2" text="Союзники, які не платять — не мої союзники. Скиньте їх з коней!" />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_foe_1" text="Тоді ми візьмемо приз силою, як Умбар завжди робив. Зрубайте їх!" />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_foe_2" text="Чудово, бій! Ми давно не воювали." />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_kin_1" text="Шкода. Я б краще випив кубок із вами, ніж пролив вашу кров. Кінжалами нагору!" />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_kin_2" text="Шкода. Я думав, ти один із нас. Тоді за борт!" />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_side_1" text="Тож ти не мудріший за королів, які хотіли б бачити нас обох у кайданах. На них!" />
+    <string id="taom_enc_robbery_start_fight_umbar_corsairs_side_2" text="Ти волієш битися, аніж платити другові? Тоді ми б'ємося, і чайки розсудять." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_foe_1" text="Ви їдете через пагорби, які колись уже вкрали у нас. Кожна монета, яку ви несете, належить Дунланду двічі." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_foe_2" text="Далеко від дому, мандрівнику, і далеко від будь-якої допомоги. Клани чекали роки, щоб змусити одного з вас заплатити." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_kin_1" text="Заспокойся, подорожній. Ти маєш вигляд людини, яка пережила голодну зиму, тож ти знаєш, чому ми просимо твоє срібло." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_kin_2" text="Ми не раді грабувати своїх, але клан на першому місці. Поклади свій гаманець на той камінь і йди далі." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_side_1" text="Можемо битися в одній війні, та війна не годує мій клан. Твоя монета або ми розберемося тут." />
+    <string id="taom_enc_robbery_threat_dunland_raiders_side_2" text="Ми виступаємо проти тих самих ворогів, коли звучать бойові сурми, але цей перевал належить клану. Сплати податок як будь-хто інший." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_foe_1" text="Стій! Ти йдеш під прапором, а знамена означають війни, яких ніколи не було наших. Заплати за прохід через наші пагорби і заплати добре." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_foe_2" text="Міцно стій, мандрівнику. Чорношкірі довго пам'ятають тих, хто служить великим силам. Твоє золото або твоя кров на каменях." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_kin_1" text="Зустрілися, кузене з глибинних місць. Навіть родичі платять податок на цій дорозі, хоча ми беремо менше від тебе, ніж від інших. Відкрий свій гаманець." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_kin_2" text="Стій, кузене. Ті зали, які вигнали нас, зробили те саме з іншими, можливо, і з тобою. Поділися своїм золотом із зацькованим, і ми розійдемося друзями." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_side_1" text="Ми не схиляємо коліна перед жодним королем, і ви тримаєтесь осторонь війни Темного Володаря так само як і ми. Це робить нас сусідами, а сусіди платять податок." />
+    <string id="taom_enc_robbery_threat_erebor_warriors_side_2" text="Ти там. Ти нікому не зобов'язаний великим силам, подібно до нас. Проте дорога наша, і дорога бере свою частку золотом." />
+    <string id="taom_enc_robbery_threat_feral_orcs_foe_1" text="Їжа! Їжа блукає в дикій природі! Викинь усе або ми тебе звалимо та з'їмо!" />
+    <string id="taom_enc_robbery_threat_feral_orcs_foe_2" text="Тут немає дороги, ні пана, ні закону. Лише нора, і нора хоче те, що ти несеш." />
+    <string id="taom_enc_robbery_threat_feral_orcs_kin_1" text="Голодні, голодні. Ти один із нас, тому ми просимо ввічливо раз. Дай їжу та блискуче, або ми з'їмо твоє." />
+    <string id="taom_enc_robbery_threat_feral_orcs_kin_2" text="Ми відчуваємо це на тобі — батогові шрами і голод. Тут ніхто нам не належить. Заплати норі або пролий кров за це." />
+    <string id="taom_enc_robbery_threat_feral_orcs_side_1" text="Стій! Твої пани в їхніх вежах тут нічого не значать. У дикій природі ми їмо те, що зловимо, і ми тебе спіймали." />
+    <string id="taom_enc_robbery_threat_feral_orcs_side_2" text="Ви йдете за Тінню? Ми — ні. Тут править найсильніший, а він каже платити." />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_foe_1" text="Стійте! Можливо, ми скинули кольори Намісника, але все ще знаємо повний гаманець, коли бачимо його. Віддавайте гроші, і швидко!" />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_foe_2" text="Стійте на місці. Наші прапори зникли, та наші мечі пам'ятають свою роботу. Випорожніть свої сідла або ми зробимо це за вас." />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_kin_1" text="Заспокойтеся і не тягніться до свого меча. У вас вигляд людини, яка довго стояла на чатах, тож віддайте те, що можете дозволити собі втратити, і ми розійдемося без пролиття крові." />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_kin_2" text="Стійте. Десять років ми тримали оборону на річці проти Тіні, а писарі Намісника забули наші імена. Поділіться трохи монетами зі старими вояками, і ми всі побачимо завтра." />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_side_1" text="Стійте там, друже Заходу. Ми не маємо жодних претензій до тих, хто стоїть проти Тіні, лише до порожніх гаманців. Злегка полегшіть свій і йдіть далі." />
+    <string id="taom_enc_robbery_threat_gondor_soldiers_side_2" text="Зачекайте хвилинку, мандрівнику. Ми колись тримали лінію, щоб такі мандрівники як ви могли спокійно спати вночі. Вважайте це боргами за минулу службу і віддайте трохи срібла." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_foe_1" text="Дивіться, що полізло з долин. Віддай усе, що маєш, нікчемо, або ми залишимо тебе для ворон." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_foe_2" text="Ти стоїш в тіні Ґундабаду, черв'яку. Сплати ціну за перехід через гори, інакше заплатиш життям." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_kin_1" text="Стійте на місці, малюк з роду орків. Навіть родичі платять мито на дорозі Ґундабаду, і вождь рахує кожну монету." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_kin_2" text="Ти пахнеш як один з наших, але важко йдеш під тягарем здобичі. Поділися нею або ми заберемо все собі." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_side_1" text="Ми боремося за ту ж Тінь, але цей перевал належить Ґундабаду. Сплати мито як будь-який інший мандрівник." />
+    <string id="taom_enc_robbery_threat_gundabad_raiders_side_2" text="Стійте на місці. Ми схиляємося перед тією ж темною силою, але тут Гора кусає першою. Золото, або ми вкусимо тебе." />
+    <string id="taom_enc_robbery_threat_harad_raiders_foe_1" text="Ви далеко від будь-якого дружнього прапора, і пустеля широка. Випорожніть свої мішки в пісок і ви можете дожити до того дня, коли проклинатимете нас." />
+    <string id="taom_enc_robbery_threat_harad_raiders_foe_2" text="Дивіться, що вітер заніс у наші пустелі. Мандрівник з повними мішками і без друзів на сотню ліг. Усе ваше золото — все до копійки." />
+    <string id="taom_enc_robbery_threat_harad_raiders_kin_1" text="Мир тобі, дитино довгої дороги. Ти страждаєш під тим же сонцем, що й ми, тож ти знаєш, як це відбувається. Частину свого срібла нам і розійдемося друзями." />
+    <string id="taom_enc_robbery_threat_harad_raiders_kin_2" text="Відпочиньте трохи зі своїми тваринами, мандрівнику. У нас мало що є крім списів та довгої спраги, і ви виглядаєте як той, хто знає, що це таке. Залиште нам частину своїх монет." />
+    <string id="taom_enc_robbery_threat_harad_raiders_side_1" text="Нас обох бачить те саме Око, тож будемо обережні. Грошей на дорогу, і нікому не треба розповідати про це Вежі." />
+    <string id="taom_enc_robbery_threat_harad_raiders_side_2" text="Ви воюєте в тій самій війні, що й ми, але ця частина пустелі належить розбійникам. Кожен загін, який її перетинає, платить, незалежно від свого завдання." />
+    <string id="taom_enc_robbery_threat_looters_foe_1" text="Ваша війна спалила наші домівки й залишила нас помирати на узбіччі дороги. Тепер ви можете заплатити за частину цього." />
+    <string id="taom_enc_robbery_threat_looters_foe_2" text="Армії пройшли через нашу долину та залишили лише попіл, а ти їдеш під їхніми стягами. Витруси свою торбу." />
+    <string id="taom_enc_robbery_threat_looters_kin_1" text="Заспокойся, ми були селянами до того, як війна спалила клуні. Віддай трохи грошей і на цій дорозі ніхто не проллє кров." />
+    <string id="taom_enc_robbery_threat_looters_kin_2" text="Стій! Війна забрала наші поля, а наш володар забув нас, тож дорога — це єдине поле, яке в нас залишилося для збору врожаю." />
+    <string id="taom_enc_robbery_threat_looters_side_1" text="Зачекай! Ніхто не їде тут мститися за когось, і ми вже два дні нічого не їли, тож віддай нам свої гроші." />
+    <string id="taom_enc_robbery_threat_looters_side_2" text="Нас не обходять прапори, під якими ти йдеш, чи взагалі йдеш. Голодний живіт не обирає бік, тож плати." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_foe_1" text="Ти ходиш цим лісом непроханим, під стягом, який нам не до вподоби. Плати за кожен крок, або лежи тут, поки листя тебе не покриє." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_foe_2" text="Павуки забрали наших родичів, а Король забрав наші домівки, тож ми беремо те, що хочемо, від чужинців. Гроші зараз або кров." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_kin_1" text="Стій на місці. Ти ходиш легким кроком наших же людей, але вигнанцям не прожити лише спогадами про пісні, тож твоє срібло належить нам." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_kin_2" text="Опусти свій лук, мандрівнику. Нас давно вигнали з королівських залів і наша ввічливість пішла разом із нами, тож поклади своє срібло." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_side_1" text="Стій! Ти нікому не зобов'язаний великим стягам, як і ми. Це проста справа грошей." />
+    <string id="taom_enc_robbery_threat_mirkwood_stalkers_side_2" text="Ні Король, ні Тінь не правлять цією частиною лісу. Ми правимо, а плата — сріблом." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_foe_1" text="Чужинець на степу Воєводи та один. Спочатку твоє срібло, і тоді ми побачимо, чого ти ще коштуєш." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_foe_2" text="Ти занадто далеко відійшов від своїх друзів. Залиш своє срібло тут, і можливо, сьогодні хижаки підуть голодними." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_kin_1" text="Стримай коня, подорожній. Трава широка, але кожен слід через неї має свого охоронця, а цей хоче твоє срібло." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_kin_2" text="Цього року стада були мізерні табору треба їсти. Віддай своє срібло і ми розійдемося без сварки." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_side_1" text="Зрештою, ми воюємо в тій самій війні, але Воєвода бере свій відсоток з усього, що перетинає ці рівнини. Заплати його." />
+    <string id="taom_enc_robbery_threat_rhun_raiders_side_2" text="Наші вози котяться на захід під тією ж Тінню, що й ваші, але ці рівнини живуть за власним законом. Срібло — плата за перетин." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_foe_1" text="Ну от, товстий приз блукає прибережною дорогою сам-один. Віддай гаманець і чоботи, і ми можемо дозволити тобі зберегти решту." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_foe_2" text="У тебе вигляд людини, яка ніколи не була пограбована справжніми корсарами. Сьогодні ти дізнаєшся, як це робиться. Усе, що носиш з собою — зараз." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_kin_1" text="Заспокойся, моряку. Ми обидва знаємо ціну хліба на важкій дорозі. Поділися своїм гаманцем із кількома чесними корсарами і ми всі повечеряємо сьогодні." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_kin_2" text="Стій, подорожній. Ми далеко від моря, припаси малі, а ти виглядаєш як той, хто знає, що це таке. Трохи срібла збереже нам дружбу." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_side_1" text="Ми не відповідаємо ні перед Вежею, ні перед Білим Містом, і я чую те саме про тебе. Проте прибережна дорога бере данину з кожного, хто по ній ходить." />
+    <string id="taom_enc_robbery_threat_umbar_corsairs_side_2" text="Ні кораблі Ґондору, ні батоги Мордору не приборкали нас, і я сумніваюся, що й тебе. Це робить нас близькими друзями, а друзі діляться сріблом." />
+    <string id="taom_enc_villager_defy_dunlendings_foe" text="Знову злодії на наших дорогах. Бери та йди; гори запам'ятають твоє обличчя наступного разу." />
+    <string id="taom_enc_villager_defy_dunlendings_friend" text="Бери, тоді. Ще одна голодна зима і ще одне ім'я проклясти біля вогнища." />
+    <string id="taom_enc_villager_defy_dunlendings_kin" text="Сором тобі, грабувати своїх родичів. Старійшини клану почують про це, а також увесь яр." />
+    <string id="taom_enc_villager_defy_dwarves_foe" text="Бери та будь проклятий. Гора веде довгий облік злодіїв, і твій сьогодні відкрито." />
+    <string id="taom_enc_villager_defy_dwarves_friend" text="Ми довіряли тобі на цій дорозі. Бери що хочеш, але кожен із нас запам'ятає твоє обличчя." />
+    <string id="taom_enc_villager_defy_dwarves_kin" text="Наші старійшини говоритимуть про тебе в залах і недобрим словом." />
+    <string id="taom_enc_villager_defy_easterlings_foe" text="Ми можемо бути селянами, але спочатку ми були воїнами. Ти заплатиш кров'ю за кожен мішок." />
+    <string id="taom_enc_villager_defy_easterlings_friend" text="Ми прийняли тебе як друга. Наш ватажок захищає ці поля, і ти за це відповіси." />
+    <string id="taom_enc_villager_defy_easterlings_kin" text="Грабувати своїх родичів? Старійшини плюнуть тобі в обличчя біля кожного вогнища на Сході." />
+    <string id="taom_enc_villager_defy_elves_foe" text="Грабжництво у збирачів трав і меду — це бідна перемога. Бери їх, а ліси виростуть довгими після того, як ти станеш порохом." />
+    <string id="taom_enc_villager_defy_elves_friend" text="Ми запропонували тобі мир, а ти відповідаєш цим? Візьми кошики та йди з нашого шляху." />
+    <string id="taom_enc_villager_defy_elves_kin" text="Ти хочеш пограбувати своїх родичів від малого, що дали ліси? Тоді бери їх і нехай дерева запам'ятають твоє обличчя." />
+    <string id="taom_enc_villager_defy_northmen_foe" text="Бери тоді. Ми відбудовувалися після гіршого за тебе, і ми зробимо це знову." />
+    <string id="taom_enc_villager_defy_northmen_friend" text="Ми показали тобі лише доброту. Бери та йди, а нехай твої власні поля загинуть." />
+    <string id="taom_enc_villager_defy_northmen_kin" text="Від тебе? Наші діти будуть голодувати цієї зими, і будеш ти винен." />
+    <string id="taom_enc_villager_defy_orcs_foe" text="Бери й проклятий будь. Пани здеруть із нас шкуру за це, а потім прийдуть по тебе." />
+    <string id="taom_enc_villager_defy_orcs_friend" text="Бери. Нас все одно покарають батогами, і ще одне бичування вже не має значення." />
+    <string id="taom_enc_villager_defy_orcs_kin" text="Ти знаєш, що відбувається, коли данина виявляється замалою. Нехай бич тебе наздожене раніше, ніж нас." />
+    <string id="taom_enc_villager_defy_rohirrim_foe" text="Бери тоді. Західний Край пам'ятає кожен напад, і ті вершники, що приїдуть за тобою, теж згадають про нього." />
+    <string id="taom_enc_villager_defy_rohirrim_friend" text="Ми прийняли тебе за друга Марки. Візьми те, чого ти шукав, і йди геть." />
+    <string id="taom_enc_villager_defy_rohirrim_kin" text="Ти хочеш забрати хліб у власних сусідів? Тоді бери його, та нехай жоден добрий кінь ніколи більше тебе не підвезе." />
+    <string id="taom_enc_villager_defy_southrons_foe" text="Бери тоді, і хай спека звалить тебе до того, як ти дістанешся додому." />
+    <string id="taom_enc_villager_defy_southrons_friend" text="Ми зустріли тебе привітно, а це те, як ти нам віддячуєш. Хай сонце висушить твій шлях." />
+    <string id="taom_enc_villager_defy_southrons_kin" text="Старійшини почують про це, і сонце також побачить." />
+    <string id="taom_enc_villager_defy_west_foe" text="Бери й зникай. Пан цих земель довідається про це, а також рейнджери в пагорбах." />
+    <string id="taom_enc_villager_defy_west_friend" text="Ми не зробили тобі нічого поганого. Тоді бери віз, і хай твоя совість буде важчою за наше зерно." />
+    <string id="taom_enc_villager_defy_west_kin" text="Наше зерно годує й твої міста. Бери його, якщо мусиш, але цієї зими в оселях стане холодніше через це." />
+    <string id="taom_enc_villager_greet_dunlendings_foe" text="Ми маємо для тебе лише овець і гіркі слова. Даймо ж вирушити на ринок." />
+    <string id="taom_enc_villager_greet_dunlendings_friend" text="Нас чекає ринок із тим, що дали нам пагорби цього року, чого й так небагато. Проходь у мирі." />
+    <string id="taom_enc_villager_greet_dunlendings_kin" text="Вітаю тебе, друже пагорбів! Ми веземо ячмінь і сир на ринок, а ти можеш розділити з нами хліб сьогодні ввечері." />
+    <string id="taom_enc_villager_greet_dwarves_foe" text="Ми лише шахтарі, що везуть руду на ринок. Залиш нас у спокої та займайся своїми справами." />
+    <string id="taom_enc_villager_greet_dwarves_friend" text="Доброго дня! Ми продаємо вугілля, руду й кілька добрих клинків на ринку, якщо ти купуєш." />
+    <string id="taom_enc_villager_greet_dwarves_kin" text="Зустріч із родичем! Ми веземо руду та ковальські вироби на ринок, і шлях легший з відомим обличчям поруч." />
+    <string id="taom_enc_villager_greet_easterlings_foe" text="Ми не маємо до тебе жодної ворожнечі й нічого вартого того, щоб брати. Даймо ж вирушити на ринок." />
+    <string id="taom_enc_villager_greet_easterlings_friend" text="Доброго дня! Ми лише селяни зі східних полів, веземо свій урожай на продаж." />
+    <string id="taom_enc_villager_greet_easterlings_kin" text="Обличчя з дому! Нас чекає ринок із зерном і вовною. Їдь разом із нами трохи, якщо бажаєш." />
+    <string id="taom_enc_villager_greet_elves_foe" text="Ми не солдати, лише охоронці лісів і садів. Даймо пройти тихо, і ми зовсім тебе не потурбуємо." />
+    <string id="taom_enc_villager_greet_elves_friend" text="Мир тобі, подорожній! Ми веземо на ринок те, що дали нам ліси цього сезону." />
+    <string id="taom_enc_villager_greet_elves_kin" text="Будьте ласкаві до нас. Ми веземо мед, трави та дари лісів на базар; якщо бажаєте, пройдіться з нами трохи." />
+    <string id="taom_enc_villager_greet_northmen_foe" text="Залиште нас у спокої. У цих возах лише зерно і шерсть, а наші родини потребують їх." />
+    <string id="taom_enc_villager_greet_northmen_friend" text="Доброго дня. Ми веземо тільки наш урожай на базар, і нам потрібна мирна дорога." />
+    <string id="taom_enc_villager_greet_northmen_kin" text="Зустріч добра! Ми веземо цьогорічний мед та шерсть на базар. Пройдіться з нами трохи дорогою, коли бажаєте." />
+    <string id="taom_enc_villager_greet_orcs_foe" text="Не раньте нас! Ми лише обробляємо землю, а пани володіють кожним мішком і всіма нами." />
+    <string id="taom_enc_villager_greet_orcs_friend" text="Будь ласка, пропустіть. Якщо це зерно запізниться до наглядачів, то ми поплатимося своїми спинами." />
+    <string id="taom_enc_villager_greet_orcs_kin" text="Ви так само добре знаєте батіг, як і ми. Пропустіть нас, бо ми спізнюємося з зерном, а наглядачі слідкують за годинами." />
+    <string id="taom_enc_villager_greet_rohirrim_foe" text="Тримайтеся від нас подалі. Один гудок у наш ріг прикличе вершників до вас." />
+    <string id="taom_enc_villager_greet_rohirrim_friend" text="Мир вам, подорожній. Ми веземо тільки свій урожай на базар і не шукаємо чвар." />
+    <string id="taom_enc_villager_greet_rohirrim_kin" text="Доброго дня! Ми веземо ячмінь та сир до Альдурга, якщо дозволить погода." />
+    <string id="taom_enc_villager_greet_southrons_foe" text="Будь ласка, пропустіть. Ми веземо тільки наш урожай на базар. Нам немає діла до війн великих домів." />
+    <string id="taom_enc_villager_greet_southrons_friend" text="Доброго дня, подорожній. Ми лише селяни дорогою на базар і не маємо нічого вартого чвари." />
+    <string id="taom_enc_villager_greet_southrons_kin" text="Мир вам. Ми веземо фініки та зерно на базар, і нам радісно зустріти земляка в дорозі." />
+    <string id="taom_enc_villager_greet_west_foe" text="Будь ласка, пропустіть нас. У нас віз ріпи та кілька мішків ячменю, а тут немає нічого вартого часу солдата." />
+    <string id="taom_enc_villager_greet_west_friend" text="Доброго дня, подорожній. Ми веземо тільки наш урожай до міста і не маємо чвар з ким-небудь." />
+    <string id="taom_enc_villager_greet_west_kin" text="Доброго вам дня! Серце радіє зустріти земляка на торговій дорозі." />
+  </strings>
+</base>

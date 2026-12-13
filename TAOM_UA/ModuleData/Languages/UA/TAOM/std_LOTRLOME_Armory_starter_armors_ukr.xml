@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="starter_cavalry_aserai_body_a" text="Кавалерійська броня Гараду" />
+    <string id="starter_cavalry_aserai_leg_a" text="Кавалерійські чоботи Гараду" />
+    <string id="starter_cavalry_dolguldur_body_a" text="Кавалерійська броня Дол-Ґулдуру" />
+    <string id="starter_cavalry_dolguldur_leg_a" text="Кавалерійські чоботи Дол-Ґулдуру" />
+    <string id="starter_cavalry_empire_body_a" text="Кавалерійська броня Дунланду" />
+    <string id="starter_cavalry_empire_leg_a" text="Чоботи кіннотника Дунланду" />
+    <string id="starter_cavalry_erebor_body_a" text="Кінна броня Еребору" />
+    <string id="starter_cavalry_erebor_leg_a" text="Чоботи кіннотника Еребору" />
+    <string id="starter_cavalry_gondor_body_a" text="Поштова кольчуга Анорієну" />
+    <string id="starter_cavalry_gondor_leg_a" text="Поштові наголінники Анорієну" />
+    <string id="starter_cavalry_gundabad_body_a" text="Кінна броня Ґундабаду" />
+    <string id="starter_cavalry_gundabad_leg_a" text="Чоботи кіннотника Ґундабаду" />
+    <string id="starter_cavalry_isengard_body_a" text="Кінна броня Ізенгарду" />
+    <string id="starter_cavalry_isengard_leg_a" text="Чоботи кіннотника Ізенгарду" />
+    <string id="starter_cavalry_khuzait_body_a" text="Кінна броня Руну" />
+    <string id="starter_cavalry_khuzait_leg_a" text="Чоботи кіннотника Руну" />
+    <string id="starter_cavalry_mirkwood_body_a" text="Кінна броня Морок-лісу" />
+    <string id="starter_cavalry_mirkwood_leg_a" text="Чоботи кіннотника Морок-лісу" />
+    <string id="starter_cavalry_mordor_body_a" text="Кінна броня Мордору" />
+    <string id="starter_cavalry_mordor_leg_a" text="Чоботи кіннотника Мордору" />
+    <string id="starter_cavalry_rivendell_body_a" text="Кінна броня Рівенділу" />
+    <string id="starter_cavalry_rivendell_leg_a" text="Чоботи кіннотника Рівенділу" />
+    <string id="starter_cavalry_sturgia_body_a" text="Кінна броня Дейлу" />
+    <string id="starter_cavalry_sturgia_leg_a" text="Чоботи кіннотника Дейлу" />
+    <string id="starter_cavalry_vlandia_body_a" text="Кінна броня Рохану" />
+    <string id="starter_cavalry_vlandia_leg_a" text="Чоботи кіннотника Рохану" />
+    <string id="starter_infantry_aserai_body_a" text="Броня гарадської піхоти" />
+    <string id="starter_infantry_aserai_leg_a" text="Чоботи гарадської піхоти" />
+    <string id="starter_infantry_dolguldur_body_a" text="Броня інфантерії Дол-Ґулдуру" />
+    <string id="starter_infantry_dolguldur_leg_a" text="Чоботи інфантерії Дол-Ґулдуру" />
+    <string id="starter_infantry_empire_body_a" text="Броня дунландської піхоти" />
+    <string id="starter_infantry_empire_leg_a" text="Чоботи піхотинця Дунланду" />
+    <string id="starter_infantry_erebor_body_a" text="Броня піхотинця Еребору" />
+    <string id="starter_infantry_erebor_leg_a" text="Чоботи піхотинця Еребору" />
+    <string id="starter_infantry_gondor_body_a" text="Важка поштова броня Ітілієну (Ґондор)" />
+    <string id="starter_infantry_gondor_leg_a" text="Важкі наголінники Ітілієну (Ґондор)" />
+    <string id="starter_infantry_gundabad_body_a" text="Броня піхотинця Ґундабаду" />
+    <string id="starter_infantry_gundabad_leg_a" text="Чоботи піхотинця Ґундабаду" />
+    <string id="starter_infantry_isengard_body_a" text="Броня піхотинця Ізенґарду" />
+    <string id="starter_infantry_isengard_leg_a" text="Чоботи піхотинця Ізенґарду" />
+    <string id="starter_infantry_khuzait_body_a" text="Броня піхотинця Руну" />
+    <string id="starter_infantry_khuzait_leg_a" text="Чоботи піхотинця Руну" />
+    <string id="starter_infantry_mirkwood_body_a" text="Броня піхотинця Морок-лісу" />
+    <string id="starter_infantry_mirkwood_leg_a" text="Чоботи піхотинця Морок-лісу" />
+    <string id="starter_infantry_mordor_body_a" text="Броня піхотинця Мордору" />
+    <string id="starter_infantry_mordor_leg_a" text="Чоботи піхотинця Мордору" />
+    <string id="starter_infantry_rivendell_body_a" text="Броня піхотинця Рівенділу" />
+    <string id="starter_infantry_rivendell_leg_a" text="Чоботи піхотинця Рівенділу" />
+    <string id="starter_infantry_sturgia_body_a" text="Броня піхотинця Дейлу" />
+    <string id="starter_infantry_sturgia_leg_a" text="Чоботи піхотинця Дейлу" />
+    <string id="starter_infantry_vlandia_body_a" text="Броня піхотинця Рохану" />
+    <string id="starter_infantry_vlandia_leg_a" text="Чоботи піхотинця Рохану" />
+    <string id="starter_ranged_aserai_body_a" text="Гарадська броня лучника" />
+    <string id="starter_ranged_aserai_leg_a" text="Гарадські чоботи лучника" />
+    <string id="starter_ranged_dolguldur_body_a" text="Броня лучника Дол-Ґулдуру" />
+    <string id="starter_ranged_dolguldur_leg_a" text="Чоботи лучника Дол-Ґулдуру" />
+    <string id="starter_ranged_empire_body_a" text="Броня лучника Дунланду" />
+    <string id="starter_ranged_empire_leg_a" text="Чоботи лучника Дунланду" />
+    <string id="starter_ranged_erebor_body_a" text="Броня лучника Еребору" />
+    <string id="starter_ranged_erebor_leg_a" text="Чоботи лучника Еребору" />
+    <string id="starter_ranged_gondor_body_a" text="Поножі мисливця Ітілієну" />
+    <string id="starter_ranged_gondor_leg_a" text="Чоботи мисливця Ітілієну" />
+    <string id="starter_ranged_gundabad_body_a" text="Броня лучника Ґундабаду" />
+    <string id="starter_ranged_gundabad_leg_a" text="Чоботи лучника Ґундабаду" />
+    <string id="starter_ranged_isengard_body_a" text="Броня лучника Ізенґарду" />
+    <string id="starter_ranged_isengard_leg_a" text="Чоботи лучника Ізенґарду" />
+    <string id="starter_ranged_khuzait_body_a" text="Доспехи лучника Руну" />
+    <string id="starter_ranged_khuzait_leg_a" text="Чоботи лучника Руну" />
+    <string id="starter_ranged_mirkwood_body_a" text="Доспехи лучника Морок-лісу" />
+    <string id="starter_ranged_mirkwood_leg_a" text="Чоботи лучника Морок-лісу" />
+    <string id="starter_ranged_mordor_body_a" text="Доспехи лучника Мордору" />
+    <string id="starter_ranged_mordor_leg_a" text="Чоботи лучника Мордору" />
+    <string id="starter_ranged_rivendell_body_a" text="Доспехи лучника Рівенділу" />
+    <string id="starter_ranged_rivendell_leg_a" text="Чоботи лучника Рівенділу" />
+    <string id="starter_ranged_sturgia_body_a" text="Доспехи лучника Дейлу" />
+    <string id="starter_ranged_sturgia_leg_a" text="Чоботи лучника Дейлу" />
+    <string id="starter_ranged_vlandia_body_a" text="Доспехи лучника Рохану" />
+    <string id="starter_ranged_vlandia_leg_a" text="Чоботи лучника Рохану" />
+  </strings>
+</base>

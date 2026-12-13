@@ -1,0 +1,798 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<base type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="02Qqpama" text="Повернути камеру праворуч (за годинниковою стрілкою)." />
+    <string id="08oulGov" text="Кинути споряджену зброю." />
+    <string id="0BwwHF1s" text="Перемістити камеру мапи ліворуч на мапі кампанії." />
+    <string id="0EDGnl1C" text="Лише дальній бій" />
+    <string id="0fLpwDzk" text="Визначає режим вікна.{newline}Віконний: запускає гру у вікні.{newline}Повноекранний: запускає гру на весь екран.{newline}Повноекранний без рамки: запускає гру у розгорнутому вікні без рамки." />
+    <string id="0ftxDUQU" text="Мапа: перемкнути прискорення часу" />
+    <string id="0HNrwVGG" text="За рухом" />
+    <string id="0MvDMsEl" text="Метод оклюзії" />
+    <string id="0ot0eBzv" text="Обертати камеру разом із конем у режимі від першої особи" />
+    <string id="0YV6wbsq" text="Поставити час на паузу на мапі кампанії." />
+    <string id="16EUzfcH" text="Налаштуйте рівень експозиції під себе за допомогою повзунка." />
+    <string id="1awQTVqN" text="Кількість регдолів" />
+    <string id="1CLLOxAt" text="Показувати узагальнені імена гравців. Це замінить усі імена гравців узагальненими." />
+    <string id="1dQFNvhQ" text="Numpad +" />
+    <string id="1ebaa1Wf" text="Перемкнути режим ходьба/біг" />
+    <string id="1uCaibsd" text="Повне" />
+    <string id="1WsmBXkN" text="Обмежувач кадрів" />
+    <string id="22o7UHXL" text="Вибрати групу 1." />
+    <string id="23Tcbb4W" text="Крок праворуч" />
+    <string id="25KihbcP" text="Визначає кількість хвиль підкріплень, що з’являтимуться у бойовому завданні. Вищі значення зазвичай означають тривалішу місію. За значень нижче «Без обмежень» облоги можуть завершитися без участі всіх воїнів у бою." />
+    <string id="2Ao5DCb6" text="Перемістити загін униз" />
+    <string id="2AyPP3rw" text="Висока" />
+    <string id="2bPTx7So" text="Ваш персонаж переходить у присідання." />
+    <string id="2cVkbPYO" text="Пріоритет появи воїнів" />
+    <string id="2e8wI3EM" text="Спорядити зброю 2" />
+    <string id="2EjZcRgF" text="F5" />
+    <string id="2EnLU2ZC" text="Змінити масштаб інтерфейсу" />
+    <string id="2h2148cq" text="Надіслати повідомлення всім" />
+    <string id="2IooI8Ki" text="Висока" />
+    <string id="2p3Llq2x" text="Увімкнути піктограми мережевих сповіщень" />
+    <string id="2xO6VDCj" text="Цей параметр вимкнено, оскільки вимкнено динамічну роздільність." />
+    <string id="2ZJQylWo" text="Перемикає між бігом і ходьбою." />
+    <string id="3A5ULTR9" text="Код генерації" />
+    <string id="3awgWrma" text="Тест продуктивності" />
+    <string id="3CN7LUCf" text="Перемкнути видимість курсора." />
+    <string id="3Dngsvya" text="Рухатися вперед" />
+    <string id="3Gb7tKgJ" text="{LEFT} і {RIGHT}" />
+    <string id="3nTeojbI" text="=" />
+    <string id="3oUbmqJY" text="Синхронізує гру з частотою оновлення монітора. Усуне артефакти розриву зображення." />
+    <string id="3P7eDKEY" text="Спорядити предмет 4" />
+    <string id="3sULxlX1" text="Утримуйте, щоб передавати голос." />
+    <string id="3y9Q1m1n" text="Бажана мова озвучення." />
+    <string id="3YwMXbAT" text="Прискорити час на мапі кампанії." />
+    <string id="44akzqlm" text="Стрілка вправо" />
+    <string id="45yEpDdE" text="Масштаб роздільності" />
+    <string id="46vWdakp" text="Y" />
+    <string id="48faf387" text="Повернути камеру ліворуч" />
+    <string id="4aAvY4yO" text="Низька" />
+    <string id="4e0ycN1Q" text="Чують усі" />
+    <string id="4Gdng2Tt" text="Утримуйте для швидшого переміщення камери на мапі кампанії." />
+    <string id="4lZDJDb2" text="Задайте, наскільки змінюється чутливість, коли камера наближена." />
+    <string id="4Nw1hF2R" text="Ударом ногою збивайте захист ворогів, коли не атакуєте й не блокуєте. Під час блокування вдаряйте ворогів спорядженням." />
+    <string id="4Q9pzbqM" text="Увімкнути вібрацію контролера." />
+    <string id="4R4shVxp" text="Рівень різкості" />
+    <string id="4X0GQ1zO" text="Лише для мережевої гри" />
+    <string id="4x1wGwW9" text="Вибрати наказ 7" />
+    <string id="54c9cZO4" text="Перемкнути персонажів." />
+    <string id="5B3ptxje" text="Розвиток персонажа" />
+    <string id="5c7l7r31" text="Ліва кнопка миші" />
+    <string id="5JTMe54k" text="Вибрати групу 3." />
+    <string id="5jxcNYlU" text="Numpad 6" />
+    <string id="5Pbr0B8P" text="Оберіть один зі сценаріїв початку, пов’язаних із гравцем." />
+    <string id="5QfcrJ5r" text="Нічний режим" />
+    <string id="5QpTaCa0" text="W" />
+    <string id="5siWUJPw" text="Повноекранний" />
+    <string id="5TYDm7Vv" text="Режим слідування камери" />
+    <string id="5WDQLWCk" text="ШІ кампанії" />
+    <string id="6AnHiJGR" text="Вибраний монітор" />
+    <string id="6CeL6iOp" text="Вибрати групу 1" />
+    <string id="6d56kv7p" text="Масштаб вертикального руху для жестів напрямку" />
+    <string id="6g0y182U" text="Деталізація оточення" />
+    <string id="6HJxnF3G" text="Збереження не вдалося!" />
+    <string id="6ibNX7Rr" text="Режим графіки" />
+    <string id="6Jcchu9g" text="Увімкнути курсор, коли відкрито таблицю рахунку." />
+    <string id="6koNIQJi" text="Не вдалося створити дані збереження. Досягнуто ліміту збережень." />
+    <string id="6QiPm27r" text="Перемістити загін угору на мапі кампанії." />
+    <string id="6sIFj7K9" text="Прискорення часу" />
+    <string id="6Uh76bYG" text="Мапа: зупинка часу" />
+    <string id="6uNvJbdx" text="Вибрати групу 4" />
+    <string id="7fnNx8uP" text="Повернути камеру мапи праворуч." />
+    <string id="7hytmlkz" text="Увімкнути типові аватари" />
+    <string id="7kYSyt9K" text="Активовано новий вміст!" />
+    <string id="7MU008BT" text="F11" />
+    <string id="7phVPcDc" text="Визначає якість шейдерів. Вищі значення означають кращі графічні ефекти." />
+    <string id="7QKjVON8" text="Стрибок" />
+    <string id="7S1aCWFa" text="Стрибати пішки або верхи." />
+    <string id="7SSytk7Z" text="U" />
+    <string id="7tYiV9Vw" text="Анізотропна фільтрація 8X" />
+    <string id="7vl1ebVZ" text="Лівий Ctrl" />
+    <string id="7X6fZ5kQ" text="Вмикає відбиття в екранному просторі." />
+    <string id="7XmaJYuh" text="Перемістити загін праворуч на мапі кампанії." />
+    <string id="7ZmtmleI" text="Визначає масштаб роздільності. Нижчі значення можуть підвищити продуктивність. {newline}{newline}Використовує &quot;FidelityFX Super Resolution 1.0&quot; від AMD{newline}{newline}Не впливає на якість інтерфейсу" />
+    <string id="8AiDqTFB" text="Мапа: рух назад" />
+    <string id="8b45xcyL" text="Визначає якість дерев і трави." />
+    <string id="8BdF6a4j" text="{LEFT} - {RIGHT}" />
+    <string id="8FbEybTx" text="Увімкнути піктограми мережевих сповіщень.{newline}1. Затримка{newline}2. Втрата пакетів{newline}3. Низька продуктивність сервера" />
+    <string id="8fYfD6Uw" text="Вибрати наказ 8." />
+    <string id="8hArJQWf" text="Показувати прицільну мітку" />
+    <string id="8iwie5KL" text="Вибрати наказ 5" />
+    <string id="8kO2jDVf" text="Впливає на якість текстур." />
+    <string id="8t4KDZfU" text="E" />
+    <string id="8WrQ9fnb" text="C" />
+    <string id="929oYf3G" text="Віддалити" />
+    <string id="92ZztgDd" text="Якість декалей" />
+    <string id="9bHr3oNj" text="Прицільна мітка, що з’являється під час використання зброї дальнього бою." />
+    <string id="9F323ez4" text="Трилінійна" />
+    <string id="9gAVbJAR" text="Відновити час" />
+    <string id="9HdllyAZ" text="Запустити тест продуктивності Bannerlord." />
+    <string id="9hRcH7kV" text="Сонячні промені" />
+    <string id="9N0zXegH" text="Увімкнути журнал чату." />
+    <string id="9OHGqgjH" text="Наблизити, щоб прицілюватися у ворогів або бачити далі." />
+    <string id="9pEc15Sb" text="S" />
+    <string id="9qZw55vR" text="Рівень загальної гучності." />
+    <string id="9scrSz4i" text="Визначає режим графіки.{newline}Продуктивність: запускає гру на 60 кадрів за секунду з динамічною роздільністю, нижчими налаштуваннями якості та меншою кількістю воїнів у битвах.{newline}Якість: запускає гру на 30 кадрів за секунду в рідній роздільності, з вищими налаштуваннями якості та більшою кількістю воїнів у битвах." />
+    <string id="9TrnHXRG" text="Якість" />
+    <string id="9w4fFMFZ" text="Низька" />
+    <string id="9xKCz9BE" text="Перемкнути між видом від першої та третьої особи." />
+    <string id="9zns14aF" text="Виберіть спосіб блокування. У режимі «Авто» в мережевій грі типовим буде &quot;За напрямком погляду&quot;." />
+    <string id="A0bqGRQc" text="F" />
+    <string id="a5l0tTLE" text="Увімкнути журнал подій" />
+    <string id="a8MvWaSN" text="Примусово вмикати VSync у меню (тобто лобі, інвентарі, загоні, персонажі, завданнях тощо)" />
+    <string id="Aa2Yokz3" text="Numpad *" />
+    <string id="aAaF9FWC" text="Правий Ctrl" />
+    <string id="aAAl11qM" text="Перемикає між фіксацією та зняттям фіксації погляду на ворогові, на якому ви зараз зосереджені. Утримуйте довше, щоб побачити детальний показ." />
+    <string id="aAXqgbDv" text="Не вдалося створити дані конфігурації. Досягнуто ліміту конфігурацій." />
+    <string id="accbLVWL" text="Визначає метод згладжування." />
+    <string id="acqAYxhr" text="," />
+    <string id="AD4phxAT" text="Авто (лише в одиночній грі)" />
+    <string id="advpV8PE" text="Якщо ввімкнено, позначки прапорів дружніх воїнів показуються завжди, а не лише під час утримання клавіші показу позначок." />
+    <string id="aGb5H9Ni" text="Приглушує джерела звуку за перешкодами. Примусово ввімкнено в мережевій грі." />
+    <string id="AhrWBKx9" text="Спорядити предмет 1" />
+    <string id="aIwUX5EF" text="Натисніть {CONSOLE_KEY_NAME}, щоб продовжити" />
+    <string id="AJFpx99v" text="Налаштування експозиції" />
+    <string id="aJxmDbur" text="Утримуйте, щоб покинути зону." />
+    <string id="altgamekey" text="Alt" />
+    <string id="aMCChr97" text="Перемістити камеру мапи вниз на мапі кампанії." />
+    <string id="amdYLZ6o" text="Вікно завдань" />
+    <string id="an5aw1wc" text="Деякі параметри, які ви змінили, не набудуть чинності, доки ви не вийдете й не відкриєте нову місію." />
+    <string id="aombIn07" text="Задайте рівень експозиції." />
+    <string id="ArbT3oZw" text="Альтернативно" />
+    <string id="asrbFBbn" text="Меню наказів" />
+    <string id="asYEb2j7" text="Дуже висока (250)" />
+    <string id="au7tXcD1" text="Стерео" />
+    <string id="aufrcNmq" text="Деталізація частинок" />
+    <string id="AuwOJ4Oz" text="Потрібен перезапуск місії" />
+    <string id="aVcBbuKJ" text="F22" />
+    <string id="avDb6Y66" text="Середня кнопка миші" />
+    <string id="averageCampaignAI" text="Середній" />
+    <string id="averageCombatAI" text="Середній" />
+    <string id="aWDfG0RO" text="F3" />
+    <string id="AXnSAaoi" text="Увімкнути узагальнені імена" />
+    <string id="aydCb7WA" text="Середня" />
+    <string id="ayYYRfPP" text="Показувати завдану вам шкоду" />
+    <string id="Az084VJK" text="Захищатися" />
+    <string id="b00385oX" text="Мапа: відкрити енциклопедію" />
+    <string id="b1OtYhnF" text="Фільтрація текстур" />
+    <string id="b7cHW5DS" text="Показує журнал чату. У мережевій грі починає введення в чаті для всіх." />
+    <string id="B8aTbaQo" text="Вибрати групу 4." />
+    <string id="b9rDOY21" text="Вибрати наказ 2" />
+    <string id="bbxpBzPr" text="Вкласти зброю" />
+    <string id="bdJv9dcm" text="Наблизити персонажа" />
+    <string id="BDSEgN41" text="Визначає загальний пресет якості графіки." />
+    <string id="BDSLNk4Q" text="Мапа: обертати ліворуч" />
+    <string id="bEJsGiBK" text="Якість рослинності" />
+    <string id="BfebVHWv" text="Показати таблицю рахунку" />
+    <string id="bfis1Rqj" text="Увімкнути позначки місця загибелі, що показують, де гинуть ваші товариші по команді." />
+    <string id="bfxMfZrk" text="Дозволяє зменшувати роздільність рендерингу, щоб підтримувати цільову частоту кадрів.{newline}{newline}Використовує &quot;FidelityFX Super Resolution 1.0&quot; від AMD{newline}{newline}Не впливає на якість інтерфейсу" />
+    <string id="bGbIRSmD" text="." />
+    <string id="BgjaAUNf" text="Визначає якість води. Вищі значення означають докладнішу симуляцію води." />
+    <string id="BGKHITSN" text="Зупиняє гру, коли втрачається фокус на вікні гри." />
+    <string id="bgwA4Pd8" text="2" />
+    <string id="bGZeJJAH" text="Повернути камеру ліворуч (проти годинникової стрілки)." />
+    <string id="Bl8cKwhL" text="Калібрування дисплея" />
+    <string id="bmpagYCb" text="Спорядити щит або перемкнутися на наступний." />
+    <string id="bOCScBYy" text="Частота кадрів динамічної симуляції фізики" />
+    <string id="BPiWCOco" text="Вибрати наказ 7." />
+    <string id="bqb2K5b1" text="Рухатися праворуч" />
+    <string id="bqUsNucg" text="Визначає якість рендерингу частинок. Вищі значення означають чіткіші частинки." />
+    <string id="BSdIYN9F" text="P" />
+    <string id="bT77aWti" text="Перемкнути спосіб використання зброї" />
+    <string id="bubp5ys1" text="Зробити знімок." />
+    <string id="bvJUmRBd" text="Вибрати групу 2" />
+    <string id="bW2urPqE" text="Вибрати наказ 6" />
+    <string id="Bw6fZdOh" text="Цей параметр вимкнено, оскільки ввімкнено динамічну роздільність." />
+    <string id="bxtraSPF" text="{STR1}{newline} {newline}{STR2}" />
+    <string id="byOZcjuE" text="Мова озвучення" />
+    <string id="bYwwY9qh" text="Numpad 5" />
+    <string id="c49AY7yF" text="Низька (128)" />
+    <string id="C7zwur4k" text="Escape" />
+    <string id="cAkgnVr5" text="Num Lock" />
+    <string id="CBwEl28t" text="Увімкнути позначку місця загибелі" />
+    <string id="CbwmI1JY" text="Вмикає глибину різкості." />
+    <string id="CfjTvLNl" text="Завершити чат" />
+    <string id="CLpUemXL" text="Зупиняти гру при втраті фокуса" />
+    <string id="CNjxn3eB" text="Динаміки" />
+    <string id="Co9aqFIB" text="Перемкнути режим слідування камери" />
+    <string id="cOgmdp9e" text="Відхилити" />
+    <string id="combatkick" text="Удар ногою / поштовх" />
+    <string id="controlgamekey" text="Control" />
+    <string id="cp80Mq2W" text=";" />
+    <string id="Crf6Z1S5" text="Page Up" />
+    <string id="cryvNnsO" text="Візуальні елементи наказів, видимі під час віддавання наказів у битвах." />
+    <string id="CsEtp6Az" text="Чує група 3" />
+    <string id="ct0coyrR" text="A" />
+    <string id="CTiemsyh" text="Numpad 3" />
+    <string id="Cvdaadvs" text="Дуже висока" />
+    <string id="cvhQOE38" text="Показувати напрямок атаки" />
+    <string id="cWRA5VVr" text="Лівий Alt" />
+    <string id="czYbd1vo" text="H" />
+    <string id="D008gyKC" text="Вибрати наказ 1" />
+    <string id="D0Ps9ddi" text="Приховати інтерфейс" />
+    <string id="d5a3QdBR" text="Немає доступу до теки збережень." />
+    <string id="d6DkPU2b" text="Загалом" />
+    <string id="d75b5uSL" text="Білінійна" />
+    <string id="d7YTtqlO" text="Мапа: рух униз" />
+    <string id="dbkFMtJw" text="Мапа: наблизити" />
+    <string id="DbpgZxxK" text="Відстань камери від третьої особи" />
+    <string id="dC1MBjrO" text="Впливає на розмір кешу потокового завантаження текстур. Вищі значення потребують більше відеопам’яті, але забезпечують плавніший досвід." />
+    <string id="deletekey" text="Delete" />
+    <string id="Dg0SKmCS" text="Швидкість бою (спадання)" />
+    <string id="dg6yQU6z" text="Надіслати повідомлення команді" />
+    <string id="DGRmXCg4" text="Лише піктограми (лише в одиночній грі)" />
+    <string id="DiK2cKUi" text="Аудіопристрій" />
+    <string id="dkLG4JC4" text="Enter" />
+    <string id="dkYmFAk2" text="Відстежувати атаковані поселення" />
+    <string id="DqFxOjTp" text="Роздільність екрана" />
+    <string id="drbgOAqx" text="Увімкнути звіти про здобуття досвіду." />
+    <string id="drG1OL8d" text="Коліщатко миші вгору" />
+    <string id="DTSHoHbu" text="Вікно інвентарю" />
+    <string id="dTyINo1B" text="Зафіксувати ціль" />
+    <string id="dV5ar9eP" text="Макс. (1000)" />
+    <string id="Dw58UUua" text="Підповерхневе розсіювання" />
+    <string id="DxgwxziA" text="Почати чат (додатково)" />
+    <string id="DYcLYL6E" text="Смуга" />
+    <string id="dzR8cr1m" text="Пресет звуку" />
+    <string id="E5xbXlLB" text="Вмикає сонячні промені." />
+    <string id="ea8kNj32" text="Бажаний пристрій виведення звуку." />
+    <string id="EaOcWkH3" text="Відкрити енциклопедію." />
+    <string id="eDRzvYz5" text="Увімкнути автоматичне відстеження поселень під час атаки." />
+    <string id="eHb2U0dA" text="Показувати типові аватари гравців. Це замінить усі аватари гравців типовими." />
+    <string id="EkzORIiZ" text="Відкрити чат для всіх." />
+    <string id="EMzCDjIR" text="Вибрати групу 2." />
+    <string id="ETxm7IBL" text="F18" />
+    <string id="evc8yBIy" text="M" />
+    <string id="EvOLbiqM" text="Вибрати групу 3" />
+    <string id="evzb1cmP" text="Спорядити предмет у четвертому слоті." />
+    <string id="eXa0p5uN" text="Не вдалося створити дані конфігурації." />
+    <string id="exportbuffersetting" text="Експортувати візуалізації буферів" />
+    <string id="EyYqpm5b" text="Задайте множник вертикального руху для жестів напрямку порівняно з горизонтальним. Не впливає на рух камери." />
+    <string id="eZsVkuQD" text="8" />
+    <string id="F2yX5CXI" text="Не вдалося створити дані конфігурації. Дані збереження пошкоджено." />
+    <string id="fBXuMgdm" text="ШІ кампанії (опис)" />
+    <string id="FEDEsbCx" text="Перемістити загін униз на мапі кампанії." />
+    <string id="ffHX9L80" text="Numpad 0" />
+    <string id="FHBoO2sp" text="6" />
+    <string id="fJnqJx8m" text="Вікно персонажа" />
+    <string id="fldPHfP6" text="Визначає частоту оновлення гри." />
+    <string id="FLLnblfP" text="Повідомляти про втрати" />
+    <string id="fpYTcwqI" text="F24" />
+    <string id="FqvJUBRn" text="Дуже низька" />
+    <string id="FrCGTRdy" text="Поведінка подвійного клацання на мапі" />
+    <string id="fsI2wuHa" text="Чує група 2" />
+    <string id="fUaihaa7" text="Завжди показувати позначку прапора дружніх воїнів" />
+    <string id="FwcM7taa" text="Змінити спосіб виведення звуку на той, що найкраще відповідає конфігурації ваших динаміків." />
+    <string id="G17kWzwi" text="Дуже висока (600)" />
+    <string id="G2e8xucc" text="Якщо клітинчасті візерунки не видно всередині рамок, спробуйте посунути повзунки.{newline}Налаштуйте повзунки так, щоб візерунки були ледь помітні." />
+    <string id="g4Iq82iw" text="Відкрити командний чат." />
+    <string id="g4VjAbMG" text="J" />
+    <string id="G8ug5Bwx" text="Чат" />
+    <string id="G9oAjFL7" text="Дуже низька (200)" />
+    <string id="GaZ6W7MD" text="Вибрати наказ 2." />
+    <string id="gCDjIGB6" text="Показувати кров" />
+    <string id="Gd2iUUHa" text="Визначає якість частинок. Вищі значення означають детальніші частинки." />
+    <string id="gIsqhwTs" text="Поле зору від першої особи" />
+    <string id="Gl2S6WEW" text="Визначає монітор, на якому відображатиметься вікно гри." />
+    <string id="Gl7wgtPQ" text="Перемістити загін угору" />
+    <string id="goodCampaignAI" text="Добрий" />
+    <string id="goodCombatAI" text="Добрий" />
+    <string id="grNuIieh" text="Чутливість курсора/камери" />
+    <string id="gu2JU5zq" text="Тип прицілу" />
+    <string id="GxHV8b1b" text="Numpad 1" />
+    <string id="gxTsIPaS" text="Вибрати наказ 3." />
+    <string id="gzMIzYTF" text="Вікно журналу гри" />
+    <string id="H1kB8qEb" text="Вибрати наказ 6." />
+    <string id="h6wUbray" text="Кількість тіл" />
+    <string id="haLX0kbG" text="Клацніть, щоб продовжити" />
+    <string id="haX0xRHa" text="Збільшити швидкість камери" />
+    <string id="HC2sdqca" text="Увімкнути підказки навчання" />
+    <string id="hdbb0Jjp" text="Вікно енциклопедії" />
+    <string id="hdLs35aB" text="Низька (25)" />
+    <string id="HDV63kra" text="4" />
+    <string id="HeCR9aex" text="Увімкнути текстові звіти про вигуки." />
+    <string id="hHxSj7tY" text="Вибрати наказ 3" />
+    <string id="HHyqabMX" text="{LEFT}/{RIGHT}" />
+    <string id="Hiv0420V" text="Вибрати групу 6." />
+    <string id="Hj1bsSbW" text="Примусово вмикати VSync у меню" />
+    <string id="hjsLo4ri" text="Переглянути накази." />
+    <string id="hkiuDcb6" text="Вибрати групу 5." />
+    <string id="HmgPBPeq" text="Роздільність робочого столу" />
+    <string id="HNTCnUYY" text="Вікно загону" />
+    <string id="homekey" text="Home" />
+    <string id="Hs1CYfbc" text="Спорядити наступну зброю" />
+    <string id="hS4wYBa8" text="Змінити порядок групи наказів" />
+    <string id="HsljR1NL" text="Спорядити зброю 1" />
+    <string id="hUyPaplJ" text="Розмір битви" />
+    <string id="HVa0okoe" text="F9" />
+    <string id="hwzQGpYa" text="Оклюзія звуку" />
+    <string id="HxIqxjmk" text="Вибрати всіх" />
+    <string id="hXLUOoaE" text="Увімкнути текст відстані до строїв. Якщо вимкнено, піктограми строїв змінюватимуть масштаб, щоб показувати відстань." />
+    <string id="hZEAeoCk" text="Перемістити загін ліворуч на мапі кампанії." />
+    <string id="I3eooo5c" text="Визначає якість ландшафту." />
+    <string id="I3rTzBae" text="Деталізація персонажа" />
+    <string id="i5xbEcE3" text="Відновити або поставити час на паузу на мапі кампанії." />
+    <string id="I9PN1qny" text="Numpad Enter" />
+    <string id="IahiWHHW" text="K" />
+    <string id="Iam02fhz" text="Низька (300)" />
+    <string id="IaoVYeZi" text="Вмикає теселяцію." />
+    <string id="iazKqdH1" text="Повідомляти про вигуки" />
+    <string id="iblHebbT" text="F1" />
+    <string id="IcEPmXxM" text="Визначає метод оклюзії навколишнього освітлення." />
+    <string id="ICgda8Is" text="Подвійне натискання вгору: в атаку вперед" />
+    <string id="ID9lG6xg" text="Переглянути накази" />
+    <string id="igGLkaf6" text="Спорядити предмет 2" />
+    <string id="iGi5HsGS" text="Лівий Shift" />
+    <string id="ihAadMd5" text="Відкрити енциклопедію на мапі кампанії" />
+    <string id="IjhCSwNn" text="Віддалити камеру від персонажа у виді від третьої особи." />
+    <string id="IjLcnwpz" text="Збільшити фокус камери." />
+    <string id="IjRHUbbN" text="Теселяція" />
+    <string id="ikbBAZtA" text="Експортувати візуалізації буферів." />
+    <string id="IKjxVh2N" text="Розмиття в русі" />
+    <string id="ikoUJQyl" text="Вмикає ефект світіння." />
+    <string id="iljRgsvP" text="Тип розташування наказів" />
+    <string id="invalidkey" text="-" />
+    <string id="IOZ4aWVp" text="Вибрати групу 8" />
+    <string id="iPbtrFzF" text="Вмикає AMD FidelityFX™ Super Resolution." />
+    <string id="Irhxad7u" text="Якість води" />
+    <string id="iUFgqwkA" text="Середня (256)" />
+    <string id="iuQk8map" text="Гучність озвучення" />
+    <string id="iwO3g6Rz" text="Виберіть, наскільки складним буде ШІ бою." />
+    <string id="ixHHmobT" text="Увімкнути можливість фіксуватися на ворогах під час використання зброї ближнього бою." />
+    <string id="ixTwtPt0" text="4 хвилі" />
+    <string id="IxzTvJH9" text="Звук у фоновому режимі" />
+    <string id="IyenJVb1" text="Впливає на частоту кадрів вибірки анімацій. Вищі значення потребують більше ресурсів процесора, але забезпечують плавніші анімації." />
+    <string id="IYLn67Xm" text="X" />
+    <string id="Iz2vu6xM" text="Коліщатко миші вниз" />
+    <string id="iZAwcZSV" text="Відстежувати поселення" />
+    <string id="j2g8BSOF" text="Статичні й динамічні" />
+    <string id="J2pcA6KR" text="Переглянути персонажа" />
+    <string id="j3k8PiPo" text="Вмикає деформовану траву." />
+    <string id="jaeLYPIG" text="Поставити час на паузу" />
+    <string id="jafcz97A" text="Якість тіней" />
+    <string id="JAzv5xYY" text="Увімкнути текстові звіти про завдану шкоду." />
+    <string id="jbLwdd6z" text="Навушники" />
+    <string id="jd9ZG2CI" text="R" />
+    <string id="JDDANRcS" text="Модифікатор чутливості під час наближення" />
+    <string id="jgCb0sga" text="Увімкнути прицільну мітку для зброї дальнього бою." />
+    <string id="jIcGy6gI" text="{LEFT}: {RIGHT}" />
+    <string id="JK7f0ZuO" text="{LEFT},{newline}{RIGHT}" />
+    <string id="JKH8aiDE" text="Перемкнути персонажів" />
+    <string id="jkwgSmhl" text="Ви можете перемикатися між різними режимами мікшування, які краще відповідають вашим уподобанням." />
+    <string id="JLqe3lrb" text="Складність ШІ бою" />
+    <string id="JLtTANZg" text="Рухатися ліворуч" />
+    <string id="JmvywkK6" text="Мапа: рух угору" />
+    <string id="jOGbGqOC" text="Увімкнути вертикальну корекцію прицілювання" />
+    <string id="JP1y1i0A" text="Спорядити зброю 4" />
+    <string id="Js1lhJkk" text="Мова" />
+    <string id="js6LONvV" text="Рухатися назад" />
+    <string id="Ju6btXsv" text="Керувати напрямком атаки" />
+    <string id="JXdwIX8Q" text="Задайте товщину слідів від зброї." />
+    <string id="jy9orOJz" text="Грати" />
+    <string id="JZFXI1LK" text="Масштаб інтерфейсу" />
+    <string id="jZs8I1Uq" text="Вмикає плівкове зерно." />
+    <string id="JZYQGUF3" text="Подвійне натискання вниз: різка зупинка" />
+    <string id="k4E1gylQ" text="Визначає інтенсивність ефекту різкості." />
+    <string id="k7gJYLLj" text="Numpad 8" />
+    <string id="K80z5onY" text="Визначає, на якій відстані буде камера у виді від третьої особи." />
+    <string id="kak4GxOh" text="F6" />
+    <string id="kCXjabff" text="Показує журнал чату. У мережевій грі починає введення в командному чаті." />
+    <string id="ke34iiXU" text="Сповільнювати під час віддавання наказів" />
+    <string id="kG4051e5" text="Вибрати наказ 7" />
+    <string id="KGaaYZi1" text="Частота оновлення" />
+    <string id="Kh8qRccB" text="Скинути зміни." />
+    <string id="KHbdmIfF" text="Лише статичні" />
+    <string id="khHVSEiK" text="Перемістити камеру мапи вгору на мапі кампанії." />
+    <string id="KiY5M2uk" text="Дані збереження успішно створено." />
+    <string id="KjZas5Xs" text="Визначає відеоадаптер, на якому запускатиметься гра." />
+    <string id="kKg8oyGu" text="F19" />
+    <string id="KKNmozPI" text="Стрілка вліво" />
+    <string id="Kksv0KyL" text="Вибрати групу 7." />
+    <string id="KL8cGTao" text="Радіальна" />
+    <string id="KM7uAbL8" text="Шкода, отримана гравцем" />
+    <string id="kNpWwJcc" text="Висока (500)" />
+    <string id="KO5zuUvN" text="Дія" />
+    <string id="KONClayU" text="\" />
+    <string id="koXLDZR6" text="Початкове королівство" />
+    <string id="KShlkb9M" text="Повернути камеру мапи ліворуч." />
+    <string id="KtYtBnvP" text="Визначає обмежувач кадрів." />
+    <string id="KUGomrhD" text="Більше не показувати" />
+    <string id="KwNTg7BT" text="Режим відображення" />
+    <string id="l4ex8t6l" text="5 хвиль" />
+    <string id="l5aKnGy3" text="Почати чат" />
+    <string id="l7Rfaa8f" text="Вибрати групу 8." />
+    <string id="L8UiZT7R" text="AMD FidelityFX™ Super Resolution" />
+    <string id="L992LXVF" text="Перемкнути режим слідування камери. Перемикає між &quot;Фокус на гравці&quot; та &quot;Вільна камера&quot;." />
+    <string id="lCucoVwJ" text="Оцінка використання пам’яті GPU" />
+    <string id="lG7AlfxK" text="Мапа: відстежувати поселення" />
+    <string id="lgOBD6MF" text="Увімкнути позначки напрямку атаки." />
+    <string id="lgzmPG6K" text="Присісти" />
+    <string id="LjNnWa7R" text="F10" />
+    <string id="LJZAvH8f" text="Якість текстур" />
+    <string id="ll2iP8yo" text="Використання більшого обсягу пам’яті GPU, ніж доступно, може спричинити значне падіння продуктивності та проблеми зі стабільністю. Дійте обережно." />
+    <string id="Lm5Wj9ty" text="Гучність голосового чату" />
+    <string id="Lo0bRwYO" text="Не вдалося створити дані збереження. Дані збереження пошкоджено." />
+    <string id="LroTz1rL" text="Увімкнути сповільнення гри, поки гравець віддає накази." />
+    <string id="lsQ1kFLn" text="Меню перемикання спорядження" />
+    <string id="LsX8rTwl" text="Відкрити екран розвитку персонажа." />
+    <string id="lsxqkhy6" text="O" />
+    <string id="LTxU2AST" text="Визначає інтервал часу між автозбереженнями. Значення в хвилинах." />
+    <string id="Lu1sjJKR" text="Масштабування динамічної роздільності" />
+    <string id="lW5khtgd" text="Налаштуйте свій досвід пісочниці." />
+    <string id="m1PinhQd" text="Відкрити екран загону." />
+    <string id="M1ZFZR5I" text="Якість ландшафту" />
+    <string id="M3bY9bLu" text="Увімкнути інформаційні повідомлення." />
+    <string id="m4Lketfz" text="Інвертувати вісь Y для керування камерою. (Не працює на мапі кампанії.)" />
+    <string id="m6n7bAoQ" text="{newline}- {STR}" />
+    <string id="m7B471Hw" text="Визначає якість освітлення." />
+    <string id="m7IunCRL" text="Відкрити екран редактора прапорів." />
+    <string id="mBYYRzog" text="Увімкнути голосовий чат" />
+    <string id="Mf5qVgAv" text="Спорядити предмет 3" />
+    <string id="MFbBFDqx" text="Мапа: швидке переміщення" />
+    <string id="MfsNAPh6" text="Вмикає підповерхневе розсіювання." />
+    <string id="MfunBOxF" text="Калібрувати рівні контрасту." />
+    <string id="mG4rCrfE" text="0" />
+    <string id="Mja6xKiX" text="Тип візуальних елементів наказів" />
+    <string id="MJOHNban" text="Швидкий режим" />
+    <string id="MkKL3Y4P" text="Numpad 7" />
+    <string id="mkQiThTA" text="Дані конфігурації успішно створено." />
+    <string id="mLtHlKzD" text="Правий Alt" />
+    <string id="mMYoHaaA" text="Визначає, як керування часом на мапі поводиться під час подвійного клацання.{newline}Типово: одинарне клацання — звичайний режим гри, подвійне — прискорення часу.{newline}Альтернативно: подвійне клацання перемикає між звичайним режимом гри та прискоренням часу.{newline}Вимкнено: подвійне клацання діє так само, як одинарне; режим керування часом потрібно змінювати вручну." />
+    <string id="MNsKxGzK" text="Бюджет потокового завантаження текстур" />
+    <string id="mWnA4X5D" text="Вибрати наказ 6" />
+    <string id="mWT9b9ZM" text="Середня (75)" />
+    <string id="MXHkvySm" text="F7" />
+    <string id="Mxnj08mB" text="Перемістити загін праворуч" />
+    <string id="n23hFPye" text="Змінити режим курсора" />
+    <string id="N5fmlTza" text="{LEFT}, {RIGHT}" />
+    <string id="nbXC9aIe" text="Режим 120 Гц" />
+    <string id="nD11hOsQ" text="Відкрити журнал завдань." />
+    <string id="nDjFBDvE" text="Визначає максимальну кількість воїнів у битвах. Вищі значення потребують потужнішого процесора та відеокарти." />
+    <string id="nHJ6tcTD" text="Роки минають швидше, прискорюючи довгі та династичні проходження." />
+    <string id="nLhH8JhZ" text="Рівень гучності голосового чату." />
+    <string id="NMP6nR8C" text="DLSS: продуктивність" />
+    <string id="NN7DHB1A" text="Чує група 1" />
+    <string id="noYzJpKr" text="Перемкнути наближення" />
+    <string id="nwdlr4MI" text="Відхилити поточне голосування, що триває." />
+    <string id="o0QPZODk" text="Перемістити загін ліворуч" />
+    <string id="o2wElwi5" text="Однорідна" />
+    <string id="o8WjGqS4" text="Z" />
+    <string id="o9Bk7aLz" text="Клацніть, щоб насміхатися. Утримуйте, щоб відкрити колесо насмішок." />
+    <string id="O9ed2AWr" text="Завершити повідомлення, якщо активне вікно чату. Інакше — активувати вікно чату." />
+    <string id="oc8iXF9Z" text="Якість екранних відбиттів" />
+    <string id="ocNVbyPJ" text="Повноекранний без рамки" />
+    <string id="oCtaP2tZ" text="Цей параметр вимкнено, оскільки ввімкнено DLSS." />
+    <string id="odsVjkbO" text="Відкрити інвентар." />
+    <string id="oEdTBobd" text="Анізотропна фільтрація 2X" />
+    <string id="OeJ53VmM" text="Цільова частота кадрів, яку має підтримувати параметр &quot;Масштабування динамічної роздільності&quot;.{newline}{newline}Радимо встановити її на найнижчу частоту кадрів, за якої вам комфортно грати. Надто високе значення спричинить зайві падіння роздільності." />
+    <string id="OgXnrvcA" text="Вмикає симуляцію тканини. Використовує ресурси GPU." />
+    <string id="oI1gktYa" text="Рівень гучності звукових ефектів." />
+    <string id="OiB50fga" text="Мапа: вибір" />
+    <string id="oIuCX8KW" text="Спорядити/кинути спорядження" />
+    <string id="OlajLkbl" text="F13" />
+    <string id="oMaTg568" text="Наблизити камеру до мапи кампанії." />
+    <string id="Oo7wQbfG" text="Кнопка миші X2" />
+    <string id="Op68a8dO" text="Гарячі клавіші меню" />
+    <string id="opGK2hO0" text="Приховує елементи інтерфейсу бою, коли гравець перебуває в місії." />
+    <string id="OSEYGxTZ" text="Код генерації використовується для створення випадкового стану кампанії." />
+    <string id="otHjiYlN" text="Якість частинок" />
+    <string id="OtS4DYD1" text="T" />
+    <string id="owS8kqZs" text="Визначає пріоритет появи воїнів.{newline}Типово: воїни з’являються відповідно до їхнього місця в списку загону.{newline}Високий рівень: першими з’являються воїни високого рівня.{newline}Низький рівень: першими з’являються воїни низького рівня.{newline}Однорідна: воїни з’являються однорідно за типами військ, а не за рівнями. Цей параметр намагатиметься заповнювати лави кожним типом воїнів у тій самій пропорції та ігноруватиме їхні щаблі.{newline}Наведені вище налаштування застосовуються лише до початкового складу гравця. На ШІ це не впливає." />
+    <string id="OYaqdNAI" text="Вибрати наказ 2" />
+    <string id="P4rblFQN" text="Мапа: віддалити" />
+    <string id="P5x1HU1u" text="Згладжування" />
+    <string id="P7E3rS3m" text="Рівень гучності музики." />
+    <string id="pa8A2VG3" text="Увімкнути червону рамку навколо екрана, коли гравець отримує шкоду." />
+    <string id="PACe9VHN" text="&lt;" />
+    <string id="PADeKaAu" text="Мапа: контекстне меню" />
+    <string id="PBzbWfGF" text="Зафіксувати ціль" />
+    <string id="PC77pnRB" text="Лише командир" />
+    <string id="pialOblr" text="Утримувати наказ" />
+    <string id="PksJtzwJ" text="Space" />
+    <string id="pnEeRPAk" text="Чує група 7" />
+    <string id="pNocZkrx" text="Увімкнути візуальні ефекти отриманої шкоди" />
+    <string id="poorCampaignAI" text="Поганий" />
+    <string id="poorCombatAI" text="Поганий" />
+    <string id="pQLVaBuN" text="Інвертувати вісь Y камери" />
+    <string id="pQVSwtfn" text="Наблизити камеру до персонажа у виді від третьої особи." />
+    <string id="PRsSB9B8" text="Взаємодіяти зі зброєю, верховими тваринами, дверима, людьми тощо." />
+    <string id="ps103cxD" text="Виконати атаку зброєю." />
+    <string id="psDownDirectionButton" text="кнопка вниз" />
+    <string id="pshodFff" text="Видимість слідів від зброї" />
+    <string id="psLeftDirectionButton" text="кнопка вліво" />
+    <string id="psLeftStick" text="лівий стік" />
+    <string id="psLeftStickDown" text="лівий стік вниз" />
+    <string id="psLeftStickLeft" text="лівий стік вліво" />
+    <string id="psLeftStickRight" text="лівий стік вправо" />
+    <string id="psLeftStickUp" text="лівий стік вгору" />
+    <string id="psRightDirectionButton" text="кнопка вправо" />
+    <string id="psRightStick" text="правий стік" />
+    <string id="psRightStickDown" text="правий стік вниз" />
+    <string id="psRightStickLeft" text="правий стік вліво" />
+    <string id="psRightStickRight" text="правий стік вправо" />
+    <string id="psRightStickUp" text="правий стік вгору" />
+    <string id="psUpDirectionButton" text="кнопка вгору" />
+    <string id="PtI8voo3" text="F8" />
+    <string id="PvNGaexX" text="Утримуйте, щоб показати позначки важливих людей, місць, плашок імен тощо." />
+    <string id="pVrv5hnp" text="B" />
+    <string id="py0auN0A" text="{ESTIMATED} MB / {TOTAL} MB" />
+    <string id="Q1kAeH3b" text="F16" />
+    <string id="QaMie1KY" text="Лише ближній бій" />
+    <string id="Qbz9VJGw" text="{Modifier} + {KEY}" />
+    <string id="QBzjt1c4" text="Додаткова клавіша 1" />
+    <string id="QcNaK9xX" text="Якість вибірки анімацій" />
+    <string id="qDhDbZKh" text="Відстежувати поселення, на яке зараз наведено курсор" />
+    <string id="qDVoGsb9" text="Утримуйте, щоб віддавати накази геймпадом." />
+    <string id="QfsXhxOI" text="Ультра (800)" />
+    <string id="qggjceRq" text="Виведення звуку" />
+    <string id="qIRQRIQD" text="Відкрити флот." />
+    <string id="QiYy3Ja4" text="Вибрати наказ «Повернутися»" />
+    <string id="QKy9a176" text="Крок ліворуч" />
+    <string id="qmplQd0Q" text="Тричастинний" />
+    <string id="qNPmVDmU" text="Визначає метод NVIDIA DLSS, якщо доступно." />
+    <string id="QObLf5jh" text="Вибрати на мапі" />
+    <string id="qOcw1xap" text="Page Down" />
+    <string id="QoGjzEwI" text="Рухатися назад" />
+    <string id="Qp3i4PrW" text="TV" />
+    <string id="QpUkFQnj" text="Фіксує частоту кадрів на 40 Гц у режимі «Якість» і знімає обмеження в режимі «Продуктивність»." />
+    <string id="qR4S6PeD" text="DLSS: якість" />
+    <string id="qS0z458V" text="~" />
+    <string id="QsdUafoH" text="Вибрати наказ 5" />
+    <string id="qSJZyoro" text="F2" />
+    <string id="qsrqjK0B" text="Визначає рівень деталізації об’єктів оточення." />
+    <string id="qtgBKzY8" text="Визначає кількість видимих тіл." />
+    <string id="qvaJYO9c" text="Анізотропна фільтрація 16X" />
+    <string id="qW1FWX0C" text="Стрілка вниз" />
+    <string id="r4wEESkT" text="Увімкнути журнал подій на мапі кампанії та в місіях." />
+    <string id="r5onpWZW" text="Завжди" />
+    <string id="R9cQCadq" text="Виберіть спосіб виконання атак." />
+    <string id="r9tGsO4Z" text="Потрібен перезапуск гри" />
+    <string id="RaijrIxP" text="Взаємодіяти" />
+    <string id="Rh7aDJ3n" text="Вікно прапора" />
+    <string id="rHeu8Ndg" text="Відкрити генерацію обличчя." />
+    <string id="Rhl5E2ut" text="Визначає тип тіней." />
+    <string id="RhUd5Y2T" text="Прийняти поточне голосування, що триває." />
+    <string id="rKvjSSri" text="F14" />
+    <string id="rNiESgEo" text="]" />
+    <string id="ro0NhUnJ" text="Задайте поле зору камери від першої особи." />
+    <string id="roJLc9oH" text="Половина" />
+    <string id="rP058aIm" text="Спорядити предмет у першому слоті." />
+    <string id="RpFf4SkZ" text="Загальні параметри" />
+    <string id="rs0wImmD" text="Не вдалося створити дані збереження." />
+    <string id="rS6nO0wb" text="Перемкнути віньєтку" />
+    <string id="RSmsn6mb" text="Відновити/поставити час на паузу" />
+    <string id="RX76Kfa8" text="Перемкнути камеру" />
+    <string id="rXftSOjn" text="Мапа: обертати праворуч" />
+    <string id="rxTqpENB" text="F20" />
+    <string id="rYCYUZu5" text="Чує група 5" />
+    <string id="RZ1x41t2" text="Увімкнути вхідні повідомлення голосового чату від гравців у вашій команді." />
+    <string id="s4r1xdg0" text="Чує група 6" />
+    <string id="s533kEjf" text="Гучність музики" />
+    <string id="s7yWjpeB" text="Вибраний адаптер" />
+    <string id="saDoGzvp" text="Встановлено новий вміст!" />
+    <string id="sAoWNAwZ" text="Віконний" />
+    <string id="sbUBtOTb" text="Повідомляти про завдану шкоду" />
+    <string id="sCjtEbTF" text="Ці модулі було вилучено з гри:" />
+    <string id="SEucYSln" text="Numpad 2" />
+    <string id="ShDZ4GgG" text="Спорядити зброю 3" />
+    <string id="sIayThg0" text="Показувати текст відстані до строїв" />
+    <string id="sPqkglTv" text="Приховати інтерфейс бою" />
+    <string id="sQCP8t0U" text="Мапа: чекати" />
+    <string id="StaoHYba" text="Чує група 4" />
+    <string id="startoptions_category_campaignscenarios" text="Початок гравця" />
+    <string id="startoptions_category_globalmodifiers" text="Модифікатори" />
+    <string id="startoptions_category_worldscenarios" text="Сценарій кампанії" />
+    <string id="startoptions_desc_highrebellion" text="Імовірність повстань глобально підвищена." />
+    <string id="startoptions_desc_increasedglobalmovementspeed" text="Швидкість пересування глобально підвищена." />
+    <string id="startoptions_desc_invasion" text="Фракція, що править більшістю Кальрадії." />
+    <string id="startoptions_desc_laststand" text="Фракція, що дає останній бій." />
+    <string id="startoptions_desc_recruitmentrate" text="Появу рекрутів глобально значно знижено." />
+    <string id="startoptions_desc_risenbandits" text="Присутність розбійників значно зросла. Заплановану кількість живих розбійницьких загонів і лігв збільшено." />
+    <string id="startoptions_desc_scenario" text="Оберіть світовий сценарій для початку кампанії." />
+    <string id="startoptions_desc_twofactionwar1" text="Перша з двох фракцій, що залишилися." />
+    <string id="startoptions_desc_twofactionwar2" text="Друга з двох фракцій, що залишилися." />
+    <string id="startoptions_desc_unitedempire" text="Імперська фракція, яка об’єднує всі три імперії." />
+    <string id="startoptions_desc_yearslater" text="Скільки років минуло. Більше років означає більше випадковості." />
+    <string id="startoptions_name_highrebellion" text="Громадянські заворушення" />
+    <string id="startoptions_name_increasedglobalmovementspeed" text="Швидке пересування" />
+    <string id="startoptions_name_invasion" text="Фракція-загарбник" />
+    <string id="startoptions_name_laststand" text="Остання фракція" />
+    <string id="startoptions_name_recruitmentrate" text="Брак рекрутів" />
+    <string id="startoptions_name_risenbandits" text="Навала розбійників" />
+    <string id="startoptions_name_scenario" text="Сценарій" />
+    <string id="startoptions_name_twofactionwar1" text="Перша фракція" />
+    <string id="startoptions_name_twofactionwar2" text="Друга фракція" />
+    <string id="startoptions_name_unitedempire" text="Імперська фракція" />
+    <string id="startoptions_name_yearslater" text="Минуло років" />
+    <string id="sTlHHQPs" text="Щоб це налаштування набуло чинності, потрібно перезапустити Bannerlord" />
+    <string id="SuYh3GtG" text="Перемкнути режим зброї" />
+    <string id="SWDHaFCK" text="Вибрати наказ 4" />
+    <string id="swdKFkfu" text="F21" />
+    <string id="SWk141EO" text="Вкладіть споряджену зброю." />
+    <string id="sxFsZAeC" text="1" />
+    <string id="sxIWNefq" text="Класичний" />
+    <string id="t0vgSn7D" text="Вибрати наступну групу" />
+    <string id="T3Ex0K1p" text="End" />
+    <string id="T6IJg6wq" text="Мапа: режим слідування камери" />
+    <string id="TbCbHxeF" text="Перемкнути вибір груп" />
+    <string id="tbGol5PT" text="F4" />
+    <string id="tbwhjsqS" text="Права кнопка миші" />
+    <string id="Tdf5AbRp" text="Відкрити екран клану." />
+    <string id="TEuOMadV" text="Tab" />
+    <string id="tFZspabL" text="Перейти на попередню вкладку" />
+    <string id="TgIAHPHs" text="Вибрати наказ 4" />
+    <string id="tifiQGTa" text="Відкрити екран королівства." />
+    <string id="TIYrYxpr" text="Вибрати групу 5" />
+    <string id="tkCbjgfx" text="Numpad -" />
+    <string id="TlpNyR2U" text="Низький рівень" />
+    <string id="tlR1jGNH" text="Перемкнути меню паузи" />
+    <string id="TOebahlA" text="Мапа: прискорення часу" />
+    <string id="toHFqO2G" text="Вибрати наказ 5." />
+    <string id="TRmaxjal" text="Увімкнути вертикальну корекцію прицілювання у виді від третьої особи." />
+    <string id="tsPjK1Ke" text="Увімкнено" />
+    <string id="ttCcMbwO" text="Стрілка вгору" />
+    <string id="TtWjblNo" text="Перемкнути показ" />
+    <string id="TUWeNFOv" text="Зробити знімок екрана" />
+    <string id="TvGJqPGp" text="Увімкнути звіти про смерті та вибуття з бою." />
+    <string id="tw5Wxv3b" text="Numpad ." />
+    <string id="TWbbfaUu" text="Перемістити камеру мапи праворуч на мапі кампанії." />
+    <string id="TybJcG0A" text="Дуже низька (64)" />
+    <string id="tZGftbOD" text="Натисніть, щоб говорити" />
+    <string id="TzpULeDH" text="Вибрати наказ «Повернутися»." />
+    <string id="u2dQaVY2" text="Спорядити предмет у третьому слоті." />
+    <string id="U58amXO0" text="Утримуйте, щоб показати меню перемикання спорядження." />
+    <string id="U5xKAHGi" text="Світіння" />
+    <string id="u6QCWQvu" text="Чотиричастинний" />
+    <string id="u7FkCtRN" text="Чує група 0" />
+    <string id="U8NaF1bo" text="Калібрувати" />
+    <string id="Uaae1eBV" text="Подвійне натискання праворуч: різко праворуч" />
+    <string id="UboDNGJw" text="Вибрати групу 7" />
+    <string id="uBRn8Je8" text="3" />
+    <string id="Uc1n5MRj" text="NVIDIA DLSS" />
+    <string id="ucyy9Sc5" text="{LEFT} / {RIGHT}" />
+    <string id="UFHqkvah" text="Інтерактивна трава" />
+    <string id="uGEcLaqw" text="Повернути камеру праворуч" />
+    <string id="UItoMdHh" text="Не вдалося створити дані конфігурації. Недостатньо місця." />
+    <string id="UixNc11t" text="Відбивайте атаки зброєю або щитом." />
+    <string id="ukw0Zi1X" text="[" />
+    <string id="UNmUcizM" text="Вибрати наказ 3" />
+    <string id="Uojm77jP" text="Якість освітлення" />
+    <string id="UoxjMhfJ" text="Вибрати наказ 1" />
+    <string id="UqB9zKfE" text="Спорядити основну зброю" />
+    <string id="uQfDuGem" text="Віддалити персонажа" />
+    <string id="urbLiiQJ" text="Налаштувати експозицію" />
+    <string id="uRXlSUVh" text="N" />
+    <string id="uSGPBRFS" text="Наближення" />
+    <string id="UTU6yVsp" text="Відновити час на мапі кампанії." />
+    <string id="uUHUfeQr" text="Вибрати групу 6" />
+    <string id="UwJIMaRi" text="Якість шейдерів" />
+    <string id="UwuYCgIU" text="Застереження" />
+    <string id="v2me5eP1" text="Перемкнути віньєтку." />
+    <string id="V5ltCcw0" text="Висока (125)" />
+    <string id="v8GIxASM" text="V-Sync" />
+    <string id="vAnlshLW" text="9" />
+    <string id="VasVb9DK" text="Спорядити зброю або перемкнутися на наступну." />
+    <string id="VAtNIoKC" text="L" />
+    <string id="VdGuZAoK" text="Приховати інтерфейс." />
+    <string id="Ve99pCSo" text="Симуляція тканини" />
+    <string id="VE9TavSl" text="Визначає якість декалей." />
+    <string id="Vea6bRUO" text="Увімкнути елементи інтерфейсу, що показують шкоду й втрати гравців унизу по центру." />
+    <string id="vJ41v8zh" text="Непрозорість позначки прапора дружніх воїнів" />
+    <string id="vJDxgaOZ" text="Версії цих модулів відрізняються:" />
+    <string id="VLxclitg" text="Увімкнути журнал чату" />
+    <string id="vN8ClsDX" text="Визначає частоту кадрів динамічної симуляції фізики. Вищі значення потребують більше ресурсів процесора, але забезпечують плавнішу симуляцію фізики." />
+    <string id="vOanWRQi" text="Вибрати наказ 1." />
+    <string id="vOVdr24b" text="Вибрати наказ 4." />
+    <string id="vT3yIxmO" text="Numpad 4" />
+    <string id="vvKU6wTA" text="Рівень гучності озвучення." />
+    <string id="vXvmeGhm" text="Тип тіней" />
+    <string id="VzSerzva" text="Правий Shift" />
+    <string id="W3NRW1d4" text="Виберіть розкладку наказів (тобто категорії наказів і клавіші){newline}Типово: типова розкладка наказів.{newline}Класичний: розкладка наказів, що використовувалася в ранніх версіях гри." />
+    <string id="w4l8xA2Q" text="Мапа: рух ліворуч" />
+    <string id="waNCurZY" text="Вмикає розмиття в русі." />
+    <string id="wb84GjZw" text="Фільтрація тіней" />
+    <string id="WBVMg0bd" text="Визначає метод фільтрації текстур. Вищі значення означають детальніші й чіткіші текстури." />
+    <string id="wg5YeO4k" text="Мапа кампанії" />
+    <string id="wGa1SUop" text="Спорядити предмет у другому слоті." />
+    <string id="whn4v32E" text="Визначає роздільність тіней." />
+    <string id="WiBlu6mE" text="Вибрати наказ 9" />
+    <string id="wJWICbOg" text="Ваша бажана мова гри." />
+    <string id="WldVAZhy" text="Визначає рівень деталізації моделей персонажів." />
+    <string id="wMe5p2HG" text="7" />
+    <string id="WMmGH9yp" text="Віддалити камеру від мапи кампанії." />
+    <string id="WOubRnjm" text="Повідомляти про досвід" />
+    <string id="WP4bYHK2" text="Голосування" />
+    <string id="WP6GEbYa" text="Відтворювати звуки гри, коли вікно гри неактивне." />
+    <string id="Wr2DX9Go" text="F23" />
+    <string id="WVpVmbzC" text="Ці модулі є новими в грі:" />
+    <string id="wWDHH5FK" text="Глибина різкості" />
+    <string id="wygub2sh" text="F15" />
+    <string id="WyI6xHlc" text="Повернутися до головного меню зараз? (Поточний прогрес буде втрачено!)" />
+    <string id="wYicqUa9" text="Мапа: звичайний час" />
+    <string id="X1nFnomy" text="Середня (400)" />
+    <string id="X2CbgcZ9" text="За напрямком погляду" />
+    <string id="X5cSNxHf" text="5" />
+    <string id="x7kYOUfi" text="Гучність ефектів" />
+    <string id="x7qfk550" text="Q" />
+    <string id="XCB1SGxZ" text="Запустити тест продуктивності" />
+    <string id="xEquRfRF" text="10" />
+    <string id="xikMYwty" text="DLSS: ультрапродуктивність" />
+    <string id="xJpOH8DU" text="Відкрити енциклопедію" />
+    <string id="XldS0fkN" text="Змінити режим слідування камери" />
+    <string id="xlxTJuJ9" text="Вибрати всіх." />
+    <string id="xMoqTFkZ" text="За протилежним напрямком погляду" />
+    <string id="XnhBdHnS" text="Об’ємний" />
+    <string id="xNprkuJl" text="Кинути зброю" />
+    <string id="xnulLUFX" text="Швидко зберегти гру за допомогою гарячої клавіші." />
+    <string id="XrUGC7H4" text="Backspace" />
+    <string id="XtiGbj0W" text="Показувати курсор" />
+    <string id="xuOz73hl" text="Виберіть, чи буде видно кров у битвах." />
+    <string id="xZ84ujuu" text="Скільки звуків може відтворюватися одночасно. Нижчі значення зменшать навантаження на процесор, а вищі забезпечать кращу атмосферу." />
+    <string id="y5FGfFdf" text="F17" />
+    <string id="y7dx24ih" text="Повертає камеру під час зміни напрямку на коні у виді від першої особи." />
+    <string id="YAHs7wBa" text="Вибрати наказ 8" />
+    <string id="YBJlSRuV" text="Встановлює якість екранних відбиттів. Вище значення означає детальніші відбиття." />
+    <string id="YDccwh2x" text="Загальна гучність" />
+    <string id="yDr2HCFR" text="Перемкнутися в режим огляду на 360 градусів навколо персонажа." />
+    <string id="yfMN8wWN" text="Анізотропна фільтрація 4X" />
+    <string id="Yg2jHH1M" text="Numpad /" />
+    <string id="YirOUaIV" text="Зменшити фокус камери." />
+    <string id="yLCSTuBw" text="Визначає роздільність гри. Вища роздільність потребує потужнішого відеоадаптера." />
+    <string id="Yn8bh0qT" text="Спорядити наступний щит" />
+    <string id="yruQv3th" text="3 хвилі" />
+    <string id="YT6ljA5V" text="Мапа: рух уперед" />
+    <string id="YTXLLaEN" text="Високий рівень" />
+    <string id="yV64UCaW" text="Наблизити" />
+    <string id="YZv1752W" text="D" />
+    <string id="yZvw7EQb" text="Відбиття в екранному просторі" />
+    <string id="z5Kbb4pC" text="DLSS: збалансований" />
+    <string id="z6ezjlkX" text="Shift" />
+    <string id="z8XjxODK" text="Перемкнутися на альтернативне використання зброї: ближній чи дальній бій, одноручний чи дворучний." />
+    <string id="ZaaPPemL" text="Вибрати наказ 8" />
+    <string id="ZeIsxhk4" text="Визначає метод фільтрації тіней." />
+    <string id="ZewnkWoO" text="G" />
+    <string id="Zgs47DHB" text="Caps Lock" />
+    <string id="zhMhaaLK" text="Оберіть початкове королівство для сценарію." />
+    <string id="ZIKuUbUG" text="Визначає кількість одночасних симуляцій раґдолів." />
+    <string id="ZKg3DqbQ" text="Визначає непрозорість прапорців над дружніми воїнами." />
+    <string id="ZlcrmFvl" text="Перейти на наступну вкладку" />
+    <string id="znSZmZvV" text="Мапа: рух праворуч" />
+    <string id="Zo2ngsUk" text="Генерація обличчя" />
+    <string id="ZoDugJHP" text="Вибрати попередню групу" />
+    <string id="zofULNb8" text="Спорядити додаткову зброю" />
+    <string id="ZOUxmamu" text="Задайте чутливість руху курсора та керування камерою." />
+    <string id="ZP1tLaa1" text="Numpad 9" />
+    <string id="ZtDJrNz9" text="Плівкове зерно" />
+    <string id="zTFbqJ6R" text="'" />
+    <string id="ZtxvyzjY" text="Звукові канали" />
+    <string id="ZUGXXsGj" text="Кількість хвиль підкріплення" />
+    <string id="zUXxshZK" text="F12" />
+    <string id="zvD48rVQ" text="Швидке збереження" />
+    <string id="ZvjfAm7H" text="Не вдалося створити дані збереження. Недостатньо місця." />
+    <string id="ZVLr4CMO" text="Кнопка миші X1" />
+    <string id="ZvtKqPt3" text="Подвійне натискання ліворуч: різко ліворуч" />
+    <string id="zwL5NFAr" text="Insert" />
+    <string id="ZX8TLWzd" text="DLSS недоступний для цієї системи." />
+    <string id="zxMOqlhs" text="Атакувати" />
+    <string id="zXUB15lX" text="Цільова частота кадрів для динамічної роздільності" />
+    <string id="zyR3jbj2" text="Прискорити камеру" />
+    <string id="zzonsjpL" text="Висока (512)" />
+    <string id="startoptions_name_alternativecalradiavariantid" text="Ступінь випадковості" />
+    <string id="startoptions_name_alternativecalradiavariant" text="Ступінь випадковості" />
+    <string id="startoptions_name_alternativecalradia" text="Випадкова Кальрадія" />
+    <string id="startoptions_name_randomizationdegree" text="Ступінь випадковості" />
+    <string id="startoptions_name_randomization_degree" text="Ступінь випадковості" />
+    <string id="startoptions_desc_alternativecalradiavariantid" text="Визначає, наскільки випадковим буде стан Кальрадії на початку кампанії." />
+    <string id="startoptions_desc_alternativecalradiavariant" text="Визначає, наскільки випадковим буде стан Кальрадії на початку кампанії." />
+    <string id="startoptions_desc_alternativecalradia" text="Кальрадія починає кампанію у випадково зміненому стані." />
+    <string id="startoptions_desc_randomizationdegree" text="Визначає, наскільки випадковим буде стан Кальрадії на початку кампанії." />
+    <string id="startoptions_desc_randomization_degree" text="Визначає, наскільки випадковим буде стан Кальрадії на початку кампанії." />
+    <string id="startoptions_desc_default" text="Типовий початок гравця." />
+    <string id="startoptions_default_desc" text="Типовий початок гравця." />
+  </strings>
+</base>

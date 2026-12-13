@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="3UucAOBW" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="62vceTar" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="99gE1ZoY" text="Я — {CONVERSATION_CHARACTER.LINK} з {FACTION}{.g}." />
+    <string id="L2GbDVja" text="Я, {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}, {?PLAYER.GENDER}моя пані{?}мій пане{\?}, і для мене честь служити вам." />
+    <string id="TAOM_liege_dale" text="Король Дейлу" />
+    <string id="TAOM_liege_dale_female" text="Королева Дейлу" />
+    <string id="TAOM_liege_dunland" text="Бренін Дунланду" />
+    <string id="TAOM_liege_dunland_female" text="Бренгінес Дунланду" />
+    <string id="TAOM_liege_harad" text="Таскрал Гараду" />
+    <string id="TAOM_liege_harad_female" text="Таскрал Гараду" />
+    <string id="TAOM_liege_khand" text="Худріаг Ханду" />
+    <string id="TAOM_liege_khand_female" text="Худріаг Ханду" />
+    <string id="TAOM_liege_rhun" text="Локе-Кан Руну" />
+    <string id="TAOM_liege_rhun_female" text="Локе-Кан Руну" />
+    <string id="TAOM_liege_rohan" text="Король Марки" />
+    <string id="TAOM_liege_rohan_female" text="Королева Марки" />
+    <string id="U4p70l9B" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="WH8P3Y5F" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="cMO9JXvk" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}. Ми тримаємо свої землі в ленній залежності від {LIEGE_TITLE}{.g} і шануємо присяги вірності." />
+    <string id="dC8acIya" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="l2nEIZV5" text="Я — {CONVERSATION_CHARACTER.LINK} з клану {CLAN_NAME}{.g}." />
+    <string id="taom_clan_intro_beni_zilal" text="Сліпе Око бачить те, чого інші не помічають. Ми зберігаємо таємниці Гараду і спостерігаємо з тіні. Зробіть нас своїми ворогами на свій страх і ризик." />
+    <string id="taom_clan_intro_brotherhood_of_woods" text="Солом'яноголові забрали долини наших батьків і вигнали нас у гори. Все, що ми повертаємо в конярів чи людей короля, було нашим спочатку. Ви почуєте, як називають нас розбійниками та бандитами. Не вірте жодному слову." />
+    <string id="taom_clan_intro_company_of_the_boar" text="Якщо ви шукаєте міцних воїнів, друже, вам варто найняти Клинки Корсарів. Найзатятіші арбалетники з Умбару марширують під нашим прапором. Бо якщо ми вас не візьмемо на службу, ваш ворог може." />
+    <string id="taom_clan_intro_eleftheroi" text="Ви могли чути про нас: Беорнінги. Ми охороняємо Високий перевал і Брід Карока, і жоден орк не перетне наші землі та не виживе. Чесні мандрівники платять мито й їдуть з миром. Ті, хто прийшов грабувати, дізнаються, що в нас дуже великі зуби." />
+    <string id="taom_clan_intro_embers_of_flame" text="Ви могли чути про нас шепіт. Люди називають нас Культом Беззорого Ока. Давно тому, у Нуменорі, наші предки схилили коліна перед Темним Володарем. До його дня ми зберігаємо мовчання. Але коли він настане, усі ті, хто знехтував ним, відповідатимуть за це." />
+    <string id="taom_clan_intro_ghilman" text="Можливо, колись ми зустрінемося на полі бою. Ви впізнаєте Змієву Варту за швидкістю наших коней і жалом наших стріл. Якщо ми будемо по ваш бік — радійте. Якщо ж ми ваші вороги — ви можете заощадити собі чимало клопотів, утікши ще до початку битви." />
+    <string id="taom_clan_intro_hidden_hand" text="Коли ти ходиш цими дорогами, мій друже, знай, що ніщо не минає уваги Темної Вежі. Лорди й королі приходять і відходять, але слуги Пащі залишаються." />
+    <string id="taom_clan_intro_jawwal" text="Можливо, ви ще не чули про Піскових Вершників. Ну що ж, коли ти перетнеш глибоку пустелю Гараду, далеко від колодязів і джерел, у землі, яку зневажають володарі міст — тоді ти на нашій території." />
+    <string id="taom_clan_intro_lakepike" text="Нас називають Руйнівниками, але ми воліємо бути відомими як вільний люд комишів. Жоден Володар Озерного Міста і жоден Король у Дейлі не змусять нас схилити голови й терти коліна. Знайте це — і тоді нам буде легко порозумітися." />
+    <string id="taom_clan_intro_legion_of_the_betrayed" text="Якщо тобі коли-небудь доведеться наймати воїнів, варто розглянути Сіру Компанію. Наші батьки були лордами Арнору, і ми охороняли Північ відтоді, як їхнє королівство впало. Заплати нам — і ти матимеш слово дунедайнів разом із нашими мечами." />
+    <string id="taom_clan_intro_wolfskins" text="Можливо, ви чули про Пожирачів, мандрівнику. Ми звірі. Знайте, що доки ми не їмо вареного м'яса й не спимо під дахом — закони Ханду нас не торкаються. Тож поводьтеся з нами обережно." />
+    <string id="taom_lord_intro_dale_1" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, одного зі старих родів Дейлу." />
+    <string id="taom_lord_intro_dale_2" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Наше ім'я відоме в кожному залі Дейлу та на кожній пристані Довгого Озера." />
+    <string id="taom_lord_intro_dale_3" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Мої предки повернулися додому в Дейл, коли було вбито дракона, і поклялися тримати долину під горою. Ми зберегли цю клятву." />
+    <string id="taom_lord_intro_dunland_1" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Мій рід володів цими пагорбами задовго до приходу кіннотників." />
+    <string id="taom_lord_intro_dunland_2" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Моя сім'я тримає своє слово та свої чвари, як того вимагають старі звичаї Дунланду." />
+    <string id="taom_lord_intro_dunland_3" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Я не пишаюся своїм походженням, але ми завжди стояли між нашими гірськими людьми та тими, хто хотів їм зашкодити." />
+    <string id="taom_lord_intro_dunland_4" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, одного з найславніших кланів Дунланду." />
+    <string id="taom_lord_intro_dunland_5" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, одного з найславніших кланів Дунланду. Жоден рід не поклав стільки злодіїв коней Марки в землю." />
+    <string id="taom_lord_intro_harad_1" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, одного з гарадримів." />
+    <string id="taom_lord_intro_harad_2" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, найдавнішого та найславнішого роду під сонцем Гараду." />
+    <string id="taom_lord_intro_khand_1" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}, одного зі старих родів Ханду." />
+    <string id="taom_lord_intro_khand_2" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Жоден клан варіагів не є більш грізним, від кордонів Мордору до південних пісків." />
+    <string id="taom_lord_intro_khand_3" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. У Ханді ледь чи є плем'я, яке б не залишило черепа вождя в наших наметах." />
+    <string id="taom_lord_intro_khand_4" text="Я — {CONVERSATION_CHARACTER.LINK}, з роду {CLAN_NAME}. Кажуть, що наш перший вождь виїхав зі сходу на коні, який ніколи не втомлювався. Якби кожен рід, який розповідає цю історію, говорив правду, рівнини давно б закінчилися кіньми." />
+    <string id="taom_lord_intro_rhun_1" text="Я {CONVERSATION_CHARACTER.LINK}, з клану {CLAN_NAME}. Наше ім'я співають біля кожного вогнища в Руні, від берегів внутрішнього моря до далеких степів." />
+    <string id="taom_lord_intro_rhun_2" text="Я {CONVERSATION_CHARACTER.LINK}, з клану {CLAN_NAME}. Мій рід служив лордам Руни протягом поколінь." />
+    <string id="taom_lord_intro_rohan_1" text="Я {CONVERSATION_CHARACTER.LINK}, з клану {CLAN_NAME}. Мій дім їздив на службу королям Марки ще від часів Еорла." />
+    <string id="taom_lord_intro_rohan_2" text="Я {CONVERSATION_CHARACTER.LINK}, з клану {CLAN_NAME}, рід, добре відомий у піснях Ріддермарку." />
+    <string id="taom_lord_intro_rohan_3" text="Я {CONVERSATION_CHARACTER.LINK}, з клану {CLAN_NAME}. Кажуть, наш засновник здобув свої землі тим, що випередив гінця короля до Золотої Зали. Він ніколи не казав нам, яке було послання." />
+  </strings>
+</base>

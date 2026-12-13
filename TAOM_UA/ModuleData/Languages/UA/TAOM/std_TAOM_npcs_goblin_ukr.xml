@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_gob_arena" text="Борець на арені" />
+    <string id="aom_gob_armed_trader" text="Ґоблінський озброєний торговець" />
+    <string id="aom_gob_armorer" text="Зброяр" />
+    <string id="aom_gob_barber" text="Цирульник" />
+    <string id="aom_gob_beggar" text="Жебрак" />
+    <string id="aom_gob_blacksmith" text="Коваль" />
+    <string id="aom_gob_caravan_guard" text="Ґоблінський охоронець каравану" />
+    <string id="aom_gob_caravan_master" text="Ґоблінський майстер каравану" />
+    <string id="aom_gob_dancer" text="Танцюрист" />
+    <string id="aom_gob_female_beggar" text="Жебрак" />
+    <string id="aom_gob_gamehost" text="Господар гри" />
+    <string id="aom_gob_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_gob_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_gob_guard" text="Вартовий" />
+    <string id="aom_gob_headman_1" text="Заколотний ґоблінський капітан" />
+    <string id="aom_gob_headman_2" text="Консервативний старійшина-ґоблін" />
+    <string id="aom_gob_headman_3" text="Підступний ґоблінський староста" />
+    <string id="aom_gob_merchant" text="Торговець" />
+    <string id="aom_gob_musician" text="Музикант" />
+    <string id="aom_gob_notable_0" text="Обережний торговець-ґоблін" />
+    <string id="aom_gob_notable_0b" text="Хитрий ґоблінський торговець" />
+    <string id="aom_gob_notable_1" text="Безжальний постачальник-ґоблін" />
+    <string id="aom_gob_notable_10" text="Грізний примушувач-ґоблін" />
+    <string id="aom_gob_notable_11" text="Страхітливий вайлуватий ґоблін" />
+    <string id="aom_gob_notable_12" text="Підступний шахрай-ґоблін" />
+    <string id="aom_gob_notable_13" text="Погрозливий ґоблінський головоріз" />
+    <string id="aom_gob_notable_1b" text="Холодний ґоблінський комірник" />
+    <string id="aom_gob_notable_2" text="Кмітливий майстер постачання ґоблінів" />
+    <string id="aom_gob_notable_21" text="Буркотливий наглядач-ґоблін" />
+    <string id="aom_gob_notable_22" text="Привітний ґоблінський отаман загону" />
+    <string id="aom_gob_notable_23" text="Жорстокий ґоблінський примушувач до праці" />
+    <string id="aom_gob_notable_2b" text="Обережний ґоблінський скнара" />
+    <string id="aom_gob_notable_3" text="Саморобний торговець-ґоблін" />
+    <string id="aom_gob_notable_3b" text="Веселий ґоблінський мандрівник" />
+    <string id="aom_gob_notable_4" text="Підступний спекулянт-ґоблін" />
+    <string id="aom_gob_notable_4b" text="Підступний ґоблінський торговець" />
+    <string id="aom_gob_notable_5" text="Завзятий ґоблінський воєнний співак" />
+    <string id="aom_gob_notable_6" text="Суворий наглядач ґоблінів" />
+    <string id="aom_gob_notable_7" text="Похмурий містик-ґоблін" />
+    <string id="aom_gob_notable_8" text="Буркотливий коваль-ґоблін" />
+    <string id="aom_gob_notable_9" text="Комунікабельний ґоблінський майстер-коваль" />
+    <string id="aom_gob_notable_gl1" text="Охоронний ґоблінський володар ями" />
+    <string id="aom_gob_notable_gl4" text="Звірячий ґоблінський головоріз" />
+    <string id="aom_gob_practice_1" text="Боєць для тренування" />
+    <string id="aom_gob_practice_2" text="Боєць для тренування" />
+    <string id="aom_gob_practice_3" text="Боєць для тренування" />
+    <string id="aom_gob_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_gob_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_gob_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_gob_shop_worker" text="Працівник крамниці" />
+    <string id="aom_gob_tavern_wench" text="Тавернянка" />
+    <string id="aom_gob_tavernkeeper" text="Господар таверни" />
+    <string id="aom_gob_townsman" text="Міщанин" />
+    <string id="aom_gob_townsman_child" text="Міщанин" />
+    <string id="aom_gob_townsman_infant" text="Міщанин" />
+    <string id="aom_gob_townsman_teen" text="Міщанин" />
+    <string id="aom_gob_townswoman" text="Міщанка" />
+    <string id="aom_gob_townswoman_child" text="Міщанка" />
+    <string id="aom_gob_townswoman_infant" text="Міщанка" />
+    <string id="aom_gob_townswoman_teen" text="Міщанка" />
+    <string id="aom_gob_vet_caravan_guard" text="Ветеран-охоронець каравану ґоблінів" />
+    <string id="aom_gob_village_woman" text="Селючка" />
+    <string id="aom_gob_village_woman_child" text="Дитина села" />
+    <string id="aom_gob_village_woman_teen" text="Підліток із села" />
+    <string id="aom_gob_villager" text="Раб" />
+    <string id="aom_gob_villager_child" text="Дитина села" />
+    <string id="aom_gob_villager_teen" text="Підліток із села" />
+    <string id="aom_gob_warg_merchant" text="Торговець варгами" />
+    <string id="aom_gob_weaponsmith" text="Зброяр" />
+    <string id="aom_goblin_lord_1" text="Сміливий вождь ґоблінів" />
+    <string id="aom_goblin_lord_2" text="Обережний вождь ґоблінів" />
+  </strings>
+</base>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_lm_aserai" text="Гарадрична бронза" />
+    <string id="taom_lm_dolguldur" text="Тіньове залізо Дол-Ґулдуру" />
+    <string id="taom_lm_empire" text="Болотна руда Дунланду" />
+    <string id="taom_lm_erebor" text="Карликова сталь Еребору" />
+    <string id="taom_lm_gondor" text="Нуменорська сталь" />
+    <string id="taom_lm_gundabad" text="Орк-сталь Ґундабаду" />
+    <string id="taom_lm_isengard" text="Ковальське залізо Ізенґарду" />
+    <string id="taom_lm_khuzait" text="Рхунічна позолочена бронза" />
+    <string id="taom_lm_lothlorien" text="Мальлор-срібло Лорієну" />
+    <string id="taom_lm_mirkwood" text="Срібло Зеленого Лісу" />
+    <string id="taom_lm_mordor" text="Чорне залізо Барад-дуру" />
+    <string id="taom_lm_rivendell" text="Нолдорінське срібло-сталь" />
+    <string id="taom_lm_sturgia" text="Сталь, викована в Далі" />
+    <string id="taom_lm_vlandia" text="Еорлінзька сталь" />
+  </strings>
+</base>

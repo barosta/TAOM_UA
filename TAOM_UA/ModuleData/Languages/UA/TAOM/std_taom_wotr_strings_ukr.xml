@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_event_category_chronicle" text="Хроніка війни" />
+    <string id="taom_event_category_coronation" text="Коронація" />
+    <string id="taom_event_effect_days" text="Протягом {DAYS} днів" />
+    <string id="taom_event_effect_escape" text="Додатковий кидок втечі" />
+    <string id="taom_event_effect_escape_note" text="Шанс додаткового кидка втечі становить відсоток, зазначений для звичайного шансу втечі лорда." />
+    <string id="taom_event_effect_momentum" text="Імпульс Війни Персня" />
+    <string id="taom_event_effect_note" text="Значення цього заходу — внески до лімітів, а самі ліміти застосовуються навіть для одного ефекту. Ваші власні феоди та лорди клану ніколи не зазнають впливу." />
+    <string id="taom_event_effect_volunteers" text="Швидкість набору добровольців" />
+    <string id="taom_event_effects" text="Ефекти" />
+    <string id="taom_event_side_evil" text="Тінь" />
+    <string id="taom_event_side_free" text="Вільні народи" />
+    <string id="taom_wc_blackgate_occurred" text="Капітани Заходу вирушають до Мораннону, щоб відвернути погляд Ока від носія Персня. Тепер доля війни залежить від Персня." />
+    <string id="taom_wc_blackgate_title" text="Чорна брама відчиняється" />
+    <string id="taom_wc_breaking_occurred" text="Біля Парту-Ґалену урук-хаї нападають на Дружину. Боромір гине, захищаючи хоббітів, і Ґондор втрачає свого спадкоємця." />
+    <string id="taom_wc_breaking_title" text="Розпад Братства" />
+    <string id="taom_wc_corsairs_fell" text="Корсари захоплюють {TARGET}, і їхні кораблі панують на річці." />
+    <string id="taom_wc_corsairs_held" text="Флоти Умбару відкинуті від {TARGET}, і південні володіння Ґондору піднімаються духом." />
+    <string id="taom_wc_corsairs_lapsed" text="Корсари затримуються в морі, а {TARGET} залишається у спокої." />
+    <string id="taom_wc_corsairs_open" text="Чорні вітрила Умбару піднімаються по Андуїну до {TARGET}. Ґондор мусить вистояти в порту протягом {DAYS} днів." />
+    <string id="taom_wc_corsairs_title" text="Корсари Умбару" />
+    <string id="taom_wc_dale_fell" text="{TARGET} падає перед східняками, і дворфи Еребору вирушають на допомогу своїм друзям." />
+    <string id="taom_wc_dale_held" text="Люди Дейлу та дворфи Еребору стоять разом, і Східне військо відкинуте назад." />
+    <string id="taom_wc_dale_lapsed" text="Східняки повертають назад, а {TARGET} залишається врятованим." />
+    <string id="taom_wc_dale_open" text="Східняки та слуги Дол-Ґулдуру йдуть війною на землі Дейлу. {TARGET} мусить вистояти протягом {DAYS} днів." />
+    <string id="taom_wc_dale_title" text="Битва за Дейл" />
+    <string id="taom_wc_ents_occurred" text="Енти Фанґорну обрушуються на Ізенґард і затоплюють ями Сарумана. Кузні Білої Руки замовкають." />
+    <string id="taom_wc_ents_title" text="Останній похід ентів" />
+    <string id="taom_wc_fellowship_occurred" text="Дев'ять мандрівників таємно покидають Рівенділ, несучи Перстень на південь. Дім Елронда збирає свої сили." />
+    <string id="taom_wc_fellowship_title" text="Вирушає Братство" />
+    <string id="taom_wc_gondor_fell" text="Брами {TARGET} проламані, і Біле Місто падає перед Мордором." />
+    <string id="taom_wc_gondor_held" text="Рохіри приходять на світанку, і облога {TARGET} зламана на Пеленнорських Полях." />
+    <string id="taom_wc_gondor_lapsed" text="Велика рать Мордору стримується, а {TARGET} чекає під затьминим небом." />
+    <string id="taom_wc_gondor_open" text="Володар Назґулів веде війська Мордору проти {TARGET}. Місто мусить вистояти протягом {DAYS} днів." />
+    <string id="taom_wc_gondor_title" text="Облога Ґондору" />
+    <string id="taom_wc_hornburg_fate" text="Рать Ізенґарду штурмує {TARGET} вночі, і на світанку Рогбурґ ще стоїть." />
+    <string id="taom_wc_hornburg_fell" text="{TARGET} падає, і Біла Рука править Західним Краєм." />
+    <string id="taom_wc_hornburg_held" text="Рогбурґ витримує всю ніч, а рать Ізенґарду розбивається об його стіни." />
+    <string id="taom_wc_hornburg_lapsed" text="Жодного штурму не відбувається проти {TARGET}. Рать Ізенґарду повертається в інше місце." />
+    <string id="taom_wc_hornburg_open" text="Рать Ізенґарду та гірські люди Дунланду йдуть на {TARGET}. Битву мусить бути вирішено протягом {DAYS} днів." />
+    <string id="taom_wc_hornburg_title" text="Битва при Рогановій скелі" />
+    <string id="taom_wc_khazaddum_occurred" text="У глибинах Морії Сірий Мандрівник падає разом із Балрогом. Орки Імлистих гір кидаються в атаку, і Вільні Народи оплакують втрату." />
+    <string id="taom_wc_khazaddum_title" text="Міст через Морок-Думу" />
+    <string id="taom_wc_lorien_fell" text="{TARGET} горить, а світло Лотлорієну згасає." />
+    <string id="taom_wc_lorien_held" text="Сила пані тримається, і війська Дол-Ґулдуру відступають від Золотого Лісу." />
+    <string id="taom_wc_lorien_lapsed" text="Війська Дол-Ґулдуру ніколи не досягають {TARGET}." />
+    <string id="taom_wc_lorien_open" text="З Дол-Ґулдуру тінь нападає на Золотий Ліс. {TARGET} має простояти {DAYS} днів." />
+    <string id="taom_wc_lorien_title" text="Лотлорієн під ударом" />
+    <string id="taom_wc_north_fell" text="{TARGET} падає, і тінь поширюється на Еріадор." />
+    <string id="taom_wc_north_held" text="Слідопити та люди Артедайну тримають {TARGET}, і Північ залишається вільною." />
+    <string id="taom_wc_north_lapsed" text="Північна війна проходить повз {TARGET}." />
+    <string id="taom_wc_north_open" text="Орки Ґундабаду та гірські люди Дунланду нападають на Північ. {TARGET} мусить простояти {DAYS} днів." />
+    <string id="taom_wc_north_title" text="Війна на півночі" />
+    <string id="taom_wc_osgiliath_fell" text="{TARGET} падає, і шлях до Мінас-Тіріт лежить відкритим." />
+    <string id="taom_wc_osgiliath_held" text="Фарамір тримає переправи Андуїну, і Морґульська рать відступає." />
+    <string id="taom_wc_osgiliath_lapsed" text="Мордор не нападає на {TARGET}, і річка залишається спокійною." />
+    <string id="taom_wc_osgiliath_open" text="Морґульська рать переходить Андуїн до {TARGET}. Ґондор мусить тримати зруйноване місто протягом {DAYS} днів." />
+    <string id="taom_wc_osgiliath_title" text="Падіння Осґіліату" />
+    <string id="taom_wc_siege_lost" text="{TARGET} змінює власника, перш ніж битва може бути вирішена." />
+    <string id="taom_wc_theoden_occurred" text="Звільнений від порад Грімохвоста, Теоден бере до рук свій меч. Ріддермарк збирається під прапором свого короля." />
+    <string id="taom_wc_theoden_title" text="Король Теоден" />
+    <string id="taom_wotr_allies" text="Союзники" />
+    <string id="taom_wotr_army_gathered" text="Зібрані армії" />
+    <string id="taom_wotr_battles_won" text="Виграні битви" />
+    <string id="taom_wotr_breakdown_header" text="Порушення імпульсу" />
+    <string id="taom_wotr_chronicle_events" text="Хроніка подій" />
+    <string id="taom_wotr_continue" text="Продовжити" />
+    <string id="taom_wotr_desc_army" text="Армія, очолювана {LEADER}, зібралася." />
+    <string id="taom_wotr_desc_battle" text="Армія {WINNER_FACTION}, очолювана {WINNER_LEADER}, знищила армію {LOSER_FACTION}, очолювану {LOSER_LEADER}, вбивши {CASUALTIES}." />
+    <string id="taom_wotr_desc_kills" text="Наші війська вбили {CASUALTIES} ворогів у битві." />
+    <string id="taom_wotr_desc_raid" text="{PARTY} з {FACTION} пограбувала село {SETTLEMENT}." />
+    <string id="taom_wotr_desc_siege" text="Армія {FACTION}, очолювана {LEADER}, захопила {SETTLEMENT}." />
+    <string id="taom_wotr_desc_strength" text="Ми на {PERCENTAGE}% сильніші за наших ворогів!" />
+    <string id="taom_wotr_enemies_killed" text="Вбиті вороги" />
+    <string id="taom_wotr_fiefs_captured" text="Захоплені володіння" />
+    <string id="taom_wotr_leaders" text="Вожді" />
+    <string id="taom_wotr_momentum" text="Імпульс" />
+    <string id="taom_wotr_relative_strength" text="Відносна сила" />
+    <string id="taom_wotr_settlements_captured" text="Захоплені поселення" />
+    <string id="taom_wotr_title" text="Війна Персня" />
+    <string id="taom_wotr_total" text="Всього: {MOMENTUM}" />
+    <string id="taom_wotr_total_stats_header" text="Загальні показники" />
+    <string id="taom_wotr_victory_evil" text="Царства людей і ельфів однаково розгромлені. Хай живе Саурон!" />
+    <string id="taom_wotr_victory_free" text="Війна скінчилася. Вільні народи вистояли й здобули майбутнє для своїх дітей. Хай живе свобода!" />
+    <string id="taom_wotr_victory_title" text="Кінець війни" />
+    <string id="taom_wotr_villages_raided" text="Пограбовані села" />
+  </strings>
+</base>

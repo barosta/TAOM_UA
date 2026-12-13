@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="4bIP3dka" text="Змовницький лучник з довгим луком"/>
+    <string id="6c5L2D91" text="Змовницький палій війни"/>
+    <string id="6IetyqbY" text="Змовницький кінний воїн"/>
+    <string id="8AHT9pt5" text="Майстер тренувань"/>
+    <string id="a2rhPaGB" text="Бальдрон"/>
+    <string id="adR3pIDp" text="Змовницький вельможний вершник"/>
+    <string id="agvI8ymJ" text="Змовницький дикун"/>
+    <string id="BAgYPdXW" text="Змовницький воїн"/>
+    <string id="C658axDH" text="Змовницький кінний лучник-майстер"/>
+    <string id="CPONpX33" text="Змовницький командир"/>
+    <string id="CsHLuOEl" text="Змовницький майстер списа"/>
+    <string id="daOtjNZp" text="Арзагос"/>
+    <string id="dXfXpOX8" text="Змовницький шибайголова"/>
+    <string id="GfHGXdpx" text="Змовницький грабіжник"/>
+    <string id="i8GS9pn9" text="Змовницький воїн-ветеран"/>
+    <string id="IMwAoSax" text="Грабіжник Радагоса"/>
+    <string id="ixCSdUlD" text="Змовницький керн"/>
+    <string id="j5Me8RDp" text="Змовницький вишколений арбалетник"/>
+    <string id="JbDdyuJ1" text="Змовницький керівник каравану"/>
+    <string id="JchFJ884" text="Змовницький обозний"/>
+    <string id="kfhY01a7" text="Воїн старости"/>
+    <string id="KtqB640w" text="Імперський селянин"/>
+    <string id="LKPF1mjo" text="Змовницький загартований війною арбалетник"/>
+    <string id="loRgnHVa" text="Змовницький вишколений мисливець"/>
+    <string id="mau9JLzO" text="Змовницький ватажок мисливців"/>
+    <string id="mBa3kDNF" text="Змовницький бойовий вершник"/>
+    <string id="MrpOJn2h" text="Біженець"/>
+    <string id="NdfXwR79" text="Змовницький зброєносець"/>
+    <string id="No2HgX5E" text="Радагос"/>
+    <string id="O8QblvbQ" text="Тактеос"/>
+    <string id="osbMBjVt" text="Змовницький кінний мисливець"/>
+    <string id="SLxnu4XO" text="Ґалтер"/>
+    <string id="uCmEaWOI" text="Істіана"/>
+    <string id="USA8hlVX" text="Змовницький охоронець"/>
+    <string id="V44d9fIP" text="Терра"/>
+    <string id="VmFyP2Lp" text="Змовницький страж"/>
+    <string id="XbsySjkl" text="Змовницький вишколений списник"/>
+    <string id="XmUZ2QU2" text="Змовницький лицар"/>
+    <string id="Xp88aUTU" text="Змовницький вишколений лучник"/>
+    <string id="Zdqhbpzx" text="Змовницький кінний лучник"/>
+    <string id="ZzIjKqFG" text="Змовницький берсерк"/>
+  </strings>
+</base>

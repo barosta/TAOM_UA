@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_easterling_spear_blade_name" text="Клинок алебарди руна" />
+    <string id="aom_easterling_spear_handle_name" text="Руків'я алебарди руна" />
+    <string id="aom_easterling_sword_blade_name" text="Клинок меча руна" />
+    <string id="aom_easterling_sword_guard_name" text="Гарда меча руна" />
+    <string id="aom_easterling_sword_handle_name" text="Руків'я меча руна" />
+    <string id="aom_easterling_sword_pommel_name" text="Руків'я східного меча" />
+    <string id="aom_wm_gondor_spear_blade_name" text="Вістря списа Ґондору B" />
+    <string id="aom_wm_gondor_spear_shaft_name" text="Руків'я ґондорської списи B" />
+    <string id="aom_wm_gondor_sword_a04_blade_name" text="Ґондорський клинок для меча A04" />
+    <string id="aom_wm_gondor_sword_a04_guard_name" text="Ґондорська гарда для меча A04" />
+    <string id="aom_wm_gondor_sword_a04_hilt_name" text="Ґондорське руків'я для меча A04" />
+    <string id="aom_wm_gondor_sword_a04_pommel_name" text="Ґондорська навершниця для меча A04" />
+    <string id="aom_wm_gondor_sword_a05_blade_name" text="Ґондорський клинок для меча A05" />
+    <string id="aom_wm_gondor_sword_a05_guard_name" text="Ґондорська гарда для меча A05" />
+    <string id="aom_wm_gondor_sword_a05_hilt_name" text="Ґондорське руків'я для меча A05" />
+    <string id="aom_wm_gondor_sword_a05_pommel_name" text="Ґондорська навершниця для меча A05" />
+    <string id="aom_wm_gondor_sword_a06_blade_name" text="Ґондорський клинок для меча A06" />
+    <string id="aom_wm_gondor_sword_a06_guard_name" text="Ґондорська гарда для меча A06" />
+    <string id="aom_wm_gondor_sword_a06_hilt_name" text="Ґондорське руків'я для меча A06" />
+    <string id="aom_wm_gondor_sword_a06_pommel_name" text="Ґондорська навершниця для меча A06" />
+    <string id="aom_wm_gondor_sword_a08_blade_name" text="Ґондорський клинок для меча A08" />
+    <string id="aom_wm_gondor_sword_a08_guard_name" text="Ґондорська гарда для меча A08" />
+    <string id="aom_wm_gondor_sword_a08_hilt_name" text="Ґондорське руків'я для меча A08" />
+    <string id="aom_wm_gondor_sword_a08_pommel_name" text="Ґондорська навершниця для меча A08" />
+    <string id="aom_wm_gondor_sword_a09_blade_name" text="Ґондорський клинок для меча A09" />
+    <string id="aom_wm_gondor_sword_a09_guard_name" text="Ґондорська гарда для меча A09" />
+    <string id="aom_wm_gondor_sword_a09_hilt_name" text="Ґондорське руків'я для меча A09" />
+    <string id="aom_wm_gondor_sword_a09_pommel_name" text="Ґондорська навершниця для меча A09" />
+    <string id="aom_wm_gondor_sword_a10_blade_name" text="Ґондорський клинок для меча A10" />
+    <string id="aom_wm_gondor_sword_a10_guard_name" text="Ґондорська гарда для меча A10" />
+    <string id="aom_wm_gondor_sword_a10_hilt_name" text="Руків'я меча Ґондору А10" />
+    <string id="aom_wm_gondor_sword_a10_pommel_name" text="Наконечник меча Ґондору А10" />
+    <string id="aom_wm_lossarnach_1h_axe__blade_name" text="Лезо одноручної сокири Лоссарнаху Ґондору A" />
+    <string id="aom_wm_lossarnach_1h_axe_handle_name" text="Рукоятка ґондорського топірця Лоссарнаха з чорної вільхи А" />
+    <string id="aom_wm_lossarnach_1h_axe_pommel_name" text="Набалдашник ґондорського топірця Лоссарнаха А" />
+    <string id="aom_wm_lossarnach_2h_axe_blade_name" text="Лезо ґондорського топірця Лоссарнаха для двох рук А" />
+    <string id="aom_wm_lossarnach_2h_axe_handle_name" text="Рукоятка дворучного топірця Лоссарнаха А" />
+    <string id="aom_wm_lossarnach_2h_axe_pommel_name" text="Набалдашник дворучного топірця Лоссарнаха" />
+    <string id="aom_wm_rohan_spear_a_blade_name" text="Головка списа Рохану А" />
+    <string id="aom_wm_rohan_spear_a_handle_name" text="Руків'я роганського списа А" />
+    <string id="aom_wm_rohan_spear_b_blade_name" text="Головка списа Рохану Б" />
+    <string id="aom_wm_rohan_spear_b_handle_name" text="Руків'я роганського списа Б" />
+    <string id="aom_wm_rohan_spear_c_blade_name" text="Лезо роганського списа С" />
+    <string id="aom_wm_rohan_spear_c_handle_name" text="Руків'я роганського списа С" />
+    <string id="aom_wm_rohan_spear_d_blade_name" text="Лезо роганського списа D" />
+    <string id="aom_wm_rohan_spear_d_handle_name" text="Руків'я роганського списа D" />
+    <string id="aom_wm_rohan_spear_e_blade_name" text="Лезо роганського списа E" />
+    <string id="aom_wm_rohan_spear_f_blade_name" text="Лезо роганського списа F" />
+    <string id="aom_wm_rohan_spear_f_handle_name" text="Руків'я роганського списа F" />
+    <string id="aom_wm_swan_knight_spear_banner_name" text="Прапор лицаря-лебедя Ґондору A" />
+    <string id="aom_wm_swan_knight_spear_blade_name" text="Лезо списа лицаря-лебедя Ґондору A" />
+    <string id="aom_wm_swan_knight_spear_gondor_banner_name" text="Прапор лицаря Ґондору A" />
+    <string id="aom_wm_swan_knight_spear_handle_name" text="Руків'я списа лицаря-лебедя Ґондору A" />
+    <string id="aom_wm_swan_knight_spear_pg_banner_name" text="Прапор лицаря особистої гвардії Ґондору A" />
+  </strings>
+</base>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="1CCSLaXG" text="{?NOTABLE.GENDER}чесна{?}чесний{\?}"/>
+    <string id="2LhoHBb4" text="{?NOTABLE.GENDER}відсторонена й відлюдна{?}відсторонений і відлюдний{\?}"/>
+    <string id="2oLzxPGu" text="{?NOTABLE.GENDER}агресивна й дуже вимоглива до людей{?}агресивний і дуже вимогливий до людей{\?}"/>
+    <string id="3ojhI49j" text="{?NOTABLE.GENDER}холодна{?}холодний{\?}"/>
+    <string id="4Kb43rdf" text="{?NOTABLE.GENDER}віддана{?}відданий{\?}"/>
+    <string id="52I465OW" text="{?NOTABLE.GENDER}амбітна й маніпулятивна{?}амбітний і маніпулятивний{\?}"/>
+    <string id="5L4ox55u" text="{?NOTABLE.GENDER}Завжди перша ризикує головою заради справи{?}Завжди перший ризикує головою заради справи{\?}"/>
+    <string id="5ogR7oUW" text="{?NOTABLE.GENDER}шляхетна й щедра{?}шляхетний і щедрий{\?}"/>
+    <string id="6okDQlyn" text="{?NOTABLE.GENDER}обачна{?}обачний{\?}"/>
+    <string id="6tOrCXWu" text="Піклується про тих, хто добре послужив {?NOTABLE.GENDER}їй{?}йому{\?}"/>
+    <string id="85SsQ1xA" text="{?NOTABLE.GENDER}негідна довіри{?}негідний довіри{\?}"/>
+    <string id="8aAbnMIo" text="{?NOTABLE.GENDER}відсторонена{?}відсторонений{\?}"/>
+    <string id="8D5Lx2LY" text="{?NOTABLE.GENDER}добросерда{?}добросердий{\?}"/>
+    <string id="9bUlUrVI" text="{?NOTABLE.GENDER}люта й жорстока{?}лютий і жорстокий{\?}"/>
+    <string id="A27HuUiz" text="{?NOTABLE.GENDER}смілива{?}сміливий{\?}"/>
+    <string id="aDkmS7iN" text="з тих, хто діє не думаючи"/>
+    <string id="AgE2Wffg" text="добрий друг, але небезпечний ворог"/>
+    <string id="aLO7V5ZZ" text="{?NOTABLE.GENDER}Вона чесна, цього не заперечиш, але серце в неї кам’яне{?}Він чесний, цього не заперечиш, але серце в нього кам’яне{\?}"/>
+    <string id="bSQF8nac" text="{?NOTABLE.GENDER}амбітна{?}амбітний{\?}"/>
+    <string id="bYa051Bs" text="{?NOTABLE.GENDER}підступна, агресивна й амбітна{?}підступний, агресивний і амбітний{\?}"/>
+    <string id="CaSahkj4" text="{?NOTABLE.GENDER}безчесна в усьому{?}безчесний у всьому{\?}"/>
+    <string id="CUR5ZZtd" text="{?NOTABLE.GENDER}справедлива, але безжальна{?}справедливий, але безжальний{\?}"/>
+    <string id="Dkmja15D" text="Довіри не заслуговує."/>
+    <string id="Dz3kGpkM" text="{?NOTABLE.GENDER}Божевільна, лиха, і краще з нею не знатися{?}Божевільний, лихий, і краще з ним не знатися{\?}"/>
+    <string id="dZ7OtsDv" text="{?NOTABLE.GENDER}обачна, але надійна{?}обачний, але надійний{\?}"/>
+    <string id="etdkWOLn" text="{?NOTABLE.GENDER}підступна{?}підступний{\?}"/>
+    <string id="euinlzab" text="{?NOTABLE.GENDER}несмілива{?}несміливий{\?}"/>
+    <string id="fgkQSbUE" text="не без хитрощів, але із золотим серцем"/>
+    <string id="FNzGHbvb" text="{?NOTABLE.GENDER}схильна до небезпечних нападів люті{?}схильний до небезпечних нападів люті{\?}"/>
+    <string id="GMMg8AwD" text="{?NOTABLE.GENDER}безжальна{?}безжальний{\?}"/>
+    <string id="gZMm5J4u" text="Ніколи не квапиться... Завжди має план"/>
+    <string id="hFtm7jZT" text="{?NOTABLE.GENDER}цілком традиційна{?}цілком традиційний{\?}"/>
+    <string id="HNoD0Xcw" text="{?NOTABLE.GENDER}хоробра, але запальна й незлопам’ятна{?}хоробрий, але запальний і незлопам’ятний{\?}"/>
+    <string id="HTBQ3E3Q" text="{?NOTABLE.GENDER}щедра до друзів{?}щедрий до друзів{\?}"/>
+    <string id="isnEHNXl" text="Відстоює те, у що вірить"/>
+    <string id="jFLPNGdH" text="{?NOTABLE.GENDER}хоробра й чесна{?}хоробрий і чесний{\?}"/>
+    <string id="jqiKsw34" text="{?NOTABLE.GENDER}підступна, але добросерда{?}підступний, але добросердий{\?}"/>
+    <string id="JWTKNySw" text="{?NOTABLE.GENDER}скупа{?}скупий{\?}"/>
+    <string id="KFvms0sR" text="любить іти на виважений ризик"/>
+    <string id="kKFLfWbJ" text="{?NOTABLE.GENDER}моралістична{?}моралістичний{\?}"/>
+    <string id="KxjSILpL" text="з тих, хто користається кожною нагодою"/>
+    <string id="L3b9ZsLs" text="{?NOTABLE.GENDER}марнотратна{?}марнотратний{\?}"/>
+    <string id="LCs7NMyz" text="Ця людина не кидається в небезпеку стрімголов"/>
+    <string id="LfmWyPEk" text="{?NOTABLE.GENDER}традиційна{?}традиційний{\?}"/>
+    <string id="LtBwSe0J" text="{?NOTABLE.GENDER}добра й турботлива — хоча дехто сказав би, що м’якосерда{?}добрий і турботливий — хоча дехто сказав би, що м’якосердий{\?}"/>
+    <string id="mH8FHX9r" text="{?NOTABLE.GENDER}обачна, але небезпечна{?}обачний, але небезпечний{\?}"/>
+    <string id="MoQbaOOk" text="{?NOTABLE.GENDER}жорстока й підступна{?}жорстокий і підступний{\?}"/>
+    <string id="MVnA7tkN" text="{?NOTABLE.GENDER}чесна, гнівлива й жорстока, нездатна ані порушити клятву, ані пробачити образу{?}чесний, гнівливий і жорстокий, нездатний ані порушити клятву, ані пробачити образу{\?}"/>
+    <string id="mWkCWB6j" text="{?NOTABLE.GENDER}добра, але обачна{?}добрий, але обачний{\?}"/>
+    <string id="nnDG8Ryc" text="{?NOTABLE.GENDER}хоробра, але вперта{?}хоробрий, але впертий{\?}"/>
+    <string id="NOEYSbeR" text="{?NOTABLE.GENDER}чесна, але непоступлива й жорстока{?}чесний, але непоступливий і жорстокий{\?}"/>
+    <string id="nYHM3bmc" text="{?NOTABLE.GENDER}хоробра, але милосердна{?}хоробрий, але милосердний{\?}"/>
+    <string id="OuXZbyeS" text="{?NOTABLE.GENDER}уважна, не забуває винагороджувати відданих послідовників{?}уважний, не забуває винагороджувати відданих послідовників{\?}"/>
+    <string id="OwOdbwc5" text="Часом кидається вперед не думаючи"/>
+    <string id="peI78GmJ" text="Навіть не знаю, що й думати про цю людину..."/>
+    <string id="ppTLY8tm" text="{?NOTABLE.GENDER}справедлива й чесна, але невдячна{?}справедливий і чесний, але невдячний{\?}"/>
+    <string id="PW3Ya1AQ" text="{?NOTABLE.GENDER}лиха вдачею{?}лихий вдачею{\?}"/>
+    <string id="Q3TaYO39" text="з тих, хто щосили намагається бути справедливим і чесним"/>
+    <string id="QtcN7aEk" text="{?NOTABLE.GENDER}смілива й амбітна{?}сміливий і амбітний{\?}"/>
+    <string id="qXwYcJHa" text="{?NOTABLE.GENDER}порядна й добра{?}порядний і добрий{\?}"/>
+    <string id="QzNHs8Ch" text="{?NOTABLE.GENDER}палка й хоробра, хоча часом не все як слід обмірковує{?}палкий і хоробрий, хоча часом не все як слід обмірковує{\?}"/>
+    <string id="RaecCLdK" text="{?NOTABLE.GENDER}хоробра й щедра, добра подруга{?}хоробрий і щедрий, добрий друг{\?}"/>
+    <string id="Raq3TcUa" text="{?NOTABLE.GENDER}уважна до інших{?}уважний до інших{\?}"/>
+    <string id="raQIsPly" text="{?NOTABLE.GENDER}поблажлива до ворогів, але бездумна щодо друзів{?}поблажливий до ворогів, але бездумний щодо друзів{\?}"/>
+    <string id="rarG5Bqa" text="{?NOTABLE.GENDER}чуйна{?}чуйний{\?}"/>
+    <string id="S6XcP7Wz" text="Кращого друга не знайти, гіршого ворога теж"/>
+    <string id="tc1PuNa8" text="{?NOTABLE.GENDER}віддана друзям, але водночас жорстока й підступна{?}відданий друзям, але водночас жорстокий і підступний{\?}"/>
+    <string id="TGQD4r5Z" text="{?NOTABLE.GENDER}шляхетна{?}шляхетний{\?}"/>
+    <string id="UoYPTOPV" text="{?NOTABLE.GENDER}підступна, але принаймні не жорстока{?}підступний, але принаймні не жорстокий{\?}"/>
+    <string id="URWSOAfG" text="{?NOTABLE.GENDER}садистка{?}садист{\?}"/>
+    <string id="Vis2eo0Y" text="Жорстокість у {?NOTABLE.GENDER}неї{?}нього{\?} справді є"/>
+    <string id="VnaT2Ipq" text="{?NOTABLE.GENDER}добра{?}добрий{\?}"/>
+    <string id="VujjcI1C" text="Серце в цієї людини добре, цього не заперечиш"/>
+    <string id="WAzdB4DL" text="{?NOTABLE.GENDER}кмітлива й хитрувата{?}кмітливий і хитруватий{\?}"/>
+    <string id="WbyybDP6" text="Не завжди пам’ятає тих, хто добре послужив {?NOTABLE.GENDER}їй{?}йому{\?}"/>
+    <string id="wVfZh5eN" text="{?NOTABLE.GENDER}має лютий і небезпечний норов{?}має лютий і небезпечний норов{\?}"/>
+    <string id="XPU5mqSi" text="{?NOTABLE.GENDER}хитра{?}хитрий{\?}"/>
+    <string id="xSbcea2l" text="{?NOTABLE.GENDER}ненадійна{?}ненадійний{\?}"/>
+    <string id="Y8WpovVO" text="{?NOTABLE.GENDER}порядна, але обачна{?}порядний, але обачний{\?}"/>
+    <string id="YeK2rAWJ" text="{?NOTABLE.GENDER}жорстока{?}жорстокий{\?}"/>
+    <string id="yl2q8dL8" text="{?NOTABLE.GENDER}безжальна{?}безжальний{\?}"/>
+    <string id="Yyw81AGG" text="{?NOTABLE.GENDER}привітна, але схильна до маніпуляцій{?}привітний, але схильний до маніпуляцій{\?}"/>
+    <string id="znOeRtlb" text="{?NOTABLE.GENDER}інтриганка{?}інтриган{\?}"/>
+  </strings>
+</base>

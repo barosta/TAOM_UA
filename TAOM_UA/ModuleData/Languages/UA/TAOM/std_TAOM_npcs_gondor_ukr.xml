@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_gd_arena" text="Борець на арені" />
+    <string id="aom_gd_armed_trader" text="[Ґондор] озброєний торговець" />
+    <string id="aom_gd_armorer" text="Зброяр" />
+    <string id="aom_gd_barber" text="Цирульник" />
+    <string id="aom_gd_beggar" text="Жебрак" />
+    <string id="aom_gd_blacksmith" text="Коваль" />
+    <string id="aom_gd_caravan_guard" text="[Ґондор] караванник з охорони" />
+    <string id="aom_gd_caravan_master" text="[Ґондор] майстер каравану" />
+    <string id="aom_gd_dancer" text="Танцюрист" />
+    <string id="aom_gd_female_beggar" text="Жебрак" />
+    <string id="aom_gd_gamehost" text="Господар гри" />
+    <string id="aom_gd_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_gd_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_gd_guard" text="Вартовий" />
+    <string id="aom_gd_headman_1" text="Заколотний ґондоріанський староста" />
+    <string id="aom_gd_headman_2" text="Консервативний ґондоріанський староста" />
+    <string id="aom_gd_headman_3" text="Підступний ґондоріанський староста" />
+    <string id="aom_gd_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_gd_merchant" text="Торговець" />
+    <string id="aom_gd_musician" text="Музикант" />
+    <string id="aom_gd_notable_0" text="Розсудливий ґондоріанин-купець" />
+    <string id="aom_gd_notable_0b" text="Ґондоріанський виноторговець" />
+    <string id="aom_gd_notable_1" text="Безжальний ґондоріанин-торговець" />
+    <string id="aom_gd_notable_10" text="Знущальний ґондоріанський розбійник" />
+    <string id="aom_gd_notable_11" text="Загрозливий ґондоріанин-виконавець" />
+    <string id="aom_gd_notable_12" text="Хитрий ґондоріанський контрабандист" />
+    <string id="aom_gd_notable_13" text="Похмурий ґондоріанин-інтриган" />
+    <string id="aom_gd_notable_1b" text="Холодний ґондоріанський купець" />
+    <string id="aom_gd_notable_2" text="Ґондоріанин-торговець коштовностями з Мінас-Тіріт" />
+    <string id="aom_gd_notable_21" text="Суворий ґондоріанський землевласник" />
+    <string id="aom_gd_notable_22" text="Приємний старий ґондоріанин" />
+    <string id="aom_gd_notable_2b" text="Мудрий ґондоріанський купець" />
+    <string id="aom_gd_notable_3" text="Самостійний ґондоріанський купець" />
+    <string id="aom_gd_notable_3b" text="Веселий ґондоріанський купець" />
+    <string id="aom_gd_notable_4" text="Кмітливий ґондоріанин-купець" />
+    <string id="aom_gd_notable_4b" text="Підступний ґондоріанський купець" />
+    <string id="aom_gd_notable_5" text="Завзятий ґондоріанський знавець історії" />
+    <string id="aom_gd_notable_6" text="Суворий лорд з Ґондору" />
+    <string id="aom_gd_notable_7" text="Ґондоріанин, що береже традиції" />
+    <string id="aom_gd_notable_8" text="Буркотливий мінас-тірітський майстер" />
+    <string id="aom_gd_notable_9" text="Обдарований ґондоріанин-майстер" />
+    <string id="aom_gd_notable_gl1" text="Захисний ґондоріанський ватажок" />
+    <string id="aom_gd_notable_gl4" text="Безжальний ґондоріанський головоріз" />
+    <string id="aom_gd_practice_1" text="Боєць для тренування" />
+    <string id="aom_gd_practice_2" text="Боєць для тренування" />
+    <string id="aom_gd_practice_3" text="Боєць для тренування" />
+    <string id="aom_gd_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_gd_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_gd_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_gd_shop_worker" text="Працівник крамниці" />
+    <string id="aom_gd_tavern_wench" text="Тавернянка" />
+    <string id="aom_gd_tavernkeeper" text="Господар таверни" />
+    <string id="aom_gd_townsman" text="Міщанин" />
+    <string id="aom_gd_townsman_child" text="Міщанин" />
+    <string id="aom_gd_townsman_infant" text="Міщанин" />
+    <string id="aom_gd_townsman_teen" text="Міщанин" />
+    <string id="aom_gd_townswoman" text="Міщанка" />
+    <string id="aom_gd_townswoman_child" text="Міщанка" />
+    <string id="aom_gd_townswoman_infant" text="Міщанка" />
+    <string id="aom_gd_townswoman_teen" text="Міщанка" />
+    <string id="aom_gd_vet_caravan_guard" text="Ветерани-охоронці каравану з Ґондору" />
+    <string id="aom_gd_village_woman" text="Селючка" />
+    <string id="aom_gd_village_woman_child" text="Дитина села" />
+    <string id="aom_gd_village_woman_teen" text="Підліток із села" />
+    <string id="aom_gd_villager" text="Селянин" />
+    <string id="aom_gd_villager_child" text="Дитина села" />
+    <string id="aom_gd_villager_teen" text="Підліток із села" />
+    <string id="aom_gd_weaponsmith" text="Зброяр" />
+    <string id="aom_gondor_lord_1" text="Сміливий ґондоріанський лорд" />
+    <string id="aom_gondor_lord_2" text="Обережний ґондоріанський лорд" />
+  </strings>
+</base>

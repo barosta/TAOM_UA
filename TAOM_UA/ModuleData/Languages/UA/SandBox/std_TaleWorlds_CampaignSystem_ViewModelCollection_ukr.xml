@@ -1,0 +1,475 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="03G5GPec" text="Власні конвої: {CARAVAN_COUNT}"/>
+    <string id="05fdfc6e238429753ef282f2ce97c1f8" text="Кількість:"/>
+    <string id="08abd5af7774d311cadc3ed900b47754" text="Тип:"/>
+    <string id="0mqdFC2x" text="Зброю викувано!"/>
+    <string id="0Q4Xo2BQ" text="Виберіть очільника нового загону"/>
+    <string id="0rmpC7jf" text="Гарнізон голодує"/>
+    <string id="0TauthlH" text="Ніколи ({PERCENTAGE}%)"/>
+    <string id="0xN2FaYa" text="Доступні поліпшення"/>
+    <string id="13wo3QQB" text="Другорядне"/>
+    <string id="154a34f8caccfc833238cc89d38861e8" text="Потрібно:"/>
+    <string id="1CXlqb2U" text="Оберіть:"/>
+    <string id="1l4kpBDK" text="Не вдалося застосувати зміни"/>
+    <string id="1UbocG5B" text="Зречіться своїх прав і обов’язків щодо цього володіння, повернувши його державі."/>
+    <string id="1xf8rHLH" text="У вас немає полонених, яких можна завербувати."/>
+    <string id="2abtb4xu" text="Незалежний"/>
+    <string id="2ckyCKR7" text="Резерв"/>
+    <string id="2Cq3tViJ" text="Ліміт чисельності воїнів у загоні"/>
+    <string id="2GWR9Cba" text="Вогнище"/>
+    <string id="2Hbr4TEj" text="Назва предмета не може починатися або закінчуватися пробілом."/>
+    <string id="2lFwF07j" text="Змінити назву"/>
+    <string id="2maftPJP" text="Призначити очільником клану та фракції"/>
+    <string id="2nN1QuxZ" text="Це завдання буде провалено, якщо не виконати його за цей час."/>
+    <string id="3025020b83b218707499f0de3135ed0a" text="Маневреність:"/>
+    <string id="305cf7f98458b22e9af72b60a131714f" text="Обладунок коня:"/>
+    <string id="345a87fcc69f626ae3916939ef2fc135" text="Швидкість замаху:"/>
+    <string id="3F0y3ugx" text="Успіх!"/>
+    <string id="3O5eo4Ws" text="Цього героя вже призначено на максимальну дозволену кількість ролей."/>
+    <string id="3sxtCWPe" text="Вихід із королівства"/>
+    <string id="43HYUImy" text="Облога {SETTLEMENT}{.g}"/>
+    <string id="4p0M9T0N" text="У селі не можна призначати членів."/>
+    <string id="4U9EnZt5" text="Критичний успіх!"/>
+    <string id="4uMWNDoi" text="Швидкість уколу"/>
+    <string id="4vPm9bFW" text="Ця пропозиція союзу вже не актуальна."/>
+    <string id="4vZLpzPi" text="+1 відомості / день"/>
+    <string id="4Y8u4JKO" text="Ви не можете покинути королівство, перебуваючи в армії"/>
+    <string id="5dec16fa0be433ade3c4cb0074ef366d" text="Точність:"/>
+    <string id="5dkPxmZG" text="Платня гарнізону"/>
+    <string id="5fa36d2798479803b4518a64beb4d732" text="Довжина зброї:"/>
+    <string id="63Ic1Ahe" text="Вартість: {UPGRADE_COST} (не вистачає коштів)"/>
+    <string id="68IlDbA2" text="Щоб перетворити бандитського воїна на звичайного воїна, вам потрібне вміння {PERK_NAME}."/>
+    <string id="6adabc1f82216992571c3e22abc164d7" text="Ліміт боєприпасів:"/>
+    <string id="6ayEZQE1" text="Спливає через {DAYS} дн."/>
+    <string id="6DuCoCc2" text="Щоб почати розмову, потрібно підтвердити зміни."/>
+    <string id="74dc1908cb0b990e80fb977b5a0ef10d" text="Швидкість:"/>
+    <string id="7dXs9c2b" text="Перевищено морську місткість"/>
+    <string id="7l0LGKRk" text="Дата початку"/>
+    <string id="7tBOCHm6" text="Колір герба:"/>
+    <string id="7tKjfMSb" text="Провулки"/>
+    <string id="84oSzquz" text="Нещодавно втік з полону"/>
+    <string id="88WPmTKH" text="Брати сировину зі складу"/>
+    <string id="8BJDQe6o" text="Полонені, захоплені {FACTION}{.i}"/>
+    <string id="8BlMRMiR" text="Рівень коня"/>
+    <string id="8cad4a279770f269c4bb0dc7a357ee1e" text="Клас:"/>
+    <string id="8d23bRmv" text="Вага на суходолі"/>
+    <string id="8fqFGxD9" text="Натисніть {KEY}, щоб порівняти з {._}{ITEM}{.i}"/>
+    <string id="8Jy9DnKk" text="Прикріплено до {PARTY_NAME}{.g}"/>
+    <string id="8lCWWK9G" text="Ковальські вміння"/>
+    <string id="8N1EdPB3" text="Ви заробите {GOLD}{GOLD_ICON}"/>
+    <string id="8qbkS5D2" text="Перебіг війни"/>
+    <string id="8szijlHj" text="Складність замовлення: {DIFFICULTY}"/>
+    <string id="8xKky9ja" text="Цей предмет не можна продати або викинути"/>
+    <string id="94aHU6nD" text="Будівництво"/>
+    <string id="9FJi2SaE" text="Роль загону"/>
+    <string id="9i0wnjJK" text="Р-II: {BONUS}"/>
+    <string id="9sxECG6e" text="Тип верхової тварини:"/>
+    <string id="9WrJP0hD" text="Перемістити всіх воїнів"/>
+    <string id="a1snO91x" text="Немає відповідних перків/ефектів"/>
+    <string id="a241aacb1780599430c79fd9f667b67f" text="Бойовий дух загону:"/>
+    <string id="a4GDfSel" text="Скинути навчальні підказки"/>
+    <string id="a4oqWgUi" text="Якщо на складі не буде сировини, майстерня купуватиме її на ринку, доки запаси складу не буде поповнено"/>
+    <string id="a5EFOx2U" text="{BLOOD_ICON} Деякі члени перебувають у кровній ворожнечі з {CLAN_NAME}{.i}"/>
+    <string id="a8NoW1Q2" text="Ви впевнені, що хочете скасувати свої зміни?"/>
+    <string id="a8nRxITn" text="У полоні в {._}{PARTY_NAME}{.g}"/>
+    <string id="aAqMSU2d" text="Місткість інвентарю на морі"/>
+    <string id="aFYwbosi" text="Цей герой уже очолює загін."/>
+    <string id="aGJYQOef" text="Показати місце перебування героя на мапі."/>
+    <string id="ahp6nVg0" text="Призначити членів"/>
+    <string id="ANV8UV5f" text="Відкликати цього учасника до свого загону."/>
+    <string id="armorTier" text="Рівень обладунку:"/>
+    <string id="aTdrjrEh" text="{SWING_DAMAGE_FACTOR}"/>
+    <string id="aUq1M6Wa" text="Щоб створити військо, вам потрібно щонайменше два загони"/>
+    <string id="av51ur2M" text="Щоб змінити тип виробництва цієї майстерні, вам потрібно щонайменше {REQUIRED_AMOUNT} динарів."/>
+    <string id="aYm5Ehv1" text="Потрібно вибрати предмет"/>
+    <string id="AZaCxlzZ" text="{BLOOD_ICON} У кровній ворожнечі з {CLAN_NAME}{.i}"/>
+    <string id="b7muQ9mt" text="Ви впевнені, що хочете розірвати свій найманський договір із {KINGDOM_INFORMALNAME}{.i}?"/>
+    <string id="b8CqpGHx" text="Вербувати полонених"/>
+    <string id="bAqDnkaT" text="Швидкість снаряда"/>
+    <string id="BbLTwhsA" text="Дезорганізовано на {REMAINING_TIME}"/>
+    <string id="Bcs9s2tC" text="Клацніть правою кнопкою, щоб вилучити"/>
+    <string id="bd7oAQq6" text="Щодня"/>
+    <string id="bdqzhsnR" text="Дозволити передавати воїнів до гарнізонів"/>
+    <string id="bDwTWrru" text="Без затримки"/>
+    <string id="BEXTcJaS" text="Кінцевий термін"/>
+    <string id="BgqZWbga" text="Знать держави буде незадоволена тим, що ви зреклися своєї присяги. Ви впевнені, що хочете покинути королівство?"/>
+    <string id="BHFxYCpv" text="Ви не можете виконати цю дію, поки загін розпускається"/>
+    <string id="BkDycbdq" text="Помилка під час відображення дерева військ"/>
+    <string id="bPFjmYCI" text="{SHOP_NAME} x {SHOP_DIFFERENCE_COUNT}"/>
+    <string id="BqLsZhhr" text="Виберіть предмет для переробки"/>
+    <string id="btoiLePb" text="{HERO} ({PLACE})"/>
+    <string id="BV5exuPf" text="Вилучити із закладок"/>
+    <string id="C2qpwFq5" text="Власник {SETTLEMENTS}{.g}"/>
+    <string id="c5eYzHaM" text="{DAYS} {?DAY_IS_PLURAL}дн.{?}день{\?} ({PERCENTAGE}%)"/>
+    <string id="c7638a0869219ae845de0f660fd57a9d" text="Урон від тарана:"/>
+    <string id="c9c5dfed2ca6bcb7a73d905004c97b23" text="Шкода:"/>
+    <string id="C9tKA0ul" text="Ім’я персонажа не може бути порожнім"/>
+    <string id="ca8b1e8956057b831dfc665f54bae4b0" text="Керованість:"/>
+    <string id="CaRbMaZY" text="Щоденна платня"/>
+    <string id="cbbUzYX3" text="Складність: {DIFFICULTY}"/>
+    <string id="cblOOivk" text="Вантаж"/>
+    <string id="cBqjZjfJ" text="Місткість інвентарю на суходолі"/>
+    <string id="cD1HTdYJ" text="Розвиток уже триває"/>
+    <string id="cDkHJOkl" text="Щоб бачити подробиці цього поселення, ви маєте бути в межах видимості, ваше королівство має володіти цим поселенням, або в ньому має перебувати член вашого клану."/>
+    <string id="cedvCZ73" text="У {FACTION}{.g} немає міст"/>
+    <string id="CExQ40Ux" text="{PARTY_1S_MEMBERS}"/>
+    <string id="cf61cce254c7dca65be9bebac7fb9bf5" text="Обладунок рук:"/>
+    <string id="CGVK6l8I" text="Переваги чемпіона"/>
+    <string id="CK68QXen" text="У {FACTION}{.g} немає захоплених полонених"/>
+    <string id="Ck9HT8fQ" text="Підсумок"/>
+    <string id="CLvFTdTn" text=" {TOOLTIP_TROOPS} (?)"/>
+    <string id="cnmRwV4s" text="Ліміт боєприпасів"/>
+    <string id="CnsIzaWo" text="Польова битва"/>
+    <string id="CRi905Ao" text="У вашому загоні"/>
+    <string id="cUUI8u2G" text="Витривалість коваля"/>
+    <string id="cZCOa00c" text="Прихильники {SUPPORTER_RANK} ({NUM})"/>
+    <string id="d8jrv3nA" text="Додати в закладки"/>
+    <string id="DAmdTxuC" text="Керування армією"/>
+    <string id="DAYoD0aW" text="Створити загін"/>
+    <string id="dbBAJ8yi" text="Пізніше ви зможете змінити свій прапор і назву клану на екрані клану"/>
+    <string id="DbXZjPdf" text="Ефект прапора:"/>
+    <string id="dD3kRDHi" text="Цей герой утікає від тих, хто тримав його в полоні. Він стане доступним через деякий час."/>
+    <string id="dEMUqz2Y" text="Ця майстерня надсилатиме до вашої скарбниці 20% свого прибутку понад {INITIAL_CAPITAL} капіталу"/>
+    <string id="DKJIp6xG" text="Ефекти"/>
+    <string id="DNq9bdvV" text="{THRUST_DAMAGE_FACTOR}"/>
+    <string id="DNXD37JL" text="Днів до вичерпання запасів їжі в поселенні"/>
+    <string id="dO95yR9b" text="Шкода від уколу"/>
+    <string id="dOa7frHR" text="Показувати лише відкриті частини"/>
+    <string id="DRJOxrRF" text="Воїни в армії"/>
+    <string id="dVqowrRz" text=" - {STAT} {REQUIREMENT}"/>
+    <string id="DWYEZAMC" text="Немає призначеного"/>
+    <string id="dWYm9GsC" text="Потрібно"/>
+    <string id="EeaQQaFU" text="Послаблений ефект у морі"/>
+    <string id="eHVq6yDa" text="Властивості предмета"/>
+    <string id="eIgC6YGp" text="Мита"/>
+    <string id="eIGFuGOx" text="Передати поселення"/>
+    <string id="EkFDvG7z" text="Запаси їжі в поселенні"/>
+    <string id="eoVW9z54" text="Середній бойовий дух"/>
+    <string id="F0a7hyp0" text="Ризик повстання"/>
+    <string id="f2971dc587a9777223ad2d7be236fb05" text="Торгові чутки"/>
+    <string id="f4nc7FfE" text="Поліпшити до {UPGRADE_NAME}"/>
+    <string id="f90A6PGd" text="Союзи"/>
+    <string id="faDegful" text="Вилучити з черги"/>
+    <string id="fgyvzyB5" text="Перевищено місткість на суходолі"/>
+    <string id="fI7a7RoE" text="Місткість інвентарю"/>
+    <string id="FjJi1DJb" text="Цей герой уже входить до іншого загону."/>
+    <string id="flxDkoMh" text="Етап завершено"/>
+    <string id="fpE7BQ7f" text="У вас немає воїнів, яких можна поліпшити."/>
+    <string id="fPoB2u5m" text="Ім’я персонажа має містити від {MIN} до {MAX} символів"/>
+    <string id="fRz2DJf4" text="Створення загону коштуватиме вам {PARTY_COST}{GOLD_ICON}. Ви впевнені?"/>
+    <string id="FYJC7cDD" text="Риси"/>
+    <string id="fz2kQjFS" text="Оберіть культуру свого персонажа:"/>
+    <string id="FzbeSkBb" text="Один із ваших провулків утратив очільника або в ньому бракує воїнів. Його буде покинуто через {DAYS} дн. Якщо хочете його зберегти, можете призначити нового члена клану на екрані клану або прибути до провулка й додати більше воїнів. Усі воїни, що залишаться в провулку, будуть втрачені, коли його буде покинуто."/>
+    <string id="g08mptth" text="Рухається до загону, щоб стати новим очільником"/>
+    <string id="g1op0Thi" text="ВИСАДКА"/>
+    <string id="G2h0V10w" text="Подарувати це поселення клану у вашому королівстві."/>
+    <string id="GCaYjA5W" text="Щоб змінити назву клану, ви маєте бути його очільником."/>
+    <string id="Gd6zuUwh" text="Вільне будівництво"/>
+    <string id="gduqxfck" text="У вас немає всіх потрібних матеріалів!"/>
+    <string id="GP3jpU0X" text="Для кланів найманців вплив періодично перетворюється на динари."/>
+    <string id="GSiE1FPj" text="Призначити членів"/>
+    <string id="gTbE6t9I" text="Не виконано такі вимоги:"/>
+    <string id="gu5xmV0E" text="У цьому місті немає іншої майстерні типу {WORKSHOP_NAME}."/>
+    <string id="gUUnZNGk" text="Рухається до {SETTLEMENT_NAME}{.g}, щоб стати новим намісником"/>
+    <string id="guxNZZWh" text="Вимоги"/>
+    <string id="GwA9oUBC" text="Фокус уміння визначає, з якою швидкістю воно зростає під час практики"/>
+    <string id="gxdqiK8m" text="Призначити як {PARTY_ROLE}"/>
+    <string id="GxzLctcG" text="Сплачується {DENAR}{GOLD_ICON} на день, залишилося {TRIBUTE_PAYMENTS_REMAINING} днів."/>
+    <string id="h0xoKxxo" text="Назва предмета має містити від {MIN} до {MAX} символів."/>
+    <string id="heroRecovering" text="Відновлюється"/>
+    <string id="HfsUngkh" text="Набір зараз вимкнено."/>
+    <string id="HFZdseH9" text="Лише правитель королівства може змінити його назву."/>
+    <string id="HHTQVp52" text="Швидкість лікування героїв"/>
+    <string id="HiJTlBgF" text="Продати майстерню"/>
+    <string id="hn9TPqhK" text="Рівень зброї"/>
+    <string id="hOVPiG3z" text="Нещодавно збунтувалися"/>
+    <string id="hr4MuPnt" text="Потрібні матеріали"/>
+    <string id="hRSezxnT" text="Деякі з ваших воїнів готові до поліпшення."/>
+    <string id="HTtWslIx" text="Запаси їжі на ринку"/>
+    <string id="hwrQqWir" text="Немає вмінь"/>
+    <string id="Hz8XO8wk" text="Намісники не можуть одночасно очолювати рухомий загін і бути намісниками."/>
+    <string id="I2sZ7K28" text="Ви впевнені, що хочете скинути навчальні підказки?"/>
+    <string id="i9OsCshW" text="Це рішення королівства вже не актуальне."/>
+    <string id="idRXFzQ6" text="Уже додано до армії."/>
+    <string id="Iefr8Fra" text="Навчальні підказки скинуто."/>
+    <string id="IgoxNz2H" text="Поліпшити воїнів"/>
+    <string id="IJdjwXvn" text="Поточний рівень:"/>
+    <string id="InqmgBiF" text="Вибраний екіпаж"/>
+    <string id="Ioiqzz4E" text="Щоб підвищити згуртованість, ви маєте бути в армії"/>
+    <string id="IQY9yykn" text="Харчі"/>
+    <string id="IRcy3pWJ" text="Назва не може бути порожньою"/>
+    <string id="iSZTOeYH" text="Немає армії для розпуску."/>
+    <string id="iuKvbKJ7" text="Біжить"/>
+    <string id="iZ3w6opW" text="Згуртованість"/>
+    <string id="j12VrGKz" text="Армія"/>
+    <string id="j3iwQmoA" text="Поточна кількість очок фокусу: {CURRENT_AMOUNT}"/>
+    <string id="j4BdjLYp" text="Почати розмову з цим членом клану."/>
+    <string id="J8ddrAOf" text="Ефекти намісника"/>
+    <string id="j8uZBakZ" text="{PROPERTIES}"/>
+    <string id="jdbT6nc9" text="Кожен прихильник рангу {SUPPORTER_RANK} дає {INFLUENCE_BONUS} щодня."/>
+    <string id="JfmiJEHG" text="Складність кування"/>
+    <string id="JIr3Jc7b" text="Зректися всіх володінь"/>
+    <string id="jmLg6HQh" text="Кількість доступних для відкриття перків."/>
+    <string id="Jq8h4XAg" text="Сплата данини державі {PLAYER_KINGDOM}"/>
+    <string id="jQdBl4hf" text="Намісник"/>
+    <string id="JRKC4ed4" text="Ця майстерня не виробляє вже {DAY} дн., бо на міському ринку бракує сировини."/>
+    <string id="jVLJTuwl" text="Дізнатися більше"/>
+    <string id="JYOcl7Ox" text="Марно!"/>
+    <string id="K87pubLc" text="Параметр &quot;{DEPENDENT_OPTION}&quot; можна ввімкнути, активувавши модуль &quot;{MODULE_NAME}&quot;."/>
+    <string id="kjaACKUq" text="Ця дія коштуватиме {GOLD}{GOLD_ICON}"/>
+    <string id="KjuxDQfn" text="Очільник провулка загинув."/>
+    <string id="kMAQndom" text="Скинути зміни?"/>
+    <string id="knayk28P" text="На суходолі ви рухатиметеся повільніше. Будьте обережні."/>
+    <string id="kqeA8rjL" text="Ви впевнені, що хочете розпустити свою армію?"/>
+    <string id="kQsXUvgO" text="Ви не належите до жодного королівства."/>
+    <string id="KTKBKmvp" text="Множник шкоди від уколу"/>
+    <string id="KTTyBbsp" text="Макс. ОЗ"/>
+    <string id="Kv7bQSkn" text="Дозволити набіги на села"/>
+    <string id="kWVbHPtT" text="Усього"/>
+    <string id="KxLoeSEO" text="Перегрупування"/>
+    <string id="KXQ7Mvec" text="Вибрати головним персонажем"/>
+    <string id="la6R4xaY" text="Перебіг війни ворожої фракції"/>
+    <string id="laznt9ZK" text="Зміна запасів їжі в поселенні"/>
+    <string id="lc9s4rLZ" text="Створити армію"/>
+    <string id="ld0SelSH" text="Для режиму Ironman потрібна принаймні одна доступна комірка збереження."/>
+    <string id="LEiZWuZm" text="{SKILL_NAME}: {SKILL_VALUE}"/>
+    <string id="lhIpaGt9" text="У цьому місті є ще {COUNT} {PLURAL(WORKSHOP_NAME)}."/>
+    <string id="lIGdkJGm" text="Потрібно вибрати менш ніж {NUMBER} {?NUMBER&gt;1}предметів{?}предмет{\?}"/>
+    <string id="LIYoQWOB" text="Додаткова шкода:"/>
+    <string id="lkJfq1ap" text="Ваші поселення залишаться під вашим контролем, але знать зневажатиме цей безчесний вчинок, а королівство оголосить вам війну."/>
+    <string id="LlV29O9B" text="Потрібно вибрати щонайменше {TROOP_COUNT} воїнів"/>
+    <string id="Lm6Mkhru" text="Наслідки"/>
+    <string id="LpsoPtOo" text="Проєкти"/>
+    <string id="lra67ngl" text="{HERO.NAME} вже має максимальну кількість ролей, тому {?HERO.GENDER}її{?}його{\?} буде знято з ролі {OTHER_ROLE}. Усе одно продовжити?"/>
+    <string id="lSnejlxB" text="Зараз ви не можете брати участь у рішеннях королівства."/>
+    <string id="Lt0PzKHN" text="ПОСАДКА"/>
+    <string id="LuC5ZZMu" text="{CRIMINAL_RATING} ({INCREASE}){CRIME_ICON}"/>
+    <string id="LVJKy6a8" text="Для поліпшення цього воїна потрібне вміння {PERK_NAME} ({PERK_SKILL})."/>
+    <string id="LVmkE2Ow" text="Боєготові воїни"/>
+    <string id="lVuGCYPC" text="Ковальство"/>
+    <string id="lxwGbRwu" text="x {SHOP_DIFFERENCE_COUNT}"/>
+    <string id="LxWVtDF0" text="Керувати майстернею"/>
+    <string id="m1Yynagz" text="Сторінка {NUMBER}"/>
+    <string id="MaHMOzL2" text="Культура персонажа"/>
+    <string id="McJjNM50" text="Вартість: {UPGRADE_COST}"/>
+    <string id="mDFhzEMC" text="Макс. ОЗ"/>
+    <string id="mdvnjI72" text="На цьому екрані воїнів не можна поліпшувати."/>
+    <string id="Mfbc4rQR" text="Шкода від тарана"/>
+    <string id="mg7id9om" text="Кількість витратних предметів"/>
+    <string id="mHVmrwRQ" text="Введіть своє ім’я"/>
+    <string id="MkVTRqAw" text="Замовлення ({ORDER_COUNT})"/>
+    <string id="mountTier" text="Рівень верхової тварини:"/>
+    <string id="MT5A04X8" text=" - Тип шкоди від замаху не збігається. Має бути: {TYPE}"/>
+    <string id="myMbtwXi" text="Бонус до бойового духу"/>
+    <string id="N63XYX2r" text="Підтримка"/>
+    <string id="NC9bbrt5" text="Динари наприкінці дня"/>
+    <string id="NcYbdiyT" text="Змінити очільника"/>
+    <string id="NFavDfWG" text="Рештки битви"/>
+    <string id="NHZ1jNIF" text="Не відповідає вимогам"/>
+    <string id="Nkue5MX8" text="Натисніть, щоб змінити стяг свого клану"/>
+    <string id="NkY3Kq9l" text="Назва предмета не може містити спеціальних символів."/>
+    <string id="NLFeyz7m" text="Нещодавно звільнено з полону"/>
+    <string id="nNZ1ZtTE" text="Додати {BOOSTAMOUNT} згуртованості вашій армії"/>
+    <string id="no0chrAH" text="Ця майстерня не працює вже {DAY} дн., бо виробництво не дає прибутку"/>
+    <string id="NVUi4bB9" text="Коли склад буде заповнений, майстерня продаватиме товари на міському ринку"/>
+    <string id="NxEy5Nbt" text="Високий ризик повстання"/>
+    <string id="nYYUQQm0" text="Множник шкоди від замаху"/>
+    <string id="o5G8A8ZH" text="Ваші динари"/>
+    <string id="o79dIa3L" text="Міста {FACTION}{.g}"/>
+    <string id="obmd0SWw" text="Дозволити приєднуватися до інших армій"/>
+    <string id="ocSW4WA2" text="Критична невдача!"/>
+    <string id="ODEnkg0o" text="Сила клану"/>
+    <string id="OGbskMfz" text="Відкриті частини:"/>
+    <string id="oGgjuQav" text="Ця пропозиція вступу у війну вже не актуальна."/>
+    <string id="OhNYkblK" text="Цей герой щойно втік від тих, хто тримав його в полоні, і стане доступним через деякий час."/>
+    <string id="OkWLI5C8" text="Розмір:"/>
+    <string id="oM2Ta1di" text="Натисніть {CONSOLE_KEY_NAME}, щоб скинути камеру"/>
+    <string id="Omjlnsk3" text="{ITEM_NAME} не можна спорядити в цей слот."/>
+    <string id="OMqHwpXF" text="Один із ваших загонів утратив очільника. Його буде розформовано через день. Якщо хочете зберегти цей загін, можете призначити нового члена клану його очільником.{newline}{newline}Призначити нового очільника?"/>
+    <string id="omXaC1am" text="Матеріал"/>
+    <string id="Oo3fkeab" text="Складність:"/>
+    <string id="oofSja21" text="Ім’я персонажа не може починатися або закінчуватися пробілом"/>
+    <string id="OpsiBFCu" text="... і ще {COUNT} інших предметів."/>
+    <string id="opU0Nr2G" text="Прогрес відкриття нової частини."/>
+    <string id="oSfsqBwJ" text="Немає вмінь"/>
+    <string id="OSsSBHKe" text="Запаси їжі в поселенні"/>
+    <string id="OTaPfaJl" text="{PARTY_2S_MEMBERS}"/>
+    <string id="otaUtXMX" text="Щодня +{AMOUNT} до шансу покращити стосунки з впливовими особами."/>
+    <string id="oUhd9YhP" text="{PARTY_LEADERS_FACTION}"/>
+    <string id="OyyJSyIX" text="{FACTION_1} сплачує {DENAR}{GOLD_ICON} данини {FACTION_2}, залишилося {TRIBUTE_PAYMENTS_REMAINING} дн."/>
+    <string id="P0To9aRW" text="Час у дорозі: {TRAVEL_TIME}"/>
+    <string id="P1hk0m4o" text="Ім’я персонажа не може містити спеціальних символів"/>
+    <string id="P5YtNXHR" text="Загін {LEADER.NAME}{.g}"/>
+    <string id="p7raHA9x" text="Очищення"/>
+    <string id="p9wUyxfb" text="Мінімальний екіпаж корабля"/>
+    <string id="Pa4K0Paz" text="Перебіг війни {FACTION1} проти {FACTION2}{.g}"/>
+    <string id="pBVbKYwo" text="Ви втратите контроль над провулком і воїнів у ньому. Ви впевнені?"/>
+    <string id="PcLGc2bM" text="Призначити активним проєктом"/>
+    <string id="pDAuV918" text="Ця майстерня не виробляє вже {DAY} дн. через діяльність повстанців у місті."/>
+    <string id="Pdo7PpS3" text="{TASK_NAME} {CURRENT_PROGRESS}/{TARGET_PROGRESS}"/>
+    <string id="pF0SqQxL" text="Застосувати зміни?"/>
+    <string id="PJZ8QYgA" text="Р-I: {BONUS}"/>
+    <string id="pnFgwLYG" text="Поточна платня"/>
+    <string id="POjDNVW3" text="Кування"/>
+    <string id="PRE5RKpp" text="Перш ніж виконати цю дію, ви маєте відпочити й витратити трохи часу."/>
+    <string id="pRP2sOWP" text="Р-III: {BONUS}"/>
+    <string id="PS02CqPu" text=" {PARTY_MEMBER.LINK} (Здоров’я: {MEMBER_HEALTH}%)"/>
+    <string id="PsMI3Bn5" text="{ITEM_NAME} не можна спорядити з цивільним спорядженням."/>
+    <string id="PTGsYoPc" text="Призначте членів свого клану в {SETTLEMENT_NAME}{.l}"/>
+    <string id="ptTtBHU1" text="Їжа армії"/>
+    <string id="pWyRg13f" text="Торговельні угоди"/>
+    <string id="Q0j1umAt" text="Вимога: {REQUIREMENT_NAME}"/>
+    <string id="q1DVNQS7" text="Під атакою! (Залишилося: {RESPONSE_TIME} дн.)"/>
+    <string id="q1J4a8rr" text="Швидкість навчання"/>
+    <string id="Q1KwpZYu" text="Використання зброї не відповідає вимогам"/>
+    <string id="Q8dhryRX" text="Запаси їжі загонів"/>
+    <string id="qaQqAYGc" text="Рухається до загону {LEADER.NAME}{.g}"/>
+    <string id="QBB0KQ2Z" text="Середній бойовий дух загонів"/>
+    <string id="qBq70qDq" text="Поточний проєкт"/>
+    <string id="qbqimqMb" text="{GOVERNOR.NAME} прямує до {SETTLEMENT_NAME}{.g}, щоб стати його новим намісником"/>
+    <string id="qdoJOH0j" text="Платня загону"/>
+    <string id="qeclv74c" text="Податки"/>
+    <string id="QeToaiLt" text="Шкода від замаху"/>
+    <string id="QFfMd5q3" text="Наступна сторінка"/>
+    <string id="qgK86eSo" text="Перемістити всіх полонених"/>
+    <string id="qKUjgS6r" text="Поселення"/>
+    <string id="QlbkxoSp" text=" {TOOLTIP_TROOPS} ({PARTY_SIZE})"/>
+    <string id="QmfZjCo1" text="Вартість:"/>
+    <string id="QMNWbmao" text="Очистити вибір"/>
+    <string id="QQ03J6sf" text="Назва предмета не може бути порожньою."/>
+    <string id="QSPrSsHv" text="Без сідла!"/>
+    <string id="Qu5clctb" text="Майстерня зазнає збитків. Витрати покриваються з вашої скарбниці, оскільки капітал майстерні менший за {LOWER_THRESHOLD} динарів"/>
+    <string id="qZvNIVGV" text="Зараз у вашому клані немає нікого, хто міг би очолити загін."/>
+    <string id="r0WIRUHo" text="Злочинна репутація"/>
+    <string id="R2AaCaPJ" text="Очікувана зміна"/>
+    <string id="R4rTlKMU" text="Поліпшення воїнів зараз недоступне."/>
+    <string id="Ra17aK4e" text="Поточний капітал"/>
+    <string id="Raa4j4rF" text="Потрібно: {UPGRADE_ITEM}"/>
+    <string id="RClxLG6N" text="Володіння"/>
+    <string id="recruitVerb" text="Вербувати"/>
+    <string id="ReqtAxsC" text="Великі кораблі"/>
+    <string id="RFXFM2Az" text="Досягнуто максимуму ролей"/>
+    <string id="Rkh2k1OA" text="Завершення:"/>
+    <string id="rkubGa4K" text="Ви впевнені, що хочете повернути це поселення своєму королівству?"/>
+    <string id="rOKAvjtT" text="Подарувати поселення"/>
+    <string id="RrY2qMan" text="Ролі в загоні"/>
+    <string id="rsHPaaYZ" text="Щоб підвищити згуртованість, вона має бути нижчою за {MINAMOUNT}"/>
+    <string id="rThSy9ed" text="Потрібно: {UPGRADE_ITEM} (у вас немає)"/>
+    <string id="rUeWBOOi" text="Виберіть предмет для переплавлення"/>
+    <string id="rwKBR4NE" text="Середня кількість днів до вичерпання запасів їжі"/>
+    <string id="s06mScpJ" text="Якщо на складі є товари, їх буде переміщено до вашого загону. Ви впевнені?"/>
+    <string id="S1iS3OYj" text="Для непризначених ролей за замовчуванням призначається очільник загону"/>
+    <string id="saHYZKLt" text="У журналі ще немає доступних предметів"/>
+    <string id="SeXdiWJL" text="Малі кораблі"/>
+    <string id="SFB2uYHa" text="Очільник провулка прямує до провулка. (Залишилося: {LEFT_TIME} год.)"/>
+    <string id="SFebv4hH" text="Додати в чергу"/>
+    <string id="sffGeQ1g" text="Подарувати"/>
+    <string id="sFiU3Ss2" text="Клацніть, щоб скинути камеру"/>
+    <string id="sFseX1Ka" text="Не вдалося застосувати зміни."/>
+    <string id="SK8G9QpE" text="Варт. поліпш."/>
+    <string id="Sls0KQVn" text="Вибори"/>
+    <string id="slzfQzl3" text="Цей герой зник"/>
+    <string id="So8MyZrJ" text="Тільки море"/>
+    <string id="sVZaIPoQ" text="Швидкість замаху"/>
+    <string id="sWWxrafa" text="Поточний ліміт"/>
+    <string id="Syha8biz" text="Замовлення неможливо виконати"/>
+    <string id="SzuCFlNq" text="Предмет не вибрано."/>
+    <string id="T9bndUYP" text="Набіг на {SETTLEMENT}{.a}"/>
+    <string id="ta4R2RR7" text="Основне"/>
+    <string id="tAwRIPiy" text="Вартість будівництва: {COST}"/>
+    <string id="Tc5y7Tgd" text="Вага на морі"/>
+    <string id="TdWQM7QZ" text="Потрібно вибрати менш ніж {TROOP_COUNT} воїнів"/>
+    <string id="TEkWkzbH" text="Власні каравани: {CARAVAN_COUNT}"/>
+    <string id="TeZ3QzN6" text="Додати золото до резерву"/>
+    <string id="tf7301NC" text="Швидкість лікування"/>
+    <string id="TkEibGTE" text="Тільки суходіл"/>
+    <string id="tnbCJyax" text="Деяких ваших полонених можна завербувати."/>
+    <string id="trbPP3ae" text="Немає ефектів"/>
+    <string id="twtbH1zv" text="Кількість"/>
+    <string id="Tx9Mynbt" text=" - Тип шкоди від уколу не збігається. Має бути: {TYPE}"/>
+    <string id="txjiykNa" text="Огляд"/>
+    <string id="tYz4D8Or" text="Полонений"/>
+    <string id="TzLtVzdg" text="Поранені воїни"/>
+    <string id="U3ksQXD3" text="Віддати"/>
+    <string id="udPWHmOm" text="Складність:"/>
+    <string id="UHLcmf9A" text="Ліміт кількості полонених у загоні"/>
+    <string id="uipNpzVw" text="Зараз неможливо розпустити армію."/>
+    <string id="uJro3Bua" text="Понад ліміт"/>
+    <string id="UPpRGWae" text="Отримання данини від держави {PLAYER_KINGDOM}"/>
+    <string id="US7UmBbt" text="Рівень обладунку"/>
+    <string id="UUaW0dba" text="Рухається до {SETTLEMENT_NAME}{.g}"/>
+    <string id="v3OF6vBg" text="Дохід"/>
+    <string id="V4F2jNj7" text="Дозволити морський флот"/>
+    <string id="vdKiLwaf" text="Подорожує"/>
+    <string id="Ve5jkJqf" text="Автопропозиція"/>
+    <string id="VEss9aG5" text="{ITEM_NAME} не можна спорядити з потайним спорядженням."/>
+    <string id="vggt7exj" text="Набір {CURINDEX}/{COUNT}"/>
+    <string id="vIPrZCZ1" text="Ви можете зректися влади на екрані королівства."/>
+    <string id="vLaBJFGy" text=" {PARTY_MEMBER.LINK} ({PARTY_SIZE})"/>
+    <string id="Voa0sinH" text="Потрібно: {NEEDED_EXP_AMOUNT} од. досвіду (у вас {CURRENT_EXP_AMOUNT})"/>
+    <string id="vOojEcIf" text="Ви не можете призначити полоненого учасника новим очільником загону"/>
+    <string id="VSUqbvbE" text="У вас недостатньо золота, щоб створити новий загін."/>
+    <string id="VzCoqt8D" text="Сідло не споряджено. Штраф -10% до швидкості та маневреності верхи."/>
+    <string id="VZjxs5Dt" text="Власник"/>
+    <string id="w0slxNAl" text="Якщо ліміт нижчий за поточну платню, загін не вербуватиме воїнів, доки платня не знизиться до цього ліміту. Якщо ліміт вищий за поточну платню, загін і далі вербуватиме."/>
+    <string id="w1jJqTaJ" text="Визначає, наскільки складно викувати цей виріб. Якщо складність нижча за навичку кування коваля, результат буде щонайменше пристойним; якщо складність вища за навичку кування коваля, буде витрачено більше витривалості, а виріб може вийти поганої якості."/>
+    <string id="w1tgTNvK" text="Місткість корабля для воїнів"/>
+    <string id="W1tsTWZv" text=" {PARTY_MEMBER.LINK} ({MEMBER_HEALTH}%)"/>
+    <string id="W3hmFcfv" text="Покинути провулок"/>
+    <string id="wcSSgFyK" text="Ім’я персонажа не може містити послідовних пробілів"/>
+    <string id="weaponTier" text="Рівень зброї:"/>
+    <string id="wGWYNYYX" text="Цей етап виховання вже не актуальний."/>
+    <string id="WHRq5Dp0" text="Немає ковальських вмінь"/>
+    <string id="Wir2xZIg" text="Ви ще не відкрили деякі з вибраних частин."/>
+    <string id="wMiLUTNY" text="Ви впевнені, що хочете переплавити цю зброю? Вона заблокована в інвентарі."/>
+    <string id="woD234nb" text="Потрібно вибрати більш ніж {NUMBER} {?NUMBER&gt;1}предметів{?}предмет{\?}"/>
+    <string id="wZGj3qO1" text="Виберіть, що кувати"/>
+    <string id="X6eG4Q5V" text="Місткість складу"/>
+    <string id="xaeXEj8J" text="Виберіть персонажа для ковальства"/>
+    <string id="XcIDr42e" text="Середні кораблі"/>
+    <string id="XgkFpSdq" text="Неможливо застосувати зміни. Щоб почати розмову, потрібно скинути зміни."/>
+    <string id="XIioBPi0" text="Без змін"/>
+    <string id="Xmw93W6a" text="Недостатньо впливу"/>
+    <string id="xtlIFKaa" text="Ви впевнені, що хочете покинути королівство?{newline}Якщо так, виберіть, як саме ви хочете його покинути."/>
+    <string id="xtt9Oxer" text="Виробництво"/>
+    <string id="XUtiwiYP" text="Довжина:"/>
+    <string id="xW4BPVLX" text="Історія кування"/>
+    <string id="xwRWjlar" text="Колір тла:"/>
+    <string id="y6qCNFQj" text="Зберігати продукцію на складі"/>
+    <string id="Y7qbwrWE" text="Вміння {HERO_NAME}{.g}"/>
+    <string id="Y8EcVL1c" text="Останнє оновлення"/>
+    <string id="ybLA7ZXp" text="Уже максимум"/>
+    <string id="YJkAqExw" text="Бонус до непомітності:"/>
+    <string id="ysireFjT" text="Продати цю майстерню за {GOLD_AMOUNT}{GOLD_ICON}"/>
+    <string id="YT9giTet" text="Межа навчання"/>
+    <string id="yuxBDKgM" text="Якщо у вас є товари на складі, їх буде втрачено! Ви впевнені?"/>
+    <string id="z2Slmx4N" text="Ще є місце для додаткових воїнів. Бажаєте продовжити?"/>
+    <string id="z3Xg0IaG" text="Замки {FACTION}{.g}"/>
+    <string id="Z4GdqdgV" text="Назва предмета не може містити послідовних пробілів."/>
+    <string id="z8h0BRAb" text="Зберегти всі володіння"/>
+    <string id="zawBaxl5" text="Відстань: {DISTANCE}"/>
+    <string id="zbyqlOX3" text="Призначте членів. Потрібен щонайменше один супутник."/>
+    <string id="ZcybPatO" text="Довжина зброї"/>
+    <string id="zduu7dpz" text="На цьому екрані полонених не можна вербувати."/>
+    <string id="zFDoDbNj" text="Кількість"/>
+    <string id="ZGjnsItg" text="{TOOLTIP_TROOPS} ({PARTY_SIZE}) + ?"/>
+    <string id="zgnEagTJ" text="Зупинено"/>
+    <string id="ZgYAGfbD" text="Місткість наземних військ"/>
+    <string id="ZIn8W5ZG" text="Вартість"/>
+    <string id="ZjaSde0X" text="Власні поселення буде повернено королівству. Це дасть змогу уникнути війни, а знать менше зневажатиме вас за зречення присяги."/>
+    <string id="zlcMGAbn" text="Попередня сторінка"/>
+    <string id="zLFsnaqR" text="Немає намісника"/>
+    <string id="zoX9akov" text="На морі ви рухатиметеся повільніше. Будьте обережні."/>
+    <string id="zrhr4rDA" text="Ви впевнені, що хочете розпустити цю армію? Це призведе до погіршення стосунків."/>
+    <string id="ZU4dlbym" text="Натисніть, щоб змінити коваля"/>
+    <string id="ZUgoQ1Ws" text="Тип коня"/>
+    <string id="zWaVxD6T" text="Швидкість загону"/>
+    <string id="zZlWRZjO" text="Війни"/>
+    <string id="ZZmlYrgL" text="У {FACTION}{.g} немає замків"/>
+  </strings>
+</base>

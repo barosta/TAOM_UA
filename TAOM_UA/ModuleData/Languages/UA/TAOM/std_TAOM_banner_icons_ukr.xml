@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_banner_category_adunaic" text="Адунська мова" />
+    <string id="taom_banner_category_dunedain" text="Дунедайни" />
+    <string id="taom_banner_category_dunlending" text="Дунландець" />
+    <string id="taom_banner_category_dwarven" text="Дворфська мова" />
+    <string id="taom_banner_category_easterling" text="Східняк" />
+    <string id="taom_banner_category_elven" text="Ельфійська мова" />
+    <string id="taom_banner_category_evil" text="Сили зла" />
+    <string id="taom_banner_category_haradrim" text="гарадрими" />
+    <string id="taom_banner_category_misc" text="Різне" />
+    <string id="taom_banner_category_northmen" text="Північні люди" />
+    <string id="taom_banner_category_orcish" text="Оркська мова" />
+  </strings>
+</base>

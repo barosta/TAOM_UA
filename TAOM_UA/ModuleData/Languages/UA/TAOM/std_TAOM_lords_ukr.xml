@@ -1,0 +1,1574 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dead_lord_2_1_name" text="Старий Гальфдан" />
+    <string id="aom_dead_lord_2_2_name" text="Улвгілде" />
+    <string id="aom_dead_lord_3_1_name" text="Німр" />
+    <string id="aom_dead_lord_6_1_name" text="Урхун" />
+    <string id="aom_dead_lord_6_2_name" text="Солун" />
+    <string id="aom_dead_lord_6_3_name" text="Куюґ" />
+    <string id="aom_dead_lord_6_4_name" text="Ундул" />
+    <string id="aom_lord_1_10_name" text="Аранель" />
+    <string id="aom_lord_1_111_name" text="Еларвен" />
+    <string id="aom_lord_1_11_1_name" text="Каліон" />
+    <string id="aom_lord_1_11_2_name" text="Сілвен" />
+    <string id="aom_lord_1_11_3_name" text="Айнараута" />
+    <string id="aom_lord_1_11_4_name" text="Іврініель" />
+    <string id="aom_lord_1_11_5_name" text="Нарніель" />
+    <string id="aom_lord_1_11_name" text="Кір'яндур" />
+    <string id="aom_lord_1_12_name" text="Фіндаріель" />
+    <string id="aom_lord_1_14_name" text="Голос Саурона" />
+    <string id="aom_lord_1_155_name" text="Назґул, Темний маршал" />
+    <string id="aom_lord_1_15_name" text="Король-чаклун Ангмару" />
+    <string id="aom_lord_1_16_name" text="Назґул, Лицар Умбара" />
+    <string id="aom_lord_1_177_name" text="Хорґат" />
+    <string id="aom_lord_1_17_name" text="Саурон" />
+    <string id="aom_lord_1_18_name" text="Морґа" />
+    <string id="aom_lord_1_1_10_name" text="Галдіс Червоний туман" />
+    <string id="aom_lord_1_1_11_name" text="Ирла Ґостпелт" />
+    <string id="aom_lord_1_1_12_name" text="Фрея Клавренд" />
+    <string id="aom_lord_1_1_13_name" text="Ґундрун Залізна лапа" />
+    <string id="aom_lord_1_1_14_name" text="Морґіт" />
+    <string id="aom_lord_1_1_15_name" text="Ельвін Ясний погляд" />
+    <string id="aom_lord_1_1_16_name" text="Бріанна Вінґдарт" />
+    <string id="aom_lord_1_1_17_name" text="Бранок Феатершафт" />
+    <string id="aom_lord_1_1_1_name" text="Елдіт Сіро-кіготь" />
+    <string id="aom_lord_1_1_2_name" text="Сіґґа Вирмбане" />
+    <string id="aom_lord_1_1_3_name" text="Зіґрун Вепровий ікло" />
+    <string id="aom_lord_1_1_4_name" text="Тира Крований бивень" />
+    <string id="aom_lord_1_1_5_name" text="Гільда Кістколомка" />
+    <string id="aom_lord_1_1_6_name" text="Ірса, Зимовий вепр" />
+    <string id="aom_lord_1_1_7_name" text="Фрейдіс Оксмане" />
+    <string id="aom_lord_1_1_8_name" text="Ейра Тіньовий кіготь" />
+    <string id="aom_lord_1_1_9_name" text="Сіфра Кісткохід" />
+    <string id="aom_lord_1_1_name" text="Бренін Вульф, Залізний кулак" />
+    <string id="aom_lord_1_20_name" text="Астрід Ведмежий кіготь" />
+    <string id="aom_lord_1_21_name" text="Фенрік Червоний вовк" />
+    <string id="aom_lord_1_22_name" text="Бджорнрік Стронґарм" />
+    <string id="aom_lord_1_23_name" text="Каладвен" />
+    <string id="aom_lord_1_24_name" text="Амротос" />
+    <string id="aom_lord_1_25_name" text="Елфір" />
+    <string id="aom_lord_1_26_name" text="Гірґон" />
+    <string id="aom_lord_1_27_1_name_bn" text="Нулубет" />
+    <string id="aom_lord_1_27_2_name_bn" text="Аґанузір" />
+    <string id="aom_lord_1_27_3_name_bn" text="Уґруфель" />
+    <string id="aom_lord_1_27_name_bn" text="Уґрухор" />
+    <string id="aom_lord_1_28_name" text="Назґул, Зрадник" />
+    <string id="aom_lord_1_29_name" text="Герумарт" />
+    <string id="aom_lord_1_2_name" text="Фрея Вовча серцевина" />
+    <string id="aom_lord_1_30_1_name" text="Свала Редфанґ" />
+    <string id="aom_lord_1_30_2_name" text="Моґра" />
+    <string id="aom_lord_1_30_3_name" text="Снага" />
+    <string id="aom_lord_1_30_name" text="Ґотмоґ, Ле́йтенант Моргулу" />
+    <string id="aom_lord_1_31_name" text="Зрса Чорний ікло" />
+    <string id="aom_lord_1_32_name" text="Елдра Вепропісня" />
+    <string id="aom_lord_1_33_name" text="Бриґід Виюча" />
+    <string id="aom_lord_1_34_name" text="Фарамір" />
+    <string id="aom_lord_1_35_name" text="Ерхіріон" />
+    <string id="aom_lord_1_36_name" text="Іврініель" />
+    <string id="aom_lord_1_37_name_bn" text="Долґуфель" />
+    <string id="aom_lord_1_38_name" text="Назґул, Безсмертний" />
+    <string id="aom_lord_1_39_name" text="Нактаріл" />
+    <string id="aom_lord_1_3_name" text="Ґорвульф, Вепр" />
+    <string id="aom_lord_1_40_1_name" text="Ліндаріель" />
+    <string id="aom_lord_1_40_2_name" text="Еленіель" />
+    <string id="aom_lord_1_40_name" text="Боргадор" />
+    <string id="aom_lord_1_411_name" text="Ґрімвульф Залізний ікло" />
+    <string id="aom_lord_1_41_name" text="Береґунд Вовкороджений" />
+    <string id="aom_lord_1_422_name" text="Дренгвуль Іронтуск" />
+    <string id="aom_lord_1_42_name" text="Гродгар Залізна Рука" />
+    <string id="aom_lord_1_43_name" text="Ґормунд Оксфланк" />
+    <string id="aom_lord_1_44_name" text="Немос" />
+    <string id="aom_lord_1_45_1_name" text="Беретіель" />
+    <string id="aom_lord_1_45_2_name" text="Калдамір" />
+    <string id="aom_lord_1_45_3_name" text="Руміл" />
+    <string id="aom_lord_1_45_4_name" text="Лорет" />
+    <string id="aom_lord_1_45_5_name" text="Белвен" />
+    <string id="aom_lord_1_45_6_name" text="Брітвен" />
+    <string id="aom_lord_1_45_name" text="Форлонг" />
+    <string id="aom_lord_1_46_1_name" text="Торвен" />
+    <string id="aom_lord_1_46_name" text="Малріор" />
+    <string id="aom_lord_1_47_1_name_bn" text="Зімрабет" />
+    <string id="aom_lord_1_47_2_name_bn" text="Азруфель" />
+    <string id="aom_lord_1_47_3_name_bn" text="Абразін" />
+    <string id="aom_lord_1_47_name_bn" text="Улбар" />
+    <string id="aom_lord_1_48_1_name" text="назґули, Осквернені" />
+    <string id="aom_lord_1_48_2_name" text="назґули, Тінь Північан" />
+    <string id="aom_lord_1_48_3_name" text="назґули, Тінь Умбару" />
+    <string id="aom_lord_1_48_name" text="Хамул Східнолюд" />
+    <string id="aom_lord_1_49_1_name" text="Трістанія" />
+    <string id="aom_lord_1_49_2_name" text="Ґордіана" />
+    <string id="aom_lord_1_49_name" text="Скарнак" />
+    <string id="aom_lord_1_4_name" text="Брунхільда Залізний Кіготь" />
+    <string id="aom_lord_1_50_name" text="Корвін Вороняче Око" />
+    <string id="aom_lord_1_51_name" text="Галдрік Талонстріке" />
+    <string id="aom_lord_1_52_1_name" text="Анаріель" />
+    <string id="aom_lord_1_52_2_name" text="Барандор" />
+    <string id="aom_lord_1_52_3_name" text="Іврініель" />
+    <string id="aom_lord_1_52_4_name" text="Науріель" />
+    <string id="aom_lord_1_52_name" text="Гірлуїн" />
+    <string id="aom_lord_1_53_1_name" text="Каланіель" />
+    <string id="aom_lord_1_53_2_name" text="Кіріондір" />
+    <string id="aom_lord_1_53_3_name" text="Анкаліму" />
+    <string id="aom_lord_1_53_name" text="Анґбор" />
+    <string id="aom_lord_1_54_1_name" text="Консталія" />
+    <string id="aom_lord_1_54_name" text="Шаґрат, Капітан Кіріт-Унґолу" />
+    <string id="aom_lord_1_55_1_name" text="Меґетія" />
+    <string id="aom_lord_1_55_name" text="Матмоґ" />
+    <string id="aom_lord_1_56_1_name" text="Ґвенна" />
+    <string id="aom_lord_1_56_2_name" text="Рустіка" />
+    <string id="aom_lord_1_56_name" text="Тормунд Молотобій" />
+    <string id="aom_lord_1_57_1_name" text="Калатіель" />
+    <string id="aom_lord_1_57_2_name" text="Імлот" />
+    <string id="aom_lord_1_57_name" text="Баранор" />
+    <string id="aom_lord_1_58_name" text="Ґорвін Похмурий" />
+    <string id="aom_lord_1_59_1_name" text="Рондіель" />
+    <string id="aom_lord_1_59_2_name" text="Сілмадор" />
+    <string id="aom_lord_1_59_3_name" text="Ґалінвен" />
+    <string id="aom_lord_1_59_4_name" text="Ґалдіріон" />
+    <string id="aom_lord_1_59_name" text="Рондамір" />
+    <string id="aom_lord_1_5_name" text="Отрік Дикий" />
+    <string id="aom_lord_1_60_1_name" text="Німріель" />
+    <string id="aom_lord_1_60_2_name" text="Орлатіель" />
+    <string id="aom_lord_1_60_3_name" text="Орлендір" />
+    <string id="aom_lord_1_60_name" text="Елдоріон" />
+    <string id="aom_lord_1_62_1_name" text="Ісфін" />
+    <string id="aom_lord_1_62_name" text="Оромар" />
+    <string id="aom_lord_1_63_1_name" text="Валарія" />
+    <string id="aom_lord_1_63_2_name" text="Коматаса" />
+    <string id="aom_lord_1_63_3_name" text="Еліділеа" />
+    <string id="aom_lord_1_63_name" text="Горбаґ, Капітан Мінас-Морґулу" />
+    <string id="aom_lord_1_64_name" text="Тормунд Ґріззлигев" />
+    <string id="aom_lord_1_66_name" text="Талрік Воронячий Клич" />
+    <string id="aom_lord_1_67_name" text="Еорвин Феатерболт" />
+    <string id="aom_lord_1_68_1_name" text="Сілвіна" />
+    <string id="aom_lord_1_68_name" text="Ґортак" />
+    <string id="aom_lord_1_69_1_name" text="Ареліана" />
+    <string id="aom_lord_1_69_2_name" text="Доратіла" />
+    <string id="aom_lord_1_69_name" text="Ґрухаш" />
+    <string id="aom_lord_1_6_name" text="Торвалд Оксгорн" />
+    <string id="aom_lord_1_70_name" text="Вейра Тіньова" />
+    <string id="aom_lord_1_71_1_name" text="Ласвен" />
+    <string id="aom_lord_1_71_name" text="Ґоласґіл" />
+    <string id="aom_lord_1_72_1_name" text="Вівіана" />
+    <string id="aom_lord_1_72_name" text="Болґ" />
+    <string id="aom_lord_1_73_1_name" text="Белвен" />
+    <string id="aom_lord_1_73_name" text="Нармір" />
+    <string id="aom_lord_1_74_1_name" text="Зена" />
+    <string id="aom_lord_1_74_name" text="Бурзнак" />
+    <string id="aom_lord_1_75_name" text="Боромір" />
+    <string id="aom_lord_1_7_name" text="Денетор II" />
+    <string id="aom_lord_1_8_name" text="Гуріонет" />
+    <string id="aom_lord_1_9_1_name" text="Елфір" />
+    <string id="aom_lord_1_9_2_name" text="Ерхіріон" />
+    <string id="aom_lord_1_9_3_name" text="Амротос" />
+    <string id="aom_lord_1_9_4_name" text="Лотіріель" />
+    <string id="aom_lord_1_9_5_name" text="Лотвен" />
+    <string id="aom_lord_1_9_6_name" text="Лотеріель" />
+    <string id="aom_lord_1_9_name" text="Імрагіл" />
+    <string id="aom_lord_2_10_name" text="Сьянна" />
+    <string id="aom_lord_2_111_name" text="Уббе" />
+    <string id="aom_lord_2_11_name" text="Естер" />
+    <string id="aom_lord_2_121_name" text="Инґвар" />
+    <string id="aom_lord_2_12_name" text="Тордіс" />
+    <string id="aom_lord_2_13_1_name" text="Астрід" />
+    <string id="aom_lord_2_13_2_name" text="Гелла" />
+    <string id="aom_lord_2_13_3_name" text="Свангілд" />
+    <string id="aom_lord_2_13_4_name" text="Боділ" />
+    <string id="aom_lord_2_13_name" text="Бринолф" />
+    <string id="aom_lord_2_14_1_name" text="Тілда" />
+    <string id="aom_lord_2_14_2_name" text="Корделія" />
+    <string id="aom_lord_2_14_3_name" text="Амелія" />
+    <string id="aom_lord_2_14_name" text="Реґна" />
+    <string id="aom_lord_2_15_1_name" text="Ліф" />
+    <string id="aom_lord_2_15_2_name" text="Кекілія" />
+    <string id="aom_lord_2_15_3_name" text="Санна" />
+    <string id="aom_lord_2_15_4_name" text="Арнфаст" />
+    <string id="aom_lord_2_15_name" text="Симон" />
+    <string id="aom_lord_2_16_1_name" text="Беата" />
+    <string id="aom_lord_2_16_name" text="Роланд" />
+    <string id="aom_lord_2_17_1_name" text="Аґата" />
+    <string id="aom_lord_2_17_name" text="Максвелл" />
+    <string id="aom_lord_2_18_1_name" text="Карін" />
+    <string id="aom_lord_2_18_name" text="Кеттілмунд" />
+    <string id="aom_lord_2_19_1_name" text="Åсе" />
+    <string id="aom_lord_2_19_name" text="Ґіріон" />
+    <string id="aom_lord_2_1_name" text="Бранд" />
+    <string id="aom_lord_2_20_1_name" text="Ґрете" />
+    <string id="aom_lord_2_20_name" text="Гåкан" />
+    <string id="aom_lord_2_21_1_name" text="Марта" />
+    <string id="aom_lord_2_21_name" text="Джакоб" />
+    <string id="aom_lord_2_22_1_name" text="Раґнфрід" />
+    <string id="aom_lord_2_22_name" text="Голден" />
+    <string id="aom_lord_2_23_1_name" text="Гольмфрід" />
+    <string id="aom_lord_2_23_name" text="Раґнвалд" />
+    <string id="aom_lord_2_24_1_name" text="Екґвин" />
+    <string id="aom_lord_2_24_name" text="Стеврон" />
+    <string id="aom_lord_2_2_name" text="Ерна" />
+    <string id="aom_lord_2_3_name" text="Олаф" />
+    <string id="aom_lord_2_4_1_name" text="Мікла" />
+    <string id="aom_lord_2_4_name" text="Алфрід" />
+    <string id="aom_lord_2_5_name" text="Бальдер" />
+    <string id="aom_lord_2_6_name" text="Сіґрід" />
+    <string id="aom_lord_2_7_1_name" text="Брин" />
+    <string id="aom_lord_2_7_name" text="Бард" />
+    <string id="aom_lord_2_8_name" text="Гджалмар" />
+    <string id="aom_lord_2_9_name" text="Торбджорн" />
+    <string id="aom_lord_3_10_name" text="Аніда" />
+    <string id="aom_lord_3_11_name" text="Арва" />
+    <string id="aom_lord_3_12_name" text="Манан" />
+    <string id="aom_lord_3_13_1_name" text="Сіра" />
+    <string id="aom_lord_3_13_2_name" text="Разана" />
+    <string id="aom_lord_3_13_name" text="Нукар" />
+    <string id="aom_lord_3_14_1_name" text="Сасайта" />
+    <string id="aom_lord_3_14_name" text="Тамза" />
+    <string id="aom_lord_3_15_1_name" text="Шімра" />
+    <string id="aom_lord_3_15_2_name" text="Бушіла" />
+    <string id="aom_lord_3_15_name" text="Ґузід" />
+    <string id="aom_lord_3_16_1_name" text="Фаріна" />
+    <string id="aom_lord_3_16_name" text="Зафар" />
+    <string id="aom_lord_3_17_1_name" text="Шайма" />
+    <string id="aom_lord_3_17_2_name" text="Саніт" />
+    <string id="aom_lord_3_17_name" text="Азрак" />
+    <string id="aom_lord_3_18_1_name" text="Фарзана" />
+    <string id="aom_lord_3_18_2_name" text="Гафіса" />
+    <string id="aom_lord_3_18_3_name" text="Зуад" />
+    <string id="aom_lord_3_18_4_name" text="Джалфар" />
+    <string id="aom_lord_3_18_name" text="Кареем" />
+    <string id="aom_lord_3_19_1_name" text="Салма" />
+    <string id="aom_lord_3_19_2_name" text="Зулайка" />
+    <string id="aom_lord_3_19_3_name" text="Сулгана" />
+    <string id="aom_lord_3_19_name" text="Зулхан" />
+    <string id="aom_lord_3_1_name" text="Хадурак" />
+    <string id="aom_lord_3_20_1_name" text="Джудіра" />
+    <string id="aom_lord_3_20_2_name" text="Азіна" />
+    <string id="aom_lord_3_20_name" text="Каріт" />
+    <string id="aom_lord_3_21_1_name" text="Ашіса" />
+    <string id="aom_lord_3_21_name" text="Ухай" />
+    <string id="aom_lord_3_22_1_name" text="Яміна" />
+    <string id="aom_lord_3_22_2_name" text="Суна" />
+    <string id="aom_lord_3_22_3_name" text="Занува" />
+    <string id="aom_lord_3_22_4_name" text="Гаджара" />
+    <string id="aom_lord_3_22_name" text="Намір" />
+    <string id="aom_lord_3_23_1_name" text="Сукайна" />
+    <string id="aom_lord_3_23_name" text="Кагін" />
+    <string id="aom_lord_3_2_name" text="Халіда" />
+    <string id="aom_lord_3_3_1_name" text="Тарік" />
+    <string id="aom_lord_3_3_name" text="Марзук" />
+    <string id="aom_lord_3_4_name" text="Мараа" />
+    <string id="aom_lord_3_51_name" text="Гакан" />
+    <string id="aom_lord_3_5_name" text="Ахор" />
+    <string id="aom_lord_3_6_name" text="Рума" />
+    <string id="aom_lord_3_7_name" text="Діюл" />
+    <string id="aom_lord_3_8_name" text="Аддас" />
+    <string id="aom_lord_3_9_name" text="Усайр" />
+    <string id="aom_lord_4_10_name" text="Елис" />
+    <string id="aom_lord_4_11_name" text="Лієна" />
+    <string id="aom_lord_4_121_name" text="Ласанд" />
+    <string id="aom_lord_4_12_name" text="Сілвінд" />
+    <string id="aom_lord_4_13_name" text="Ромунд" />
+    <string id="aom_lord_4_141_name" text="Аморкон" />
+    <string id="aom_lord_4_14_name" text="Моркон" />
+    <string id="aom_lord_4_15_name" text="Ердуранд" />
+    <string id="aom_lord_4_16_1_name" text="Мерту Феландінг" />
+    <string id="aom_lord_4_16_2_name" text="Герубранд Феландінг" />
+    <string id="aom_lord_4_16_name" text="Еркенбранд Феландінг" />
+    <string id="aom_lord_4_17_name" text="Елбет" />
+    <string id="aom_lord_4_181_name" text="Артамунд" />
+    <string id="aom_lord_4_18_name" text="Амалґун" />
+    <string id="aom_lord_4_19_name" text="Асела" />
+    <string id="aom_lord_4_1_name" text="Теоден" />
+    <string id="aom_lord_4_20_1_name" text="Інґелтруд" />
+    <string id="aom_lord_4_20_name" text="Вармунд" />
+    <string id="aom_lord_4_21_1_name" text="Зіґеберхт Ордляцинг" />
+    <string id="aom_lord_4_21_2_name" text="Ельфгід Ордляцинг" />
+    <string id="aom_lord_4_21_3_name" text="Ульфейтель Ордляцинг" />
+    <string id="aom_lord_4_21_4_name" text="Еадґіфу Ордляцинг" />
+    <string id="aom_lord_4_21_name" text="Кутрет Ордляцинг" />
+    <string id="aom_lord_4_22_1_name" text="Сунніфа Цельмундінг" />
+    <string id="aom_lord_4_22_name" text="Вульф Цельмундінг" />
+    <string id="aom_lord_4_23_1_name" text="Вулфвинн Маргад" />
+    <string id="aom_lord_4_23_2_name" text="Еледуран Маргад" />
+    <string id="aom_lord_4_23_3_name" text="Еледуран" />
+    <string id="aom_lord_4_23_name" text="Маргат Маргад" />
+    <string id="aom_lord_4_24_1_name" text="Адалтруд" />
+    <string id="aom_lord_4_24_2_name" text="Ґудонгелда" />
+    <string id="aom_lord_4_24_3_name" text="Інґунде" />
+    <string id="aom_lord_4_24_4_name" text="Ірмґард" />
+    <string id="aom_lord_4_24_name" text="Ґріма Ґріммодінг" />
+    <string id="aom_lord_4_25_1_name" text="Бертліана" />
+    <string id="aom_lord_4_25_name" text="Луканд" />
+    <string id="aom_lord_4_26_1_name" text="Рейнґарда" />
+    <string id="aom_lord_4_26_name" text="Перік" />
+    <string id="aom_lord_4_27_1_name" text="Веарбурґ Етеллафінг" />
+    <string id="aom_lord_4_27_2_name" text="Ельстан Етеллафінг" />
+    <string id="aom_lord_4_27_3_name" text="Ельвінн Етеллафінг" />
+    <string id="aom_lord_4_27_4_name" text="Севельд Етеллафінг" />
+    <string id="aom_lord_4_27_name" text="Елле Етеллафінг" />
+    <string id="aom_lord_4_28_1_name" text="Моркар" />
+    <string id="aom_lord_4_28_2_name" text="Гересвіт" />
+    <string id="aom_lord_4_28_3_name" text="Ринелда" />
+    <string id="aom_lord_4_28_name" text="Фастхельм Моркарґас" />
+    <string id="aom_lord_4_29_1_name" text="Октреда Ельфвігінг" />
+    <string id="aom_lord_4_29_2_name" text="Еадвельд Ельфвігінг" />
+    <string id="aom_lord_4_29_name" text="Еадфрід Ельфвігінг" />
+    <string id="aom_lord_4_2_name" text="Елфгілд" />
+    <string id="aom_lord_4_3_1_name" text="Еомер Еофорінг" />
+    <string id="aom_lord_4_3_2_name" text="Еовін Еофорінг" />
+    <string id="aom_lord_4_3_3_name" text="Теодвін Еофорінг" />
+    <string id="aom_lord_4_3_name" text="Алдрік" />
+    <string id="aom_lord_4_4_name" text="Елтілд" />
+    <string id="aom_lord_4_5_name" text="Унтері" />
+    <string id="aom_lord_4_6_1_name" text="Деорвін Ґримінас" />
+    <string id="aom_lord_4_6_2_name" text="Ельфґрім Ґримінас" />
+    <string id="aom_lord_4_6_name" text="Ґрімбольд Ґримінас" />
+    <string id="aom_lord_4_7_name" text="Теодред Еорлінг" />
+    <string id="aom_lord_4_8_name" text="Фурнгард" />
+    <string id="aom_lord_4_9_name" text="Томунд" />
+    <string id="aom_lord_5_10_name" text="Корейн" />
+    <string id="aom_lord_5_11_name" text="Алиннет" />
+    <string id="aom_lord_5_12_name" text="Витуїн" />
+    <string id="aom_lord_5_131_name" text="Рат" />
+    <string id="aom_lord_5_13_1_name" text="Беасаґ" />
+    <string id="aom_lord_5_13_name" text="Муінсер" />
+    <string id="aom_lord_5_14_1_name" text="Еабир" />
+    <string id="aom_lord_5_14_name" text="Луїхан" />
+    <string id="aom_lord_5_15_1_name" text="Флорайд" />
+    <string id="aom_lord_5_15_2_name" text="Бейтрін" />
+    <string id="aom_lord_5_15_3_name" text="Діарбгайн" />
+    <string id="aom_lord_5_15_name" text="Приндор" />
+    <string id="aom_lord_5_16_1_name" text="Ліасін" />
+    <string id="aom_lord_5_16_2_name" text="Ґавен" />
+    <string id="aom_lord_5_16_name" text="Аерон" />
+    <string id="aom_lord_5_17_1_name" text="Бріґан" />
+    <string id="aom_lord_5_17_name" text="Арадвир" />
+    <string id="aom_lord_5_18_1_name" text="Сеонаґ" />
+    <string id="aom_lord_5_18_name" text="Бранок" />
+    <string id="aom_lord_5_19_name" text="Фенаґан" />
+    <string id="aom_lord_5_1_1_name" text="Хазна" />
+    <string id="aom_lord_5_1_name" text="Варґул" />
+    <string id="aom_lord_5_20_name" text="Сіарамус" />
+    <string id="aom_lord_5_21_1_name" text="Беатаґ" />
+    <string id="aom_lord_5_21_2_name" text="Таорсе" />
+    <string id="aom_lord_5_21_name" text="Карфид" />
+    <string id="aom_lord_5_22_name" text="Фіарад" />
+    <string id="aom_lord_5_3_1_name" text="Ранаон" />
+    <string id="aom_lord_5_3_2_name" text="Ладоґуал" />
+    <string id="aom_lord_5_3_name" text="Ерґеон" />
+    <string id="aom_lord_5_4_name" text="Нивін" />
+    <string id="aom_lord_5_5_1_name" text="Ейлід" />
+    <string id="aom_lord_5_5_name" text="Мелідір" />
+    <string id="aom_lord_5_6_name" text="Алкаеа" />
+    <string id="aom_lord_5_7_name" text="Харзул" />
+    <string id="aom_lord_5_8_name" text="Сейн" />
+    <string id="aom_lord_5_91_name" text="Теґан" />
+    <string id="aom_lord_5_9_name" text="Кулгарн" />
+    <string id="aom_lord_6_101_name" text="Болат" />
+    <string id="aom_lord_6_10_name" text="Аліджін" />
+    <string id="aom_lord_6_11_name" text="Яна" />
+    <string id="aom_lord_6_12_name" text="Абаґай" />
+    <string id="aom_lord_6_13_name" text="Борту" />
+    <string id="aom_lord_6_15_1_name" text="Хоріджін" />
+    <string id="aom_lord_6_15_2_name" text="Сехен" />
+    <string id="aom_lord_6_15_name" text="Ораґур" />
+    <string id="aom_lord_6_16_1_name" text="Хамбуї" />
+    <string id="aom_lord_6_16_2_name" text="Унаґен" />
+    <string id="aom_lord_6_16_name" text="Аквот Карміан" />
+    <string id="aom_lord_6_17_1_name" text="Ерґене" />
+    <string id="aom_lord_6_17_2_name" text="Єсум" />
+    <string id="aom_lord_6_17_name" text="Амдур Амдурід" />
+    <string id="aom_lord_6_18_1_name" text="Тілун" />
+    <string id="aom_lord_6_18_2_name" text="Хаґун" />
+    <string id="aom_lord_6_18_name" text="Луткан Хундолар" />
+    <string id="aom_lord_6_19_1_name" text="Сохатай" />
+    <string id="aom_lord_6_19_2_name" text="Корте" />
+    <string id="aom_lord_6_19_name" text="Вахералтан Хундолар" />
+    <string id="aom_lord_6_1_name" text="Жамік Жаміан" />
+    <string id="aom_lord_6_20_1_name" text="Джіґур" />
+    <string id="aom_lord_6_20_name" text="Хурубра Машакіан" />
+    <string id="aom_lord_6_21_1_name" text="Есахей" />
+    <string id="aom_lord_6_21_name" text="Моллук Іллнорія" />
+    <string id="aom_lord_6_22_1_name" text="Еселен" />
+    <string id="aom_lord_6_22_name" text="Шахал II Шахаліан" />
+    <string id="aom_lord_6_23_1_name" text="Борлах Гуз" />
+    <string id="aom_lord_6_23_2_name" text="Армаґа Гуз" />
+    <string id="aom_lord_6_23_3_name" text="Бортанд Гуз" />
+    <string id="aom_lord_6_23_4_name" text="Котота Гуз" />
+    <string id="aom_lord_6_23_5_name" text="Улфаст Гуз" />
+    <string id="aom_lord_6_23_6_name" text="Улварт Гуз" />
+    <string id="aom_lord_6_23_7_name" text="Улдор Гуз" />
+    <string id="aom_lord_6_23_8_name" text="Хінуа Гуз" />
+    <string id="aom_lord_6_23_9_name" text="Ґерель Гуз" />
+    <string id="aom_lord_6_23_name" text="Гуз-Марґоз Гуз" />
+    <string id="aom_lord_6_24_1_name" text="Лорґан Адекіґ" />
+    <string id="aom_lord_6_24_2_name" text="Ґоксун Адекіґ" />
+    <string id="aom_lord_6_24_3_name" text="Борі Адекіґ" />
+    <string id="aom_lord_6_24_4_name" text="Хулан Адекіґ" />
+    <string id="aom_lord_6_24_5_name" text="Кустіґ Адекіґ" />
+    <string id="aom_lord_6_24_6_name" text="Юмрук Адекіґ" />
+    <string id="aom_lord_6_24_7_name" text="Адаркідай Адекіґ" />
+    <string id="aom_lord_6_24_8_name" text="Конша Адекіґ" />
+    <string id="aom_lord_6_24_9_name" text="Самґа Адекіґ" />
+    <string id="aom_lord_6_24_name" text="Нікат Адекіґ" />
+    <string id="aom_lord_6_25_1_name" text="Ґанбаатар Кілзерон" />
+    <string id="aom_lord_6_25_2_name" text="Сарнай Кілзерон" />
+    <string id="aom_lord_6_25_3_name" text="Ґантулґа Кілзерон" />
+    <string id="aom_lord_6_25_4_name" text="Сертак Кілзерон" />
+    <string id="aom_lord_6_25_5_name" text="Кхенбіш Цілзерон" />
+    <string id="aom_lord_6_25_6_name" text="Муунохой Кілзерон" />
+    <string id="aom_lord_6_25_7_name" text="Субетай Кілзерон" />
+    <string id="aom_lord_6_25_8_name" text="Суна Кілзерон" />
+    <string id="aom_lord_6_25_9_name" text="Цецеґ Кілзерон" />
+    <string id="aom_lord_6_25_name" text="Етакалі Кілзерон" />
+    <string id="aom_lord_6_26_1_name" text="Джелме Калкіан" />
+    <string id="aom_lord_6_26_2_name" text="Туя Калкіан" />
+    <string id="aom_lord_6_26_3_name" text="Бороґул Калкіан" />
+    <string id="aom_lord_6_26_4_name" text="Єсуґен Калкіан" />
+    <string id="aom_lord_6_26_5_name" text="Мухалі Калкіан" />
+    <string id="aom_lord_6_26_6_name" text="Хілаун Калкіан" />
+    <string id="aom_lord_6_26_7_name" text="Берке Калкіан" />
+    <string id="aom_lord_6_26_8_name" text="Йосма Калкіан" />
+    <string id="aom_lord_6_26_9_name" text="Айґіарн Калкіан" />
+    <string id="aom_lord_6_26_name" text="Леордінот Калкіан" />
+    <string id="aom_lord_6_27_1_name" text="Токто Зоріан" />
+    <string id="aom_lord_6_27_2_name" text="Алаґ Зоріан" />
+    <string id="aom_lord_6_27_3_name" text="Арґун Зоріан" />
+    <string id="aom_lord_6_27_4_name" text="Алакай Зоріан" />
+    <string id="aom_lord_6_27_5_name" text="Байдар Зоріан" />
+    <string id="aom_lord_6_27_6_name" text="Кадан Зоріан" />
+    <string id="aom_lord_6_27_7_name" text="Орда Зоріан" />
+    <string id="aom_lord_6_27_8_name" text="Алтані Зоріан" />
+    <string id="aom_lord_6_27_9_name" text="Баялун Зоріан" />
+    <string id="aom_lord_6_27_name" text="Нейда Зоріан" />
+    <string id="aom_lord_6_28_1_name" text="Сартак Мітрунтай" />
+    <string id="aom_lord_6_28_2_name" text="Борте Мітрунтай" />
+    <string id="aom_lord_6_28_3_name" text="Ноґай Мітрунтай" />
+    <string id="aom_lord_6_28_4_name" text="Булґан Мітрунтай" />
+    <string id="aom_lord_6_28_5_name" text="Тамір Мітрунтай" />
+    <string id="aom_lord_6_28_6_name" text="Отґон Мітрунтай" />
+    <string id="aom_lord_6_28_7_name" text="Темур Мітрунтай" />
+    <string id="aom_lord_6_28_8_name" text="Хімеґ Мітрунтай" />
+    <string id="aom_lord_6_28_9_name" text="Доквз Мітрунтай" />
+    <string id="aom_lord_6_28_name" text="Тулрок Мітрунтай" />
+    <string id="aom_lord_6_29_1_name" text="Ахік Вазевіан" />
+    <string id="aom_lord_6_29_2_name" text="Енхтуя Вазевіан" />
+    <string id="aom_lord_6_29_3_name" text="Квтлуґ Вазевіан" />
+    <string id="aom_lord_6_29_4_name" text="Оюун Вазевіан" />
+    <string id="aom_lord_6_29_5_name" text="Веткар Вазевіан" />
+    <string id="aom_lord_6_29_6_name" text="Аурзан Вазевіан" />
+    <string id="aom_lord_6_29_7_name" text="Хорлуґ Вазевіан" />
+    <string id="aom_lord_6_29_8_name" text="Саранґерель Вазевіан" />
+    <string id="aom_lord_6_29_9_name" text="Целмеґ Вазевіан" />
+    <string id="aom_lord_6_29_name" text="Юрзал Вазевіан" />
+    <string id="aom_lord_6_2_name" text="Мараія" />
+    <string id="aom_lord_6_30_1_name" text="Саґгост Бозорґаніт" />
+    <string id="aom_lord_6_30_2_name" text="Удвал Бозорґаніт" />
+    <string id="aom_lord_6_30_3_name" text="Дуркан Бозорґаніт" />
+    <string id="aom_lord_6_30_4_name" text="Зая Бозорґаніт" />
+    <string id="aom_lord_6_30_5_name" text="Маздур Бозорґаніт" />
+    <string id="aom_lord_6_30_6_name" text="Гетул Бозорґаніт" />
+    <string id="aom_lord_6_30_7_name" text="Тауркан Бозорґаніт" />
+    <string id="aom_lord_6_30_8_name" text="Нерґуї Бозорґаніт" />
+    <string id="aom_lord_6_30_9_name" text="Наранґерель Бозорґаніт" />
+    <string id="aom_lord_6_30_name" text="Руразаур Бозорґаніт" />
+    <string id="aom_lord_6_3_name" text="Баґай" />
+    <string id="aom_lord_6_4_name" text="Ґуртілм Салуріан" />
+    <string id="aom_lord_6_51_name" text="Хада" />
+    <string id="aom_lord_6_5_name" text="Ірбо Нікатіан" />
+    <string id="aom_lord_6_6_name" text="Суран" />
+    <string id="aom_lord_6_7_name" text="Хаґан" />
+    <string id="aom_lord_6_81_name" text="Наянтай" />
+    <string id="aom_lord_6_8_name" text="Есур" />
+    <string id="aom_lord_6_9_name" text="Темун" />
+    <string id="aom_lord_A9_c_name" text="Діла" />
+    <string id="aom_lord_A9_l_name" text="Карадан" />
+    <string id="aom_lord_A9_s_name" text="Тіка" />
+    <string id="aom_lord_A9_u_name" text="Кабан" />
+    <string id="aom_lord_AB1_10_name" text="Гурія" />
+    <string id="aom_lord_AB1_1_name" text="Факсар" />
+    <string id="aom_lord_AB1_2_name" text="Карун" />
+    <string id="aom_lord_AB1_3_name" text="Лограс" />
+    <string id="aom_lord_AB1_4_name" text="Міграк" />
+    <string id="aom_lord_AB1_5_name" text="Нузар" />
+    <string id="aom_lord_AB1_6_name" text="Огрмуз" />
+    <string id="aom_lord_AB1_7_name" text="Дурія" />
+    <string id="aom_lord_AB1_8_name" text="Фара" />
+    <string id="aom_lord_AB1_9_name" text="Ґулбагар" />
+    <string id="aom_lord_AB2_10_name" text="Нарґіс" />
+    <string id="aom_lord_AB2_1_name" text="Хошед" />
+    <string id="aom_lord_AB2_2_name" text="Пірун" />
+    <string id="aom_lord_AB2_3_name" text="Рузбе" />
+    <string id="aom_lord_AB2_4_name" text="Сіяк" />
+    <string id="aom_lord_AB2_5_name" text="Тусар" />
+    <string id="aom_lord_AB2_6_name" text="Ардуш" />
+    <string id="aom_lord_AB2_7_name" text="Джагана" />
+    <string id="aom_lord_AB2_8_name" text="Куріна" />
+    <string id="aom_lord_AB2_9_name" text="Мігрі" />
+    <string id="aom_lord_AB3_10_name" text="Турана" />
+    <string id="aom_lord_AB3_1_name" text="Васнар" />
+    <string id="aom_lord_AB3_2_name" text="Багмур" />
+    <string id="aom_lord_AB3_3_name" text="Фаррук" />
+    <string id="aom_lord_AB3_4_name" text="Ґаршуп" />
+    <string id="aom_lord_AB3_5_name" text="Гуман" />
+    <string id="aom_lord_AB3_6_name" text="Ісфанар" />
+    <string id="aom_lord_AB3_7_name" text="Парване" />
+    <string id="aom_lord_AB3_8_name" text="Рушана" />
+    <string id="aom_lord_AB3_9_name" text="Сусан" />
+    <string id="aom_lord_AB4_10_name" text="Абана" />
+    <string id="aom_lord_AB4_1_name" text="Ґоразе" />
+    <string id="aom_lord_AB4_2_name" text="Кураш" />
+    <string id="aom_lord_AB4_3_name" text="Маздук" />
+    <string id="aom_lord_AB4_4_name" text="Нарсе" />
+    <string id="aom_lord_AB4_5_name" text="Ородун" />
+    <string id="aom_lord_AB4_6_name" text="Пакур" />
+    <string id="aom_lord_AB4_7_name" text="Віда" />
+    <string id="aom_lord_AB4_8_name" text="Ялда" />
+    <string id="aom_lord_AB4_9_name" text="Зулейха" />
+    <string id="aom_lord_AB5_10_name" text="Фарзане" />
+    <string id="aom_lord_AB5_1_name" text="Азадан" />
+    <string id="aom_lord_AB5_2_name" text="Рашнур" />
+    <string id="aom_lord_AB5_3_name" text="Шагрум" />
+    <string id="aom_lord_AB5_4_name" text="Тірдун" />
+    <string id="aom_lord_AB5_5_name" text="Волоґар" />
+    <string id="aom_lord_AB5_6_name" text="Замусп" />
+    <string id="aom_lord_AB5_7_name" text="Банін" />
+    <string id="aom_lord_AB5_8_name" text="Хагра" />
+    <string id="aom_lord_AB5_9_name" text="Делкаш" />
+    <string id="aom_lord_AB6_10_name" text="Кулсум" />
+    <string id="aom_lord_AB6_1_name" text="Арташ" />
+    <string id="aom_lord_AB6_2_name" text="Азарун" />
+    <string id="aom_lord_AB6_3_name" text="Борзуй" />
+    <string id="aom_lord_AB6_4_name" text="Дануш" />
+    <string id="aom_lord_AB6_5_name" text="Фаругар" />
+    <string id="aom_lord_AB6_6_name" text="Ґударз" />
+    <string id="aom_lord_AB6_7_name" text="Ґугара" />
+    <string id="aom_lord_AB6_8_name" text="Гума" />
+    <string id="aom_lord_AB6_9_name" text="Джасмуна" />
+    <string id="aom_lord_AB7_10_name" text="Рушан" />
+    <string id="aom_lord_AB7_1_name" text="Ардах" />
+    <string id="aom_lord_AB7_2_name" text="Гутан" />
+    <string id="aom_lord_AB7_3_name" text="Куграм" />
+    <string id="aom_lord_AB7_4_name" text="Магуз" />
+    <string id="aom_lord_AB7_5_name" text="Настур" />
+    <string id="aom_lord_AB7_6_name" text="Пулванд" />
+    <string id="aom_lord_AB7_7_name" text="Мегрі" />
+    <string id="aom_lord_AB7_8_name" text="Насрін" />
+    <string id="aom_lord_AB7_9_name" text="Парміда" />
+    <string id="aom_lord_AB8_10_name" text="Яра" />
+    <string id="aom_lord_AB8_1_name" text="Тірда" />
+    <string id="aom_lord_AB8_2_name" text="Саве" />
+    <string id="aom_lord_AB8_3_name" text="Тумар" />
+    <string id="aom_lord_AB8_4_name" text="Варазун" />
+    <string id="aom_lord_AB8_5_name" text="Занґур" />
+    <string id="aom_lord_AB8_6_name" text="Аспур" />
+    <string id="aom_lord_AB8_7_name" text="Сагара" />
+    <string id="aom_lord_AB8_8_name" text="Туба" />
+    <string id="aom_lord_AB8_9_name" text="Жале" />
+    <string id="aom_lord_AN1_1_name" text="Аранарт" />
+    <string id="aom_lord_AN1_2_name" text="Аранбор" />
+    <string id="aom_lord_AN1_3_name" text="Келеблот" />
+    <string id="aom_lord_AN1_4_name" text="Палурієн" />
+    <string id="aom_lord_AN2_1_name" text="Елухіл" />
+    <string id="aom_lord_AN2_2_name" text="Андунар" />
+    <string id="aom_lord_AN2_3_name" text="Серінде" />
+    <string id="aom_lord_AN2_4_name" text="Борвен" />
+    <string id="aom_lord_AN3_1_name" text="Лауренділ" />
+    <string id="aom_lord_AN3_2_name" text="Кастаріон" />
+    <string id="aom_lord_AN3_3_name" text="Мір'яїель" />
+    <string id="aom_lord_AN3_4_name" text="Ліндоріє" />
+    <string id="aom_lord_AN4_1_name" text="Белеґар" />
+    <string id="aom_lord_AN4_2_name" text="Телеммайте" />
+    <string id="aom_lord_AN4_3_name" text="Лорвенд" />
+    <string id="aom_lord_AN4_4_name" text="Варділме" />
+    <string id="aom_lord_AN5_1_name" text="Естелмо" />
+    <string id="aom_lord_AN5_2_name" text="Гермакіл" />
+    <string id="aom_lord_AN5_3_name" text="Ноліель" />
+    <string id="aom_lord_AN5_4_name" text="Фінвайн" />
+    <string id="aom_lord_AND1_1_name" text="Теодеміро" />
+    <string id="aom_lord_AND1_2_name" text="Валдано" />
+    <string id="aom_lord_AND1_3_name" text="Адосінда" />
+    <string id="aom_lord_AND1_4_name" text="Рікіберґа" />
+    <string id="aom_lord_AND2_1_name" text="Амброз" />
+    <string id="aom_lord_AND2_2_name" text="Аріас" />
+    <string id="aom_lord_AND2_3_name" text="Монніадомна" />
+    <string id="aom_lord_AND2_4_name" text="Інґундіс" />
+    <string id="aom_lord_AND3_1_name" text="Оппас" />
+    <string id="aom_lord_AND3_2_name" text="Аоріхо" />
+    <string id="aom_lord_AND3_3_name" text="Сісенанда" />
+    <string id="aom_lord_AND3_4_name" text="Ґуділона" />
+    <string id="aom_lord_AV1_1_name" text="Ґрімбеорн" />
+    <string id="aom_lord_AV1_2_name" text="Олбеорн" />
+    <string id="aom_lord_AV1_3_name" text="Ерменеберґа" />
+    <string id="aom_lord_AV1_4_name" text="Вініділда" />
+    <string id="aom_lord_AV2_1_name" text="Еґіко" />
+    <string id="aom_lord_AV2_2_name" text="Атанаґілдо" />
+    <string id="aom_lord_AV2_3_name" text="Арґіло" />
+    <string id="aom_lord_AV2_4_name" text="Сібілія" />
+    <string id="aom_lord_AV3_1_name" text="Балехо" />
+    <string id="aom_lord_AV3_2_name" text="Діако" />
+    <string id="aom_lord_AV3_3_name" text="Патерна" />
+    <string id="aom_lord_AV3_4_name" text="Елдонза" />
+    <string id="aom_lord_AV4_1_name" text="Мадрубал" />
+    <string id="aom_lord_AV4_2_name" text="Матаґо" />
+    <string id="aom_lord_AV4_3_name" text="Медбеорн" />
+    <string id="aom_lord_AV4_4_name" text="Еґілона" />
+    <string id="aom_lord_B8_c_name" text="Ґуаран" />
+    <string id="aom_lord_B8_l_name" text="Майреас" />
+    <string id="aom_lord_B8_s_name" text="Родарак" />
+    <string id="aom_lord_BC1_1_name" text="Морґруб" />
+    <string id="aom_lord_BC1_2_name" text="Снаґбут" />
+    <string id="aom_lord_BC1_3_name" text="Гракдуш" />
+    <string id="aom_lord_BC1_4_name" text="Болдоґ" />
+    <string id="aom_lord_BC1_5_name" text="Луґбол" />
+    <string id="aom_lord_BC1_6_name" text="Ґріззнак" />
+    <string id="aom_lord_BC1_7_name" text="Ґнарла" />
+    <string id="aom_lord_BC1_8_name" text="Вуґза" />
+    <string id="aom_lord_BC2_1_name" text="Ґріззнак" />
+    <string id="aom_lord_BC2_2_name" text="Фраку" />
+    <string id="aom_lord_BC2_3_name" text="Муґаш" />
+    <string id="aom_lord_BC2_4_name" text="Ґрішнак" />
+    <string id="aom_lord_BC2_5_name" text="Музґаш" />
+    <string id="aom_lord_BC2_6_name" text="Луґдуш" />
+    <string id="aom_lord_BC2_7_name" text="Уршза" />
+    <string id="aom_lord_BC2_8_name" text="Лазґа" />
+    <string id="aom_lord_BC3_1_name" text="Луґдуш" />
+    <string id="aom_lord_BC3_2_name" text="Радбуґ" />
+    <string id="aom_lord_BC3_3_name" text="Ґорбаґ" />
+    <string id="aom_lord_BC3_4_name" text="Шаґрат" />
+    <string id="aom_lord_BC3_5_name" text="Уфтак" />
+    <string id="aom_lord_BC3_6_name" text="Лаґдуф" />
+    <string id="aom_lord_BC3_7_name" text="Улґа" />
+    <string id="aom_lord_BC3_8_name" text="Бракза" />
+    <string id="aom_lord_BC4_1_name" text="Лаґдуф" />
+    <string id="aom_lord_BC4_2_name" text="Оркобал" />
+    <string id="aom_lord_BC4_3_name" text="Язнеґ" />
+    <string id="aom_lord_BC4_4_name" text="Нарзуґ" />
+    <string id="aom_lord_BC4_5_name" text="Ґрухаш" />
+    <string id="aom_lord_BC4_6_name" text="Маугур" />
+    <string id="aom_lord_BC4_7_name" text="Гаґза" />
+    <string id="aom_lord_BC4_8_name" text="Моґра" />
+    <string id="aom_lord_BC5_1_name" text="Маугур" />
+    <string id="aom_lord_BC5_2_name" text="Уґлук" />
+    <string id="aom_lord_BC5_3_name" text="Бурзум" />
+    <string id="aom_lord_BC5_4_name" text="Трокмав" />
+    <string id="aom_lord_BC5_5_name" text="Скарснік" />
+    <string id="aom_lord_BC5_6_name" text="Ґнашрак" />
+    <string id="aom_lord_BC5_7_name" text="Ґралза" />
+    <string id="aom_lord_BC5_8_name" text="Шелза" />
+    <string id="aom_lord_CA1_1_name" text="Остір" />
+    <string id="aom_lord_CA1_2_name" text="Тарвеґіл" />
+    <string id="aom_lord_CA1_3_name" text="Кулурієн" />
+    <string id="aom_lord_CA1_4_name" text="Нунет" />
+    <string id="aom_lord_CA2_1_name" text="Алдамір" />
+    <string id="aom_lord_CA2_2_name" text="Мірендар" />
+    <string id="aom_lord_CA2_3_name" text="Ґваевен" />
+    <string id="aom_lord_CA2_4_name" text="Селервен" />
+    <string id="aom_lord_CA3_1_name" text="Елорн" />
+    <string id="aom_lord_CA3_2_name" text="Телкріст" />
+    <string id="aom_lord_CA3_3_name" text="Лаервен" />
+    <string id="aom_lord_CA3_4_name" text="Файліврін" />
+    <string id="aom_lord_CA4_1_name" text="Маїанділ" />
+    <string id="aom_lord_CA4_2_name" text="Ґвіндор" />
+    <string id="aom_lord_CA4_3_name" text="Гіріл" />
+    <string id="aom_lord_CA4_4_name" text="Келебріндал" />
+    <string id="aom_lord_D10_1_name" text="Вракмуґ" />
+    <string id="aom_lord_D10_2_name" text="Шаґтул" />
+    <string id="aom_lord_D10_3_name" text="Ґурнак" />
+    <string id="aom_lord_D10_4_name" text="Брозаґ" />
+    <string id="aom_lord_D10_5_name" text="Ґазла" />
+    <string id="aom_lord_D10_6_name" text="Узріна" />
+    <string id="aom_lord_D10_7_name" text="Глурза" />
+    <string id="aom_lord_D11_1_name" text="Турзоґ" />
+    <string id="aom_lord_D11_2_name" text="Мокраш" />
+    <string id="aom_lord_D11_3_name" text="Азґурт" />
+    <string id="aom_lord_D11_4_name" text="Гузмоґ" />
+    <string id="aom_lord_D11_5_name" text="Вулна" />
+    <string id="aom_lord_D11_6_name" text="Дразґа" />
+    <string id="aom_lord_D12_1_name" text="Скарвук" />
+    <string id="aom_lord_D12_2_name" text="Луґнар" />
+    <string id="aom_lord_D12_3_name" text="Ворґул" />
+    <string id="aom_lord_D12_4_name" text="Нурґа" />
+    <string id="aom_lord_D12_5_name" text="Скузла" />
+    <string id="aom_lord_D13_1_name" text="Драмтак" />
+    <string id="aom_lord_D13_2_name" text="Ґулбаґ" />
+    <string id="aom_lord_D13_3_name" text="Рукмаш" />
+    <string id="aom_lord_D13_4_name" text="Трозґур" />
+    <string id="aom_lord_D13_5_name" text="Булзаґ" />
+    <string id="aom_lord_D13_6_name" text="Мгарґза" />
+    <string id="aom_lord_D13_7_name" text="Ґулна" />
+    <string id="aom_lord_D13_8_name" text="Разґа" />
+    <string id="aom_lord_D13_9_name" text="Булзна" />
+    <string id="aom_lord_D14_1_name" text="Нурґак" />
+    <string id="aom_lord_D14_2_name" text="Слаґтум" />
+    <string id="aom_lord_D14_3_name" text="Грукдан" />
+    <string id="aom_lord_D14_4_name" text="Мазґут" />
+    <string id="aom_lord_D14_5_name" text="Трозґа" />
+    <string id="aom_lord_D14_6_name" text="Узґла" />
+    <string id="aom_lord_D14_7_name" text="Лукжа" />
+    <string id="aom_lord_D15_1_name" text="Олґур" />
+    <string id="aom_lord_D15_2_name" text="Ґутрак" />
+    <string id="aom_lord_D15_3_name" text="Жаґмор" />
+    <string id="aom_lord_D15_4_name" text="Друбнаш" />
+    <string id="aom_lord_D15_5_name" text="Враґна" />
+    <string id="aom_lord_D15_6_name" text="Дурза" />
+    <string id="aom_lord_D1_10_name" text="Нарша" />
+    <string id="aom_lord_D1_2_name" text="Транґул" />
+    <string id="aom_lord_D1_3_name" text="Морґулаш" />
+    <string id="aom_lord_D1_4_name" text="Дразґор" />
+    <string id="aom_lord_D1_5_name" text="Заркаш" />
+    <string id="aom_lord_D1_6_name" text="Ґорзаґ" />
+    <string id="aom_lord_D1_7_name" text="Ултрак" />
+    <string id="aom_lord_D1_8_name" text="Вортак" />
+    <string id="aom_lord_D1_9_name" text="Трулза" />
+    <string id="aom_lord_D2_10_name" text="Дуржа" />
+    <string id="aom_lord_D2_1_name" text="Нарзуґ" />
+    <string id="aom_lord_D2_2_name" text="Дуркар" />
+    <string id="aom_lord_D2_3_name" text="Трарґол" />
+    <string id="aom_lord_D2_4_name" text="Казраґ" />
+    <string id="aom_lord_D2_5_name" text="Зорґрул" />
+    <string id="aom_lord_D2_6_name" text="Морзаґ" />
+    <string id="aom_lord_D2_7_name" text="Дружак" />
+    <string id="aom_lord_D2_8_name" text="Ґраша" />
+    <string id="aom_lord_D2_9_name" text="Кжа" />
+    <string id="aom_lord_D3_10_name" text="Талка" />
+    <string id="aom_lord_D3_1_name" text="Лорґат" />
+    <string id="aom_lord_D3_2_name" text="Нарґраш" />
+    <string id="aom_lord_D3_3_name" text="Урзок" />
+    <string id="aom_lord_D3_4_name" text="Ворзул" />
+    <string id="aom_lord_D3_5_name" text="Ґралзук" />
+    <string id="aom_lord_D3_6_name" text="Дурморґ" />
+    <string id="aom_lord_D3_7_name" text="Торзаґ" />
+    <string id="aom_lord_D3_8_name" text="Крозар" />
+    <string id="aom_lord_D3_9_name" text="Зарґра" />
+    <string id="aom_lord_D4_10_name" text="Ворзул" />
+    <string id="aom_lord_D4_1_name" text="Урзара" />
+    <string id="aom_lord_D4_2_name" text="Друзнія" />
+    <string id="aom_lord_D4_3_name" text="Ворґрія" />
+    <string id="aom_lord_D4_4_name" text="Трулзія" />
+    <string id="aom_lord_D4_5_name" text="Зулґора" />
+    <string id="aom_lord_D4_6_name" text="Нарзія" />
+    <string id="aom_lord_D4_7_name" text="Казрія" />
+    <string id="aom_lord_D4_8_name" text="Ґралзія" />
+    <string id="aom_lord_D4_9_name" text="Урзок" />
+    <string id="aom_lord_D5_10_name" text="Улзра" />
+    <string id="aom_lord_D5_1_name" text="Трорґаш" />
+    <string id="aom_lord_D5_2_name" text="Ґорваш" />
+    <string id="aom_lord_D5_3_name" text="Нардук" />
+    <string id="aom_lord_D5_4_name" text="Зулґор" />
+    <string id="aom_lord_D5_5_name" text="Дулрук" />
+    <string id="aom_lord_D5_6_name" text="Труґаш" />
+    <string id="aom_lord_D5_7_name" text="Карґул" />
+    <string id="aom_lord_D5_8_name" text="Улзар" />
+    <string id="aom_lord_D5_9_name" text="Морґра" />
+    <string id="aom_lord_D6_10_name" text="Казла" />
+    <string id="aom_lord_D6_1_name" text="Трурґ" />
+    <string id="aom_lord_D6_2_name" text="Зарлуґ" />
+    <string id="aom_lord_D6_3_name" text="Музрак" />
+    <string id="aom_lord_D6_4_name" text="Казнія" />
+    <string id="aom_lord_D6_5_name" text="Лурзія" />
+    <string id="aom_lord_D6_6_name" text="Дурла" />
+    <string id="aom_lord_D6_7_name" text="Ґралнія" />
+    <string id="aom_lord_D6_8_name" text="Талка" />
+    <string id="aom_lord_D6_9_name" text="Ворла" />
+    <string id="aom_lord_D7_10_name" text="Врузґа" />
+    <string id="aom_lord_D7_1_name" text="Луґмор" />
+    <string id="aom_lord_D7_2_name" text="Врукаш" />
+    <string id="aom_lord_D7_3_name" text="Друзґул" />
+    <string id="aom_lord_D7_4_name" text="Троґма" />
+    <string id="aom_lord_D7_5_name" text="Бурзґаш" />
+    <string id="aom_lord_D7_6_name" text="Ґашнак" />
+    <string id="aom_lord_D7_7_name" text="Мвгазґа" />
+    <string id="aom_lord_D7_8_name" text="Скурла" />
+    <string id="aom_lord_D7_9_name" text="Ґурнія" />
+    <string id="aom_lord_D8_1_name" text="Скулґар" />
+    <string id="aom_lord_D8_2_name" text="Морбгул" />
+    <string id="aom_lord_D8_3_name" text="Ргазґар" />
+    <string id="aom_lord_D8_4_name" text="Узґут" />
+    <string id="aom_lord_D8_5_name" text="Маутак" />
+    <string id="aom_lord_D8_6_name" text="Наґза" />
+    <string id="aom_lord_D8_7_name" text="Дурнія" />
+    <string id="aom_lord_D8_8_name" text="Лурґа" />
+    <string id="aom_lord_D8_9_name" text="Тузґа" />
+    <string id="aom_lord_D9_1_name" text="Налтур" />
+    <string id="aom_lord_D9_2_name" text="Ґрішул" />
+    <string id="aom_lord_D9_3_name" text="Глакум" />
+    <string id="aom_lord_D9_4_name" text="Зурґан" />
+    <string id="aom_lord_D9_5_name" text="Дулмаш" />
+    <string id="aom_lord_D9_6_name" text="Морґза" />
+    <string id="aom_lord_D9_7_name" text="Скална" />
+    <string id="aom_lord_D9_8_name" text="Бружа" />
+    <string id="aom_lord_DO1_1_name" text="Гавін" />
+    <string id="aom_lord_DO1_2_name" text="Бладортін" />
+    <string id="aom_lord_DO1_3_name" text="Сісевин" />
+    <string id="aom_lord_DO1_4_name" text="Фреджа" />
+    <string id="aom_lord_DO2_1_name" text="Відумарг" />
+    <string id="aom_lord_DO2_2_name" text="Ґодомар" />
+    <string id="aom_lord_DO2_3_name" text="Аріберґа" />
+    <string id="aom_lord_DO2_4_name" text="Відусінта" />
+    <string id="aom_lord_DO3_1_name" text="Свайн" />
+    <string id="aom_lord_DO3_2_name" text="Гарвард" />
+    <string id="aom_lord_DO3_3_name" text="Торберта" />
+    <string id="aom_lord_DO3_4_name" text="Маргсінта" />
+    <string id="aom_lord_DO4_1_name" text="Рікхар" />
+    <string id="aom_lord_DO4_2_name" text="Талас" />
+    <string id="aom_lord_DO4_3_name" text="Едіт" />
+    <string id="aom_lord_DO4_4_name" text="Аста" />
+    <string id="aom_lord_E1_11_name" text="Тріс" />
+    <string id="aom_lord_E1_1_name" text="Даїн II Залізна Стопа" />
+    <string id="aom_lord_E1_2_name" text="Торін Кам'яний Шлем" />
+    <string id="aom_lord_E1_3_name" text="Діса" />
+    <string id="aom_lord_E1_4_name" text="Найн" />
+    <string id="aom_lord_E1_5_name" text="Дурін" />
+    <string id="aom_lord_E1_6_name" text="Фін" />
+    <string id="aom_lord_E2_11_name" text="Дворін" />
+    <string id="aom_lord_E2_1_name" text="Нат" />
+    <string id="aom_lord_E2_2_name" text="Іріді" />
+    <string id="aom_lord_E2_3_name" text="Руні" />
+    <string id="aom_lord_E2_4_name" text="Ломі" />
+    <string id="aom_lord_E3_11_name" text="Друїн" />
+    <string id="aom_lord_E3_1_name" text="Ґарджан" />
+    <string id="aom_lord_E3_2_name" text="Талфі" />
+    <string id="aom_lord_E3_3_name" text="Імак" />
+    <string id="aom_lord_E3_4_name" text="Нілі" />
+    <string id="aom_lord_E3_5_name" text="Мари" />
+    <string id="aom_lord_E4_11_name" text="Орн" />
+    <string id="aom_lord_E4_1_name" text="Нар" />
+    <string id="aom_lord_E4_2_name" text="Тілі" />
+    <string id="aom_lord_E4_3_name" text="Налі" />
+    <string id="aom_lord_E4_4_name" text="Талі" />
+    <string id="aom_lord_E5_11_name" text="Телор" />
+    <string id="aom_lord_E5_1_name" text="Ґорлі" />
+    <string id="aom_lord_E5_2_name" text="Ґірда" />
+    <string id="aom_lord_E5_3_name" text="Ґайн" />
+    <string id="aom_lord_E5_4_name" text="Фрар" />
+    <string id="aom_lord_E5_5_name" text="Фрерін" />
+    <string id="aom_lord_E6_11_name" text="Тран" />
+    <string id="aom_lord_E6_1_name" text="Флой" />
+    <string id="aom_lord_E6_2_name" text="Дралі" />
+    <string id="aom_lord_E6_3_name" text="Фласі" />
+    <string id="aom_lord_E6_4_name" text="Ідрун" />
+    <string id="aom_lord_E7_11_name" text="Талія" />
+    <string id="aom_lord_E7_1_name" text="Наран" />
+    <string id="aom_lord_EL1_1_name" text="Фарін II" />
+    <string id="aom_lord_EL1_2_name" text="Андварі" />
+    <string id="aom_lord_EL1_3_name" text="Бриндіс" />
+    <string id="aom_lord_EL1_4_name" text="Ґерда" />
+    <string id="aom_lord_EL2_1_name" text="Фджалар" />
+    <string id="aom_lord_EL2_2_name" text="Фрості" />
+    <string id="aom_lord_EL2_3_name" text="Гліф" />
+    <string id="aom_lord_EL2_4_name" text="Сіґрун" />
+    <string id="aom_lord_EL3_1_name" text="Ґіннар" />
+    <string id="aom_lord_EL3_2_name" text="Гепті" />
+    <string id="aom_lord_EL3_3_name" text="Аста" />
+    <string id="aom_lord_EL3_4_name" text="Ведіс" />
+    <string id="aom_lord_EL4_1_name" text="Скірфір" />
+    <string id="aom_lord_EL4_2_name" text="Вірфір" />
+    <string id="aom_lord_EL4_3_name" text="Раґна" />
+    <string id="aom_lord_EL4_4_name" text="Гердіс" />
+    <string id="aom_lord_EW_10_name" text="Уїнілме" />
+    <string id="aom_lord_EW_11_name" text="Елдакар" />
+    <string id="aom_lord_EW_12_name" text="Мельянна" />
+    <string id="aom_lord_EW_13_name" text="Істіон" />
+    <string id="aom_lord_EW_14_1_name" text="Сілмаріель" />
+    <string id="aom_lord_EW_14_2_name" text="Німетіл" />
+    <string id="aom_lord_EW_14_3_name" text="Румен" />
+    <string id="aom_lord_EW_14_name" text="Ворондір" />
+    <string id="aom_lord_EW_15_name" text="Морвен" />
+    <string id="aom_lord_EW_16_name" text="Саенес" />
+    <string id="aom_lord_EW_17_name" text="Естелієн" />
+    <string id="aom_lord_EW_18_name" text="Філіґод" />
+    <string id="aom_lord_EW_19_name" text="Фаландур" />
+    <string id="aom_lord_EW_1_1_name" text="Кіріель" />
+    <string id="aom_lord_EW_1_2_name" text="Пеламір" />
+    <string id="aom_lord_EW_1_3_name" text="Дорвен" />
+    <string id="aom_lord_EW_1_4_name" text="Сарніон" />
+    <string id="aom_lord_EW_1_name" text="Амандір" />
+    <string id="aom_lord_EW_20_name" text="Балатар" />
+    <string id="aom_lord_EW_21_name" text="Белеґорн" />
+    <string id="aom_lord_EW_22_name" text="Нессаніє" />
+    <string id="aom_lord_EW_23_name" text="Анаратан" />
+    <string id="aom_lord_EW_24_name" text="Белвен" />
+    <string id="aom_lord_EW_25_name" text="Арґелеб" />
+    <string id="aom_lord_EW_26_name" text="Беренор" />
+    <string id="aom_lord_EW_27_name" text="Арніель" />
+    <string id="aom_lord_EW_28_name" text="Емелдір" />
+    <string id="aom_lord_EW_2_name" text="Вірінар" />
+    <string id="aom_lord_EW_3_name" text="Вірінегтар" />
+    <string id="aom_lord_EW_4_name" text="Валандур" />
+    <string id="aom_lord_EW_5_name" text="Валарина" />
+    <string id="aom_lord_EW_6_1_name" text="Фалатвен" />
+    <string id="aom_lord_EW_6_2_name" text="Орвеніель" />
+    <string id="aom_lord_EW_6_3_name" text="Талендір" />
+    <string id="aom_lord_EW_6_name" text="Орондір" />
+    <string id="aom_lord_EW_7_name" text="Дорієн" />
+    <string id="aom_lord_EW_8_name" text="Береґар" />
+    <string id="aom_lord_EW_9_name" text="Тінґол" />
+    <string id="aom_lord_G10_10_name" text="Маґра" />
+    <string id="aom_lord_G10_1_name" text="Бузґра" />
+    <string id="aom_lord_G10_2_name" text="Гракґар" />
+    <string id="aom_lord_G10_3_name" text="Молґор" />
+    <string id="aom_lord_G10_4_name" text="Снаґдуф" />
+    <string id="aom_lord_G10_5_name" text="Врук" />
+    <string id="aom_lord_G10_6_name" text="Друбоґ" />
+    <string id="aom_lord_G10_7_name" text="Зоґра" />
+    <string id="aom_lord_G10_8_name" text="Лахза" />
+    <string id="aom_lord_G10_9_name" text="Урзґа" />
+    <string id="aom_lord_G1_10_name" text="Турка" />
+    <string id="aom_lord_G1_1_name" text="Азґар" />
+    <string id="aom_lord_G1_2_name" text="Дрозмак" />
+    <string id="aom_lord_G1_3_name" text="Карґот" />
+    <string id="aom_lord_G1_4_name" text="Тразак" />
+    <string id="aom_lord_G1_5_name" text="Улґрім" />
+    <string id="aom_lord_G1_6_name" text="Зорґат" />
+    <string id="aom_lord_G1_7_name" text="Ґраґор" />
+    <string id="aom_lord_G1_8_name" text="Дурмаш" />
+    <string id="aom_lord_G1_9_name" text="Ґралза" />
+    <string id="aom_lord_G2_10_name" text="Воржа" />
+    <string id="aom_lord_G2_1_name" text="Ворґот" />
+    <string id="aom_lord_G2_2_name" text="Муґзун" />
+    <string id="aom_lord_G2_3_name" text="Лурзок" />
+    <string id="aom_lord_G2_4_name" text="Зорґа" />
+    <string id="aom_lord_G2_5_name" text="Трумак" />
+    <string id="aom_lord_G2_6_name" text="Нарґот" />
+    <string id="aom_lord_G2_7_name" text="Борзак" />
+    <string id="aom_lord_G2_8_name" text="Друзнар" />
+    <string id="aom_lord_G2_9_name" text="Зулґара" />
+    <string id="aom_lord_G3_10_name" text="Нарґра" />
+    <string id="aom_lord_G3_1_name" text="Краґлот" />
+    <string id="aom_lord_G3_2_name" text="Вурзаґ" />
+    <string id="aom_lord_G3_3_name" text="Нарлоґ" />
+    <string id="aom_lord_G3_4_name" text="Талруґ" />
+    <string id="aom_lord_G3_5_name" text="Урзул" />
+    <string id="aom_lord_G3_6_name" text="Ґралтак" />
+    <string id="aom_lord_G3_7_name" text="Ворґрім" />
+    <string id="aom_lord_G3_8_name" text="Мазкор" />
+    <string id="aom_lord_G3_9_name" text="Дурґа" />
+    <string id="aom_lord_G4_10_name" text="Музра" />
+    <string id="aom_lord_G4_1_name" text="Болґат" />
+    <string id="aom_lord_G4_2_name" text="Луртак" />
+    <string id="aom_lord_G4_3_name" text="Труґол" />
+    <string id="aom_lord_G4_4_name" text="Нарзук" />
+    <string id="aom_lord_G4_5_name" text="Крузнор" />
+    <string id="aom_lord_G4_6_name" text="Тразґул" />
+    <string id="aom_lord_G4_7_name" text="Дурзак" />
+    <string id="aom_lord_G4_8_name" text="Зулґот" />
+    <string id="aom_lord_G4_9_name" text="Трулза" />
+    <string id="aom_lord_G5_10_name" text="Улзара" />
+    <string id="aom_lord_G5_1_name" text="Ворзак" />
+    <string id="aom_lord_G5_2_name" text="Кроґар" />
+    <string id="aom_lord_G5_3_name" text="Трунак" />
+    <string id="aom_lord_G5_4_name" text="Ґразар" />
+    <string id="aom_lord_G5_5_name" text="Нарзоґ" />
+    <string id="aom_lord_G5_6_name" text="Улґрім" />
+    <string id="aom_lord_G5_7_name" text="Вурлак" />
+    <string id="aom_lord_G5_8_name" text="Борзак" />
+    <string id="aom_lord_G5_9_name" text="Кралза" />
+    <string id="aom_lord_G6_10_name" text="Ґааз" />
+    <string id="aom_lord_G6_1_name" text="Ґрок" />
+    <string id="aom_lord_G6_2_name" text="Музґаш" />
+    <string id="aom_lord_G6_3_name" text="Ґорбаґ" />
+    <string id="aom_lord_G6_4_name" text="Шаґрат" />
+    <string id="aom_lord_G6_5_name" text="Уфтак" />
+    <string id="aom_lord_G6_6_name" text="Радбуґ" />
+    <string id="aom_lord_G6_7_name" text="Ґорза" />
+    <string id="aom_lord_G6_8_name" text="Мурза" />
+    <string id="aom_lord_G6_9_name" text="Шелка" />
+    <string id="aom_lord_G7_10_name" text="Скарла" />
+    <string id="aom_lord_G7_1_name" text="Маугур" />
+    <string id="aom_lord_G7_2_name" text="Уґлук" />
+    <string id="aom_lord_G7_3_name" text="Язнеґ" />
+    <string id="aom_lord_G7_4_name" text="Броґґ" />
+    <string id="aom_lord_G7_5_name" text="Дурбуз" />
+    <string id="aom_lord_G7_6_name" text="Гроґ" />
+    <string id="aom_lord_G7_7_name" text="Бракка" />
+    <string id="aom_lord_G7_8_name" text="Уздра" />
+    <string id="aom_lord_G7_9_name" text="Лурґза" />
+    <string id="aom_lord_G8_10_name" text="Друзґа" />
+    <string id="aom_lord_G8_1_name" text="Моґдар" />
+    <string id="aom_lord_G8_2_name" text="Скраат" />
+    <string id="aom_lord_G8_3_name" text="Враску" />
+    <string id="aom_lord_G8_4_name" text="Лаґдуф" />
+    <string id="aom_lord_G8_5_name" text="Музґур" />
+    <string id="aom_lord_G8_6_name" text="Орбуґ" />
+    <string id="aom_lord_G8_7_name" text="Врока" />
+    <string id="aom_lord_G8_8_name" text="Мурґа" />
+    <string id="aom_lord_G8_9_name" text="Троґа" />
+    <string id="aom_lord_G9_10_name" text="Ушка" />
+    <string id="aom_lord_G9_1_name" text="Зоґдуш" />
+    <string id="aom_lord_G9_2_name" text="Караш" />
+    <string id="aom_lord_G9_3_name" text="Душґар" />
+    <string id="aom_lord_G9_4_name" text="Ґрібнак" />
+    <string id="aom_lord_G9_5_name" text="Рухаш" />
+    <string id="aom_lord_G9_6_name" text="Тарґ" />
+    <string id="aom_lord_G9_7_name" text="Назґа" />
+    <string id="aom_lord_G9_8_name" text="Болґа" />
+    <string id="aom_lord_G9_9_name" text="Ґріша" />
+    <string id="aom_lord_GB1_1_name" text="Музґаш" />
+    <string id="aom_lord_GB1_2_name" text="Луґдуш" />
+    <string id="aom_lord_GB1_3_name" text="Радбуґ" />
+    <string id="aom_lord_GB1_4_name" text="Ґорбаґ" />
+    <string id="aom_lord_GB1_5_name" text="Шаґрат" />
+    <string id="aom_lord_GB1_6_name" text="Уфтак" />
+    <string id="aom_lord_GB1_7_name" text="Гаґза" />
+    <string id="aom_lord_GB1_8_name" text="Моґра" />
+    <string id="aom_lord_GB2_1_name" text="Уфтак" />
+    <string id="aom_lord_GB2_2_name" text="Лаґдуф" />
+    <string id="aom_lord_GB2_3_name" text="Оркобал" />
+    <string id="aom_lord_GB2_4_name" text="Язнеґ" />
+    <string id="aom_lord_GB2_5_name" text="Нарзуґ" />
+    <string id="aom_lord_GB2_6_name" text="Ґрухаш" />
+    <string id="aom_lord_GB2_7_name" text="Ґралза" />
+    <string id="aom_lord_GB2_8_name" text="Шелза" />
+    <string id="aom_lord_GB3_1_name" text="Ґрухаш" />
+    <string id="aom_lord_GB3_2_name" text="Маугур" />
+    <string id="aom_lord_GB3_3_name" text="Уґлук" />
+    <string id="aom_lord_GB3_4_name" text="Бурзум" />
+    <string id="aom_lord_GB3_5_name" text="Трокмав" />
+    <string id="aom_lord_GB3_6_name" text="Скарснік" />
+    <string id="aom_lord_GB3_7_name" text="Вуґза" />
+    <string id="aom_lord_GB3_8_name" text="Скралґа" />
+    <string id="aom_lord_GB4_1_name" text="Скарснік" />
+    <string id="aom_lord_GB4_2_name" text="Ґнашрак" />
+    <string id="aom_lord_GB4_3_name" text="Врактар" />
+    <string id="aom_lord_GB4_4_name" text="Душґар" />
+    <string id="aom_lord_GB4_5_name" text="Крімпук" />
+    <string id="aom_lord_GB4_6_name" text="Ґашнар" />
+    <string id="aom_lord_GB4_7_name" text="Лазґа" />
+    <string id="aom_lord_GB4_8_name" text="Бурза" />
+    <string id="aom_lord_GB5_1_name" text="Ґашнар" />
+    <string id="aom_lord_GB5_2_name" text="Морґруб" />
+    <string id="aom_lord_GB5_3_name" text="Снаґбут" />
+    <string id="aom_lord_GB5_4_name" text="Гракдуш" />
+    <string id="aom_lord_GB5_5_name" text="Болдоґ" />
+    <string id="aom_lord_GB5_6_name" text="Луґбол" />
+    <string id="aom_lord_GB5_7_name" text="Бракза" />
+    <string id="aom_lord_GB5_8_name" text="Ґнарла" />
+    <string id="aom_lord_I1_0_name" text="Саруман Білий" />
+    <string id="aom_lord_I1_10_name" text="Краздра" />
+    <string id="aom_lord_I1_11_name" text="Уґлук, Дитина" />
+    <string id="aom_lord_I1_13_name" text="Уґаша" />
+    <string id="aom_lord_I1_14_name" text="Болґа" />
+    <string id="aom_lord_I1_15_name" text="Снарла" />
+    <string id="aom_lord_I1_1_name" text="Уґлук, Вождь Ізенгарду" />
+    <string id="aom_lord_I1_2_name" text="Зорлаґ" />
+    <string id="aom_lord_I1_31_name" text="Вротґар" />
+    <string id="aom_lord_I1_3_name" text="Ґурзод, Зброяр Урук-хай" />
+    <string id="aom_lord_I1_4_name" text="Ґріснак, Нападник Урук-хай" />
+    <string id="aom_lord_I1_5_name" text="Музґаш, Капітан Берсерків Урук-хай" />
+    <string id="aom_lord_I1_6_name" text="Морґаш, Командир Розвідників Урук-хай" />
+    <string id="aom_lord_I1_7_name" text="Круклаш, Примушувач Урук-хай" />
+    <string id="aom_lord_I1_8_name" text="Душрат, Чемпіон Урук-хай" />
+    <string id="aom_lord_I1_9_name" text="Ґашнак" />
+    <string id="aom_lord_I2_10_name" text="Радзґа" />
+    <string id="aom_lord_I2_11_name" text="Маугур, Дитина" />
+    <string id="aom_lord_I2_12_name" text="Луґара" />
+    <string id="aom_lord_I2_1_name" text="Маугур, Воєвода Урук-хай" />
+    <string id="aom_lord_I2_2_name" text="Луґбурз, Майстер Розвідників Урук-хай" />
+    <string id="aom_lord_I2_31_name" text="Ґурзод" />
+    <string id="aom_lord_I2_3_name" text="Шарку, Командир Вершників на Вовках" />
+    <string id="aom_lord_I2_4_name" text="Шанк, Слідопит Урук-хай" />
+    <string id="aom_lord_I2_5_name" text="Урбаш, Вбивця Урук-хай" />
+    <string id="aom_lord_I2_6_name" text="Уфтгак, Нападник Урук-хай" />
+    <string id="aom_lord_I2_7_name" text="Ґраґнор, Мисливець Урук-хай" />
+    <string id="aom_lord_I2_8_name" text="Нарзуг, Ватажок Зграї Урук-хай" />
+    <string id="aom_lord_I2_9_name" text="Музґура" />
+    <string id="aom_lord_I3_11_name" text="Луґдуш, Дитина" />
+    <string id="aom_lord_I3_1_name" text="Луґдуш" />
+    <string id="aom_lord_I3_21_name" text="Руктар" />
+    <string id="aom_lord_I3_2_name" text="Корґул, Лейтенант Урук-хай" />
+    <string id="aom_lord_I3_31_name" text="Брузґаш" />
+    <string id="aom_lord_I3_3_name" text="Тгарзуг, Майстер Бою Урук-хай" />
+    <string id="aom_lord_I3_4_name" text="Шарлуґ" />
+    <string id="aom_lord_I3_5_name" text="Ґріша" />
+    <string id="aom_lord_I4_11_name" text="Луртз, Дитина" />
+    <string id="aom_lord_I4_1_name" text="Луртз, Командир Урук-хай" />
+    <string id="aom_lord_I4_21_name" text="Зорзод" />
+    <string id="aom_lord_I4_2_name" text="Зарґот, Майстер Облоги Урук-хай" />
+    <string id="aom_lord_I4_31_name" text="Друґаш" />
+    <string id="aom_lord_I4_3_name" text="Тракґул, Наглядач Урук-хай" />
+    <string id="aom_lord_I4_41_name" text="Дурґаш" />
+    <string id="aom_lord_I4_4_name" text="Ґорлаг, Майстер Кузні Урук-хай" />
+    <string id="aom_lord_I4_5_name" text="Трака" />
+    <string id="aom_lord_K8_u_name" text="Боронхар" />
+    <string id="aom_lord_K9_c1_name" text="Алту" />
+    <string id="aom_lord_K9_c2_name" text="Мела" />
+    <string id="aom_lord_K9_l_name" text="Валатмір Машакіан" />
+    <string id="aom_lord_K9_s_name" text="Севін" />
+    <string id="aom_lord_L1_1_name" text="Ґаладріель" />
+    <string id="aom_lord_L1_2_name" text="Келеборн" />
+    <string id="aom_lord_L1_3_name" text="Ґаладіон" />
+    <string id="aom_lord_L2_1_name" text="Каурмінас" />
+    <string id="aom_lord_L2_2_name" text="Тандіріон" />
+    <string id="aom_lord_L2_3_name" text="Барантір" />
+    <string id="aom_lord_L2_4_name" text="Аеґлоссен" />
+    <string id="aom_lord_L2_5_name" text="Німлотіель" />
+    <string id="aom_lord_L3_1_name" text="Мальторн" />
+    <string id="aom_lord_L3_2_name" text="Ґалувір" />
+    <string id="aom_lord_L3_3_name" text="Сіліврен" />
+    <string id="aom_lord_LN1_1_name" text="Кірдан" />
+    <string id="aom_lord_LN1_2_name" text="Калемір" />
+    <string id="aom_lord_LN1_3_name" text="Нардір" />
+    <string id="aom_lord_LN1_4_name" text="Лгунедель" />
+    <string id="aom_lord_LN1_5_name" text="Німвен" />
+    <string id="aom_lord_LN1_6_name" text="Ліндіс" />
+    <string id="aom_lord_LN2_1_name" text="Ауредір" />
+    <string id="aom_lord_LN2_2_name" text="Ферен" />
+    <string id="aom_lord_LN2_3_name" text="Арадор" />
+    <string id="aom_lord_LN2_4_name" text="Нарвен" />
+    <string id="aom_lord_LN3_1_name" text="Майкасама" />
+    <string id="aom_lord_LN3_2_name" text="Едетаріель" />
+    <string id="aom_lord_LN3_3_name" text="Талантір" />
+    <string id="aom_lord_LN3_4_name" text="Німлотель" />
+    <string id="aom_lord_LN4_1_name" text="Анрод" />
+    <string id="aom_lord_LN4_2_name" text="Аданель" />
+    <string id="aom_lord_LN4_3_name" text="Меґілгір" />
+    <string id="aom_lord_LN5_1_name" text="Луїнор" />
+    <string id="aom_lord_LN5_2_name" text="Келебвен" />
+    <string id="aom_lord_LN5_3_name" text="Лотрон" />
+    <string id="aom_lord_LN6_1_name" text="Есґалділ" />
+    <string id="aom_lord_LN6_2_name" text="Ґваеріель" />
+    <string id="aom_lord_LN6_3_name" text="Рінтал" />
+    <string id="aom_lord_M10_11_name" text="Ґулзаґ" />
+    <string id="aom_lord_M10_1_name" text="Маугошат" />
+    <string id="aom_lord_M11_11_name" text="Кроґаш" />
+    <string id="aom_lord_M11_1_name" text="Мауґрух" />
+    <string id="aom_lord_M12_11_name" text="Узбаґ" />
+    <string id="aom_lord_M12_1_name" text="Руклаш" />
+    <string id="aom_lord_M13_11_name" text="Ґудрак" />
+    <string id="aom_lord_M13_12_name" text="Шелґра" />
+    <string id="aom_lord_M13_13_name" text="Бруґа" />
+    <string id="aom_lord_M13_14_name" text="Назґра" />
+    <string id="aom_lord_M13_15_name" text="Ушка" />
+    <string id="aom_lord_M13_1_name" text="Турак" />
+    <string id="aom_lord_M13_2_name" text="Ґрублат" />
+    <string id="aom_lord_M13_3_name" text="Мазґур" />
+    <string id="aom_lord_M13_4_name" text="Уфтак" />
+    <string id="aom_lord_M13_5_name" text="Луґрод" />
+    <string id="aom_lord_M14_11_name" text="Маґзук" />
+    <string id="aom_lord_M14_12_name" text="Вушка" />
+    <string id="aom_lord_M14_13_name" text="Крімпа" />
+    <string id="aom_lord_M14_14_name" text="Лгакра" />
+    <string id="aom_lord_M14_15_name" text="Ґріша" />
+    <string id="aom_lord_M14_1_name" text="Узнаш" />
+    <string id="aom_lord_M14_2_name" text="Дурбґул" />
+    <string id="aom_lord_M14_3_name" text="Снаґрат" />
+    <string id="aom_lord_M14_4_name" text="Гракмав" />
+    <string id="aom_lord_M14_5_name" text="Ґорбуз" />
+    <string id="aom_lord_M15_11_name" text="Рузхан" />
+    <string id="aom_lord_M15_12_name" text="Яґул" />
+    <string id="aom_lord_M15_13_name" text="Скраа" />
+    <string id="aom_lord_M15_14_name" text="Мурґа" />
+    <string id="aom_lord_M15_15_name" text="Лозка" />
+    <string id="aom_lord_M15_1_name" text="Дурзан" />
+    <string id="aom_lord_M15_2_name" text="Ражук" />
+    <string id="aom_lord_M15_3_name" text="Музґаш" />
+    <string id="aom_lord_M15_4_name" text="Болґрат" />
+    <string id="aom_lord_M15_5_name" text="Трокка" />
+    <string id="aom_lord_M16_11_name" text="Ушґар" />
+    <string id="aom_lord_M16_1_name" text="Ґулнак" />
+    <string id="aom_lord_M17_11_name" text="Ґултор" />
+    <string id="aom_lord_M17_1_name" text="Тулнар" />
+    <string id="aom_lord_M18_11_name" text="Луртаґ" />
+    <string id="aom_lord_M18_1_name" text="Кураґ" />
+    <string id="aom_lord_M1_11_name" text="Леґолас" />
+    <string id="aom_lord_M1_12_name" text="Каленор" />
+    <string id="aom_lord_M1_1_name" text="Трандуїл" />
+    <string id="aom_lord_M1_2_name" text="Лотуїал" />
+    <string id="aom_lord_M1_3_name" text="Ферен" />
+    <string id="aom_lord_M1_4_name" text="Ґаліон" />
+    <string id="aom_lord_M1_5_name" text="Німродель" />
+    <string id="aom_lord_M2_1_name" text="Ороферіон" />
+    <string id="aom_lord_M2_2_name" text="Айлінель" />
+    <string id="aom_lord_M2_3_name" text="Белеґ" />
+    <string id="aom_lord_M2_4_name" text="Анайре" />
+    <string id="aom_lord_M2_5_name" text="Даерон" />
+    <string id="aom_lord_M3_1_name" text="Тауріон" />
+    <string id="aom_lord_M3_2_name" text="Фіндуїлас" />
+    <string id="aom_lord_M3_3_name" text="Галдір" />
+    <string id="aom_lord_M3_4_name" text="Аредель" />
+    <string id="aom_lord_M4_1_name" text="Ґаленор" />
+    <string id="aom_lord_M4_2_name" text="Амаріє" />
+    <string id="aom_lord_M4_3_name" text="Руміл" />
+    <string id="aom_lord_M4_4_name" text="Неллас" />
+    <string id="aom_lord_M4_5_name" text="Орофін" />
+    <string id="aom_lord_M5_1_name" text="Аленон" />
+    <string id="aom_lord_M5_2_name" text="Калатіель" />
+    <string id="aom_lord_M5_3_name" text="Таліон" />
+    <string id="aom_lord_M5_4_name" text="Арієн" />
+    <string id="aom_lord_M6_1_name" text="Іміньяр" />
+    <string id="aom_lord_M6_2_name" text="Елберет" />
+    <string id="aom_lord_M6_3_name" text="Даґнір" />
+    <string id="aom_lord_M6_4_name" text="Аріндор" />
+    <string id="aom_lord_M6_5_name" text="Німрієн" />
+    <string id="aom_lord_MM10_10_name" text="Дурза" />
+    <string id="aom_lord_MM10_1_name" text="Бракґаш" />
+    <string id="aom_lord_MM10_2_name" text="Морзнак" />
+    <string id="aom_lord_MM10_3_name" text="Ґашзур" />
+    <string id="aom_lord_MM10_4_name" text="Дружак" />
+    <string id="aom_lord_MM10_5_name" text="Крумбаш" />
+    <string id="aom_lord_MM10_6_name" text="Нарґрім" />
+    <string id="aom_lord_MM10_7_name" text="Грунза" />
+    <string id="aom_lord_MM10_8_name" text="Узґа" />
+    <string id="aom_lord_MM10_9_name" text="Ґашка" />
+    <string id="aom_lord_MM11_10_name" text="Скарза" />
+    <string id="aom_lord_MM11_1_name" text="Скрунак" />
+    <string id="aom_lord_MM11_2_name" text="Вуґар" />
+    <string id="aom_lord_MM11_3_name" text="Лазґар" />
+    <string id="aom_lord_MM11_4_name" text="Грокмав" />
+    <string id="aom_lord_MM11_5_name" text="Бузґар" />
+    <string id="aom_lord_MM11_6_name" text="Маукрім" />
+    <string id="aom_lord_MM11_7_name" text="Наґза" />
+    <string id="aom_lord_MM11_8_name" text="Врелґа" />
+    <string id="aom_lord_MM11_9_name" text="Гроза" />
+    <string id="aom_lord_MM12_10_name" text="Ґулза" />
+    <string id="aom_lord_MM12_1_name" text="Трокдуш" />
+    <string id="aom_lord_MM12_2_name" text="Ґораш" />
+    <string id="aom_lord_MM12_3_name" text="Маухаш" />
+    <string id="aom_lord_MM12_4_name" text="Скарнаш" />
+    <string id="aom_lord_MM12_5_name" text="Троґаш" />
+    <string id="aom_lord_MM12_6_name" text="Луґаш" />
+    <string id="aom_lord_MM12_7_name" text="Лазґа" />
+    <string id="aom_lord_MM12_8_name" text="Бруґза" />
+    <string id="aom_lord_MM12_9_name" text="Нурзґа" />
+    <string id="aom_lord_MM13_10_name" text="Крунза" />
+    <string id="aom_lord_MM13_1_name" text="Бурзаш" />
+    <string id="aom_lord_MM13_2_name" text="Гракаш" />
+    <string id="aom_lord_MM13_3_name" text="Узаш" />
+    <string id="aom_lord_MM13_4_name" text="Ґрішаш" />
+    <string id="aom_lord_MM13_5_name" text="Моґаш" />
+    <string id="aom_lord_MM13_6_name" text="Назаш" />
+    <string id="aom_lord_MM13_7_name" text="Разґа" />
+    <string id="aom_lord_MM13_8_name" text="Муґза" />
+    <string id="aom_lord_MM13_9_name" text="Дрозґа" />
+    <string id="aom_lord_MM14_10_name" text="Гралґа" />
+    <string id="aom_lord_MM14_1_name" text="Вракаш" />
+    <string id="aom_lord_MM14_2_name" text="Дурбаш" />
+    <string id="aom_lord_MM14_3_name" text="Кріташ" />
+    <string id="aom_lord_MM14_4_name" text="Лурташ" />
+    <string id="aom_lord_MM14_5_name" text="Уфташ" />
+    <string id="aom_lord_MM14_6_name" text="Бракаш" />
+    <string id="aom_lord_MM14_7_name" text="Нашґа" />
+    <string id="aom_lord_MM14_8_name" text="Вуґза" />
+    <string id="aom_lord_MM14_9_name" text="Снурґа" />
+    <string id="aom_lord_MM15_10_name" text="Маухза" />
+    <string id="aom_lord_MM15_1_name" text="Морзаш" />
+    <string id="aom_lord_MM15_2_name" text="Ґашаш" />
+    <string id="aom_lord_MM15_3_name" text="Снаґаш" />
+    <string id="aom_lord_MM15_4_name" text="Лаґдаш" />
+    <string id="aom_lord_MM15_5_name" text="Шаґаш" />
+    <string id="aom_lord_MM15_6_name" text="Ґромаш" />
+    <string id="aom_lord_MM15_7_name" text="Болзґа" />
+    <string id="aom_lord_MM15_8_name" text="Уфза" />
+    <string id="aom_lord_MM15_9_name" text="Ґорза" />
+    <string id="aom_lord_MM1_10_name" text="Троґза" />
+    <string id="aom_lord_MM1_1_name" text="Бурзум" />
+    <string id="aom_lord_MM1_2_name" text="Трокмав" />
+    <string id="aom_lord_MM1_3_name" text="Скарснік" />
+    <string id="aom_lord_MM1_4_name" text="Ґнашрак" />
+    <string id="aom_lord_MM1_5_name" text="Врактар" />
+    <string id="aom_lord_MM1_6_name" text="Душґар" />
+    <string id="aom_lord_MM1_7_name" text="Моґра" />
+    <string id="aom_lord_MM1_8_name" text="Уршза" />
+    <string id="aom_lord_MM1_9_name" text="Скарнза" />
+    <string id="aom_lord_MM2_10_name" text="Гракза" />
+    <string id="aom_lord_MM2_1_name" text="Душґар" />
+    <string id="aom_lord_MM2_2_name" text="Крімпук" />
+    <string id="aom_lord_MM2_3_name" text="Ґашнар" />
+    <string id="aom_lord_MM2_4_name" text="Морґруб" />
+    <string id="aom_lord_MM2_5_name" text="Снаґбут" />
+    <string id="aom_lord_MM2_6_name" text="Гракдуш" />
+    <string id="aom_lord_MM2_7_name" text="Шелза" />
+    <string id="aom_lord_MM2_8_name" text="Улґа" />
+    <string id="aom_lord_MM2_9_name" text="Бурзза" />
+    <string id="aom_lord_MM3_10_name" text="Ґрішза" />
+    <string id="aom_lord_MM3_1_name" text="Гракдуш" />
+    <string id="aom_lord_MM3_2_name" text="Болдоґ" />
+    <string id="aom_lord_MM3_3_name" text="Луґбол" />
+    <string id="aom_lord_MM3_4_name" text="Ґріззнак" />
+    <string id="aom_lord_MM3_5_name" text="Фраку" />
+    <string id="aom_lord_MM3_6_name" text="Муґаш" />
+    <string id="aom_lord_MM3_7_name" text="Скралґа" />
+    <string id="aom_lord_MM3_8_name" text="Гаґза" />
+    <string id="aom_lord_MM3_9_name" text="Узза" />
+    <string id="aom_lord_MM4_10_name" text="Вракза" />
+    <string id="aom_lord_MM4_1_name" text="Муґаш" />
+    <string id="aom_lord_MM4_2_name" text="Ґрішнак" />
+    <string id="aom_lord_MM4_3_name" text="Музґаш" />
+    <string id="aom_lord_MM4_4_name" text="Луґдуш" />
+    <string id="aom_lord_MM4_5_name" text="Радбуґ" />
+    <string id="aom_lord_MM4_6_name" text="Ґорбаґ" />
+    <string id="aom_lord_MM4_7_name" text="Бурза" />
+    <string id="aom_lord_MM4_8_name" text="Ґралза" />
+    <string id="aom_lord_MM4_9_name" text="Назза" />
+    <string id="aom_lord_MM5_10_name" text="Крітза" />
+    <string id="aom_lord_MM5_1_name" text="Ґорбаґ" />
+    <string id="aom_lord_MM5_2_name" text="Шаґрат" />
+    <string id="aom_lord_MM5_3_name" text="Уфтак" />
+    <string id="aom_lord_MM5_4_name" text="Лаґдуф" />
+    <string id="aom_lord_MM5_5_name" text="Оркобал" />
+    <string id="aom_lord_MM5_6_name" text="Язнеґ" />
+    <string id="aom_lord_MM5_7_name" text="Ґнарла" />
+    <string id="aom_lord_MM5_8_name" text="Вуґза" />
+    <string id="aom_lord_MM5_9_name" text="Дурбза" />
+    <string id="aom_lord_MM6_10_name" text="Улзґа" />
+    <string id="aom_lord_MM6_1_name" text="Ґрішнак" />
+    <string id="aom_lord_MM6_2_name" text="Уґлук" />
+    <string id="aom_lord_MM6_3_name" text="Маугур" />
+    <string id="aom_lord_MM6_4_name" text="Ґрухаш" />
+    <string id="aom_lord_MM6_5_name" text="Болґ" />
+    <string id="aom_lord_MM6_6_name" text="Отрод" />
+    <string id="aom_lord_MM6_7_name" text="Моґза" />
+    <string id="aom_lord_MM6_8_name" text="Урґа" />
+    <string id="aom_lord_MM6_9_name" text="Шазґа" />
+    <string id="aom_lord_MM7_10_name" text="Ґралка" />
+    <string id="aom_lord_MM7_1_name" text="Ґолфімбул" />
+    <string id="aom_lord_MM7_2_name" text="Ґракмав" />
+    <string id="aom_lord_MM7_3_name" text="Скардуш" />
+    <string id="aom_lord_MM7_4_name" text="Троґар" />
+    <string id="aom_lord_MM7_5_name" text="Бурзлуґ" />
+    <string id="aom_lord_MM7_6_name" text="Мокраш" />
+    <string id="aom_lord_MM7_7_name" text="Скрелґа" />
+    <string id="aom_lord_MM7_8_name" text="Гаґра" />
+    <string id="aom_lord_MM7_9_name" text="Бурзґа" />
+    <string id="aom_lord_MM8_10_name" text="Сназґа" />
+    <string id="aom_lord_MM8_1_name" text="Наґлур" />
+    <string id="aom_lord_MM8_2_name" text="Вракдуш" />
+    <string id="aom_lord_MM8_3_name" text="Грумґаш" />
+    <string id="aom_lord_MM8_4_name" text="Уздур" />
+    <string id="aom_lord_MM8_5_name" text="Ґорлак" />
+    <string id="aom_lord_MM8_6_name" text="Снаґрат" />
+    <string id="aom_lord_MM8_7_name" text="Ґнаша" />
+    <string id="aom_lord_MM8_8_name" text="Вуґра" />
+    <string id="aom_lord_MM8_9_name" text="Мауза" />
+    <string id="aom_lord_MM9_10_name" text="Барґа" />
+    <string id="aom_lord_MM9_1_name" text="Дурбґаш" />
+    <string id="aom_lord_MM9_2_name" text="Муґрім" />
+    <string id="aom_lord_MM9_3_name" text="Крітак" />
+    <string id="aom_lord_MM9_4_name" text="Лурцаґ" />
+    <string id="aom_lord_MM9_5_name" text="Назнур" />
+    <string id="aom_lord_MM9_6_name" text="Уфґріш" />
+    <string id="aom_lord_MM9_7_name" text="Крімза" />
+    <string id="aom_lord_MM9_8_name" text="Троґа" />
+    <string id="aom_lord_MM9_9_name" text="Луґза" />
+    <string id="aom_lord_NE7_u_name" text="Галдрик Чорна Ікла" />
+    <string id="aom_lord_NE8_c1_name" text="Цердик, Ковадло" />
+    <string id="aom_lord_NE8_c2_name" text="Морвен" />
+    <string id="aom_lord_NE8_l_name" text="Едрік Прудконогий" />
+    <string id="aom_lord_NE8_s_name" text="Аелорія" />
+    <string id="aom_lord_NE9_d_name" text="Силва Серпент-Стріке" />
+    <string id="aom_lord_NE9_l_name" text="Вальтор Лускач-Сокира" />
+    <string id="aom_lord_NE9_s_name" text="Рурік Фанґгев" />
+    <string id="aom_lord_R1_11_name" text="Арґон" />
+    <string id="aom_lord_R1_1_name" text="Елронд" />
+    <string id="aom_lord_R1_2_name" text="Келебріан" />
+    <string id="aom_lord_R1_3_name" text="Елладан" />
+    <string id="aom_lord_R1_4_name" text="Елрогір" />
+    <string id="aom_lord_R1_5_name" text="Арвен" />
+    <string id="aom_lord_R2_11_name" text="Істілмо" />
+    <string id="aom_lord_R2_1_name" text="Ґлорфіндель" />
+    <string id="aom_lord_R2_2_name" text="Ґілдор" />
+    <string id="aom_lord_R2_3_name" text="Ерестор" />
+    <string id="aom_lord_R2_4_name" text="Ліндір" />
+    <string id="aom_lord_R3_1_name" text="Чяґермейстер" />
+    <string id="aom_lord_RH1_1_name" text="Еламарт" />
+    <string id="aom_lord_RH1_2_name" text="Еделіон" />
+    <string id="aom_lord_RH1_3_name" text="Сідвен" />
+    <string id="aom_lord_RH1_4_name" text="Маллієн" />
+    <string id="aom_lord_RH2_1_name" text="Калатар" />
+    <string id="aom_lord_RH2_2_name" text="Бараґонд" />
+    <string id="aom_lord_RH2_3_name" text="Таурієн" />
+    <string id="aom_lord_RH2_4_name" text="Аерієн" />
+    <string id="aom_lord_RH3_1_name" text="Оронтор" />
+    <string id="aom_lord_RH3_2_name" text="Аратан" />
+    <string id="aom_lord_RH3_3_name" text="Оарвен" />
+    <string id="aom_lord_RH3_4_name" text="Меленіс" />
+    <string id="aom_lord_S10_1_name" text="Ландрой" />
+    <string id="aom_lord_S10_2_name" text="Гелґа" />
+    <string id="aom_lord_S10_3_name" text="Раґнар" />
+    <string id="aom_lord_S10_4_name" text="Кнут" />
+    <string id="aom_lord_S10_5_name" text="Джедвард" />
+    <string id="aom_lord_S10_6_name" text="Марія" />
+    <string id="aom_lord_S11_1_name" text="Сіґтриґґ" />
+    <string id="aom_lord_S11_2_name" text="Ботілд" />
+    <string id="aom_lord_S11_3_name" text="Колбджорн" />
+    <string id="aom_lord_S11_4_name" text="Асгер" />
+    <string id="aom_lord_S11_5_name" text="Інґеґерд" />
+    <string id="aom_lord_S11_6_name" text="Брідофін" />
+    <string id="aom_lord_S12_1_name" text="Гелґі" />
+    <string id="aom_lord_S12_2_name" text="Еріка" />
+    <string id="aom_lord_S12_3_name" text="Фредрік" />
+    <string id="aom_lord_S12_4_name" text="Браґе" />
+    <string id="aom_lord_S12_5_name" text="Бенґт" />
+    <string id="aom_lord_S13_1_name" text="Арне" />
+    <string id="aom_lord_S13_2_name" text="Луїтґард" />
+    <string id="aom_lord_S13_3_name" text="Торфінн" />
+    <string id="aom_lord_S13_4_name" text="Сверкер" />
+    <string id="aom_lord_S13_5_name" text="Інґфрід" />
+    <string id="aom_lord_S14_1_name" text="Стен" />
+    <string id="aom_lord_S14_2_name" text="Еадґіфу" />
+    <string id="aom_lord_S14_3_name" text="Гольґер" />
+    <string id="aom_lord_S14_4_name" text="Стенар" />
+    <string id="aom_lord_S14_5_name" text="Інґрід" />
+    <string id="aom_lord_S8_u_name" text="Орвар" />
+    <string id="aom_lord_S9_c_name" text="Ґуннар" />
+    <string id="aom_lord_S9_l_name" text="Торґілс" />
+    <string id="aom_lord_S9_m_name" text="Ґудрун" />
+    <string id="aom_lord_S9_u_name" text="Асбджорн" />
+    <string id="aom_lord_SE8_c_name" text="Шаґрала" />
+    <string id="aom_lord_SE9_c1_name_bn" text="Зіґурбель" />
+    <string id="aom_lord_SE9_c2_name_bn" text="Зімразін" />
+    <string id="aom_lord_SE9_l_name_bn" text="Заґархор" />
+    <string id="aom_lord_SE9_s_name_bn" text="Фаразін" />
+    <string id="aom_lord_SH1_10_name" text="Маніже" />
+    <string id="aom_lord_SH1_1_name" text="Заркан" />
+    <string id="aom_lord_SH1_2_name" text="Суладан" />
+    <string id="aom_lord_SH1_3_name" text="Фарзук" />
+    <string id="aom_lord_SH1_4_name" text="Азімур" />
+    <string id="aom_lord_SH1_5_name" text="Баграм" />
+    <string id="aom_lord_SH1_6_name" text="Хорзан" />
+    <string id="aom_lord_SH1_7_name" text="Банушад" />
+    <string id="aom_lord_SH1_8_name" text="Рошанак" />
+    <string id="aom_lord_SH1_9_name" text="Ґордафар" />
+    <string id="aom_lord_SH2_10_name" text="Судабе" />
+    <string id="aom_lord_SH2_1_name" text="Рахім" />
+    <string id="aom_lord_SH2_2_name" text="Растум" />
+    <string id="aom_lord_SH2_3_name" text="Сограк" />
+    <string id="aom_lord_SH2_4_name" text="Кавус" />
+    <string id="aom_lord_SH2_5_name" text="Тагмур" />
+    <string id="aom_lord_SH2_6_name" text="Фарамуз" />
+    <string id="aom_lord_SH2_7_name" text="Фаранґіс" />
+    <string id="aom_lord_SH2_8_name" text="Катаюн" />
+    <string id="aom_lord_SH2_9_name" text="Рудабе" />
+    <string id="aom_lord_SH3_10_name" text="Азаде" />
+    <string id="aom_lord_SH3_1_name" text="Тадеен" />
+    <string id="aom_lord_SH3_2_name" text="Ґоштан" />
+    <string id="aom_lord_SH3_3_name" text="Заггук" />
+    <string id="aom_lord_SH3_4_name" text="Мардук" />
+    <string id="aom_lord_SH3_5_name" text="Сарґун" />
+    <string id="aom_lord_SH3_6_name" text="Ашур" />
+    <string id="aom_lord_SH3_7_name" text="Тагміне" />
+    <string id="aom_lord_SH3_8_name" text="Сіндухт" />
+    <string id="aom_lord_SH3_9_name" text="Шірін" />
+    <string id="aom_lord_SH4_10_name" text="Банура" />
+    <string id="aom_lord_SH4_1_name" text="Нахель" />
+    <string id="aom_lord_SH4_2_name" text="Набуз" />
+    <string id="aom_lord_SH4_3_name" text="Сеннур" />
+    <string id="aom_lord_SH4_4_name" text="Тіґарос" />
+    <string id="aom_lord_SH4_5_name" text="Гаммур" />
+    <string id="aom_lord_SH4_6_name" text="Камбуз" />
+    <string id="aom_lord_SH4_7_name" text="Ґулнар" />
+    <string id="aom_lord_SH4_8_name" text="Пурандар" />
+    <string id="aom_lord_SH4_9_name" text="Азармі" />
+    <string id="aom_lord_SH5_10_name" text="Ґулрух" />
+    <string id="aom_lord_SH5_1_name" text="Язур" />
+    <string id="aom_lord_SH5_2_name" text="Кирун" />
+    <string id="aom_lord_SH5_3_name" text="Ксерук" />
+    <string id="aom_lord_SH5_4_name" text="Даріуш" />
+    <string id="aom_lord_SH5_5_name" text="Бегнум" />
+    <string id="aom_lord_SH5_6_name" text="Фарзад" />
+    <string id="aom_lord_SH5_7_name" text="Деларам" />
+    <string id="aom_lord_SH5_8_name" text="Естара" />
+    <string id="aom_lord_SH5_9_name" text="Фаранак" />
+    <string id="aom_lord_SH6_10_name" text="Лале" />
+    <string id="aom_lord_SH6_1_name" text="Казан" />
+    <string id="aom_lord_SH6_2_name" text="Гормуз" />
+    <string id="aom_lord_SH6_3_name" text="Джагун" />
+    <string id="aom_lord_SH6_4_name" text="Касрун" />
+    <string id="aom_lord_SH6_5_name" text="Манухар" />
+    <string id="aom_lord_SH6_6_name" text="Наріман" />
+    <string id="aom_lord_SH6_7_name" text="Гомара" />
+    <string id="aom_lord_SH6_8_name" text="Джар'я" />
+    <string id="aom_lord_SH6_9_name" text="Кушьяра" />
+    <string id="aom_lord_SH7_10_name" text="Руза" />
+    <string id="aom_lord_SH7_1_name" text="Галуз" />
+    <string id="aom_lord_SH7_2_name" text="Парвіз" />
+    <string id="aom_lord_SH7_3_name" text="Кобад" />
+    <string id="aom_lord_SH7_4_name" text="Сасан" />
+    <string id="aom_lord_SH7_5_name" text="Шапур" />
+    <string id="aom_lord_SH7_6_name" text="Туранос" />
+    <string id="aom_lord_SH7_7_name" text="Магса" />
+    <string id="aom_lord_SH7_8_name" text="Нагід" />
+    <string id="aom_lord_SH7_9_name" text="Паріса" />
+    <string id="aom_lord_SH8_10_name" text="Ясмін" />
+    <string id="aom_lord_SH8_1_name" text="Фарун" />
+    <string id="aom_lord_SH8_2_name" text="Варуз" />
+    <string id="aom_lord_SH8_3_name" text="Яздар" />
+    <string id="aom_lord_SH8_4_name" text="Залук" />
+    <string id="aom_lord_SH8_5_name" text="Ануш" />
+    <string id="aom_lord_SH8_6_name" text="Біджан" />
+    <string id="aom_lord_SH8_7_name" text="Шагрназ" />
+    <string id="aom_lord_SH8_8_name" text="Тураджа" />
+    <string id="aom_lord_SH8_9_name" text="Вашті" />
+    <string id="aom_lord_SH9_10_name" text="Кира" />
+    <string id="aom_lord_SH9_1_name" text="Салуз" />
+    <string id="aom_lord_SH9_2_name" text="Есфанос" />
+    <string id="aom_lord_SH9_3_name" text="Ґівар" />
+    <string id="aom_lord_SH9_4_name" text="Гушанґ" />
+    <string id="aom_lord_SH9_5_name" text="Ірадж" />
+    <string id="aom_lord_SH9_6_name" text="Джамшуд" />
+    <string id="aom_lord_SH9_7_name" text="Заррін" />
+    <string id="aom_lord_SH9_8_name" text="Анагіта" />
+    <string id="aom_lord_SH9_9_name" text="Багара" />
+    <string id="aom_lord_SRH1_1_name" text="Сунієфредо" />
+    <string id="aom_lord_SRH1_2_name" text="Відуґілд" />
+    <string id="aom_lord_SRH1_3_name" text="Онекка" />
+    <string id="aom_lord_SRH1_4_name" text="Інґер" />
+    <string id="aom_lord_SRH2_1_name" text="Алатео" />
+    <string id="aom_lord_SRH2_2_name" text="Обада" />
+    <string id="aom_lord_SRH2_3_name" text="Араґонте" />
+    <string id="aom_lord_SRH2_4_name" text="Уррака" />
+    <string id="aom_lord_SRH3_1_name" text="Еорменрік" />
+    <string id="aom_lord_SRH3_2_name" text="Ґутфріт" />
+    <string id="aom_lord_SRH3_3_name" text="Авіна" />
+    <string id="aom_lord_SRH3_4_name" text="Джудіт" />
+    <string id="aom_lord_SRH4_1_name" text="Кердік" />
+    <string id="aom_lord_SRH4_2_name" text="Глотере" />
+    <string id="aom_lord_SRH4_3_name" text="Кінебурґ" />
+    <string id="aom_lord_SRH4_4_name" text="Етельбурґ" />
+    <string id="aom_lord_U1_11_name" text="Ґімілзор" />
+    <string id="aom_lord_U1_12_name" text="Ґімілтон" />
+    <string id="aom_lord_U1_13_name" text="Фаразон" />
+    <string id="aom_lord_U1_1_name" text="Ар-Ґімілхад" />
+    <string id="aom_lord_U1_2_name" text="Зімрафель" />
+    <string id="aom_lord_U2_1_name" text="Азрафель" />
+    <string id="aom_lord_U3_1_name" text="Белказар" />
+    <string id="aom_lord_U4_1_name" text="Фарахон" />
+    <string id="aom_lord_U5_1_name" text="Інкалдор" />
+    <string id="aom_lord_U6_1_name" text="Зімратор" />
+    <string id="aom_lord_V11_c1_name" text="Елендара" />
+    <string id="aom_lord_V11_c2_name" text="Даґунік" />
+    <string id="aom_lord_V11_l_1_name" text="Виннðриð Деафрінґас" />
+    <string id="aom_lord_V11_l_2_name" text="Леотен Деафрінґас" />
+    <string id="aom_lord_V11_l_3_name" text="Леобранд Деафрінґас" />
+    <string id="aom_lord_V11_l_4_name" text="Леовинн Деафрінґас" />
+    <string id="aom_lord_V11_l_name" text="Леомунд Деафрінґас" />
+    <string id="aom_lord_V11_u_name" text="Волерік" />
+    <string id="aom_lord_V9_u_name" text="Урундулф" />
+    <string id="aom_lord_WE8_1_name" text="Дорвен" />
+    <string id="aom_lord_WE8_2_name" text="Еленет" />
+    <string id="aom_lord_WE8_3_name" text="Гірілвен" />
+    <string id="aom_lord_WE8_4_name" text="Талборін" />
+    <string id="aom_lord_WE8_c_name" text="Пелендур" />
+    <string id="aom_lord_WE8_u_name" text="Баранділ" />
+    <string id="aom_lord_WE9_3_name" text="Деруфін" />
+    <string id="aom_lord_WE9_l_1_name" text="Дуїлін" />
+    <string id="aom_lord_WE9_l_name" text="Дуїнгір" />
+    <string id="aom_lord_WE9_u2_name" text="Росфін" />
+    <string id="aom_lord_WE9_u_name" text="Дуїлін" />
+    <string id="aom_lord_rohan_10_1_name" text="Еомунд Еофоринг" />
+    <string id="aom_lord_rohan_11_1_name" text="Кадда Тордагінґ" />
+    <string id="aom_lord_rohan_13_1_name" text="Вульф Цельмундінг" />
+    <string id="aom_lord_rohan_14_1_name" text="Відмунд Відмундинг" />
+    <string id="aom_lord_rohan_15_1_name" text="Фрода Ордаринг" />
+    <string id="aom_lord_rohan_16_1_name" text="Еофолда Гунтельминг" />
+    <string id="aom_lord_rohan_17_1_name" text="Вальдеґ Бреґданинг" />
+    <string id="aom_lord_rohan_21_1_name" text="Галет Галетринг" />
+    <string id="aom_lord_rohan_22_1_name" text="Беовирт Рунаринг" />
+    <string id="aom_lord_rohan_2_1_name" text="Ісенмунд Цердицинг" />
+    <string id="aom_lord_rohan_5_1_name" text="Едвіґ Оскителинг" />
+    <string id="aom_lord_rohan_9_1_name" text="Дунере Дунинг" />
+  </strings>
+</base>

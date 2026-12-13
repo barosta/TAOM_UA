@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_cts_rohan_armguard1_name" text="[Рохан] Шкіряний наручник I" />
+    <string id="aom_cts_rohan_armguard2_name" text="[Рохан] Шкіряний наручник II" />
+    <string id="aom_cts_rohan_armguard3_name" text="[Рохан] Шкіряний наручник III" />
+    <string id="aom_cts_rohan_armguard4_name" text="[Рохан] Шкіряний наручник IV" />
+    <string id="aom_cts_rohan_captain_bracer_name" text="Наручі капітана I Рохану" />
+    <string id="aom_cts_rohan_captain_bracers1_name" text="Наручі капітана II Рохану" />
+    <string id="aom_cts_rohan_royal_guard_gloves_name" text="Наручі I Рохану" />
+    <string id="aom_dunland_caerdh_bracer_heavy_a_name" text="Важкі Наручі I (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_heavy_b_name" text="Важкі Наручі II (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_heavy_c_name" text="Важкі Наручі III (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_heavy_d_name" text="Важкі Наручі IV (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_light_a_name" text="Легкі Наручі I (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_light_b_name" text="Легкі Наручі II (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_medium_a_name" text="Середні Наручі I (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_medium_b_name" text="Середні Наручі II (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_medium_c_name" text="Середні Наручі III (Дунланд)" />
+    <string id="aom_dunland_caerdh_bracer_medium_d_name" text="Середні Наручі IV (Дунланд)" />
+    <string id="aom_dunland_wulf_bracer_heavy_a_name" text="Важкі вовчі нарукавники I" />
+    <string id="aom_dunland_wulf_bracer_heavy_b_name" text="Важкі вовчі нарукавники II" />
+    <string id="aom_dunland_wulf_bracer_heavy_c_name" text="Важкі вовчі нарукавники III" />
+    <string id="aom_dunland_wulf_bracer_heavy_d_name" text="Важкі вовчі нарукавники IV" />
+    <string id="aom_dunland_wulf_bracer_heavy_e_name" text="Важкі вовчі нарукавники V" />
+    <string id="aom_dunland_wulf_bracer_heavy_f_name" text="Важкі вовчі нарукавники VI" />
+    <string id="aom_dunland_wulf_bracer_light_a_name" text="Легкі вовчі нарукавники I" />
+    <string id="aom_dunland_wulf_bracer_light_b_name" text="Легкі вовчі нарукавники II" />
+    <string id="aom_dunland_wulf_bracer_light_c_name" text="Легкі вовчі нарукавники III" />
+    <string id="aom_dunland_wulf_bracer_medium_a_name" text="Середні вовчі нарукавники I" />
+    <string id="aom_dunland_wulf_bracer_medium_b_name" text="Середні вовчі нарукавники II" />
+    <string id="aom_dunland_wulf_bracer_medium_c_name" text="Середні вовчі нарукавники III" />
+    <string id="aom_dunland_wulf_bracer_medium_d_name" text="Середні вовчі нарукавники IV" />
+    <string id="aom_dunland_wulf_bracer_medium_e_name" text="Середні вовчі нарукавники V" />
+    <string id="aom_dunland_wulf_bracer_medium_f_name" text="Середні вовчі нарукавники VI" />
+    <string id="aom_erkenbrand_glove_name" text="Рукавиці Еркенбранда I [Рохан]" />
+    <string id="aom_faramir_bracers_name" text="Наручі Фараміра [Ґондор]" />
+    <string id="aom_gf_gauntlets_name" text="Рукавиці Золотої Квіткової Лицарки Нолдору" />
+    <string id="aom_glorfindel_gauntlets_name" text="Рукавиці Ґлорфіндела Нолдору" />
+    <string id="aom_ithilien_bracers_name" text="Наручі Ітілієну [Ґондор]" />
+    <string id="aom_jor_lord_brcr_fgc3_name" text="Шкіряні рукавиці I [Рохан]" />
+    <string id="aom_khamul_gloves_name" text="Рукавиці Хамула [Мордор]" />
+    <string id="aom_legolas_gloves_name" text="[Морок-ліс] Рукавиці Леголаса" />
+    <string id="aom_lotr_troll_bracers_name" text="Наручі печерного троля" />
+    <string id="aom_mirkwood_gloves_name" text="Палацові рукавиці варти [Морок-ліс]" />
+    <string id="aom_mkwd_inf3_vambraces_bronze_name" text="Наручі піхотинця Морок-лісу III" />
+    <string id="aom_mkwd_inf3_vambraces_name" text="Наручі піхотинця Морок-лісу I" />
+    <string id="aom_mkwd_inf3_vambraces_silver_name" text="Наручі піхотинця Морок-лісу II" />
+    <string id="aom_nazgul_gloves_name" text="Рукавиці назгула (Мордор)" />
+    <string id="aom_nazgul_v1_gloves_name" text="Наручі назгула I (Мордор)" />
+    <string id="aom_rivendell_gloves_gold_name" text="Рукавиці — золото (Нолдор)" />
+    <string id="aom_rivendell_gloves_silver_name" text="Рукавиці — срібло (Нолдор)" />
+    <string id="aom_rivendell_vambraces_1_name" text="Золоті наручі I нолдорів" />
+    <string id="aom_rivendell_vambraces_1_silver_name" text="Нарукавник срібний I [Нендор]" />
+    <string id="aom_rivendell_vambraces_1_silvergold_name" text="Нарукавник срібно-золотий I [Нендор]" />
+    <string id="aom_rivendell_vambraces_2_name" text="Нарукавник золотий II [Нендор]" />
+    <string id="aom_rivendell_vambraces_2_silver_name" text="Нарукавник срібний II [Нендор]" />
+    <string id="aom_rivendell_vambraces_2_silvergold_name" text="Нарукавник срібно-золотий II [Нендор]" />
+    <string id="aom_rivendell_vambraces_3_name" text="Нарукавник золотий III [Нендор]" />
+    <string id="aom_rivendell_vambraces_3_silver_name" text="Нарукавник срібний III [Нендор]" />
+    <string id="aom_rivendell_vambraces_3_silvergold_name" text="Нарукавник срібно-золотий III [Нендор]" />
+    <string id="aom_rivendell_vambraces_gloves1_name" text="Нарукавник шкіряний I [Нендор]" />
+    <string id="aom_roh_nbl_glv_name" text="Шкіряні рукавиці II [Рохан]" />
+    <string id="aom_sauron_vambraces_name" text="Наручі Саурона" />
+    <string id="aom_sk_ar_art_bracer_inf_med_a_name" text="Наручники піхотинця Арнору" />
+    <string id="aom_sk_ar_art_bracer_noble_elite_a_name" text="Елітні наручники шляхтича Арнору" />
+    <string id="aom_sk_ar_art_bracer_noble_heavy_a_name" text="Важкі наручники шляхтича Арнору" />
+    <string id="aom_sk_ar_art_bracer_noble_med_a_name" text="Наручники шляхтича Арнору" />
+    <string id="aom_sk_ar_art_gloves_a_name" text="Шкіряні рукавички Арнору" />
+    <string id="aom_sk_dale_gauntlet_archer_a01_name" text="Нарукавники лучника Дейлу A01" />
+    <string id="aom_sk_dale_gauntlet_archer_a02_name" text="Нарукавники лучника Дейлу A02" />
+    <string id="aom_sk_dale_gauntlet_archer_a03_name" text="Нарукавники лучника Дейлу A03" />
+    <string id="aom_sk_dale_gauntlet_archer_a04_name" text="Нарукавники лучника Дейлу A04" />
+    <string id="aom_sk_dale_gauntlet_archer_b01_name" text="Важкі нарукавники лучника Дейлу B01" />
+    <string id="aom_sk_dale_gauntlet_archer_b02_name" text="Важкі нарукавники лучника Дейлу B02" />
+    <string id="aom_sk_dale_gauntlet_archer_b03_name" text="Елітні нарукавники лучника Дейлу B03" />
+    <string id="aom_sk_dale_gauntlet_archer_b04_name" text="Елітні нарукавники лучника Дейлу B04" />
+    <string id="aom_sk_dale_gauntlet_chivlary_a01_name" text="Нарукавники лицаря Дейлу A01" />
+    <string id="aom_sk_dale_gauntlet_chivlary_a02_name" text="Нарукавники лицаря Дейлу A02" />
+    <string id="aom_sk_dale_gauntlet_chivlary_a03_name" text="Нарукавники лицаря Дейлу A03" />
+    <string id="aom_sk_dale_gauntlet_chivlary_a04_name" text="Нарукавники лицаря Дейлу A04" />
+    <string id="aom_sk_dale_gauntlet_chivlary_b01_name" text="Важкі нарукавники лицаря Дейлу B01" />
+    <string id="aom_sk_dale_gauntlet_chivlary_b02_name" text="Важкі нарукавники лицаря Дейлу B02" />
+    <string id="aom_sk_dale_gauntlet_chivlary_b03_name" text="Нарукавники елітного лицаря Дейлу B03" />
+    <string id="aom_sk_dale_gauntlet_chivlary_b04_name" text="Нарукавники елітного лицаря Дейлу B04" />
+    <string id="aom_sk_dale_gauntlet_infrantry_a01_name" text="Нарукавники піхотинця Дейлу A01" />
+    <string id="aom_sk_dale_gauntlet_infrantry_a02_name" text="Нарукавники піхотинця Дейлу A02" />
+    <string id="aom_sk_dale_gauntlet_infrantry_a03_name" text="Нарукавники піхотинця Дейлу A03" />
+    <string id="aom_sk_dale_gauntlet_infrantry_a04_name" text="Нарукавники піхотинця Дейлу A04" />
+    <string id="aom_sk_dale_gauntlet_infrantry_b01_name" text="Нарукавники важкого піхотинця Дейлу B01" />
+    <string id="aom_sk_dale_gauntlet_infrantry_b02_name" text="Нарукавники важкого піхотинця Дейлу B02" />
+    <string id="aom_sk_dale_gauntlet_infrantry_b03_name" text="Нарукавники елітного піхотинця Дейлу B03" />
+    <string id="aom_sk_dale_gauntlet_infrantry_b04_name" text="Нарукавники елітного піхотинця Дейлу B04" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_a01_name" text="Нарукавники моряка з Озерного міста A01" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_a02_name" text="Нарукавники моряка з Озерного міста A02" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_a03_name" text="Нарукавники моряка з Озерного міста A03" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_a04_name" text="Нарукавники моряка з Озерного міста A04" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_b01_name" text="Важкі нарукавники моряка з Озерного міста B01" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_b02_name" text="Важкі нарукавники моряка з Озерного міста B02" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_b03_name" text="Елітні нарукавники моряка з Озерного міста B03" />
+    <string id="aom_sk_dale_lake_town_bracers_mariner_b04_name" text="Елітні нарукавники моряка з Озерного міста B04" />
+    <string id="aom_sk_dg_khml_bracer_heavy_a_name" text="Важкі шиповані нарукавники Хамула" />
+    <string id="aom_sk_dg_khml_bracer_heavy_b_name" text="Важкі шиповані нарукавники Хамула II" />
+    <string id="aom_sk_dg_khml_bracer_heavy_c_name" text="Важкі шиповані нарукавники Хамула III" />
+    <string id="aom_sk_dg_khml_bracer_hplate_heavy_a_name" text="Нарукавники з важкої пластини Хамула" />
+    <string id="aom_sk_dg_khml_bracer_hplate_light_a_name" text="Нарукавники з пластини Хамула" />
+    <string id="aom_sk_dg_khml_bracer_hplate_med_a_name" text="Нарукавники з пластини Хамула II" />
+    <string id="aom_sk_dg_khml_bracer_lam_heavy_a_name" text="Нарукавники з важкої лускатої броні Хамула" />
+    <string id="aom_sk_dg_khml_bracer_lam_light_a_name" text="Нарукавники з лускатої броні Хамула" />
+    <string id="aom_sk_dg_khml_bracer_lam_med_a_name" text="Нарукавники ламелярні Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_bracer_light_a_name" text="Нарукавники шипасті Хамула з Руну" />
+    <string id="aom_sk_dg_khml_bracer_med_a_name" text="Нарукавники шипасті Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_bracer_med_b_name" text="Нарукавники шипасті Хамула III з Руну" />
+    <string id="aom_sk_dg_khml_bracer_med_c_name" text="Нарукавники шипасті Хамула IV з Руну" />
+    <string id="aom_sk_dg_khml_bracer_plate_heavy_a_name" text="Важкі пластинчасті нарукавники Хамула з Руну" />
+    <string id="aom_sk_dg_khml_bracer_plate_light_a_name" text="Пластинчасті нарукавники Хамула з Руну" />
+    <string id="aom_sk_dg_khml_bracer_plate_med_a_name" text="Пластинчасті нарукавники Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_bracer_scale_heavy_a_name" text="Важкі лускаті нарукавники Хамула з Руну" />
+    <string id="aom_sk_dg_khml_bracer_scale_med_a_name" text="Лускаті нарукавники Хамула з Руну" />
+    <string id="aom_sk_dg_uruk_bracer_elite_a_name" text="Наручник елітного воїна з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_bracer_elite_b_name" text="Наручник елітного воїна з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_bracer_elite_c_name" text="Наручник елітного воїна з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_bracer_elite_d_name" text="Наручник елітного воїна з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_bracer_elite_e_name" text="Наручник елітного воїна з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_bracer_elite_f_name" text="Наручник елітного воїна з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_bracer_elite_g_name" text="Наручник елітного воїна з Дол-Ґулдуру VII" />
+    <string id="aom_sk_dg_uruk_bracer_elite_h_name" text="Наручник елітного воїна з Дол-Ґулдуру VIII" />
+    <string id="aom_sk_dg_uruk_bracer_elite_i_name" text="Наручник елітного воїна з Дол-Ґулдуру IX" />
+    <string id="aom_sk_dg_uruk_bracer_elite_j_name" text="Наручник лучника, елітного орка з Дол-Ґулдуру J" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_a_name" text="Важкий наручник з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_b_name" text="Важкий наручник з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_c_name" text="Важкий наручник з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_d_name" text="Важкий наручник з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_e_name" text="Важкий наручник з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_bracer_heavy_f_name" text="Важкий наручник з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_bracer_med_a_name" text="Середній наручник з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_bracer_med_b_name" text="Середній наручник з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_bracer_med_c_name" text="Середній наручник з Дол-Ґулдуру III" />
+    <string id="aom_sk_dwarf_dain_bracer_heavy_a_name" text="Важкий нарукавник Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_bracer_heavy_c_name" text="Важкий нарукавник Даїна Еребору C" />
+    <string id="aom_sk_dwarf_dain_bracer_heavy_d_name" text="Важкий нарукавник Даїна Еребору D" />
+    <string id="aom_sk_dwarf_dain_bracer_heavy_e_name" text="Важкий нарукавник Даїна Еребору E" />
+    <string id="aom_sk_dwarf_dain_bracer_med_a_name" text="Середній нарукавник Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_bracer_med_b_name" text="Середній нарукавник Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_bracer_med_c_name" text="Середній нарукавник Даїна Еребору C" />
+    <string id="aom_sk_dwarf_dain_gloves_a_name" text="Рукавички Даїна A" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_a_name" text="Нарукавники елітного воїна I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_b_name" text="Нарукавники елітного воїна II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_c_name" text="Нарукавники елітного воїна III (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_d_name" text="Нарукавники елітного воїна IV (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_e_name" text="Нарукавники елітного воїна V (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_f_name" text="Нарукавники елітного воїна VI (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_heavy_a_name" text="Важкі нарукавники I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_heavy_b_name" text="Важкі нарукавники II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_heavy_c_name" text="Важкі нарукавники III (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_heavy_d_name" text="Важкі нарукавники IV (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_a_name" text="Середні нарукавники I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_b_name" text="Середні нарукавники II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_c_name" text="Середні нарукавники III (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_d_name" text="Середні нарукавники IV (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_e_name" text="Середні нарукавники V (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_med_f_name" text="Середні нарукавники VI (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_gloves_a_name" text="Еребор. Шкіряні рукавиці I" />
+    <string id="aom_sk_dwarf_iron_bracer_elite_c1_name" text="Елітні нарукавники Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_bracer_elite_c2_name" text="Елітні нарукавники Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_bracer_elite_c3_name" text="Елітні нарукавники Залізних Пагорбів C3" />
+    <string id="aom_sk_dwarf_iron_bracer_elite_c4_name" text="Елітні нарукавники Залізних Пагорбів C4" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c1_name" text="Важкі нарукавники Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c2_name" text="Важкі нарукавники Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c3_name" text="Важкі нарукавники Залізних Пагорбів C3" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c4_name" text="Важкі нарукавники Залізних Пагорбів C4" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c5_name" text="Важкі нарукавники Залізних Пагорбів C5" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c6_name" text="Важкі нарукавники Залізних Пагорбів C6" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c7_name" text="Важкі нарукавники Залізних Пагорбів C7" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c8_name" text="Важкі нарукавники Залізних Пагорбів C8" />
+    <string id="aom_sk_dwarf_iron_bracer_heavy_c9_name" text="Важкі нарукавники Залізних Пагорбів C9" />
+    <string id="aom_sk_dwarf_iron_bracer_light_a1_name" text="Легкі нарукавники Залізних Пагорбів A1" />
+    <string id="aom_sk_dwarf_iron_bracer_light_a2_name" text="Легкі нарукавники Залізних Пагорбів A2" />
+    <string id="aom_sk_dwarf_iron_bracer_light_b1_name" text="Легкі нарукавники Залізних Пагорбів B1" />
+    <string id="aom_sk_dwarf_iron_bracer_light_b2_name" text="Легкі нарукавники Залізних Пагорбів B2" />
+    <string id="aom_sk_dwarf_iron_bracer_light_b3_name" text="Легкі нарукавники Залізних Пагорбів B3" />
+    <string id="aom_sk_dwarf_iron_bracer_light_b4_name" text="Легкі нарукавники Залізних Пагорбів B4" />
+    <string id="aom_sk_dwarf_iron_bracer_light_c1_name" text="Легкі нарукавники Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_bracer_light_c2_name" text="Легкі нарукавники Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_bracer_light_c3_name" text="Легкі нарукавники Залізних Пагорбів C3" />
+    <string id="aom_sk_dwarf_iron_bracer_light_c4_name" text="Легкі нарукавники Залізних Пагорбів C4" />
+    <string id="aom_sk_dwarf_iron_bracer_med_a1_name" text="Середні нарукавники Залізних Пагорбів A1" />
+    <string id="aom_sk_dwarf_iron_bracer_med_a2_name" text="Середні нарукавники Залізних Пагорбів A2" />
+    <string id="aom_sk_dwarf_iron_bracer_med_b1_name" text="Середні нарукавники Залізних Пагорбів B1" />
+    <string id="aom_sk_dwarf_iron_bracer_med_b2_name" text="Середні нарукавники Залізних Пагорбів B2" />
+    <string id="aom_sk_dwarf_iron_bracer_med_b3_name" text="Середні нарукавники Залізних Пагорбів B3" />
+    <string id="aom_sk_dwarf_iron_bracer_med_b4_name" text="Середні нарукавники Залізних Пагорбів B4" />
+    <string id="aom_sk_dwarf_iron_bracer_med_c1_name" text="Середні нарукавники Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_bracer_med_c2_name" text="Середні нарукавники Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_bracer_med_c3_name" text="Середні нарукавники Залізних Пагорбів C3" />
+    <string id="aom_sk_dwarf_iron_bracer_med_c4_name" text="Середні нарукавники Залізних Пагорбів C4" />
+    <string id="aom_sk_dwarf_iron_gloves_a_name" text="Рукавиці [Залізних Пагорбів] A" />
+    <string id="aom_sk_gb_uruk_bracer_elite_a_name" text="Наруч елітного воїна Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_bracer_elite_b_name" text="Наруч елітного воїна Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_bracer_elite_c_name" text="Наруч елітного воїна Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_bracer_heavy_a_name" text="Важкий наруч Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_bracer_heavy_b_name" text="Важкий наруч Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_bracer_heavy_c_name" text="Важкий наруч Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_bracer_heavy_d_name" text="Важкий наруч Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_bracer_heavy_e_name" text="Важкий наруч Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_bracer_med_a_name" text="Середній наруч Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_bracer_med_b_name" text="Середній наруч Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_bracer_med_c_name" text="Середній наруч Ґундабаду III" />
+    <string id="aom_sk_gd_ano_bracer_inf_med_a_name" text="Нарукавник піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_bracer_noble_elite_a_name" text="Елітний важкий нарукавник шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_bracer_noble_heavy_a_name" text="Важкий нарукавник шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_bracer_noble_med_a_name" text="Нарукавник шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_gloves_a_name" text="Рукавиці Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_cair_bracer_inf_med_a_name" text="Нарукавник піхотинця Кайр Андос" />
+    <string id="aom_sk_gd_dol_bracer_elite_a_name" text="Нарукавник еліти Дол Амрот" />
+    <string id="aom_sk_gd_dol_bracer_heavy_a_name" text="Важкий нарукавник Дол Амрот" />
+    <string id="aom_sk_gd_dol_bracer_med_a_name" text="Нарукавник Дол Амрот" />
+    <string id="aom_sk_gd_lam_nob_bracer_heavy_a_name" text="Важкі нарукавники шляхетного Калембелю (Ґондор)" />
+    <string id="aom_sk_gd_lin_bracer_elite_a_name" text="Елітні нарукавники Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_bracer_heavy_a_name" text="Важкі нарукавники Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_bracer_med_a_name" text="Нарукавники Лінхіра А (Ґондор)" />
+    <string id="aom_sk_gd_lin_bracer_med_b_name" text="Нарукавники Лінхіра Б (Ґондор)" />
+    <string id="aom_sk_gd_los_bracer_inf_med_a_name" text="Нарукавник піхотинця Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_bracer_noble_elite_a_name" text="Елітний нарукавник благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_bracer_noble_heavy_a_name" text="Важкий нарукавник благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_bracer_noble_med_a_name" text="Нарукавник благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_osg_bracer_noble_elite_a_name" text="Осґіліатський шляхетно-елітний нарукавник Ґондору" />
+    <string id="aom_sk_gd_osg_bracer_noble_heavy_a_name" text="Осґіліатський шляхетно-важкий нарукавник Ґондору" />
+    <string id="aom_sk_gd_osg_bracer_noble_med_a_name" text="Осґіліатський шляхетний нарукавник Ґондору" />
+    <string id="aom_sk_gd_rin_nob_bracer_med_a_name" text="Нарукавник шляхетного воїна Долини Рінґло" />
+    <string id="aom_sk_gd_sere_bracer_elite_a_name" text="Нарукавник елітного воїна Серелонду" />
+    <string id="aom_sk_gd_sere_bracer_heavy_a_name" text="Важкий нарукавник Серелонду" />
+    <string id="aom_sk_gd_sere_bracer_lord_a_name" text="Нарукавник лорда Серелонду" />
+    <string id="aom_sk_gd_sere_bracer_med_a_name" text="Легкий нарукавник Серелонду" />
+    <string id="aom_sk_hr_st_bracer_heavy_a_name" text="Важкий нарукавник А" />
+    <string id="aom_sk_hr_st_bracer_heavy_b_name" text="Важкий нарукавник Б" />
+    <string id="aom_sk_hr_st_bracer_light_a_name" text="Легкий нарукавник А" />
+    <string id="aom_sk_hr_st_bracer_light_b_name" text="Легкий нарукавник Б" />
+    <string id="aom_sk_hr_st_bracer_med_a_name" text="Середній нарукавник А" />
+    <string id="aom_sk_hr_st_bracer_med_b_name" text="Середній нарукавник Б" />
+    <string id="aom_sk_ll_gl_bracer_heavy_a_name" text="[Лотлорієн] Важкі наручі Ґаладриму" />
+    <string id="aom_sk_ll_gl_bracer_med_a_name" text="[Лотлорієн] Наручі Ґаладриму" />
+    <string id="aom_sk_ll_gl_galad_bracer_a_name" text="Наручі Ґаладріелі" />
+    <string id="aom_sk_ll_ml_bracer_heavy_a_name" text="Важкі нарукавники маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_bracer_med_a_name" text="Нарукавники маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_mw_bracer_heavy_a_name" text="Важкі нарукавники вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_bracer_med_a_name" text="Нарукавники вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_rg_bracer_med_a_name" text="Наручі Лорієнські" />
+    <string id="aom_sk_md_mor_arc_bracer_heavy_a_name" text="Важкі наручі лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_bracer_heavy_b_name" text="Важкі наручі лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_bracer_light_a_name" text="Легкі наручі лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_bracer_light_b_name" text="Легкі наручі лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_bracer_med_a_name" text="Середні наручі лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_bracer_med_b_name" text="Середні наручі лучника Мораннону II" />
+    <string id="aom_sk_md_mor_inf_bracer_heavy_a_name" text="Важкі нарукавники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_bracer_heavy_b_name" text="Важкі нарукавники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_bracer_light_a_name" text="Легкі нарукавники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_bracer_light_b_name" text="Легкі нарукавники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_bracer_med_a_name" text="Середні нарукавники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_bracer_med_b_name" text="Середні нарукавники піхотинця Мордорів II" />
+    <string id="aom_sk_md_num_arc_bracer_elite_a_name" text="Елітний налокітник лучника Чорного Нуменору" />
+    <string id="aom_sk_md_num_arc_bracer_heavy_a_name" text="Важкий налокітник лучника Чорного Нуменору" />
+    <string id="aom_sk_md_num_arc_bracer_lord_a_name" text="Налокітник лорда лучника Чорного Нуменору" />
+    <string id="aom_sk_md_num_arc_bracer_med_a_name" text="Налокітник лучника Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_bracer_elite_a_name" text="Елітний налокітник піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_bracer_heavy_a_name" text="Важкий налокітник піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_bracer_lord_a_name" text="Налокітник лорда піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_bracer_med_a_name" text="Налокітник піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_orc_bracer_heavy_a_name" text="Важкі наручі мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_bracer_heavy_b_name" text="Важкі наручі мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_bracer_light_a_name" text="Легкі наручі мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_bracer_light_b_name" text="Легкі наручі мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_bracer_med_a_name" text="Наручі мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_bracer_med_b_name" text="Наручі мордорського орка, частина II" />
+    <string id="aom_sk_northern_bracers_gloves_a_name" text="Шкіряні рукавиці I [Північні землі]" />
+    <string id="aom_sk_northern_bracers_light_a_name" text="Легкі наплічники I [Північні землі]" />
+    <string id="aom_sk_northern_bracers_medium_a_name" text="Наплічники I [Північні землі]" />
+    <string id="aom_sk_northern_bracers_medium_b_name" text="Наплічники II [Північні землі]" />
+    <string id="aom_sk_northern_bracers_medium_c_name" text="Наплічники III [Північні землі]" />
+    <string id="aom_sk_northern_bracers_medium_d_name" text="Наплічники IV [Північні землі]" />
+    <string id="aom_sk_rh_drag_bracer_heavy_a_name" text="Важкі шипасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_heavy_b_name" text="Важкі шипасті наплічники гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_heavy_c_name" text="Важкі шипасті наплічники гніву дракона III [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_hplate_heavy_a_name" text="Важкі пластинчасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_hplate_light_a_name" text="Пластинчасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_hplate_med_a_name" text="Пластинчасті наплічники гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_lam_heavy_a_name" text="Важкі лускаті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_lam_light_a_name" text="Лускаті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_lam_med_a_name" text="Лускаті наплічники гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_light_a_name" text="Шипасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_med_a_name" text="Шипасті наплічники гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_med_b_name" text="Шипасті наплічники гніву дракона III [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_med_c_name" text="Шипасті наплічники гніву дракона IV [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_plate_heavy_a_name" text="Важкі пластинчасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_plate_light_a_name" text="Пластинчасті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_plate_med_a_name" text="Пластинчасті наплічники гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_scale_heavy_a_name" text="Важкі лускаті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_bracer_scale_med_a_name" text="Лускаті наплічники гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_loke_bracer_heavy_a_name" text="Важкі шипасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_heavy_b_name" text="Важкі шипасті нарукавники Локе-Рім II" />
+    <string id="aom_sk_rh_loke_bracer_heavy_c_name" text="Важкі шипасті нарукавники Локе-Рім III" />
+    <string id="aom_sk_rh_loke_bracer_hplate_heavy_a_name" text="Важкі напівпластинчасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_hplate_light_a_name" text="Напівпластинчасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_hplate_med_a_name" text="Напівпластинчасті нарукавники Локе-Рім II" />
+    <string id="aom_sk_rh_loke_bracer_lam_heavy_a_name" text="Важкі пластинчасто-лускаті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_lam_light_a_name" text="Лускато-пластинчасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_lam_med_a_name" text="Лускато-пластинчасті нарукавники Локе-Рім II" />
+    <string id="aom_sk_rh_loke_bracer_light_a_name" text="Шипасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_med_a_name" text="Шипасті нарукавники Локе-Рім II" />
+    <string id="aom_sk_rh_loke_bracer_med_b_name" text="Шипасті нарукавники Локе-Рім III" />
+    <string id="aom_sk_rh_loke_bracer_med_c_name" text="Шипасті нарукавники Локе-Рім IV" />
+    <string id="aom_sk_rh_loke_bracer_plate_heavy_a_name" text="Важкі пластинчасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_plate_light_a_name" text="Пластинчасті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_plate_med_a_name" text="Пластинчасті нарукавники Локе-Рім II" />
+    <string id="aom_sk_rh_loke_bracer_scale_heavy_a_name" text="Важкі лускаті нарукавники Локе-Рім" />
+    <string id="aom_sk_rh_loke_bracer_scale_med_a_name" text="Лускаті нарукавники Локе-Рім" />
+    <string id="aom_sk_sg_st_bracer_heavy_a_name" text="[Шаґана] Нарукавник важкий А" />
+    <string id="aom_sk_sg_st_bracer_heavy_b_name" text="[Шаґана] Нарукавник важкий Б" />
+    <string id="aom_sk_sg_st_bracer_light_a_name" text="[Шаґана] Нарукавник легкий А" />
+    <string id="aom_sk_sg_st_bracer_light_b_name" text="[Шаґана] Нарукавник легкий Б" />
+    <string id="aom_sk_sg_st_bracer_med_a_name" text="[Шаґана] Нарукавник середній А" />
+    <string id="aom_sk_sg_st_bracer_med_b_name" text="[Шаґана] Нарукавник середній Б" />
+    <string id="aom_sk_uruk_hai_bracer_elite_a1_name" text="[Ізенґард] Елітні пластинчасті нарукавники I" />
+    <string id="aom_sk_uruk_hai_bracer_elite_a2_name" text="[Ізенґард] Елітні пластинчасті нарукавники II" />
+    <string id="aom_sk_uruk_hai_bracer_elite_a3_name" text="[Ізенґард] Елітні пластинчасті нарукавники III" />
+    <string id="aom_sk_uruk_hai_bracer_elite_ar2_name" text="[Ізенґард] Елітні пластинчасті нарукавники VII" />
+    <string id="aom_sk_uruk_hai_bracer_elite_b1_name" text="[Ізенґард] Елітні пластинчасті нарукавники IV" />
+    <string id="aom_sk_uruk_hai_bracer_elite_b2_name" text="[Ізенґард] Елітні пластинчасті нарукавники V" />
+    <string id="aom_sk_uruk_hai_bracer_elite_b3_name" text="[Ізенґард] Елітні пластинчасті нарукавники VI" />
+    <string id="aom_sk_uruk_hai_bracer_elite_br2_name" text="[Ізенґард] Елітні пластинчасті нарукавники VIII" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_a1_name" text="[Ізенґард] Важкі пластинчасті нарукавники I" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_a2_name" text="[Ізенґард] Важкі пластинчасті нарукавники II" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_a3_name" text="[Ізенґард] Важкі пластинчасті нарукавники III" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_b1_name" text="[Ізенґард] Важкі пластинчасті нарукавники IV" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_b2_name" text="Нарукавник важкої пластини Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_bracer_heavy_b3_name" text="Нарукавник важкої пластини Ізенґарду VI" />
+    <string id="aom_sk_uruk_hai_bracer_light_a1_name" text="Нарукавник легкої пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_bracer_light_a2_name" text="Нарукавник легкої пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_bracer_light_b1_name" text="Нарукавник легкої пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_bracer_medium_a1_name" text="Нарукавник середньої пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_bracer_medium_a2_name" text="Нарукавник середньої пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_bracer_medium_a3_name" text="Нарукавник середньої пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_bracer_medium_b1_name" text="Нарукавник середньої пластини Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_bracer_medium_b2_name" text="Нарукавник середньої пластини Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_bracer_medium_b3_name" text="Нарукавник середньої пластини Ізенґарду VI" />
+    <string id="aom_sk_uruk_hai_gloves_a1_name" text="Легкі шкіряні рукавиці Ізенґарду I" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_a_name" text="Важкий пластинчастий нарукавник I Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_b_name" text="Важкий пластинчастий нарукавник II Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_c_name" text="Важкий пластинчастий нарукавник III Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_d_name" text="Важкий пластинчастий нарукавник IV Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_e_name" text="Важкий пластинчастий нарукавник V Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_heavy_f_name" text="Важкий пластинчастий нарукавник VI Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_medium_a_name" text="Середній пластинчастий нарукавник I Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_medium_b_name" text="Середній пластинчастий нарукавник II Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_medium_c_name" text="Середній пластинчастий нарукавник III Мордору" />
+    <string id="aom_sk_uruk_mordor_bracer_medium_d_name" text="Середній пластинчастий нарукавник IV Мордору" />
+    <string id="aom_theoden_glove_name" text="[Рохан] Наручі Теодена I" />
+    <string id="aom_theodred_bracers_name" text="[Рохан] Наручі Теодреда" />
+    <string id="aom_thranduil_gloves_name" text="[Морок-ліс] Рукавиці Трандуїла" />
+    <string id="aom_urukscout_gloves_name" text="Урук-хайські Розвідувальні Рукавиці" />
+    <string id="aom_whiterun_bracers_name" text="Нарукавники II" />
+    <string id="aom_witch_king_gloves_name" text="Рукавиці Короля-Чаклуна" />
+  </strings>
+</base>

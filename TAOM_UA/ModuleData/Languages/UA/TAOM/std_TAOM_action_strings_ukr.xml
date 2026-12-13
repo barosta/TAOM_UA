@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="AxMrFoea" text="Місто {TOWN_NAME} взято в облогу військами під проводом {LORD.LINK}{.g} з {FACTION_NAME}{.g}!" />
+    <string id="EHFibjkM" text="Місто {TOWN_NAME} взято в облогу армією під проводом {LORD.LINK}{.g} з {FACTION_NAME}{.g}!" />
+    <string id="ExbVzTZA" text="Клан {CLAN} уклав угоду воювати на боці {KINGDOM}{.g}." />
+    <string id="S0oFKYfB" text="Клан {CLAN} більше не служить {KINGDOM}{.d}." />
+    <string id="SLAkSrb5" text="{FACTION1_NAME}{.or} оголошує війну {FACTION2_NAME}{.d}." />
+    <string id="TsYCa2fZ" text="{FACTION1} і {FACTION2} уклали мир." />
+    <string id="dfAE3liA" text="Клан {CLAN_NAME} приєднався до {FACTION}." />
+    <string id="hJFCi1zu" text="{FACTION1} і {FACTION2} уклали мир." />
+    <string id="hP57Caab" text="Загін {VICTOR_PARTY} з {VICTOR_FACTION} перемагає загін {DEFEATED_PARTY} з {DEFEATED_FACTION}." />
+    <string id="hbWhfoWH" text="{SETTLEMENT} пограбовано {LORD.LINK}{.i} з {FACTION_NAME}{.g}" />
+    <string id="hopvV6Ch" text="{RULER_NAME} з {FACTION1_NAME}{.g} оголошує війну {FACTION2_NAME}{.d}." />
+    <string id="kqwNCCbZ" text="Місто {TOWN_NAME} взято в облогу армією під проводом {LORD.LINK}{.g} з {FACTION_NAME}{.g}!" />
+    <string id="nbVW2cJ8" text="{SETTLEMENT} розграбовано армією під проводом {LORD.LINK} з {FACTION_NAME}" />
+  </strings>
+</base>

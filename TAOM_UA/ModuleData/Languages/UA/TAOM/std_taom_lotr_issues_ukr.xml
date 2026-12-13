@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_lotr_issue_armourer_accept" text="Що вам потрібно?" />
+    <string id="taom_lotr_issue_armourer_brief" text="Війна забирає кожну добру сталь, перш ніж вона дістанеться до моєї кузні. У мене на ковадлі є збруя, що відіб'є стрілу, і нічого, щоб її завершити." />
+    <string id="taom_lotr_issue_armourer_desc" text="У майстра-зброяра {ISSUE_SETTLEMENT} лежить наполовину викувана важка збруя та немає сталі для її закінчення." />
+    <string id="taom_lotr_issue_armourer_expl" text="Принесіть мені {COUNT} вантажів {ITEM}, і коли вона буде готова, збруя ваша. Сталь за сталь: справедлива торгівля." />
+    <string id="taom_lotr_issue_armourer_soln" text="Я принесу вам сталь." />
+    <string id="taom_lotr_issue_armourer_task" text="Доставте {ITEM} зброяреві ({COUNT})" />
+    <string id="taom_lotr_issue_armourer_title" text="Замовлення зброяра" />
+    <string id="taom_lotr_issue_arttrade_accept" text="Який товар вам потрібен?" />
+    <string id="taom_lotr_issue_arttrade_brief" text="Я маю намір розбагатіти торгівлею, подорожній, але мені потрібно мати товари для початку. Принесіть мені товар, і я перетворю його на золото для нас обох." />
+    <string id="taom_lotr_issue_arttrade_desc" text="Потенційному торговцю потрібні товари, щоб отримати прибуток та довести успішність підприємства." />
+    <string id="taom_lotr_issue_arttrade_expl" text="Принесіть мені {COUNT} вантажів олії, щоб запустити справу, і ви поділитеся прибутком, коли її буде продано." />
+    <string id="taom_lotr_issue_arttrade_soln" text="Я запасу ваше підприємство." />
+    <string id="taom_lotr_issue_arttrade_task" text="Доставте торговий товар ({COUNT})" />
+    <string id="taom_lotr_issue_arttrade_title" text="Справа торгівлі" />
+    <string id="taom_lotr_issue_banditbase_accept" text="Де це лігво?" />
+    <string id="taom_lotr_issue_banditbase_brief" text="Там є бридка нора з них у пагорбах, подорожній. Вони забирають наші товари та наших людей, а варти недостатньо, щоб їх викурити." />
+    <string id="taom_lotr_issue_banditbase_desc" text="Нора розбійників полює на дорогах поблизу {ISSUE_SETTLEMENT}." />
+    <string id="taom_lotr_issue_banditbase_expl" text="Позбудьтеся розбійників, що бродять нашими шляхами, і ми винагородимо вас. Земля полегшено зітхне з цього приводу." />
+    <string id="taom_lotr_issue_banditbase_soln" text="Я винищу їх." />
+    <string id="taom_lotr_issue_banditbase_title" text="Нора поблизу {ISSUE_SETTLEMENT}" />
+    <string id="taom_lotr_issue_betting_accept" text="Ви хочете, щоб я виграв турнір?" />
+    <string id="taom_lotr_issue_betting_brief" text="Я поставив чималу суму на наступний турнір, і не люблю програвати. Виграй його для мене — і тобі дістанеться жирна частка виграшу." />
+    <string id="taom_lotr_issue_betting_desc" text="Ватажок банди зробив велику ставку на турнір і потребує бійця, щоб її відіграти." />
+    <string id="taom_lotr_issue_betting_expl" text="Виграй турнір і відіграй мою ставку. Забери приз — і я добре тебе винагороджу з виграшу." />
+    <string id="taom_lotr_issue_betting_soln" text="Я виграю твою ставку." />
+    <string id="taom_lotr_issue_betting_title" text="Надійна ставка" />
+    <string id="taom_lotr_issue_cantsell_accept" text="Скільки ти пропонуєш?" />
+    <string id="taom_lotr_issue_cantsell_brief" text="Мої полиці ломляться від товарів, які тут ніхто не купить. Якби моє ремесло могло дістатися до міста, яке його потребує, я б не голодував за власною лавою." />
+    <string id="taom_lotr_issue_cantsell_desc" text="Товари майстра лежать непроданими і їх потрібно відвезти на ринок, де вони будуть потрібні." />
+    <string id="taom_lotr_issue_cantsell_expl" text="Принеси мені {COUNT} вантажів кераміки, щоб відправити її до кращих ринків — і я заплачу тобі частку прибутку з торгівлі." />
+    <string id="taom_lotr_issue_cantsell_soln" text="Я допоможу твоїм товарам дійти до місця призначення." />
+    <string id="taom_lotr_issue_cantsell_task" text="Збери кераміку для торгівлі ({COUNT})" />
+    <string id="taom_lotr_issue_cantsell_title" text="Товари без ринку збуту" />
+    <string id="taom_lotr_issue_captured_accept" text="Хто їх тримає?" />
+    <string id="taom_lotr_issue_captured_brief" text="Мисливці за головами забрали кількох моїх хлопців і мають намір продати їх. Розбий цих негідників, що утримують їх — і тобі заплатять, тихо." />
+    <string id="taom_lotr_issue_captured_desc" text="Людей ватажка банди взяли мисливці за головами, і він хоче звільнити їх." />
+    <string id="taom_lotr_issue_captured_expl" text="Знайди банду, яка забрала моїх людей, і знищ її. Зроби це — і ти будеш винагороджений без зайвих питань." />
+    <string id="taom_lotr_issue_captured_soln" text="Я звільню твоїх людей." />
+    <string id="taom_lotr_issue_captured_title" text="Мої люди в кайданах" />
+    <string id="taom_lotr_issue_caravanambush_accept" text="Де вони підготували засідку?" />
+    <string id="taom_lotr_issue_caravanambush_brief" text="Маю інформацію, що грабіжники чекають на мій караван попереду дорогою. Розбий їхню пастку і знищ до того, як вони пограбують мене до нитки." />
+    <string id="taom_lotr_issue_caravanambush_desc" text="Грабіжники влаштували засідку для торгового каравану і повинні бути розбиті першими." />
+    <string id="taom_lotr_issue_caravanambush_expl" text="Знайди грабіжників, що чекають у засідці, і знищ їх. Очисти дорогу — і ти будеш винагороджений разом з моїми товарами." />
+    <string id="taom_lotr_issue_caravanambush_soln" text="Я розіб'ю їхню засідку." />
+    <string id="taom_lotr_issue_caravanambush_title" text="Засідка на дорозі" />
+    <string id="taom_lotr_issue_commons_accept" text="Хто вони?" />
+    <string id="taom_lotr_issue_commons_brief" text="Жорстокі люди захопили наші пасовища і відганяють усіх, хто наближається. Наші стада голодують, поки вони їх утримують." />
+    <string id="taom_lotr_issue_commons_desc" text="Збройні суперники силою захоплюють громадські пасовища села." />
+    <string id="taom_lotr_issue_commons_expl" text="Силоміць виженіть суперників з наших спільних земель, і пасовище буде нашим знову. Ми заплатимо все, що зможемо." />
+    <string id="taom_lotr_issue_commons_soln" text="Я їх прожену." />
+    <string id="taom_lotr_issue_commons_title" text="Проблеми у громаді" />
+    <string id="taom_lotr_issue_company_accept" text="Де вони нападають?" />
+    <string id="taom_lotr_issue_company_brief" text="Мої вороги найняли компанію найманців на мої землі. Вони грабують і палять під чужим прапором. Зруйнуйте їх для мене." />
+    <string id="taom_lotr_issue_company_desc" text="Компанія найманців, яких найняли, щоб тероризувати лорда, повинна бути розбита." />
+    <string id="taom_lotr_issue_company_expl" text="Переможіть компанію найманців і мої землі знову знатимуть мир. Я добре вам заплачу." />
+    <string id="taom_lotr_issue_company_soln" text="Я їх розіб'ю." />
+    <string id="taom_lotr_issue_company_title" text="Збіговисько лиха" />
+    <string id="taom_lotr_issue_conquest_accept" text="Що ти хочеш, щоб я зробив?" />
+    <string id="taom_lotr_issue_conquest_brief" text="Планую повернути своє, але ворог перегороджує мій шлях. Розбий його війська в полі, і здобич дістанеться легше." />
+    <string id="taom_lotr_issue_conquest_desc" text="Лорд, який планує завоювання, повинен розбити польові сили ворога, перш ніж вирушити походом." />
+    <string id="taom_lotr_issue_conquest_expl" text="Знищ військо ворога, щоб ослабити його. Зроби це — і ти отримаєш частину трофеїв з перемоги." />
+    <string id="taom_lotr_issue_conquest_soln" text="Я розіб'ю його силу." />
+    <string id="taom_lotr_issue_conquest_title" text="Підрив сил ворога" />
+    <string id="taom_lotr_issue_crafting_accept" text="Звідки ти береш залізо?" />
+    <string id="taom_lotr_issue_crafting_brief" text="Кузня стоїть холодно, мандрівнику. Без заліза коваль не може підкувати коня чи полагодити леміш плуга, і село страждає через це." />
+    <string id="taom_lotr_issue_crafting_desc" text="Коваль {ISSUE_SETTLEMENT} вичерпав запаси заліза й не може ні підкувати коня, ні полагодити зброю." />
+    <string id="taom_lotr_issue_crafting_expl" text="Принеси нам {COUNT} прутів заліза — і кузня задзвенить знову. Ми самі не маємо коштів купити стільки." />
+    <string id="taom_lotr_issue_crafting_soln" text="Я знайду тобі залізо." />
+    <string id="taom_lotr_issue_crafting_task" text="Достав залізо ({COUNT})." />
+    <string id="taom_lotr_issue_crafting_title" text="{ISSUE_SETTLEMENT} потребує заліза." />
+    <string id="taom_lotr_issue_daughter_accept" text="Де її тримають?" />
+    <string id="taom_lotr_issue_daughter_brief" text="Мою доньку — вони забрали мою доньку, мандрівнику, і вимагають викуп, який я не можу заплатити. Розбий цих мерзотників, що її тримають, і поверни її мені." />
+    <string id="taom_lotr_issue_daughter_desc" text="Доньку знатного ув'язнено бандою, а її родина хоче звільнити її." />
+    <string id="taom_lotr_issue_daughter_expl" text="Знайди ту банду, що забрала мою дівчину, і розбий її. Поверни її додому живою — і я віддам тобі все, чим зможу поділитися." />
+    <string id="taom_lotr_issue_daughter_soln" text="Я поверну її додому." />
+    <string id="taom_lotr_issue_daughter_title" text="Викрадена дочка" />
+    <string id="taom_lotr_issue_deserters_accept" text="Я допоможу. Де вони?" />
+    <string id="taom_lotr_issue_deserters_brief" text="Побиті люди зі зброєю приходять за нашим зерном і монетами, і проливають кров. Ми не можемо боротися проти них самі." />
+    <string id="taom_lotr_issue_deserters_desc" text="Бригада дезертирів вимагає данину з {ISSUE_SETTLEMENT} та вбиває тих, хто відмовляється." />
+    <string id="taom_lotr_issue_deserters_expl" text="Засідись і розбий дезертирів, коли вони прийдуть. Позбави нас їх — і ти матимеш нашу подяку та монети." />
+    <string id="taom_lotr_issue_deserters_soln" text="Я покладу край їхнім набігам." />
+    <string id="taom_lotr_issue_deserters_title" text="Дезертири тероризують {ISSUE_SETTLEMENT}." />
+    <string id="taom_lotr_issue_draught_accept" text="Що б допомогло?" />
+    <string id="taom_lotr_issue_draught_brief" text="Наших волів забрали — деяких нападники, інших голод. Без худоби, що тягне плуг, земля лежить твердою, а поля не зорані." />
+    <string id="taom_lotr_issue_draught_desc" text="Село {ISSUE_SETTLEMENT} втратило своїх робочих волів і не може обробляти землю." />
+    <string id="taom_lotr_issue_draught_expl" text="Якби ви могли доставити нам {COUNT} голів худоби, ми б знову взялися за оранку перш ніж зміниться пора року." />
+    <string id="taom_lotr_issue_draught_soln" text="Я принесу вам худобу." />
+    <string id="taom_lotr_issue_draught_task" text="Доставити худобу ({COUNT})" />
+    <string id="taom_lotr_issue_draught_title" text="У {ISSUE_SETTLEMENT} бракує тяглової худоби." />
+    <string id="taom_lotr_issue_escortcaravan_accept" text="Скільки їх стоїть на шляху?" />
+    <string id="taom_lotr_issue_escortcaravan_brief" text="Мої фургони не ризикнуть їхати, поки розбійники чатують на дорозі. Розбийте достатньо з їхніх банд і шлях буде відкритий для чесної торгівлі." />
+    <string id="taom_lotr_issue_escortcaravan_desc" text="Караван купця не може проїхати, поки розбійницькі банди на дорозі не будуть розбиті." />
+    <string id="taom_lotr_issue_escortcaravan_expl" text="Розбийте банди, що загрожують торговій дорозі, і мої каравани знову попрямують у путь. Я добре заплачу вам за безпечний прохід." />
+    <string id="taom_lotr_issue_escortcaravan_soln" text="Я розчищу дорогу." />
+    <string id="taom_lotr_issue_escortcaravan_title" text="Очистити торговий шлях" />
+    <string id="taom_lotr_issue_feud_accept" text="З ким ви ворогуєте?" />
+    <string id="taom_lotr_issue_feud_brief" text="Між моїм домом і іншим існує давня й глибока неприязнь, яка тепер переросла у протистояння. Розбийте їхніх озброєних людей, і ця ворожнеча нарешті може бути залагоджена." />
+    <string id="taom_lotr_issue_feud_desc" text="Запекла ворожнеча обернулася кровопролиттям, а лорд хоче розбити збройні сили суперника." />
+    <string id="taom_lotr_issue_feud_expl" text="Розбийте людей супротивної фракції та покладіть край цій ворожнечі силою. Зробіть це і мій дім буде вам вдячний." />
+    <string id="taom_lotr_issue_feud_soln" text="Я покладу край цій ворожнечі." />
+    <string id="taom_lotr_issue_feud_title" text="Стара ворожнеча" />
+    <string id="taom_lotr_issue_gangweapons_accept" text="Де цей схрон?" />
+    <string id="taom_lotr_issue_gangweapons_brief" text="Супротивник володіє цінним арсеналом зброї, а мої люди воюють тупими ножами. Захопіть його, і він буде наш — і частина належить вам." />
+    <string id="taom_lotr_issue_gangweapons_desc" text="Ватажок банди хоче захопити схованку зброї суперника силою." />
+    <string id="taom_lotr_issue_gangweapons_expl" text="Знищіть банду, яка володіє зброєю, і я відберу її. Зробіть це — і у вас буде добра монета в руці." />
+    <string id="taom_lotr_issue_gangweapons_soln" text="Заберу їхні припаси." />
+    <string id="taom_lotr_issue_gangweapons_title" text="Зброя для захоплення" />
+    <string id="taom_lotr_issue_garrison_accept" text="Хто тебе підбурює?" />
+    <string id="taom_lotr_issue_garrison_brief" text="Мій гарнізон виснажений, а ворог тисне на нас звідусіль. Знищ загони, що дошкуляють моїм мурам, і даси моїм воякам відпочити." />
+    <string id="taom_lotr_issue_garrison_desc" text="Гарнізон лорда важко витримує облогу, а ворожі набіги слід відбити." />
+    <string id="taom_lotr_issue_garrison_expl" text="Знищ ворогів, що дошкуляють моєму гарнізону, і мури встоять. За це тобі буде винагорода з держави." />
+    <string id="taom_lotr_issue_garrison_soln" text="Я полегшу становище твого гарнізону." />
+    <string id="taom_lotr_issue_garrison_title" text="Утримання мурів" />
+    <string id="taom_lotr_issue_grain_accept" text="Невже нічого не можна зробити?" />
+    <string id="taom_lotr_issue_grain_brief" text="Тяжкі часи настали для нас, мандрівнику. Щури та люта зима забрали наше зерно. Без насіння ми не переживемо рік." />
+    <string id="taom_lotr_issue_grain_desc" text="Мешканці {ISSUE_SETTLEMENT} втратили посівне зерно і голодуватимуть, якщо поля не засіяти." />
+    <string id="taom_lotr_issue_grain_expl" text="Якщо ти принесеш нам {COUNT} мір зерна, ми зможемо посіяти поля до настання холодів. У нас немає коштів купити стільки самі." />
+    <string id="taom_lotr_issue_grain_soln" text="Я знайду для вас те зерно." />
+    <string id="taom_lotr_issue_grain_task" text="Збери зерно ({COUNT})" />
+    <string id="taom_lotr_issue_grain_title" text="{ISSUE_SETTLEMENT} потребує посівного зерна" />
+    <string id="taom_lotr_issue_herd_accept" text="Що ти хочеш, щоб я приніс?" />
+    <string id="taom_lotr_issue_herd_brief" text="Вовки та ще гірші звірі винищили наші стада дотла, мандрівнику. Без худоби село не переживе наступної зими." />
+    <string id="taom_lotr_issue_herd_desc" text="Мешканцям {ISSUE_SETTLEMENT} потрібно завезти худобу, щоб відновити стада." />
+    <string id="taom_lotr_issue_herd_expl" text="Привези нам {COUNT} голів овець, і наші стада можуть знову зрости. Ми заплатимо все, що зможе виділити село." />
+    <string id="taom_lotr_issue_herd_soln" text="Я принесу вам череду." />
+    <string id="taom_lotr_issue_herd_task" text="Достав худобу ({COUNT})" />
+    <string id="taom_lotr_issue_herd_title" text="Череда для {ISSUE_SETTLEMENT}" />
+    <string id="taom_lotr_issue_horses_accept" text="Скільки коней тобі потрібно?" />
+    <string id="taom_lotr_issue_horses_brief" text="Війна жорстока до коней, мандрівнику. Мої скакуни підбилися на твердих дорогах, а вершник без коня — лише повільний піший воїн." />
+    <string id="taom_lotr_issue_horses_desc" text="Лорд втратив своїх бойових коней через війну та зношування і потребує свіжих для своїх воїнів." />
+    <string id="taom_lotr_issue_horses_expl" text="Приведи мені {COUNT} здорових коней, і мої вершники зможуть знову вирушити в бій. За це ти будеш добре винагороджений." />
+    <string id="taom_lotr_issue_horses_soln" text="Я принесу тобі коней." />
+    <string id="taom_lotr_issue_horses_task" text="Достав коней ({COUNT})" />
+    <string id="taom_lotr_issue_horses_title" text="Лорд, який потребує коней" />
+    <string id="taom_lotr_issue_inn_accept" text="Хто тебе обдурив?" />
+    <string id="taom_lotr_issue_inn_brief" text="Зграя шахраїв і картярів відібрала моє майно, фальсифікуючи документи. Помстися їм за мене, і я зможу знову тримати голову високо в цьому місті." />
+    <string id="taom_lotr_issue_inn_desc" text="Знатного обдурили шахраї й аферисти та хочуть їх суворо покарати." />
+    <string id="taom_lotr_issue_inn_expl" text="Знайди цих шахраїв і покарай їх. Дай їм урок, який вони не забудуть, і я віддячу тобі по-своєму." />
+    <string id="taom_lotr_issue_inn_soln" text="Я розрахуюся з ними." />
+    <string id="taom_lotr_issue_inn_title" text="Обманутий і скривджений" />
+    <string id="taom_lotr_issue_knight_accept" text="Ти хочеш, щоб я бився у поєдинках?" />
+    <string id="taom_lotr_issue_knight_brief" text="Я хочу, щоб мій чемпіон виступив у лицарському поєдинку та здобув славу в моє ім'я. Переможи на турнірі, і ти заслужиш мою вічну вдячність." />
+    <string id="taom_lotr_issue_knight_desc" text="Шляхетна пані бажає бачити свій герб переможним у лицарському поєдинку." />
+    <string id="taom_lotr_issue_knight_expl" text="Виграй турнір, виступаючи під моїм прапором, і честь буде нашою обопільною. Ти отримаєш винагороду за перемогу." />
+    <string id="taom_lotr_issue_knight_soln" text="Я здобуду для тебе перемогу." />
+    <string id="taom_lotr_issue_knight_title" text="Прихильність чемпіона" />
+    <string id="taom_lotr_issue_laborers_accept" text="Тобі потрібні бранці?" />
+    <string id="taom_lotr_issue_laborers_brief" text="На копальнях не вистачає робітників, і вільні люди туди йти не хочуть. Приведи мені полонених у кайданах, і вони зароблять собі на прожиток кайлом." />
+    <string id="taom_lotr_issue_laborers_desc" text="Землевласник потребує міцних рук для важкої праці та візьме будь-яких полонених, яких ти захопив." />
+    <string id="taom_lotr_issue_laborers_expl" text="Приведи мені {COUNT} бранців на роботи й я заплачу тобі за клопіт їхнього вилову." />
+    <string id="taom_lotr_issue_laborers_soln" text="Я приведу тобі полонених." />
+    <string id="taom_lotr_issue_laborers_task" text="Достав бранців ({COUNT})" />
+    <string id="taom_lotr_issue_laborers_title" text="Робочі руки для копалень" />
+    <string id="taom_lotr_issue_offload_accept" text="Що я перевожу?" />
+    <string id="taom_lotr_issue_offload_brief" text="У мене є купа товарів, які не повинні потрапити до чужих очей. Перевези їх для мене, і чекає чиста монета — без питань, без імен." />
+    <string id="taom_lotr_issue_offload_desc" text="Ватажок банди вкрав товар, який потрібно збути, і йому потрібна надійна рука, щоб перевезти його." />
+    <string id="taom_lotr_issue_offload_expl" text="Отримай для мене {COUNT} вантажів цих товарів і доправ їх тихо. Зроби це добре, і наступне завдання буде за тобою теж." />
+    <string id="taom_lotr_issue_offload_soln" text="Я перевезу твої товари." />
+    <string id="taom_lotr_issue_offload_task" text="Отримай товар ({COUNT})" />
+    <string id="taom_lotr_issue_offload_title" text="Гарячий товар, який треба перевезти" />
+    <string id="taom_lotr_issue_outlaws_accept" text="Скільки банд?" />
+    <string id="taom_lotr_issue_outlaws_brief" text="Мої каравани не можуть проїхати через розбійників на дорогах. Знищ достатньо їхніх банд, і торгівля знову потече." />
+    <string id="taom_lotr_issue_outlaws_desc" text="Розбійницькі ватаги душать торгівлю купця і їх треба розбити." />
+    <string id="taom_lotr_issue_outlaws_expl" text="Позбавтеся від банд, що тероризують шляхи — кілька добрих перемог розпорошить решту — і я щедро заплачу вам." />
+    <string id="taom_lotr_issue_outlaws_soln" text="Я прочищу дороги." />
+    <string id="taom_lotr_issue_outlaws_title" text="Розбійники на торгових шляхах" />
+    <string id="taom_lotr_issue_overpriced_accept" text="Що тобі потрібно?" />
+    <string id="taom_lotr_issue_overpriced_brief" text="Ціна на добру шкіру піднялася до небес, і моє ремесло гине через брак її. Принеси мені трохи за чесною ціною — і я це запам'ятаю." />
+    <string id="taom_lotr_issue_overpriced_desc" text="Реміснику не по кишені сировина, необхідна для його ремесла, і її треба дістати дешево." />
+    <string id="taom_lotr_issue_overpriced_expl" text="Принеси мені {COUNT} возів шкіри — і моя майстерня знову залунає. Я добре заплачу тобі за турботу." />
+    <string id="taom_lotr_issue_overpriced_soln" text="Я знайду для тебе шкіру." />
+    <string id="taom_lotr_issue_overpriced_task" text="Достав шкіру ({COUNT})." />
+    <string id="taom_lotr_issue_overpriced_title" text="Дорогі матеріали" />
+    <string id="taom_lotr_issue_poachers_accept" text="Де вони діють?" />
+    <string id="taom_lotr_issue_poachers_brief" text="Браконьєри розперезалися і їх чимало — вони обдирають ліси до нитки і проганяють чесних мисливців. Хтось мусить покласти їм край." />
+    <string id="taom_lotr_issue_poachers_desc" text="Велика банда браконьєрів псує торгівлю хутром купця." />
+    <string id="taom_lotr_issue_poachers_expl" text="Переможи банду браконьєрів — і ліси знову будуть за нами. За це тобі заплатять монетами." />
+    <string id="taom_lotr_issue_poachers_soln" text="Я з ними покінчу." />
+    <string id="taom_lotr_issue_poachers_title" text="Зграя браконьєрів" />
+    <string id="taom_lotr_issue_prodigal_accept" text="Де його утримують?" />
+    <string id="taom_lotr_issue_prodigal_brief" text="Мій дурний молодий кузен потрапив до злодіїв, і тепер вони тримають його через борги. Розбийте банду та звільніть його." />
+    <string id="taom_lotr_issue_prodigal_desc" text="Молодого родича лорда захопили розбійники, які утримують його за борги." />
+    <string id="taom_lotr_issue_prodigal_expl" text="Звільніть мого родича з полону банди, і я віддячу вам багаторазово за ваші клопоти." />
+    <string id="taom_lotr_issue_prodigal_soln" text="Я звільню вашого родича." />
+    <string id="taom_lotr_issue_prodigal_title" text="Боржник-родич" />
+    <string id="taom_lotr_issue_raid_accept" text="Де я маю завдати удару?" />
+    <string id="taom_lotr_issue_raid_brief" text="Настав час, щоб ворог відчув війну на власній землі. Переслідуйте його розбійницькі загони та покладіть їх мечем, і тоді його землі затремтять від страху." />
+    <string id="taom_lotr_issue_raid_desc" text="Лорд хоче, щоб ворожі землі були спустошені, а їхні розбійницькі загони знищені." />
+    <string id="taom_lotr_issue_raid_expl" text="Знищіть ворожі партії, що блукають по його кордонах. Пролийте кров на його землі, і ви будете добре винагороджені." />
+    <string id="taom_lotr_issue_raid_soln" text="Я понесу війну до них." />
+    <string id="taom_lotr_issue_raid_title" text="Перенесення війни до ворога" />
+    <string id="taom_lotr_issue_recruits_accept" text="Які це бранці?" />
+    <string id="taom_lotr_issue_recruits_brief" text="Банда така сильна, як її чисельність, а мої сили мізерні. Приведіть мені полонених, ким би вони не були, і я використаю їх." />
+    <string id="taom_lotr_issue_recruits_desc" text="Ватажок банди хоче, щоб бранців залучили до своєї служби." />
+    <string id="taom_lotr_issue_recruits_expl" text="Приведіть мені {COUNT} полонених, і я змушу їх працювати. За це ви отримаєте винагороду — без зайвих питань." />
+    <string id="taom_lotr_issue_recruits_soln" text="Я приведу тобі полонених." />
+    <string id="taom_lotr_issue_recruits_task" text="Достав бранців ({COUNT})" />
+    <string id="taom_lotr_issue_recruits_title" text="Свіжа кров для зграї" />
+    <string id="taom_lotr_issue_revenue_accept" text="Скільки винна?" />
+    <string id="taom_lotr_issue_revenue_brief" text="Ферми винні мені десятину та сплачують її зерном, а не монетами — коли взагалі платять. Зберіть те, що належить і принесіть це, і вам належатиме певна сума." />
+    <string id="taom_lotr_issue_revenue_desc" text="Землевласник винен десятину зерном, яку віддалені ферми не сплатили." />
+    <string id="taom_lotr_issue_revenue_expl" text="Принесіть {COUNT} міру зерна як вимагає десятина і я справедливо заплачу вам за збирання." />
+    <string id="taom_lotr_issue_revenue_soln" text="Я збережу вашу десятину." />
+    <string id="taom_lotr_issue_revenue_task" text="Зберіть десятину зерном ({COUNT})" />
+    <string id="taom_lotr_issue_revenue_title" text="Податок натурою" />
+    <string id="taom_lotr_issue_revolt_accept" text="Де він збирає військо?" />
+    <string id="taom_lotr_issue_revolt_brief" text="Маленький пан підбурює селян проти їхніх панів і збирає озброєних людей. Знищіть його силу, перш ніж повстання пошириться." />
+    <string id="taom_lotr_issue_revolt_desc" text="Менший шляхтич підняв селян на повстання та повинен бути придушений." />
+    <string id="taom_lotr_issue_revolt_expl" text="Знищіть зрадника і його натовп, і буде відновлено порядок. Ви будете винагороджені за свою службу." />
+    <string id="taom_lotr_issue_revolt_soln" text="Я придушу це повстання." />
+    <string id="taom_lotr_issue_revolt_title" text="Зрадницький шляхтич" />
+    <string id="taom_lotr_issue_rival_accept" text="Ви хочете, щоб він залишився живим?" />
+    <string id="taom_lotr_issue_rival_brief" text="Є один лорд, якого я хотів би принизити — взяти його живим і зганьбити. Спіймайте ворожого лорда в бою, і це буде великою послугою." />
+    <string id="taom_lotr_issue_rival_desc" text="Лорд хоче захопити іншого лорда живим у битві." />
+    <string id="taom_lotr_issue_rival_expl" text="Візьміть ворожого лорда в полон під час бою, і справа буде зроблена. Ви будете щедро винагороджені." />
+    <string id="taom_lotr_issue_rival_soln" text="Я приведу вам бранця-лорда." />
+    <string id="taom_lotr_issue_rival_title" text="Ненависний суперник" />
+    <string id="taom_lotr_issue_rivalgang_accept" text="Де вони збираються?" />
+    <string id="taom_lotr_issue_rivalgang_brief" text="Інший загін думає, що може забрати те, що моє. Розбийте їх у провулках і на вулицях стане тихо — і ви отримаєте оплату." />
+    <string id="taom_lotr_issue_rivalgang_desc" text="Суперницький загін вдерся на територію злочинного боса, його треба придушити." />
+    <string id="taom_lotr_issue_rivalgang_expl" text="Поразіть суперницький загін і покажіть їм приклад. Зробіть це — і чекає добра винагорода." />
+    <string id="taom_lotr_issue_rivalgang_soln" text="Вважайте, що зроблено." />
+    <string id="taom_lotr_issue_rivalgang_title" text="Суперник зазіхає на наші землі" />
+    <string id="taom_lotr_issue_scout_accept" text="Де проходять його патрулі?" />
+    <string id="taom_lotr_issue_scout_brief" text="Поки його патрулі обстежують кордон, я не бачу рухів ворога. Розбийте їх і очистіть мій зір — тоді я знаю, де вдарити." />
+    <string id="taom_lotr_issue_scout_desc" text="Лорду потрібно розбити патрулі противника, щоб його розвідники могли бачити кордони вільно." />
+    <string id="taom_lotr_issue_scout_expl" text="Розбийте ворожі патрулі, що прикривають кордон, аби мої розвідники змогли пройти. Зробіть це — і ви будете винагороджені за цю послугу." />
+    <string id="taom_lotr_issue_scout_soln" text="Я очищу кордон." />
+    <string id="taom_lotr_issue_scout_title" text="Очі на ворога" />
+    <string id="taom_lotr_issue_seam_accept" text="Що вам потрібно?" />
+    <string id="taom_lotr_issue_seam_brief" text="Мої шахтарі знайшли це випадково: пласт металу, за який великі зброярі заплатять будь-які гроші. Але стовбур старий і без міцного дерева для кріплення він поховає їх разом із пластом." />
+    <string id="taom_lotr_issue_seam_desc" text="Шахтарі {ISSUE_SETTLEMENT} знайшли поклад рідкісного металу, з якого кують обладунки лорда. Але стовбур потребує дерева для кріплення, інакше він обвалиться." />
+    <string id="taom_lotr_issue_seam_expl" text="Принесіть мені {COUNT} вантажів {ITEM} для стовбура — і ви отримаєте першу частину того, що вони добудуть. Це коштує вам дорожче, ніж мені." />
+    <string id="taom_lotr_issue_seam_soln" text="Я принесу вам дерево." />
+    <string id="taom_lotr_issue_seam_task" text="Принесіть {ITEM} до старости ({COUNT})." />
+    <string id="taom_lotr_issue_seam_title" text="Глибока Жила" />
+    <string id="taom_lotr_issue_smugglers_accept" text="Де вони перевозять свій товар?" />
+    <string id="taom_lotr_issue_smugglers_brief" text="Кільце контрабандистів затопило ринок товарами, за які не було сплачено мито. Чесні торговці розорені через це. Розбийте їхній шлях — і торгівля налагодиться." />
+    <string id="taom_lotr_issue_smugglers_desc" text="Контрабандне угруповання підриває чесну торгівлю, і торговець хоче його розгромити." />
+    <string id="taom_lotr_issue_smugglers_expl" text="Поразіть контрабандистів і розженете їхнє кільце. Очистіть дороги від них — і я заплачу вам за цю послугу." />
+    <string id="taom_lotr_issue_smugglers_soln" text="Я розіб'ю їхнє кільце." />
+    <string id="taom_lotr_issue_smugglers_title" text="Знищення контрабандистів" />
+    <string id="taom_lotr_issue_snare_accept" text="Хто ці суперники?" />
+    <string id="taom_lotr_issue_snare_brief" text="Є зграя жадібних, які пограбували б навіть власних матерів. Замани їх у пастку та розтрощи, а ми поділимо те, що вони мали при собі — тихо-тихо." />
+    <string id="taom_lotr_issue_snare_desc" text="Ватажок банди хоче заманити зграю жадібних суперників у пастку та знищити їх." />
+    <string id="taom_lotr_issue_snare_expl" text="Замани жадібну банду в пастку й розгроми її. Зроби це чисто, і тобі заплатять добрі гроші." />
+    <string id="taom_lotr_issue_snare_soln" text="Я зроблю це." />
+    <string id="taom_lotr_issue_snare_title" text="Пастка для жадібних" />
+    <string id="taom_lotr_issue_special_accept" text="Скільки заліза потрібно?" />
+    <string id="taom_lotr_issue_special_brief" text="Мені потрібні клинки — справжні, а не той непотріб, який носять мої хлопці. Для цього потрібне гарне залізо. Принеси мені метал, і я змушу ковалів працювати." />
+    <string id="taom_lotr_issue_special_desc" text="Ватажок банди хоче принести якісне залізо для виготовлення особливих клинків." />
+    <string id="taom_lotr_issue_special_expl" text="Принеси мені {COUNT} злитків доброго заліза на ковальню, і тобі заплатять — я займуся клинками." />
+    <string id="taom_lotr_issue_special_soln" text="Я принесу тобі залізо." />
+    <string id="taom_lotr_issue_special_task" text="Достав залізо ({COUNT})." />
+    <string id="taom_lotr_issue_special_title" text="Залізо для кузні" />
+    <string id="taom_lotr_issue_spy_accept" text="Як я їх упізнаю?" />
+    <string id="taom_lotr_issue_spy_brief" text="У траві сидить гад — агент моїх ворогів, що діє з бандою головорізів. Знайди їх і поклади край їм, перш ніж вони вдарили." />
+    <string id="taom_lotr_issue_spy_desc" text="Лорд підозрює, що агент ворога діє проти нього та хоче вистежити й знищити його партію." />
+    <string id="taom_lotr_issue_spy_expl" text="Вистеж і розгроми партію шпигуна. Позбавивши мене цієї загрози, ти будеш добре винагороджений." />
+    <string id="taom_lotr_issue_spy_soln" text="Я вистежу їх." />
+    <string id="taom_lotr_issue_spy_title" text="Ворожий шпигун" />
+    <string id="taom_lotr_issue_supplies_accept" text="Скільки зерна тобі потрібно?" />
+    <string id="taom_lotr_issue_supplies_brief" text="Мої вояки збираються, але меч не наповнює живіт. Без зерна для їхнього харчування це військо розбіжиться ще до того, як стане в стрій." />
+    <string id="taom_lotr_issue_supplies_desc" text="Лорду, який збирається у похід, потрібне зерно, щоб нагодувати зібране військо перед маршем." />
+    <string id="taom_lotr_issue_supplies_expl" text="Принеси мені {COUNT} мір зерна для мого війська. Зроби це — і про тебе пам'ятатиме все королівство." />
+    <string id="taom_lotr_issue_supplies_soln" text="Я принесу тобі зерно для твого війська." />
+    <string id="taom_lotr_issue_supplies_task" text="Принеси зерно до війська ({COUNT})" />
+    <string id="taom_lotr_issue_supplies_title" text="Військо, яке потребує фуражу" />
+    <string id="taom_lotr_issue_tools_accept" text="Що тобі потрібно?" />
+    <string id="taom_lotr_issue_tools_brief" text="Наші серпи проіржавіли, а молоти поламані. Чесна праця — це повільна робота без чесних знарядь." />
+    <string id="taom_lotr_issue_tools_desc" text="Люди {ISSUE_SETTLEMENT} не мають інструментів для обробітку землі та виготовлення товарів." />
+    <string id="taom_lotr_issue_tools_expl" text="Якби ти приніс нам {COUNT} наборів знарядь, село могло б налагодити своє життя і знову процвітати." />
+    <string id="taom_lotr_issue_tools_soln" text="Я принесу тобі інструменти." />
+    <string id="taom_lotr_issue_tools_task" text="Достав інструменти ({COUNT})." />
+    <string id="taom_lotr_issue_tools_title" text="{ISSUE_SETTLEMENT} Потрібні інструменти." />
+    <string id="taom_lotr_issue_training_accept" text="Ти хочеш їх загартувати?" />
+    <string id="taom_lotr_issue_training_brief" text="Мої почетники м'які та недосвідчені, а м'якотілі гинуть у першій битві. Виведи їх проти справжніх ворогів і зроби з них загартованих воїнів." />
+    <string id="taom_lotr_issue_training_desc" text="Землевласник хоче, щоб його почетників випробували в бою проти реальних супротивників на полі битви." />
+    <string id="taom_lotr_issue_training_expl" text="Виграй кілька запеклих боїв і навчи моїх почетників військовій справі. Загартуєш їх — отримаєш винагороду за навчання." />
+    <string id="taom_lotr_issue_training_soln" text="Я зроблю з них воїнів." />
+    <string id="taom_lotr_issue_training_title" text="Випробування для почету" />
+    <string id="taom_lotr_issue_tutor_accept" text="Що мені принести?" />
+    <string id="taom_lotr_issue_tutor_brief" text="Спадкоємець має бути вихований як належить нашому роду, у гарному вбранні та з усіма атрибутами навчання. Принеси необхідне — і хлопчик нічого не потребуватиме." />
+    <string id="taom_lotr_issue_tutor_desc" text="Лорд хоче, щоб привезли коштовну тканину й товари для вбрання спадкоємця у відповідному стилі." />
+    <string id="taom_lotr_issue_tutor_expl" text="Принеси мені {COUNT} бобін оксамиту, щоб одягнути мого спадкоємця як личить лорду — і буде тобі добре заплачено за це." />
+    <string id="taom_lotr_issue_tutor_soln" text="Я подбаю про твого спадкоємця." />
+    <string id="taom_lotr_issue_tutor_task" text="Достав коштовну тканину ({COUNT})." />
+    <string id="taom_lotr_issue_tutor_title" text="Для навчання спадкоємця" />
+  </strings>
+</base>

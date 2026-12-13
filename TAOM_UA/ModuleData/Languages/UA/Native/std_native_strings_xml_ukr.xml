@@ -1,0 +1,417 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="01zQKaF3" text="Форма очей"/>
+    <string id="05loYcST" text="Влучання в щит на спині"/>
+    <string id="0cpbEvsG" text="Обличчя похилого віку"/>
+    <string id="0DBQGaka" text="Завдано шкоди ударом ланця навзліг!"/>
+    <string id="0ezfbORI" text="Режим заздалегідь узгодженої гри"/>
+    <string id="0P89VyAQ" text="Асиметрія обличчя"/>
+    <string id="0W4dgUho" text="Гравця заблоковано в грі до {BANNEDUNTIL}. Причина: {BANREASON}"/>
+    <string id="0WHQKap4" text="Ліміт часу на вибір спорядження (сек.)"/>
+    <string id="0xJ3qIlJ" text="Контур щелепи"/>
+    <string id="180DfbQU" text="Турнірна площа"/>
+    <string id="1b2dfc0n" text="Запит на вступ до загону відхилено."/>
+    <string id="1fFnE9Vk" text="Європа"/>
+    <string id="1GFrsDRm" text="Потрібна кількість голосів «за» у голосуванні"/>
+    <string id="1gU5rDws" text="Дозволити голосування за блокування гравців"/>
+    <string id="1kCkzrpc" text="Зафіксувати перегляд від імені членів команди"/>
+    <string id="1LVlILek" text="Завдано {DAMAGE} шкоди таранним ударом."/>
+    <string id="1Ndyb5I1" text="Час прибирання прапора (сек.)"/>
+    <string id="1r0tDsrR" text="В атаку!"/>
+    <string id="1siBGYlP" text="Ширина вилиць"/>
+    <string id="1zveWQFg" text="Перейдіть на вкладку підбору матчів і виберіть регіон, щоб стати в чергу на бій"/>
+    <string id="21m0Bo08" text="Увімкнути голос"/>
+    <string id="22MOa4Fc" text="Висота зовнішнього кута очей"/>
+    <string id="23INS6nf" text="Потрібен пароль"/>
+    <string id="26SJhCRD" text="Замінити на"/>
+    <string id="2blpQ3OQ" text="Особливі прикмети"/>
+    <string id="2d0H47C8" text="Відстань між очима"/>
+    <string id="2G3QpSDk" text="Повнота губ"/>
+    <string id="2KrDfHI8" text="Не вдалося приєднатися до загону через налаштування дозволів платформи."/>
+    <string id="2QzgefNF" text="Повнота обличчя"/>
+    <string id="2Rf2ChRD" text="Глибина брів"/>
+    <string id="2uynGJbP" text="Передавання воїнів"/>
+    <string id="35UNkkR4" text="Об’єкту завдано {FIRE_DAMAGE} шкоди вогнем."/>
+    <string id="39f0eu3Y" text="Термін дії наданого AuthToken минув."/>
+    <string id="3AInGztr" text="Торс"/>
+    <string id="3APdsKEi" text="Метальний ніж"/>
+    <string id="3aX5gXmJ" text="Колір шкіри"/>
+    <string id="3EbTklMi" text="Ви отримали нову відзнаку: {BADGE_NAME}."/>
+    <string id="3Kkya96j" text="Нога"/>
+    <string id="3kqFHkZz" text="Товщина губ"/>
+    <string id="3ydKbDmI" text="{PLAY_TIME} хв."/>
+    <string id="3ZzxddkE" text="Пароль гри"/>
+    <string id="4b2hRWiI" text="{.MI}Замок{.nn} Домогтул{.n}"/>
+    <string id="4daqsVWG" text="Допомагайте членам команди та вбивайте ворогів, щоб заробляти золото на відродження вищого класу."/>
+    <string id="4DcNDein" text="Ліміт часу на мапу (хв.)"/>
+    <string id="4Dd2xgPm" text="Вага"/>
+    <string id="4jv2sW4U" text="Торгове поселення"/>
+    <string id="4ompPd8W" text="Ваш клан оприлюднив нове оголошення."/>
+    <string id="4SWcDUJC" text="{.FI}Фортеця{.nn} Айзар"/>
+    <string id="4wLU6s4S" text="Живіт"/>
+    <string id="4yiB8CRO" text="Заперечую!"/>
+    <string id="52YN6m2B" text="Завдано шкоди древковою зброєю в упорі!"/>
+    <string id="5IR8g3YL" text="Статистика режиму «Капітан»"/>
+    <string id="5mSKBidd" text="Форма носа"/>
+    <string id="5odwu8qB" text="Рейтинговий режим"/>
+    <string id="5tbWdY1j" text="Аватар"/>
+    <string id="5vZW8IJ5" text="Замінити на {._}{ITEM_NAME}{.a}"/>
+    <string id="621DbiOw" text="Асиметрія носа"/>
+    <string id="64n3piBf" text="Усього ігор"/>
+    <string id="66aByatH" text="Увімкнути текст"/>
+    <string id="6DBVzw9r" text="Збудувати"/>
+    <string id="6kQxshlw" text="Вбивство союзників / вогонь по своїх"/>
+    <string id="6usZYAVm" text="Неприйнятне спілкування"/>
+    <string id="6yZnboe6" text="Розмір очниць"/>
+    <string id="74tYdiOb" text="Добирайте воїнів розумно відповідно до потреб команди. Кількість воїнів визначається їхньою силою."/>
+    <string id="77arWi0m" text="Висота внутрішнього кута очей"/>
+    <string id="7BlOJvyo" text="Ширина рота"/>
+    <string id="7lvexPjZ" text="Рівнина"/>
+    <string id="7nLM1z2V" text="Мінімальний рахунок для перемоги в дуелі"/>
+    <string id="880uOrte" text="Ландшафт"/>
+    <string id="8bnYsGu6" text="Овська гавань (зима)"/>
+    <string id="8EsaVlSX" text="Острів Деріад"/>
+    <string id="8K0DR83v" text="Дійте разом із командою в цьому швидкому тактичному PvP-режимі. Заробляйте золото, вбиваючи ворогів, і намагайтеся зламати бойовий дух ворожої команди або повністю знищити її сили."/>
+    <string id="8o1lZcjR" text="Висота зовнішнього кінця брови"/>
+    <string id="8sG5bTtK" text="Період відродження"/>
+    <string id="8vXHhxPr" text="Перемкнути ШІ"/>
+    <string id="9kEUK9iY" text="·   Оберіть бажаний клас з усіх доступних типів воїнів{newline}·   Бийтеся з суперником один на один{newline}·   Тричі переможіть суперника, щоб виграти дуель і забрати нагороду"/>
+    <string id="9S7liri5" text="Цю опцію вимкнено, оскільки досягнуто ліміту збережень."/>
+    <string id="9Ts5zKIj" text="Очі"/>
+    <string id="a2xfNmqa" text="У лобі"/>
+    <string id="a8nb5HVc" text="Висота середини брови"/>
+    <string id="aAD1iOuH" text="Розмір верхньої губи"/>
+    <string id="aALNy4Es" text="Вулиці Силліанона"/>
+    <string id="aDabgVpn" text="Налаштування персонажа"/>
+    <string id="adyGICWc" text="Атаку відбито!"/>
+    <string id="AEcTBnkz" text="Одягнути/роздягнути"/>
+    <string id="aGTgzoqW" text="Дозволити голосування за вигнання гравців"/>
+    <string id="ahobSLlo" text="Помилка під час спроби входу."/>
+    <string id="AoNh2ihL" text="Помічено ворога!"/>
+    <string id="auDOtbza" text="Культура команди 1"/>
+    <string id="averageConnection" text="Середн."/>
+    <string id="aZVxHbwH" text="Вбито {._}{TROOP_NAME}{.i}"/>
+    <string id="b0L0jbIa" text="Положення очей"/>
+    <string id="b74zosgq" text="Розмір носа"/>
+    <string id="bAPQFzcW" text="Шкода від снаряда"/>
+    <string id="BBKp1Ajq" text="Увімкнути запис місії"/>
+    <string id="bbYwqrvo" text="Форма щелепи"/>
+    <string id="bdljU1ig" text="Статистика командного бою на вибування"/>
+    <string id="BFWD0pCE" text="Дружній вогонь: дальня шкода союзникові"/>
+    <string id="bgmF36ON" text="Отримано {DAMAGE} шкоди від зіткнення."/>
+    <string id="bgwo3QpS" text="Образливий вміст"/>
+    <string id="bH0wXnXr" text="Цю опцію вимкнено через режим «Айронмен»."/>
+    <string id="bjcixGIE" text="Команда"/>
+    <string id="BJMPBcDn" text="Друга допомога"/>
+    <string id="BMPrnHpK" text="Розмір ніздрів"/>
+    <string id="bnfUdx3O" text="Висота центру"/>
+    <string id="BQzP1ivS" text="Пропорції обличчя"/>
+    <string id="brk0f05B" text="Масштаб голови"/>
+    <string id="bTpn4bZ8" text="Висота внутрішнього краю брови"/>
+    <string id="bwmlWKa2" text="Обмежити до {LIMIT_VALUE}"/>
+    <string id="bXIrqxKc" text="Мінімальна кількість гравців для початку гри"/>
+    <string id="bYCfMbYk" text="Змінити команду"/>
+    <string id="bzu60bhP" text="Вибачте!"/>
+    <string id="c1zu1b3M" text="Вас вилучено із загону."/>
+    <string id="c2tGH5II" text="Ліміт часу на розминку (хв.)"/>
+    <string id="captainasgame" text="Капітан"/>
+    <string id="ccROnOY3" text="Отримано шкоду від удару ланця навзліг!"/>
+    <string id="CFI2aDtg" text="Обладунок верхової тварини"/>
+    <string id="cJ5emwNF" text="Допомога"/>
+    <string id="CjPiabbn" text="Вільний вогонь"/>
+    <string id="CJr1T7jh" text="Пароль адміністратора"/>
+    <string id="Cl3TziQE" text="Ваша верхова тварина отримала {DAMAGE} шкоди від падіння."/>
+    <string id="CoxEyDa8" text="Рукавиця"/>
+    <string id="cSui4APH" text="Ціль знищено"/>
+    <string id="d1ogH1v1" text="Замок Цагаан"/>
+    <string id="d3RJm2zW" text="Висота щелепи"/>
+    <string id="dbLB0tuT" text="Сімейний доступ не дозволено."/>
+    <string id="DHlVSaZW" text="Відносна швидкість руху: {SPEED} м/с"/>
+    <string id="DLKRQOuM" text="Не вдалося отримати доступ через службу вашої платформи (помилка: {ACCESSERROR})."/>
+    <string id="dojUqbv8" text="Довжина носа"/>
+    <string id="dRlTmdKR" text="Система"/>
+    <string id="DuJfaNx5" text="Отримано {DAMAGE} шкоди таранним ударом."/>
+    <string id="dZ4xp6Lu" text="Ширина скронь"/>
+    <string id="eGcXbXPy" text="Неприйнятна поведінка"/>
+    <string id="Ej6Gjmkc" text="Вимкнено"/>
+    <string id="EUHaR98k" text="Поскаржитися"/>
+    <string id="EX4bKRbV" text="Кількість смертей"/>
+    <string id="EZRnvPJS" text="Поверніться в цей бік"/>
+    <string id="f4ZeGAJi" text="Відносна швидкість снаряда: {SPEED} м/с"/>
+    <string id="f5y9qyDb" text="Рука"/>
+    <string id="F6dUDgg3" text="Поразка"/>
+    <string id="F6l8hFEA" text="Скелі Аккалату"/>
+    <string id="F6WH1JaM" text="Зафіксувати на членах команди"/>
+    <string id="fFLBT9wb" text="Груди"/>
+    <string id="FFNJTsDL" text="Вигнати гравця"/>
+    <string id="FgJpTBp1" text="Дружній вогонь: дальня шкода собі"/>
+    <string id="fjD2tRXW" text="Винос підборіддя"/>
+    <string id="fJHsYtKu" text="Ехеріон"/>
+    <string id="fJqJiJvl" text="Використовувати реалістичне блокування"/>
+    <string id="fnJQO5Os" text="Висота кінчика носа"/>
+    <string id="FzaoDwLA" text="Підступна атака!"/>
+    <string id="FzJnNNam" text="Асиметрія носа"/>
+    <string id="G1HobbjU" text="Бій капітанів"/>
+    <string id="g6cHDWJF" text="Голова"/>
+    <string id="GaF4CvmX" text="Гострота рис обличчя"/>
+    <string id="GcosVDAt" text="Кількість допомог"/>
+    <string id="GnKCsV44" text="Довжина підборіддя"/>
+    <string id="GoEo27il" text="Період відродження атакувальників"/>
+    <string id="goodConnection" text="Добре"/>
+    <string id="gQLDkSrf" text="Цю опцію вимкнено через активну розмову."/>
+    <string id="GQOS4d9g" text="Перемкнути напрямок погляду"/>
+    <string id="Gr994CTR" text="Заборонити далекобійну зброю"/>
+    <string id="gUQI0PLa" text="Північна Америка — Захід"/>
+    <string id="GY4NaieE" text="Чистий"/>
+    <string id="GYc0Dcbn" text="Північна Америка — Схід"/>
+    <string id="h3obZWO0" text="Скеля"/>
+    <string id="H4PrQzvN" text="Цю опцію вимкнено, оскільки член клану не завершив навчання."/>
+    <string id="h5OsTOFM" text="Повнота губ"/>
+    <string id="H7YWqwq6" text="Тривалість появи на початку раунду"/>
+    <string id="HgpdpYuK" text="Тіло"/>
+    <string id="HL3EONMe" text="Користувацька гра"/>
+    <string id="HLhT64IP" text="Приватна"/>
+    <string id="htW15Gmn" text="Пляж"/>
+    <string id="HyV2D9qZ" text="Блокада Кіпегоса"/>
+    <string id="I4wnvBGd" text="Відчуйте жорстокість середньовічних облог, граючи за оборонців або атакувальників у цьому масштабному PvP-режимі. Використовуйте різноманітні облогові машини, щоб відкинути ворожі сили або закріпитися у зовнішньому дворі, намагаючись утримати або захопити замковий донжон."/>
+    <string id="IaaVNwwb" text="Увімкнути BattlEye"/>
+    <string id="IBAaKSbp" text="Порт в Оморі"/>
+    <string id="iDMBz55E" text="У мережевій грі"/>
+    <string id="ig0lsiwY" text="Воїни"/>
+    <string id="IKn1YxU2" text="Відсоток отримання золота атакувальниками"/>
+    <string id="ImWyFyld" text="Положення рота"/>
+    <string id="irGCyJaY" text="Кількість убивств"/>
+    <string id="ItmPmlWH" text="·   Купіть одне відродження за золото{newline}·   Утримуйте контрольні точки на мапі, щоб виснажувати бойовий дух ворога{newline}·   Знищіть усю ворожу команду або виснажте її бойовий дух, щоб перемогти"/>
+    <string id="iWLq9hMg" text="Токен автентифікації не надано."/>
+    <string id="JCcbydcJ" text="{KEY} {ACTION}"/>
+    <string id="jEh6EdF9" text="Найкраще з {ROUND_COUNT}"/>
+    <string id="JetpbYv9" text="Скверна"/>
+    <string id="jpeq1gF0" text="Нордське місто"/>
+    <string id="JPimShCw" text="Режим гри"/>
+    <string id="jsqyGWGu" text="Відсоток отримання золота захисниками"/>
+    <string id="jtLGvCac" text="Заглушити текст"/>
+    <string id="jukzZmBb" text="Здобувайте золото й очки, вбиваючи ворогів та допомагаючи союзникам, у гонитві за перемогою над ворожою командою."/>
+    <string id="jUsEkEBt" text="Асиметрія щелепи"/>
+    <string id="JW2nEe4X" text="Дружній вогонь: шкода в ближньому бою союзникові"/>
+    <string id="JwnoxhKI" text="Глибина обличчя"/>
+    <string id="k4cMrbVf" text="Перше вбивство в ближньому бою"/>
+    <string id="Ke7eAS5B" text="Бонус уміння"/>
+    <string id="KHx75GnA" text="Вода"/>
+    <string id="Kl9aqIuX" text="Народність"/>
+    <string id="kQh0O7gn" text="Оберіть потрібного воїна на початку раунду, витративши золото."/>
+    <string id="KtRCqiVO" text="{.MA}Пендарик{.n}"/>
+    <string id="kVwwG63i" text="Дозволити голосування за зміну мап"/>
+    <string id="kW4c2liv" text="Використовувати блокування, залежне від прогресу анімації"/>
+    <string id="KwrSLa0H" text="Зловживання чатом"/>
+    <string id="kY2oXMng" text="Не вдалося увійти."/>
+    <string id="L0lGQWt5" text="Кількість ботів у команді 2"/>
+    <string id="L3tY2kTE" text="Вогонь по своїх!"/>
+    <string id="L9xEQ5b2" text="Оберіть предмет для заміни"/>
+    <string id="LaaA8U4W" text="Кут носа"/>
+    <string id="laIfauZH" text="Рельєф очей"/>
+    <string id="lauXoy6d" text="Кількість ботів у підрозділі"/>
+    <string id="lclQSt39" text="Ліміт часу раунду (сек.)"/>
+    <string id="ldIXGrVi" text="{.MA}Урикскалаар{.n}"/>
+    <string id="lDPQa5gc" text="Поріг автоматичного балансування команд"/>
+    <string id="likop0am" text="Розпочати голосування"/>
+    <string id="LkiQDpi5" text="Розмір вух"/>
+    <string id="LmkYgWnF" text="Розмір очей"/>
+    <string id="LthEtGxp" text="Влучання по об’єкту: {OBJECT_NAME}"/>
+    <string id="Lz6ggWch" text="Зменшення шкоди від умінь і ефектів: {MODIFIED_DAMAGE}"/>
+    <string id="LZmOy39a" text="Статистика режиму «Облога»"/>
+    <string id="M1RCJ9DM" text="Третя допомога"/>
+    <string id="m3zVR2UH" text="Показати курсор: [{KEY_NAME}]"/>
+    <string id="m5UdbzHr" text="Регіон не вибрано"/>
+    <string id="M97xvRgO" text="Загін розпущено."/>
+    <string id="MaOht6ky" text="Захисники втекли!"/>
+    <string id="mEHIBbBy" text="Атакувальники втекли!"/>
+    <string id="mjhOYJWg" text="Сагайдак порожній."/>
+    <string id="MnM0L4AV" text="Не в мережевій грі"/>
+    <string id="MnvK3eK2" text="Завдання виконано"/>
+    <string id="mountverb" text="Осідлати"/>
+    <string id="mpparty" text="{.MI}Загін{.n}"/>
+    <string id="MS795wWa" text="Перша допомога"/>
+    <string id="mtlNshCB" text="Турнірна площа (ніч)"/>
+    <string id="mwetB4R6" text="Необмежене золото"/>
+    <string id="MyrHcDkP" text="Відступили до цитаделі!"/>
+    <string id="n6N21Shz" text="Допомагайте союзникам, убивайте ворогів і знищуйте облогові машини, щоб заробляти золото на відродження вищого класу."/>
+    <string id="NdQZWHIy" text="·   Очольте власний загін воїнів{newline}·   Утримуйте контрольні точки на мапі, щоб виснажувати бойовий дух ворога{newline}·   Знищіть усю ворожу команду або виснажте її бойовий дух, щоб перемогти"/>
+    <string id="NE7PmH7n" text="Умови"/>
+    <string id="NecHOOXR" text="Перш."/>
+    <string id="NRa52uaF" text="Не вдалося отримати доступ через службу вашої платформи."/>
+    <string id="nt5MOuwo" text="Дюна"/>
+    <string id="nUR7rs6y" text="Одразу киньтеся в бій у середньовічній версії класичного PvP-режиму."/>
+    <string id="nx5W7jN0" text="Отримано шкоду древковою зброєю в упорі!"/>
+    <string id="nXE6eV8W" text="Озеро"/>
+    <string id="o5Ead68n" text="Вийти без збереження"/>
+    <string id="O5uDFhwu" text="Замок фен Альтай"/>
+    <string id="O9F9q1zx" text="Глибина вилиць"/>
+    <string id="obB483C5" text="Удар по частині тіла: {BODY_PART}"/>
+    <string id="oBbiVeKE" text="Очки здоров’я"/>
+    <string id="oGAzC0Ob" text="Режим гри"/>
+    <string id="Ok03egKG" text="Переміститися на позицію"/>
+    <string id="Oud3W58w" text="{ACTION}: утримувати {KEY}"/>
+    <string id="ox8XcxfR" text="Форма вух"/>
+    <string id="OZHFucP5" text="Насупленість/усміх"/>
+    <string id="P3blWoZh" text="Останн."/>
+    <string id="p5K0ATtZ" text="Не вдалося видалити вашу попередню сесію."/>
+    <string id="pa4yXyDa" text="{PLAYER_COUNT} vs {PLAYER_COUNT}"/>
+    <string id="pagmdsCK" text="Висота повік"/>
+    <string id="PbLuHcJg" text="Поглинута шкода: {ABSORBED_DAMAGE}"/>
+    <string id="pCRwBpzd" text="Ніс"/>
+    <string id="Ph6PhUwX" text="Відстань: {DISTANCE} м"/>
+    <string id="pHaRIFa8" text="Перше вбивство в дальньому бою"/>
+    <string id="PiLml6Nl" text="Атакувальники мають утримувати прапор донжона 90 секунд, доки не вичерпається бойовий дух або час. Захоплення прапорів підвищує бойовий дух.{newline}Захисники боронять замок, доки не вичерпається бойовий дух ворога."/>
+    <string id="PKg2TdNG" text="Завдано {DAMAGE} шкоди від зіткнення."/>
+    <string id="pMmmfvkN" text="Неприйнятна гра"/>
+    <string id="pnUSAxzf" text="Додати список офіційних серверів гри"/>
+    <string id="poiKV9sJ" text="Так точно!"/>
+    <string id="poorConnection" text="Погано"/>
+    <string id="pPoySQPy" text="Шкоду відбито по собі: {REFLECTED_DAMAGE}"/>
+    <string id="pQibMlbA" text="Горбинка носа"/>
+    <string id="PuX1G0h3" text="Навичок верхової їзди недостатньо"/>
+    <string id="PY6VznGu" text="Ширина обличчя"/>
+    <string id="Pzvtcbk6" text="Ксауна"/>
+    <string id="Q2EmU0TA" text="Ліміт очок команди"/>
+    <string id="Q2yjFlC9" text="Припинити вогонь"/>
+    <string id="q8lsn0U6" text="Очольте власний загін воїнів у цьому командному PvP-режимі. Контролюйте поле бою, щоб позбавити ворожу команду бойового духу, або знищте її сили, щоб здобути перемогу."/>
+    <string id="QDU03vOW" text="По об’єкту завдано {DAMAGE} шкоди ({._}{DAMAGE_TYPE})."/>
+    <string id="qeSbaPWi" text="Кількість ботів у команді 1"/>
+    <string id="qF5pJt7e" text="Асиметрія очей"/>
+    <string id="Qhl77Oki" text="Допомога у вбивстві {._}{TROOP_NAME}{.g}"/>
+    <string id="QIDj0u8w" text="Зафіксувати на будь-якому гравцеві"/>
+    <string id="qNga6uPw" text="Завдана шкода"/>
+    <string id="qNRc3pXu" text="Підняти"/>
+    <string id="QQX6oNbn" text="У загоні"/>
+    <string id="R3BwLVmT" text="Завдано {DAMAGE} шкоди ({DAMAGE_TYPE})."/>
+    <string id="rbYITcao" text="Рот"/>
+    <string id="RDsOaEtS" text="Додаткова шкода від навичок, умінь і ефектів: {MODIFIED_DAMAGE}"/>
+    <string id="Ri6KKhfy" text="{.MA}Зендяр{.n}"/>
+    <string id="Rj8RhD7F" text="Помилка"/>
+    <string id="RJEHDWmu" text="·   Купуйте обмежені відродження за золото{newline}·   Утримуйте контрольні точки на мапі, щоб виснажувати бойовий дух ворога{newline}·   Знищіть усю ворожу команду або виснажте її бойовий дух, щоб перемогти"/>
+    <string id="RlDVtPpB" text="Глибина очей"/>
+    <string id="rLozutts" text="Запит у друзі"/>
+    <string id="rnP6wzwy" text="Відкрите море"/>
+    <string id="Rvr1bcu8" text="Далі"/>
+    <string id="satFJMMu" text="Версія сервера користувацької битви несумісна."/>
+    <string id="Sbna6UGb" text="Юне обличчя"/>
+    <string id="sbSdIIXR" text="Прибережні води"/>
+    <string id="sBU9vyF1" text="Влучання в голову!"/>
+    <string id="scoreboardkick" text="Вигнати"/>
+    <string id="SdxEH6b1" text="Форма нижньої губи"/>
+    <string id="siegemultiplayergametype" text="Облога"/>
+    <string id="sisK3HPI" text="Вас заглушено."/>
+    <string id="skirmishGameType" text="Сутичка"/>
+    <string id="SN2ojCFr" text="Повний вигляд"/>
+    <string id="SNLShTzq" text="Рахунок"/>
+    <string id="SqR917CO" text="Вимкнути вилучення за бездіяльність"/>
+    <string id="Suma3RVA" text="Одне відродження"/>
+    <string id="SVAmzGRM" text="Заблокувати гравця"/>
+    <string id="SVeIOaab" text="Мінімальний рахунок для перемоги в матчі"/>
+    <string id="SVnbZdJq" text="Сховати вуха"/>
+    <string id="sXAATSgd" text="Овська гавань"/>
+    <string id="sZxSeeXp" text="Кількість гравців для завершення розминки"/>
+    <string id="t1bNrw95" text="Статистика режиму «Сутичка»"/>
+    <string id="T1JTpYXL" text="Заглушити голос"/>
+    <string id="t8lAbdCk" text="Острів Деріад (зима)"/>
+    <string id="tAb8KAQb" text="Ви покинули загін."/>
+    <string id="tAeflOpj" text="Отримано {DAMAGE} шкоди ({DAMAGE_TYPE})."/>
+    <string id="Tauk2JzA" text="Несумісність версій: версія сервера {SERVERVERSION} — ваша версія {CLIENTVERSION}."/>
+    <string id="tAyw51tM" text="Дозволити особисті прапори"/>
+    <string id="TDy1GZHv" text="Битва"/>
+    <string id="tFLVZdBz" text="Цю опцію вимкнено, оскільки створення персонажа не завершено."/>
+    <string id="TGaU0hQi" text="Гора"/>
+    <string id="tnCNPJMO" text="Болото"/>
+    <string id="TOfBGa0Z" text="Серія перемог"/>
+    <string id="tp6B2QGw" text="Східна Азія"/>
+    <string id="tqESV37j" text="Обороняйтеся!"/>
+    <string id="TSoS5HJZ" text="Схованка скольдербродів"/>
+    <string id="TuAP5xXV" text="Висота ніздрів"/>
+    <string id="tUETZiIp" text="Шолом"/>
+    <string id="tvDuF1vU" text="Швидкість облогових веж (відсоток)"/>
+    <string id="tvHQcaC1" text="Висота вилиць"/>
+    <string id="tYuSNFuD" text="Відзнаки"/>
+    <string id="U1em3vrJ" text="Плече"/>
+    <string id="U3LxBtL0" text="Введіть пароль"/>
+    <string id="U4xlUBHg" text="Ширина носа"/>
+    <string id="U6h8eatq" text="Командний бій на вибування"/>
+    <string id="UbMCCh8L" text="Перенісся"/>
+    <string id="uCrIJ8D4" text="{.MA}Шаріс{.n}"/>
+    <string id="UEmw71kN" text="Від {REQUESTER} надійшов запит у друзі."/>
+    <string id="UHIZLFBn" text="{TROOP_NAME} вбито"/>
+    <string id="UJaQuEpD" text="Сісти/зійти"/>
+    <string id="UPH3hI5P" text="Підбір матчів"/>
+    <string id="UQabkhbG" text="Верховій тварині завдано {DAMAGE} шкоди ({DAMAGE_TYPE})."/>
+    <string id="uqzA4Q4a" text="Імперська вілла"/>
+    <string id="UrZvjCfE" text="Ваша верхова тварина отримала {DAMAGE} шкоди ({DAMAGE_TYPE})."/>
+    <string id="UUKzc88q" text="Камера спостерігача"/>
+    <string id="V1kxYbRp" text="Перемкнути вогонь"/>
+    <string id="V4iU0wRv" text="Золото"/>
+    <string id="V6BAHTnv" text="Культура команди 2"/>
+    <string id="VecPWliR" text="Надмірне надсилання скарг на гравця може призвести до блокування."/>
+    <string id="VIgZNfvL" text="Заблоковано VAC"/>
+    <string id="vkEzdL3k" text="Змінити тип гри або сцену"/>
+    <string id="vM7CssWE" text="Руїни Джаввалі"/>
+    <string id="vo5NpcUS" text="Форма верхньої губи"/>
+    <string id="vqao3Z2N" text="Швидкість тарана (відсоток)"/>
+    <string id="VwyBNTs3" text="Обличчя"/>
+    <string id="vZ4mRbfo" text="Порушення правил дуельного сервера"/>
+    <string id="W1nzgCTY" text="Винос рота"/>
+    <string id="W3OXv9Tx" text="Примусово встановити мінімальний обладунок"/>
+    <string id="w9Jf0FeQ" text="Зафіксувати на будь-якому агенті"/>
+    <string id="WfwkVjTA" text="Дійте разом із командою в цьому швидкому тактичному PvP-режимі. Розумно керуйте золотом, щоб купувати класи та відродження, намагаючись зламати бойовий дух ворожої команди або повністю знищити її сили."/>
+    <string id="wIgbfqQR" text="Волосся"/>
+    <string id="wk4bgkCt" text="Зійти"/>
+    <string id="Wl5xazIU" text="Розгорнути/згорнути панель мапи"/>
+    <string id="WlVa7XwJ" text="Отримано {DAMAGE} шкоди від падіння."/>
+    <string id="WLztEbPL" text="Зріст"/>
+    <string id="WnN8Ul7A" text="Кількість раундів"/>
+    <string id="WsbShtMt" text="Десяте вбивство"/>
+    <string id="WXAaWZVf" text="Назад"/>
+    <string id="Wxlhg1f1" text="Чоботи"/>
+    <string id="WxM16s2Y" text="Ліс Друїммору"/>
+    <string id="wxzhtvZR" text="Період відродження захисників"/>
+    <string id="X6N9nSn0" text="Вам заборонено входити на цей сервер. Спробуйте офіційні публічні сервери."/>
+    <string id="xgr9rlx3" text="Повстання Осрака"/>
+    <string id="xhnV76OL" text="Пристань Скали"/>
+    <string id="Xj2FCkQl" text="Список користувацьких серверів"/>
+    <string id="xO8l2Lg1" text="Автентифікацію не пройдено"/>
+    <string id="xoXWGYVI" text="·   Використовуйте різні облогові машини, щоб атакувати або боронити контрольні точки{newline}·   Точки появи просуваються вперед із захопленням контрольних точок{newline}·   Успішно штурмуйте й утримуйте прапор донжона або відбийте ворога, щоб перемогти"/>
+    <string id="xq9Vxpyc" text="&lt;a style=&quot;HeadshotTitle.Text&quot; &gt;&lt;b&gt;{TITLE}&lt;/b&gt;&lt;/a&gt;"/>
+    <string id="XQndveFG" text="Дружній вогонь: шкода в ближньому бою собі"/>
+    <string id="xriaEwgN" text="Вам заборонено створювати сервери до {BAN_EXPIRATION_TIME}. Причина: {BAN_REASON}."/>
+    <string id="XUKRrgOr" text="Завдано верховій тварині {DAMAGE} шкоди ({DAMAGE_TYPE})."/>
+    <string id="xuo8gmaL" text="·   Купуйте відродження за золото{newline}·   Заробляйте золото, вбиваючи ворогів і допомагаючи союзникам{newline}·   Переможіть, убивши більше ворогів, ніж ворожа команда"/>
+    <string id="xXQN7Go6" text="Очі без складки"/>
+    <string id="ycCmfxhJ" text="П’яте вбивство"/>
+    <string id="yClOSxT8" text="Виразність носа"/>
+    <string id="yekjRMT1" text="Статистика дуелей"/>
+    <string id="YhDDXj0I" text="Каньйон"/>
+    <string id="YmPyx3qi" text="Гравець досяг максимально дозволеної кількості серверів користувацьких битв."/>
+    <string id="YntJTd09" text="Городище Еберета"/>
+    <string id="YoNYyLba" text="Спис"/>
+    <string id="yQtzabbe" text="Закрити"/>
+    <string id="yQu6aBw4" text="Перегрупуватися!"/>
+    <string id="YRabuUqx" text="Оточення Баравеноса"/>
+    <string id="yRSjcxBv" text="Вийшло нове оновлення. Оновіть клієнт."/>
+    <string id="YRymCbaa" text="Продавлено наскрізь!"/>
+    <string id="YSKoiyjt" text="MVP"/>
+    <string id="YtSQB7rg" text="Оберіть потрібний клас на початку раунду та для подальших відроджень, витрачаючи золото."/>
+    <string id="Yvjap05b" text="Швидкість руху"/>
+    <string id="YvK6gI6q" text="Передмістя"/>
+    <string id="yyJejJbO" text="Форма підборіддя"/>
+    <string id="Z27nSqNt" text="Допоможіть!"/>
+    <string id="Zc2f5bhh" text="Знищте всіх ворогів або виснажте бойовий дух ворожої команди, або ж майте найбільше бойового духу, коли спливе час раунду."/>
+    <string id="zHKHwHMr" text="Сільська місцевість"/>
+    <string id="zmlCRb1M" text="Максимальна кількість гравців"/>
+    <string id="ZMmrpMPk" text="Шия"/>
+    <string id="ztGHtRNf" text="Шахрайство"/>
+    <string id="zU7hCYwT" text="Заблоковано видавцем"/>
+    <string id="ZYChhMrO" text="Нічия"/>
+    <string id="ZZMbAjSU" text="Продавлено наскрізь!"/>
+  </strings>
+</base>

@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0BPeUfA9" text="{.MI}Дунгланіс{.n}"/>
+    <string id="0gGlpoDG" text="Айн-{.MI}Балик{.nn}{.n}"/>
+    <string id="0gkY50ld" text="{.MI}Алісіон{.n}"/>
+    <string id="0MbpibwT" text="Долина Нойрвалу (рівнина)"/>
+    <string id="0p1Xuz4D" text="Нижні гори Дріатика (рівнина)"/>
+    <string id="1hIKR8Sa" text="Окс {.MI}Голл{.nn}{.n}"/>
+    <string id="1nWa3qgb" text="Арка Бог Бета (рівнина)"/>
+    <string id="1rG1qcKN" text="Узбережжя Медені (пустеля)"/>
+    <string id="2hIl3Pld" text="Кар {.MI}Бансет{.nn}{.n}"/>
+    <string id="2JJHMZa8" text="Річка Озу (степ)"/>
+    <string id="2ritKG4l" text="Русло Тіагіса (степ)"/>
+    <string id="324mqAvm" text="{.MI}Аргорон{.n}"/>
+    <string id="3cBdEWg4" text="{.MI}Замок{.nn} Хаккун{.n}"/>
+    <string id="3hffTbxP" text="Геунат {.MI}Нел{.nn}{.n}"/>
+    <string id="3kni3h4a" text="{.MI}Діопаліс{.n}"/>
+    <string id="3oKJwsxm" text="Струмок Темея (рівнина)"/>
+    <string id="3pAMEPX3" text="Ліс Темея (рівнина)"/>
+    <string id="3ujFSm58" text="{.MI}Тепес{.n}"/>
+    <string id="3Uvpavg7" text="{.MI}Владов{.n}"/>
+    <string id="45k7HhNO" text="Рівнини Ова (степ)"/>
+    <string id="4TNHQfwj" text="Передгір'я Еритриса (рівнина)"/>
+    <string id="68hY2ikn" text="{.MI}Сибір{.n}"/>
+    <string id="6eH3F48v" text="{.NI}Есме{.n}"/>
+    <string id="6Ra8Qamo" text="Рівнини Скоріна (рівнина)"/>
+    <string id="6ZFSqsNv" text="Ліси Моріхіга (рівнина)"/>
+    <string id="73f3hn4j" text="{.MI}Замок{.nn} Сіміра{.n}"/>
+    <string id="7b44joze" text="{.MI}Халісвуст{.n}"/>
+    <string id="7hw1LcEO" text="Гірський перевал Епіріка (рівнина)"/>
+    <string id="7P8SuEYM" text="{.MI}Гленлітріг{.n}"/>
+    <string id="7RZaNy5N" text="{.FI}Хокка{.n}"/>
+    <string id="7t4rSHJF" text="Верхів'я річки Транд (рівнина)"/>
+    <string id="7vn2VRP0" text="{.MI}Марейвен{.n}"/>
+    <string id="843GVedi" text="{.FI}Корсія{.n}"/>
+    <string id="8nAcLLnQ" text="Берег Вінели (рівнина)"/>
+    <string id="8txiTiHl" text="{.MI}Фрегіан{.n}"/>
+    <string id="8vI0Twwn" text="{.MI}Омор{.n}"/>
+    <string id="990Fhxcw" text="Пен {.MI}Кеннок{.nn}{.n}"/>
+    <string id="9on9e5m7" text="{.MI}Замок{.nn} Фракторі{.n}"/>
+    <string id="9v0dObmN" text="{.FI}Ташеба{.n}"/>
+    <string id="AC37qQMF" text="{.MI}Хонгард{.n}"/>
+    <string id="AD2SK3nm" text="{.MI}Узек{.n}"/>
+    <string id="Ad995J9D" text="Пустки Ґалчі (рівнина)"/>
+    <string id="aIPzzKgq" text="{.MI}Торіос{.n}"/>
+    <string id="ajuEIe2m" text="Ліси Сетиса (рівнина)"/>
+    <string id="aRPxOOCW" text="{.FI}Касіра{.n}"/>
+    <string id="ArtPdp9q" text="{.FI}Ампрела{.n}"/>
+    <string id="aTEsacqP" text="{.MI}Фікаон{.n}"/>
+    <string id="AtIlQijG" text="{.MI}Фракторі{.n}"/>
+    <string id="awebxthZ" text="{.FI}Річка Орітан (болото){.n}"/>
+    <string id="b33aHvbC" text="{.MI}Джакулан{.n}"/>
+    <string id="B6EMyA1v" text="{.MI}Марунат{.n}"/>
+    <string id="b9maTDoe" text="{.FI}Котловина Веалоса (рівнина){.n}"/>
+    <string id="bFXvvRDp" text="{.MI}Пустельний перевал Бір-Сейф (пустеля){.n}"/>
+    <string id="bGvPtKc3" text="{.FI}Зестея{.n}"/>
+    <string id="bQVkbPpU" text="{.MI}Джеракос{.n}"/>
+    <string id="bskXLff6" text="{.FI}Діатма{.n}"/>
+    <string id="buD5S2YV" text="{.MI}Ліс Канороса (рівнина){.n}"/>
+    <string id="bw647Ns0" text="{.nnp}Луки Діатми (рівнина){.n}"/>
+    <string id="BWii0r6E" text="{.FI}Сиронея{.n}"/>
+    <string id="c8A1uisA" text="{.MI}Замок{.nn} Верександ{.n}"/>
+    <string id="CD2aFnTf" text="{.FI}Еорія{.n}"/>
+    <string id="cNiWekai" text="{.FI}Лохана{.n}"/>
+    <string id="cprzAUO2" text="{.nnp}Рівнини Дріатських гір (рівнина){.n}"/>
+    <string id="czzagO4q" text="{.MI}Янґутум{.n}"/>
+    <string id="dah9IZxv" text="{.MI}Родобас{.n}"/>
+    <string id="dAqn04iR" text="{.MI}Аваліпс{.n}"/>
+    <string id="dBlbWtZR" text="Бір-{.MI}Сейф{.nn}{.n}"/>
+    <string id="DDzuJuFC" text="{.NI}Узбережжя Смарагдового моря (пустеля){.n}"/>
+    <string id="Dga5nleS" text="{.FI}Долина Самати (рівнина){.n}"/>
+    <string id="diY4gxkG" text="{.MI}Верександ{.n}"/>
+    <string id="eEqUBFb3" text="{.FI}Епікротея{.n}"/>
+    <string id="eeSLHoF6" text="{.MI}Замок{.nn} Лланок-Ген{.n}"/>
+    <string id="EF64kAD9" text="Фенон {.MI}Трин{.nn}{.n}"/>
+    <string id="F4SBmZ83" text="{.MI}Етірфурд{.n}"/>
+    <string id="FhgEIFWb" text="{.MI}Макеб{.n}"/>
+    <string id="fHiAAOmo" text="{.MI}Гірський перевал Чертиґ (рівнина){.n}"/>
+    <string id="fmjfc45Z" text="{.MI}Драпанд{.n}"/>
+    <string id="fphSzBHI" text="{.nnp}Ліси Біскана (рівнина){.n}"/>
+    <string id="FQ0sIVLT" text="{.MI}Прімессос{.n}"/>
+    <string id="fQhG6WJA" text="{.nnp}Гори на краю лісу Іркари (рівнина){.n}"/>
+    <string id="FtAQwVpt" text="{.FI}Долина Зестеї (рівнина){.n}"/>
+    <string id="fXaZ3CG4" text="{.nnp}Пустки Барс-Даґа (степ){.n}"/>
+    <string id="Fy68tN4M" text="{.MI}Асмайт{.n}"/>
+    <string id="FY9WBGWk" text="{.MI}Мажадан{.n}"/>
+    <string id="gdPguBbF" text="{.nnp}Низовини Джарджари (пустеля){.n}"/>
+    <string id="gKHzk2U0" text="Ат {.MI}Кафал{.nn}{.n}"/>
+    <string id="glewzQmU" text="{.FI}Моренія{.n}"/>
+    <string id="GnaHLFY1" text="{.NI}Болото Ілтан (рівнина){.n}"/>
+    <string id="gPiWhghv" text="{.MI}Гірський перевал Дріатика (рівнина){.n}"/>
+    <string id="GZYmOqZK" text="{.FI}Урікскала{.n}"/>
+    <string id="HcX4VAOW" text="{.FI}Попсія{.n}"/>
+    <string id="HfHfODCq" text="{.FI}Епіноса{.n}"/>
+    <string id="hndY2L5P" text="{.MI}Вадар{.n}"/>
+    <string id="ho6w9wbi" text="{.MI}Захід Смарагдового моря (пустеля){.n}"/>
+    <string id="HOSVm9Av" text="Басейн річки Мирон (рівнина)"/>
+    <string id="HSanKfUO" text="{.MI}Гаос{.n}"/>
+    <string id="I7QRokP0" text="{.MI}Кріос{.n}"/>
+    <string id="ihlDZZ9a" text="{.MI}Веалос{.n}"/>
+    <string id="ijKTVdiS" text="Річка Гавіс (рівнина)"/>
+    <string id="IjRalhdI" text="Ліс Ухаліона (рівнина)"/>
+    <string id="IMqEmnPb" text="Ліси Мирона (рівнина)"/>
+    <string id="IPbMskbi" text="{.MI}Замок{.nn} Устокол{.n}"/>
+    <string id="iRJx70Q7" text="Південні пустки (пустеля)"/>
+    <string id="IvJd7Nbr" text="Бог {.MI}Бет{.nn}{.n}"/>
+    <string id="IyuoDcuP" text="{.MI}Ремтойл{.n}"/>
+    <string id="IZ1b77Ma" text="{.MI}Амітатис{.n}"/>
+    <string id="j04TBG56" text="{.MI}Аккалат{.n}"/>
+    <string id="j3M2FUDQ" text="Пустельний перевал Джарджари (пустеля)"/>
+    <string id="J5ofaQnM" text="{.MI}Карахан{.n}"/>
+    <string id="JbFXhMJB" text="Ліс Офтіса (рівнина)"/>
+    <string id="jFy1l9iu" text="{.MI}Остікан{.n}"/>
+    <string id="JGEWHtGL" text="{.MI}Асаліг{.n}"/>
+    <string id="jHEGCQ8y" text="{.MI}Шарас{.n}"/>
+    <string id="JnraGGd4" text="Ліси Мізеада (рівнина)"/>
+    <string id="JNz2l5Xt" text="{.FI}Ертогея{.n}"/>
+    <string id="jpqT9axa" text="{.MI}Сіратос{.n}"/>
+    <string id="JrgJjJtU" text="Джунглі Ертогеї (рівнина)"/>
+    <string id="JRuVr22Q" text="Ліс Тор Леяда (рівнина)"/>
+    <string id="JwMfPrlm" text="{.MI}Ровальт{.n}"/>
+    <string id="Jwo98TB7" text="{.MI}Форін{.n}"/>
+    <string id="jZyyJMqF" text="{.MI}Мот{.n}"/>
+    <string id="K0JCdjQd" text="{.MI}Порос{.n}"/>
+    <string id="K2NeKiuO" text="{.FI}Ортисія{.n}"/>
+    <string id="K5RYhaN1" text="{.MI}Меліон{.n}"/>
+    <string id="ka2XFasQ" text="{.MI}Букіц{.n}"/>
+    <string id="KfHLVdry" text="{.MI}Іякіс{.n}"/>
+    <string id="KirQzyQV" text="{.MI}Замок{.nn} Калеус{.n}"/>
+    <string id="Ku2aoyjk" text="Брин {.MI}Глес{.nn}{.n}"/>
+    <string id="kx9W7aUN" text="Плато Орніона (рівнина)"/>
+    <string id="kygtIpwm" text="Прерія Пендрайка (рівнина)"/>
+    <string id="Lac7Lb0P" text="{.FI}Укба{.n}"/>
+    <string id="LACC0MNV" text="Мости Амініса (рівнина)"/>
+    <string id="lfGlDXu2" text="{.MI}Голерин{.n}"/>
+    <string id="lmaUNOay" text="Пустеля Джабаль-Ашаб (пустеля)"/>
+    <string id="Luj9oWEl" text="{.FI}Лагета{.n}"/>
+    <string id="LZPV5OV6" text="Річка Дамар (степ)"/>
+    <string id="mJV8DyC1" text="{.MI}Ногрент{.n}"/>
+    <string id="MQQy8Ufb" text="Ліси затоки Тірбі (рівнина)"/>
+    <string id="mVnh3kqF" text="Плато Девсег (степ)"/>
+    <string id="MysnepcM" text="Ліс Іркари (рівнина)"/>
+    <string id="n1pZuP9U" text="Долина Триріччя (рівнина)"/>
+    <string id="N7tngupZ" text="Рівнини Свенрина (рівнина)"/>
+    <string id="NlrfibI9" text="{.MI}Ременталь{.n}"/>
+    <string id="NQKWCA6m" text="Пустки Кальзи (рівнина)"/>
+    <string id="NWDzoBvg" text="{.MI}Берег{.nn} Ташеби (степ){.n}"/>
+    <string id="nx8dPxlY" text="{.MI}Чайканд{.n}"/>
+    <string id="NzQVLsOH" text="{.FI}Річка{.nn} Кальза (рівнина){.n}"/>
+    <string id="O3GrNfIR" text="{.MI}Берег{.nn} Везіна (рівнина){.n}"/>
+    <string id="O6hUb0PH" text="{.nnp}Береги Лаконіса (рівнина){.n}"/>
+    <string id="OcQDxfnH" text="{.MI}Ревіль{.n}"/>
+    <string id="oifHnpLh" text="{.MI}Ліс{.nn} Гамардана (рівнина){.n}"/>
+    <string id="OLrhkKUo" text="{.MI}Замок{.nn} Айн-Балик{.n}"/>
+    <string id="OSv0n6Eq" text="{.MI}Рез{.n}"/>
+    <string id="ov9jrNqP" text="{.MI}Орманфард{.n}"/>
+    <string id="oxSVeo6J" text="{.MI}Сеонон{.n}"/>
+    <string id="p0tSofNV" text="{.FI}Долина{.nn} Палісонта (рівнина){.n}"/>
+    <string id="P6TPNvWz" text="{.MI}Галенд{.n}"/>
+    <string id="p7X1aLIP" text="{.FA}Самафа{.n}"/>
+    <string id="PF1ohppa" text="{.MI}Замок{.nn} Мажадан{.n}"/>
+    <string id="PMf8vgt1" text="{.MI}Аскар{.n}"/>
+    <string id="PYggrg9m" text="{.MI}Палісонт{.n}"/>
+    <string id="q0JVAZjz" text="{.NI}Роти{.n}"/>
+    <string id="Q1FSLwaw" text="{.MI}Варгоніс{.n}"/>
+    <string id="q8eVTV1M" text="{.nnp}Низовини Аріса (рівнина){.n}"/>
+    <string id="qaoM6HL6" text="{.MI}Тьял{.n}"/>
+    <string id="QRioHPAs" text="{.MI}Бергум{.n}"/>
+    <string id="Qtskr0Fg" text="{.NI}Шапеште{.n}"/>
+    <string id="QuLrXJoP" text="{.MI}Замок{.nn} Джогурис{.n}"/>
+    <string id="qumw7GQb" text="{.MI}Дінар{.n}"/>
+    <string id="qxtk8aub" text="{.MI}Ліс{.nn} Імлага (рівнина){.n}"/>
+    <string id="r2cvi5pi" text="{.MI}Замок{.nn} Хонгард{.n}"/>
+    <string id="RdMsvNec" text="Тор {.FI}Меліна{.nn}{.n}"/>
+    <string id="RdWjsx6Y" text="{.nnp}Ліси Ісмилкорга (рівнина){.n}"/>
+    <string id="RgO750Ca" text="{.MI}Замок{.nn} Усанк{.n}"/>
+    <string id="rk7xneq9" text="{.NI}Разі{.n}"/>
+    <string id="RKLVUpGR" text="{.nnp}Ліси Квола (рівнина){.n}"/>
+    <string id="RQ37o2Yu" text="{.MI}Балтаханд{.n}"/>
+    <string id="rtiVr8Nm" text="{.MI}Замок{.nn} Сестадайм{.n}"/>
+    <string id="RY3L0QLA" text="{.nnp}Пустки Тісміла (степ){.n}"/>
+    <string id="S9xlDnPL" text="{.MI}Берег{.nn} Дальменгуса (рівнина){.n}"/>
+    <string id="SdKNB1JO" text="{.MI}Саргот{.n}"/>
+    <string id="SDoABuDm" text="{.MI}Замок{.nn} Аб Комер{.n}"/>
+    <string id="ShP2XUV7" text="{.MI}Варчег{.n}"/>
+    <string id="Sk1x6LZK" text="{.MI}Замок{.nn} Барихаль{.n}"/>
+    <string id="Sm9T9Qwi" text="{.FA}Мізея{.n}"/>
+    <string id="snbaIFOU" text="{.MI}Замок{.nn} Верон{.n}"/>
+    <string id="sVurp04I" text="{.nnp}Ліси Потаміса (рівнина){.n}"/>
+    <string id="SxGXPdms" text="{.FA}Тевея{.n}"/>
+    <string id="SZ3fWeNn" text="{.MI}Гамардан{.n}"/>
+    <string id="t3t5XL2b" text="{.MI}Чорнобас{.n}"/>
+    <string id="TapuitFC" text="{.FA}Оніра{.n}"/>
+    <string id="tBZ507q1" text="{.MI}Ліс{.nn} Владіва (рівнина){.n}"/>
+    <string id="tFkhbulg" text="{.MI}Гірський перевал{.nn} Аккана (степ){.n}"/>
+    <string id="TGPsNCI5" text="{.MI}Варноваполь{.n}"/>
+    <string id="TiUvsxPP" text="Котловина Абби (пустеля)"/>
+    <string id="tJtC25tG" text="Хусн-{.MI}Фульк{.nn}{.n}"/>
+    <string id="tLLrL2po" text="{.MI}Квол{.n}"/>
+    <string id="tPS2xGZN" text="{.MI}Курулук{.n}"/>
+    <string id="TufwCXsb" text="Схід Дунгланіса (рівнина)"/>
+    <string id="TWmYlcCZ" text="{.MI}Куяз{.n}"/>
+    <string id="txX7q3OL" text="{.MI}Замок{.nn} Талівел{.n}"/>
+    <string id="uADa8Bmy" text="{.MI}Лікарон{.n}"/>
+    <string id="UBbTKSsa" text="{.FI}Зеоніка{.n}"/>
+    <string id="UcwyFba8" text="{.MI}Кіраз{.n}"/>
+    <string id="udfsSBuj" text="Долина Кач'яра (рівнина)"/>
+    <string id="UL5Ebxfq" text="Котловина Голерина (рівнина)"/>
+    <string id="umUUXGom" text="Пустеля Джебаль-Тамар (пустеля)"/>
+    <string id="ur24SWTb" text="{.MI}Одох{.n}"/>
+    <string id="UYl1t6jl" text="Пустеля Вадара (пустеля)"/>
+    <string id="v8anZHEq" text="{.MI}Ерзенур{.n}"/>
+    <string id="VA7hpaye" text="{.MI}Моссом{.n}"/>
+    <string id="varCZlso" text="{.MI}Бальгард{.n}"/>
+    <string id="VARi169Z" text="Долина річки Транд (рівнина)"/>
+    <string id="vITP9z1Z" text="{.MI}Ортонгард{.n}"/>
+    <string id="vK8aRweu" text="{.MI}Замок{.nn} Джамає{.n}"/>
+    <string id="vN32HHek" text="{.MI}Хуб'яр{.n}"/>
+    <string id="vXqCDtR6" text="{.FI}Ватея{.n}"/>
+    <string id="VZJF1eXu" text="{.MI}Замок{.nn} Такор{.n}"/>
+    <string id="w7ImuzEs" text="{.MI}Правенд{.n}"/>
+    <string id="wj01G6Mw" text="{.MI}Везін{.n}"/>
+    <string id="wKYM4OQY" text="Плато Нахр-аль-Кальс (степ)"/>
+    <string id="wL4VPMJY" text="Міст Дамара (пустеля)"/>
+    <string id="wwITudGq" text="{.MI}Агалмон{.n}"/>
+    <string id="WxSfaOM1" text="{.MI}Замок{.nn} Медені{.n}"/>
+    <string id="x4tYsDgI" text="{.MI}Нутюк{.n}"/>
+    <string id="xDOAD5f6" text="Пустеля Ліваса (пустеля)"/>
+    <string id="xdYXz0PY" text="{.MI}Джогурис{.n}"/>
+    <string id="XI0Tct5W" text="{.MI}Тісміл{.n}"/>
+    <string id="XJAEaQHv" text="Пустки Сулун-Дага (степ)"/>
+    <string id="XOj46kua" text="Скелі Драпанда (рівнина)"/>
+    <string id="XOThK6JN" text="Затока Західної Вландії (рівнина)"/>
+    <string id="XyYl7ito" text="Верхів'я річки Сетіс (рівнина)"/>
+    <string id="y0QUAVsw" text="{.MI}Герсегос{.n}"/>
+    <string id="Y3Ava3iD" text="{.FI}Санеопа{.n}"/>
+    <string id="y4pFeCFr" text="{.MI}Моріхіг{.n}"/>
+    <string id="YbKvMKr3" text="{.MI}Лебленіон{.n}"/>
+    <string id="YeWZBSx8" text="{.MI}Джалмарис{.n}"/>
+    <string id="YgQ7rtND" text="Деїр-{.FI}Хава{.nn}{.n}"/>
+    <string id="YJpAgpco" text="Долина Невіса (степ)"/>
+    <string id="yKvr7MEB" text="Захід Ллін Тивала (рівнина)"/>
+    <string id="ylK7UJp9" text="{.MI}Карфеніон{.n}"/>
+    <string id="YqnN2sbr" text="Болота Кальзеї (рівнина)"/>
+    <string id="zRbhAwyr" text="{.MI}Вострум{.n}"/>
+    <string id="zuYafrkj" text="{.MI}Вісіброт{.n}"/>
+    <string id="ZY5hwSyO" text="Гори Такора (степ)"/>
+  </strings>
+</base>

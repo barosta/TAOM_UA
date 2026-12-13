@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="nc_balakhor_name" text="Балахор, Великий Знавець" />
+    <string id="nc_blackrose_name" text="Чорна Троянда" />
+    <string id="nc_elegost_name" text="Елеґост" />
+    <string id="nc_hart_name" text="Еогарт з Полів" />
+    <string id="nc_haterade_name" text="Гатераде" />
+    <string id="nc_igor_name" text="Ігор Фалун, Загублений" />
+    <string id="nc_leovsilva_name" text="Леовлас з Лісовиків" />
+    <string id="nc_maztog_name" text="Мазтог, Жах Стаєнного" />
+    <string id="nc_rcmcplayz_name" text="Рукумазіґ-хаміз, Коваль." />
+    <string id="nc_solus_name" text="Солус, Курган." />
+    <string id="nc_spartan_name" text="Белектар, Спартанець." />
+    <string id="nc_swan_name" text="Сван, Картограф." />
+    <string id="nc_thyrell_name" text="Тірелл Золотий." />
+    <string id="nc_whitegoat_name" text="Білокоза, Дослідник Шляхів." />
+    <string id="nc_yotthani_name" text="Танор" />
+  </strings>
+</base>

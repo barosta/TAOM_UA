@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_dg_arena" text="Борець на арені" />
+    <string id="aom_dg_armed_trader" text="Збройний торговець Дол-Ґулдуру" />
+    <string id="aom_dg_armorer" text="Зброяр" />
+    <string id="aom_dg_barber" text="Цирульник" />
+    <string id="aom_dg_beggar" text="Жебрак" />
+    <string id="aom_dg_blacksmith" text="Коваль" />
+    <string id="aom_dg_caravan_guard" text="Охоронець каравану Дол-Ґулдуру" />
+    <string id="aom_dg_caravan_master" text="Керівник каравану Дол-Ґулдуру" />
+    <string id="aom_dg_dancer" text="Танцюрист" />
+    <string id="aom_dg_female_beggar" text="Жебрак" />
+    <string id="aom_dg_gamehost" text="Господар гри" />
+    <string id="aom_dg_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_dg_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_dg_guard" text="Вартовий" />
+    <string id="aom_dg_headman_1" text="Заколотний капітан Дол-Ґулдуру" />
+    <string id="aom_dg_headman_2" text="Обережний старий орк" />
+    <string id="aom_dg_headman_3" text="Підступний голова Дол-Ґулдуру" />
+    <string id="aom_dg_merchant" text="Торговець" />
+    <string id="aom_dg_musician" text="Музикант" />
+    <string id="aom_dg_notable_0" text="Обережний купець Дол-Ґулдуру" />
+    <string id="aom_dg_notable_0b" text="Похмурий торганин з Дол-Ґулдуру" />
+    <string id="aom_dg_notable_1" text="Безжальний постачальник орків із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_10" text="Похмурий примушувач орків" />
+    <string id="aom_dg_notable_11" text="Страхітливий вайлуватий орк із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_12" text="Хитрий шахрай з орків із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_13" text="Жахливий головоріз із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_1b" text="Холодний квартирмейстер Дол-Ґулдуру" />
+    <string id="aom_dg_notable_2" text="Кмітливий майстер постачання орків із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_21" text="Грубий наглядач з орків із Дол-Ґулдуру" />
+    <string id="aom_dg_notable_22" text="Привітний ватажок Дол-Ґулдуру." />
+    <string id="aom_dg_notable_23" text="Похмурий прибічник Дол-Ґулдуру." />
+    <string id="aom_dg_notable_2b" text="Обережний збирач скарбів Дол-Ґулдуру." />
+    <string id="aom_dg_notable_3" text="Саморобний торговець темними орками." />
+    <string id="aom_dg_notable_3b" text="Веселий торгівець Дол-Ґулдуру." />
+    <string id="aom_dg_notable_4" text="Хитрий спекулянт темних орків." />
+    <string id="aom_dg_notable_4b" text="Підступний торговець Дол-Ґулдуру." />
+    <string id="aom_dg_notable_5" text="Завзятий воєнний співак Дол-Ґулдуру." />
+    <string id="aom_dg_notable_6" text="Суворий наглядач темних орків." />
+    <string id="aom_dg_notable_7" text="Замислений містик темних орків." />
+    <string id="aom_dg_notable_8" text="Буркотливий ремісник темних орків." />
+    <string id="aom_dg_notable_9" text="Комунікабельний коваль Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl1" text="Охоронний прибічник Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl10" text="Хитрий стратег темних орків." />
+    <string id="aom_dg_notable_gl11" text="Жорстокий володар Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl12" text="Розрахунковий прибічник темних орків." />
+    <string id="aom_dg_notable_gl13" text="Залізний начальник Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl4" text="Звірячий головоріз Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl5" text="Підступний прибічник Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl6" text="Огидний работорговець Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl7" text="Садистський лейтенант Дол-Ґулдуру." />
+    <string id="aom_dg_notable_gl8" text="Холодний воєвода темних орків." />
+    <string id="aom_dg_notable_gl9" text="Безжальний головоріз Дол-Ґулдуру." />
+    <string id="aom_dg_practice_1" text="Боєць для тренування" />
+    <string id="aom_dg_practice_2" text="Боєць для тренування" />
+    <string id="aom_dg_practice_3" text="Боєць для тренування" />
+    <string id="aom_dg_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_dg_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_dg_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_dg_shop_worker" text="Працівник крамниці" />
+    <string id="aom_dg_tavern_wench" text="Тавернянка" />
+    <string id="aom_dg_tavernkeeper" text="Господар таверни" />
+    <string id="aom_dg_townsman" text="Міщанин" />
+    <string id="aom_dg_townsman_child" text="Міщанин" />
+    <string id="aom_dg_townsman_infant" text="Міщанин" />
+    <string id="aom_dg_townsman_teen" text="Міщанин" />
+    <string id="aom_dg_townswoman" text="Міщанка" />
+    <string id="aom_dg_townswoman_child" text="Міщанка" />
+    <string id="aom_dg_townswoman_infant" text="Міщанка" />
+    <string id="aom_dg_townswoman_teen" text="Міщанка" />
+    <string id="aom_dg_vet_caravan_guard" text="Досвідчений охоронець каравану Дол-Ґулдуру." />
+    <string id="aom_dg_village_woman" text="Селючка" />
+    <string id="aom_dg_village_woman_child" text="Дитина села" />
+    <string id="aom_dg_village_woman_teen" text="Підліток із села" />
+    <string id="aom_dg_villager" text="Раб" />
+    <string id="aom_dg_villager_child" text="Дитина села" />
+    <string id="aom_dg_villager_teen" text="Підліток із села" />
+    <string id="aom_dg_warg_merchant" text="Торговець варгами" />
+    <string id="aom_dg_weaponsmith" text="Зброяр" />
+    <string id="aom_dolguldur_lord_1" text="Сміливий капітан Дол-Ґулдуру" />
+    <string id="aom_dolguldur_lord_2" text="Обережний капітан Дол-Ґулдуру" />
+  </strings>
+</base>

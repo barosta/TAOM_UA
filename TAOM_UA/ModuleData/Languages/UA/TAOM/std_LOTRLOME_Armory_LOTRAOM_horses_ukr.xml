@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_gondor_horse_armor_1_da_name" text="[Ґондор] Кіраса для коня - Бельфалас" />
+    <string id="aom_gondor_horse_armor_1_name" text="[Ґондор] Кіраса для коня" />
+    <string id="aom_gondor_horse_armor_1_pg_name" text="[Ґондор] Кіраса для коня - Пінат Гелін" />
+    <string id="aom_gondor_horse_armor_2_name" text="[Ґондор] Легка кіраса для коня" />
+    <string id="aom_gondor_horse_armor_3_name" text="[Ґондор] Легка кіраса для коня - Бельфалас" />
+    <string id="aom_gondor_horse_armor_4_name" text="[Ґондор] Легка кіраса для коня - Пінат Гелін" />
+    <string id="aom_gondor_swan_horse_armor_1_name" text="Кінська броня лицаря Лебедя I Ґондору" />
+    <string id="aom_gondor_swan_horse_armor_2_name" text="Кінська броня лицаря Лебедя II Ґондору" />
+    <string id="aom_lrd_horse_armour_4_name" text="[Рун] Броня коня — Катафрактарій" />
+    <string id="aom_lrd_horse_armour_5_b_name" text="[Рун] Броня для коней I" />
+    <string id="aom_lrd_horse_armour_5_c_name" text="[Рун] Броня для коней III" />
+    <string id="aom_lrd_horse_armour_5_name" text="[Рун] Броня для коней II" />
+    <string id="aom_mordor_horse_armour_a_name" text="[Мордор] Кіраса I" />
+    <string id="aom_rohan_horse_armor_four_name" text="Кінна броня Рогану IV" />
+    <string id="aom_rohan_horse_armor_one_name" text="Кінна броня Рогану I" />
+    <string id="aom_rohan_horse_armor_scalemail_name" text="Кінна броня Рогану - Луската" />
+    <string id="aom_rohan_horse_armor_theoden_name" text="Кінна броня Рогану - Теодена" />
+    <string id="aom_rohan_horse_armor_three_name" text="Кінна броня Рогану III" />
+    <string id="aom_rohan_horse_armor_two_name" text="Кінна броня Рогану II" />
+    <string id="aom_sk_elephant_armor_a" text="[Гарад] Панцир для слона I" />
+    <string id="aom_sk_elephant_armor_elite" text="[Гарад] Панцир для слона III" />
+    <string id="aom_sk_elephant_armor_heavy" text="[Гарад] Панцир для слона II" />
+    <string id="aom_sk_elephant_armor_howdah_elite" text="[Гарад] Гаудах для слона" />
+    <string id="aom_sk_elephant_armor_howdah_heavy" text="[Гарад] Важкий гаудах для слона" />
+    <string id="aom_sk_elephant_armor_howdah_med" text="[Гарад] Легкий гаудах для слона" />
+    <string id="aom_sk_rh_khml_barding_a_name" text="Сідла Хамула" />
+    <string id="aom_sk_rh_khml_barding_b_name" text="Східні сідла" />
+    <string id="aom_sm_md_num_barding_elite_a_name" text="Елітне Покриття для Коня Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_barding_elite_b_name" text="Елітне Покриття для Коня Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_barding_heavy_a_name" text="Важке Покриття для Коня Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_barding_heavy_b_name" text="Важке Покриття для Коня Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_barding_light_a_name" text="Легке Покриття для Коня Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_barding_light_b_name" text="Легке Покриття для Коня Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_barding_lord_a_name" text="Покриття для Коня Лорда Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_barding_lord_b_name" text="Покриття для Коня Лорда Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_barding_med_a_name" text="Покриття для Коня Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_barding_med_b_name" text="Покриття для Коня Чорного Нуменорця II (Мордор)" />
+    <string id="dire_wolf_black" text="[Ґоблін] Чорний лютий вовк" />
+    <string id="dire_wolf_brown" text="[Ґоблін] Бурий лютий вовк" />
+    <string id="dire_wolf_grey" text="[Ґундабад] Сірий лютий вовк" />
+    <string id="dire_wolf_saddle" text="[Ґундабад] Сідло для лютого вовка" />
+    <string id="dire_wolf_white" text="[Ґундабад] Білий лютий вовк" />
+    <string id="fell_warg" text="[Дол-Ґулдур] Падлий варг" />
+    <string id="spider_mount_a" text="Величезний павук" />
+    <string id="spider_mount_brown" text="Великий павук" />
+    <string id="spider_mount_mountain_a1" text="Гірський павук" />
+    <string id="spider_mount_mountain_a2" text="Великий гірський павук" />
+    <string id="spider_mount_pale" text="Блідий павук" />
+    <string id="starter_cavalry_gondor_horse_armor_a" text="[Ґондор] Нагрудник для верхового коня" />
+    <string id="taom_animalia_elk_a" text="Мороклісний лось" />
+    <string id="taom_animalia_moose_a" text="Мороклісна олениця" />
+    <string id="taom_chariot_a" text="Бойова колісниця вайнрайдерів" />
+    <string id="taom_chariot_armour_imperial" text="[Рун] Імператорська збруя для колісниці" />
+    <string id="taom_chariot_armour_rhun" text="[Рун] Збруя для колісниці вайнрайдерів" />
+    <string id="taom_elk_a" text="Великий лось" />
+    <string id="taom_elk_saddle_a" text="[Морок-ліс] Сідло лося" />
+    <string id="taom_mumakil" text="Мамукили" />
+    <string id="taom_ram_barding_elite_a" text="[Еребор] Броня для тарану «Залізна Брама»" />
+    <string id="taom_ram_barding_elite_b" text="[Еребор] Броня для тарану «Авангард»" />
+    <string id="taom_ram_barding_heavy_a" text="[Еребор] Пластинчаста броня для тарану I" />
+    <string id="taom_ram_barding_heavy_b" text="[Еребор] Пластинчаста броня для тарану II" />
+    <string id="taom_ram_barding_light_a" text="[Еребор] Броня для тарану I" />
+    <string id="taom_ram_barding_light_b" text="[Еребор] Броня для баранів II" />
+    <string id="taom_ram_barding_med_a" text="[Еребор] Поштова броня для баранів I" />
+    <string id="taom_ram_barding_med_b" text="[Еребор] Поштова броня для баранів II" />
+    <string id="taom_war_elephant" text="Військовий Слон" />
+    <string id="taom_war_ram_a" text="Військовий Рам" />
+    <string id="taom_war_ram_b" text="Гірський Військовий Рам" />
+    <string id="taom_wildmesh_boar_a" text="Військовий Кабан" />
+    <string id="taom_wildmesh_deer_a" text="Олень Морок-лісу" />
+    <string id="taom_wildmesh_moose_a" text="Лось Зеленого Лісу" />
+    <string id="taom_wildmesh_mountaingoat_a" text="Коза Залізних Пагорбів" />
+    <string id="taom_wildmesh_warthog_a" text="Кабан з Щетиною" />
+    <string id="warg_albino" text="[Ізенґард] Білий варг" />
+    <string id="warg_brown" text="[Ізенґард] Ва́рг" />
+    <string id="warg_dark" text="[Ізенґард] Темний варг" />
+    <string id="warg_saddle" text="[Ізенґард] Сідло для варга" />
+  </strings>
+</base>

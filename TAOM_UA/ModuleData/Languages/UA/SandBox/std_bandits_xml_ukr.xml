@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0Ikzzm71" text="{.MA}Очільник морських грабіжників{.n}"/>
+    <string id="0qDNS83n" text="{.MA}Кочовий грабіжник{.n}"/>
+    <string id="9laVlEH9" text="{.MA}Горянин{.n}"/>
+    <string id="Bg63YFnh" text="{.MA}Ватажок степових грабіжників{.n}"/>
+    <string id="C1Fkzdvu" text="{.MA}Ватажок морських грабіжників{.n}"/>
+    <string id="C8DE6L73" text="{.MA}Дезертир{.n}"/>
+    <string id="C8hwcOdF" text="{.MA}Кінний грабіжник{.n}"/>
+    <string id="cdbSCr6G" text="{.MA}Харамі{.n}"/>
+    <string id="dc2qxanZ" text="{.MA}Ватажок лісових грабіжників{.n}"/>
+    <string id="dq2cP8h0" text="{.MA}Морський грабіжник{.n}"/>
+    <string id="freebootertroop" text="{.MA}Вільний розбійник{.n}"/>
+    <string id="HadsURl8" text="{.MA}Засадник{.n}"/>
+    <string id="J6Yksji5" text="{.MA}Кінний мародер{.n}"/>
+    <string id="Nr8NkHXU" text="{.MA}Воїн морських грабіжників{.n}"/>
+    <string id="P6Md9DpR" text="{.MA}Шляховий розбійник{.n}"/>
+    <string id="Q2V4uQrr" text="{.MA}Ватажок пустельних грабіжників{.n}"/>
+    <string id="sFgODQ1q" text="{.MA}Лісовий грабіжник{.n}"/>
+    <string id="uOAnHN47" text="{.MA}Бедуїн-скиталець{.n}"/>
+    <string id="ZA4bgJ5V" text="{.MA}Степовий грабіжник{.n}"/>
+    <string id="ziOBJSzR" text="{.MA}Ватажок гірських грабіжників{.n}"/>
+    <string id="ZKdiaaFo" text="{.MA}Розбійник{.n}"/>
+  </strings>
+</base>

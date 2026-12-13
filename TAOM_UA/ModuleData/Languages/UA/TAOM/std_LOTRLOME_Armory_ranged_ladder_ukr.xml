@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="ladder_arthedain_bow_t2" text="Лук рейнджера Арнору II" />
+    <string id="ladder_arthedain_bow_t3" text="Лук рейнджера Арнору III" />
+    <string id="ladder_arthedain_bow_t4" text="Лук рейнджера Арнору IV" />
+    <string id="ladder_arthedain_bow_t5" text="Лук Арнору, V" />
+    <string id="ladder_arthedain_bow_t6" text="Лук Арнору, VI" />
+    <string id="ladder_arthedain_bow_t7" text="Лук Арнору, VII" />
+    <string id="ladder_blackroot_bow_t3" text="[Ґондор] Ітілієнський лук III" />
+    <string id="ladder_blackroot_bow_t4" text="Ітілійський лук Ґондору, IV" />
+    <string id="ladder_blackroot_bow_t5" text="Ітілійський лук Ґондору, V" />
+    <string id="ladder_blackroot_bow_t6" text="Ітілійський лук Ґондору, VI" />
+    <string id="ladder_blackroot_bow_t7" text="Ітілійський лук Ґондору, VII" />
+    <string id="ladder_blackroot_bow_t8" text="Ітілійський лук Ґондору VIII" />
+    <string id="ladder_cardolan_bow_t2" text="Лук Мінгіріату Кардолану, II" />
+    <string id="ladder_cardolan_bow_t3" text="Лук Мінгіріату Кардолану, III" />
+    <string id="ladder_cardolan_bow_t4" text="Лук Мінгіріату Кардолану, IV" />
+    <string id="ladder_cardolan_bow_t5" text="Лук Мінгіріату Кардолану, V" />
+    <string id="ladder_dale_bow_t1" text="Вигнутий лук Дейлу, I" />
+    <string id="ladder_dale_bow_t3" text="Вигнутий лук Дейлу, III" />
+    <string id="ladder_dale_bow_t4" text="Вигнутий лук Дейлу, IV" />
+    <string id="ladder_dale_bow_t5" text="Довгий лук Дейлу, V" />
+    <string id="ladder_dale_bow_t6" text="Довгий лук Дейлу, VI" />
+    <string id="ladder_dale_xbow_t3" text="Арбалет III" />
+    <string id="ladder_dale_xbow_t4" text="Арбалет IV" />
+    <string id="ladder_dale_xbow_t5" text="Арбалет V" />
+    <string id="ladder_dale_xbow_t6" text="Арбалет VI" />
+    <string id="ladder_dolguldur_bow_t2" text="Короткий лук урука Мордору, II" />
+    <string id="ladder_dolguldur_bow_t3" text="Короткий лук Ізенгарду, III" />
+    <string id="ladder_dolguldur_bow_t4" text="Короткий лук Ізенгарду, IV" />
+    <string id="ladder_dolguldur_bow_t5" text="Короткий лук Ізенгарду, V" />
+    <string id="ladder_dolguldur_bow_t6" text="Короткий лук Ізенґарду VI" />
+    <string id="ladder_dolguldur_bow_t7" text="Довгий лук Хамула Руну VII" />
+    <string id="ladder_dolguldur_bow_t8" text="Довгий лук Хамула Руну VIII" />
+    <string id="ladder_dolguldur_bow_t9" text="Довгий лук Хамула Руну IX" />
+    <string id="ladder_dunland_bow_t2" text="Лук слідопита II" />
+    <string id="ladder_dunland_bow_t3" text="Рівнинний довгий лук III" />
+    <string id="ladder_dunland_bow_t4" text="Рівнинний довгий лук IV" />
+    <string id="ladder_dunland_bow_t5" text="Рівнинний довгий лук V" />
+    <string id="ladder_dunland_bow_t6" text="Рівнинний довгий лук VI" />
+    <string id="ladder_dunland_xbow_t4" text="Важкий арбалет IV" />
+    <string id="ladder_dunland_xbow_t5" text="Важкий арбалет V" />
+    <string id="ladder_dunland_xbow_t6" text="Важкий арбалет VI" />
+    <string id="ladder_erebor_bow_t2" text="Короткий лук II [Еребор]" />
+    <string id="ladder_erebor_bow_t3" text="Короткий лук Еребору III" />
+    <string id="ladder_erebor_bow_t4" text="Короткий лук Еребору IV" />
+    <string id="ladder_erebor_bow_t5" text="Короткий лук Еребору V" />
+    <string id="ladder_erebor_bow_t6" text="Короткий лук Еребору VI" />
+    <string id="ladder_erebor_xbow_t4" text="Важкий арбалет Залізних Пагорбів IV" />
+    <string id="ladder_erebor_xbow_t5" text="Важкий арбалет Залізних Пагорбів V" />
+    <string id="ladder_erebor_xbow_t6" text="Важкий арбалет Залізних Пагорбів VI" />
+    <string id="ladder_goblin_bow_t2" text="Мисливський лук II" />
+    <string id="ladder_goblin_bow_t3" text="Короткий лук ороків Мордору III" />
+    <string id="ladder_goblin_bow_t4" text="Короткий лук ороків Мордору IV" />
+    <string id="ladder_goblin_bow_t5" text="Короткий лук ороків Мордору V" />
+    <string id="ladder_gondor_bow_t2" text="Сталевий малий лук II Ґондору" />
+    <string id="ladder_gondor_bow_t3" text="Ґондорський лук III" />
+    <string id="ladder_gondor_bow_t4" text="Ґондорський лук IV" />
+    <string id="ladder_gondor_bow_t5" text="Ґондорський лук V" />
+    <string id="ladder_gondor_bow_t6" text="Ґондорський лук VI" />
+    <string id="ladder_gondor_bow_t7" text="Сталевий короткий лук VII" />
+    <string id="ladder_gondor_bow_t8" text="Сталевий короткий лук Ґондору VIII" />
+    <string id="ladder_gondor_xbow_t3" text="Арбалет III" />
+    <string id="ladder_gondor_xbow_t4" text="Арбалет IV" />
+    <string id="ladder_gondor_xbow_t5" text="Арбалет V" />
+    <string id="ladder_gondor_xbow_t6" text="Арбалет VI" />
+    <string id="ladder_gondor_xbow_t7" text="Арбалет VII" />
+    <string id="ladder_gondor_xbow_t8" text="Арбалет VIII" />
+    <string id="ladder_gundabad_bow_t2" text="Мисливський лук II" />
+    <string id="ladder_gundabad_bow_t3" text="Короткий лук ороків Мордору III" />
+    <string id="ladder_gundabad_bow_t4" text="Короткий лук ороків Мордору IV" />
+    <string id="ladder_gundabad_bow_t5" text="Короткий лук Ізенгарду, V" />
+    <string id="ladder_harad_bow_t2" text="Складений лук Гараду II" />
+    <string id="ladder_harad_bow_t3" text="Гарадський композитний лук III" />
+    <string id="ladder_harad_bow_t4" text="Гарадський композитний лук IV" />
+    <string id="ladder_harad_bow_t5" text="Гарадський композитний лук V" />
+    <string id="ladder_harad_bow_t6" text="Гарадський композитний лук VI" />
+    <string id="ladder_harad_bow_t7" text="Гарадський композитний лук VII" />
+    <string id="ladder_isengard_bow_t3" text="Короткий лук Ізенгарду, III" />
+    <string id="ladder_isengard_bow_t4" text="Короткий лук Ізенгарду, IV" />
+    <string id="ladder_isengard_bow_t5" text="Короткий лук Ізенгарду, V" />
+    <string id="ladder_isengard_xbow_t2" text="Ізенґардська арканочка II" />
+    <string id="ladder_isengard_xbow_t3" text="Ізенґардська арканочка III" />
+    <string id="ladder_isengard_xbow_t4" text="Ізенґардська арканочка IV" />
+    <string id="ladder_isengard_xbow_t5" text="Ізенґардська арканочка V" />
+    <string id="ladder_isengard_xbow_t6" text="Ізенґардська арканочка VI" />
+    <string id="ladder_ithilien_bow_t10" text="Ітілієнський лук X" />
+    <string id="ladder_ithilien_bow_t7" text="Ітілійський лук Ґондору, VII" />
+    <string id="ladder_ithilien_bow_t8" text="Ітілійський лук Ґондору VIII" />
+    <string id="ladder_ithilien_bow_t9" text="Ітілієнський лук IX" />
+    <string id="ladder_lothlorien_bow_t2" text="Лоріенський довгий лук II" />
+    <string id="ladder_lothlorien_bow_t3" text="Лоріенський довгий лук III" />
+    <string id="ladder_lothlorien_bow_t4" text="Лоріенський довгий лук IV" />
+    <string id="ladder_lothlorien_bow_t5" text="Лоріенський довгий лук V" />
+    <string id="ladder_lothlorien_bow_t6" text="Лоріенський довгий лук VI" />
+    <string id="ladder_lothlorien_bow_t7" text="Лоріенський довгий лук VII" />
+    <string id="ladder_lothlorien_bow_t8" text="Лоріенський довгий лук VIII" />
+    <string id="ladder_lothlorien_bow_t9" text="Довгий лук Лорієну IX" />
+    <string id="ladder_mirkwood_bow_t10" text="Довгий лук Морок-лісу X" />
+    <string id="ladder_mirkwood_bow_t2" text="Довгий лук Морок-лісу II" />
+    <string id="ladder_mirkwood_bow_t3" text="Довгий лук Морок-лісу III" />
+    <string id="ladder_mirkwood_bow_t8" text="Довгий лук Морок-лісу VIII" />
+    <string id="ladder_mirkwood_bow_t9" text="Довгий лук Морок-лісу IX" />
+    <string id="ladder_mordor_bow_t2" text="Мисливський лук II" />
+    <string id="ladder_mordor_bow_t3" text="Вигнутий лук III" />
+    <string id="ladder_mordor_bow_t4" text="Вигнутий лук IV" />
+    <string id="ladder_mordor_num_bow_t6" text="Чорний нуменорський сталевий лук Мордору VI" />
+    <string id="ladder_mordor_num_bow_t7" text="Чорний нуменорський сталевий лук Мордору VII" />
+    <string id="ladder_mordor_num_bow_t8" text="Чорний нуменорський сталевий лук Мордору VIII" />
+    <string id="ladder_mordor_num_bow_t9" text="Чорний нуменорський сталевий лук Мордору IX" />
+    <string id="ladder_mordor_uruk_bow_t4" text="Короткий лук ороків Мордору IV" />
+    <string id="ladder_mordor_uruk_bow_t5" text="Короткий лук ороків Мордору V" />
+    <string id="ladder_mordor_uruk_bow_t6" text="Короткий лук урука VI" />
+    <string id="ladder_mordor_uruk_xbow_t5" text="Важкий арбалет V" />
+    <string id="ladder_mordor_uruk_xbow_t6" text="Важкий арбалет VI" />
+    <string id="ladder_rhudaur_bow_t2" text="Лук розвідника Рудауру II" />
+    <string id="ladder_rhudaur_bow_t3" text="Лук розвідника Рудауру III" />
+    <string id="ladder_rhudaur_bow_t4" text="Лук розвідника Рудауру IV" />
+    <string id="ladder_rhudaur_bow_t5" text="Лук розвідника Рудауру V" />
+    <string id="ladder_rhudaur_bow_t6" text="Лук розвідника Рудауру VI" />
+    <string id="ladder_rhun_new_bow_t2" text="Степовий вигнутий лук II" />
+    <string id="ladder_rhun_new_bow_t3" text="Степовий вигнутий лук III" />
+    <string id="ladder_rhun_new_bow_t4" text="Степовий вигнутий лук IV" />
+    <string id="ladder_rhun_new_bow_t5" text="Степова бойова тятива V" />
+    <string id="ladder_rhun_new_bow_t6" text="Степова бойова тятива VI" />
+    <string id="ladder_rhun_new_bow_t7" text="Драконячий довгий лук Руну VII" />
+    <string id="ladder_rhun_new_bow_t8" text="Драконячий довгий лук Руну VIII" />
+    <string id="ladder_rhun_new_bow_t9" text="[Рун] Довгий лук дракона IX" />
+    <string id="ladder_rhun_new_xbow_t5" text="Арбалет V" />
+    <string id="ladder_rhun_new_xbow_t6" text="Арбалет VI" />
+    <string id="ladder_rhun_new_xbow_t7" text="Арбалет VII" />
+    <string id="ladder_rivendell_bow_t2" text="Довгий лук II" />
+    <string id="ladder_rivendell_bow_t3" text="Довгий лук III" />
+    <string id="ladder_rivendell_bow_t5" text="[Нолдор] Довгий лук V" />
+    <string id="ladder_rivendell_bow_t6" text="[Нолдор] Довгий лук VI" />
+    <string id="ladder_rivendell_bow_t7" text="[Нолдор] Довгий лук VII" />
+    <string id="ladder_rivendell_bow_t8" text="Довгий лук Нолдорів VIII" />
+    <string id="ladder_rivendell_bow_t9" text="[Нолдор] Довгий лук IX" />
+    <string id="ladder_rohan_bow_t1" text="Степний рекурсивний лук I" />
+    <string id="ladder_rohan_bow_t2" text="Степовий вигнутий лук II" />
+    <string id="ladder_rohan_bow_t3" text="Степовий вигнутий лук III" />
+    <string id="ladder_rohan_bow_t4" text="Степовий вигнутий лук IV" />
+    <string id="ladder_rohan_bow_t5" text="Степний рекурсивний лук V" />
+    <string id="ladder_rohan_bow_t6" text="Степний рекурсивний лук VI" />
+    <string id="ladder_rohan_bow_t7" text="Степний рекурсивний лук VII" />
+    <string id="ladder_umbar_bow_t3" text="Вигнутий лук III" />
+    <string id="ladder_umbar_bow_t4" text="Вигнутий лук IV" />
+    <string id="ladder_umbar_bow_t5" text="Рекурсивний лук V" />
+    <string id="ladder_umbar_xbow_t5" text="Арбалет V" />
+  </strings>
+</base>

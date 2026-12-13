@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_bcg_arena" text="Борець на арені" />
+    <string id="aom_bcg_armed_trader" text="Ґоблінський озброєний торговець" />
+    <string id="aom_bcg_armorer" text="Зброяр" />
+    <string id="aom_bcg_barber" text="Цирульник" />
+    <string id="aom_bcg_beggar" text="Жебрак" />
+    <string id="aom_bcg_blacksmith" text="Коваль" />
+    <string id="aom_bcg_caravan_guard" text="Ґоблінський охоронець каравану" />
+    <string id="aom_bcg_caravan_master" text="Ґоблінський майстер каравану" />
+    <string id="aom_bcg_dancer" text="Танцюрист" />
+    <string id="aom_bcg_female_beggar" text="Жебрак" />
+    <string id="aom_bcg_gamehost" text="Господар гри" />
+    <string id="aom_bcg_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_bcg_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_bcg_guard" text="Вартовий" />
+    <string id="aom_bcg_headman_1" text="Заколотний ґоблінський капітан" />
+    <string id="aom_bcg_headman_2" text="Консервативний старійшина блакитнокам'яних" />
+    <string id="aom_bcg_headman_3" text="Підступний ґоблінський староста" />
+    <string id="aom_bcg_merchant" text="Торговець" />
+    <string id="aom_bcg_musician" text="Музикант" />
+    <string id="aom_bcg_notable_0" text="Обережний торговець блакитнокам'яних" />
+    <string id="aom_bcg_notable_0b" text="Хитрий ґоблінський торговець" />
+    <string id="aom_bcg_notable_1" text="Безжальний постачальник блакитнокам'яних" />
+    <string id="aom_bcg_notable_10" text="Скулячий охоронець блакитнокам'яних" />
+    <string id="aom_bcg_notable_11" text="Грізний велетень блакитнокам'яних" />
+    <string id="aom_bcg_notable_12" text="Підступний шахрай блакитнокам'яних" />
+    <string id="aom_bcg_notable_13" text="Погрозливий ґоблінський головоріз" />
+    <string id="aom_bcg_notable_1b" text="Холодний ґоблінський комірник" />
+    <string id="aom_bcg_notable_2" text="Кмітливий постачальник Блакитної Скелі" />
+    <string id="aom_bcg_notable_21" text="Суворий наглядач Блакитної Скелі" />
+    <string id="aom_bcg_notable_22" text="Привітний ґоблінський отаман загону" />
+    <string id="aom_bcg_notable_23" text="Жорстокий ґоблінський примушувач до праці" />
+    <string id="aom_bcg_notable_2b" text="Обережний ґоблінський скнара" />
+    <string id="aom_bcg_notable_3" text="Саморобний торговець Блакитної Скелі" />
+    <string id="aom_bcg_notable_3b" text="Веселий ґоблінський мандрівник" />
+    <string id="aom_bcg_notable_4" text="Хитрий спекулянт Блакитної Скелі" />
+    <string id="aom_bcg_notable_4b" text="Підступний ґоблінський торговець" />
+    <string id="aom_bcg_notable_5" text="Завзятий ґоблінський воєнний співак" />
+    <string id="aom_bcg_notable_6" text="Суворий наглядач Блакитної Скелі" />
+    <string id="aom_bcg_notable_7" text="Похмурий містик Блакитної Скелі" />
+    <string id="aom_bcg_notable_8" text="Грубий коваль Блакитної Скелі" />
+    <string id="aom_bcg_notable_9" text="Комунікабельний ґоблінський майстер-коваль" />
+    <string id="aom_bcg_notable_gl1" text="Охоронний ґоблінський володар ями" />
+    <string id="aom_bcg_notable_gl4" text="Звірячий ґоблінський головоріз" />
+    <string id="aom_bcg_practice_1" text="Боєць для тренування" />
+    <string id="aom_bcg_practice_2" text="Боєць для тренування" />
+    <string id="aom_bcg_practice_3" text="Боєць для тренування" />
+    <string id="aom_bcg_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_bcg_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_bcg_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_bcg_shop_worker" text="Працівник крамниці" />
+    <string id="aom_bcg_tavern_wench" text="Тавернянка" />
+    <string id="aom_bcg_tavernkeeper" text="Господар таверни" />
+    <string id="aom_bcg_townsman" text="Міщанин" />
+    <string id="aom_bcg_townsman_child" text="Міщанин" />
+    <string id="aom_bcg_townsman_infant" text="Міщанин" />
+    <string id="aom_bcg_townsman_teen" text="Міщанин" />
+    <string id="aom_bcg_townswoman" text="Міщанка" />
+    <string id="aom_bcg_townswoman_child" text="Міщанка" />
+    <string id="aom_bcg_townswoman_infant" text="Міщанка" />
+    <string id="aom_bcg_townswoman_teen" text="Міщанка" />
+    <string id="aom_bcg_vet_caravan_guard" text="Ветеран-охоронець каравану ґоблінів" />
+    <string id="aom_bcg_village_woman" text="Селючка" />
+    <string id="aom_bcg_village_woman_child" text="Дитина села" />
+    <string id="aom_bcg_village_woman_teen" text="Підліток із села" />
+    <string id="aom_bcg_villager" text="Раб" />
+    <string id="aom_bcg_villager_child" text="Дитина села" />
+    <string id="aom_bcg_villager_teen" text="Підліток із села" />
+    <string id="aom_bcg_warg_merchant" text="Торговець варгами" />
+    <string id="aom_bcg_weaponsmith" text="Зброяр" />
+    <string id="aom_bluecraig_lord_1" text="Сміливий ватажок Блакитної Скелі" />
+    <string id="aom_bluecraig_lord_2" text="Обережний ватажок Блакитної Скелі" />
+  </strings>
+</base>

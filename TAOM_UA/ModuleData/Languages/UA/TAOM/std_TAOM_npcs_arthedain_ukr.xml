@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_arth_arena" text="Борець на арені" />
+    <string id="aom_arth_armed_trader" text="Збройний купець Артедайну" />
+    <string id="aom_arth_armorer" text="Зброяр" />
+    <string id="aom_arth_barber" text="Цирульник" />
+    <string id="aom_arth_beggar" text="Жебрак" />
+    <string id="aom_arth_blacksmith" text="Коваль" />
+    <string id="aom_arth_caravan_guard" text="Караульний Артедайну" />
+    <string id="aom_arth_caravan_master" text="Караванний майстер Артедайну" />
+    <string id="aom_arth_dancer" text="Танцюрист" />
+    <string id="aom_arth_female_beggar" text="Жебрак" />
+    <string id="aom_arth_gamehost" text="Господар гри" />
+    <string id="aom_arth_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_arth_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_arth_guard" text="Вартовий" />
+    <string id="aom_arth_headman_1" text="Бунтівливий староста Артедайну" />
+    <string id="aom_arth_headman_2" text="Консервативний староста Артедайну" />
+    <string id="aom_arth_headman_3" text="Підступний староста Артедайну" />
+    <string id="aom_arth_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_arth_merchant" text="Торговець" />
+    <string id="aom_arth_musician" text="Музикант" />
+    <string id="aom_arth_notable_0" text="Розсудливий купець з Артедайну" />
+    <string id="aom_arth_notable_0b" text="Виноторговець з Артедайну" />
+    <string id="aom_arth_notable_1" text="Безжальний торговець з Артедайну" />
+    <string id="aom_arth_notable_10" text="Зловтішний розбійник з Артедайну" />
+    <string id="aom_arth_notable_11" text="Грізний примушувач з Артедайну" />
+    <string id="aom_arth_notable_12" text="Хитрий контрабандист з Артедайну" />
+    <string id="aom_arth_notable_13" text="Похмурий інтриган з Артедайну" />
+    <string id="aom_arth_notable_1b" text="Холодний купець з Артедайну" />
+    <string id="aom_arth_notable_2" text="Торговець коштовностями з Форносту" />
+    <string id="aom_arth_notable_21" text="Суворий землевласник з Артедайну" />
+    <string id="aom_arth_notable_22" text="Приємний старійшина Артедайну" />
+    <string id="aom_arth_notable_2b" text="Мудрий купець з Артедайну" />
+    <string id="aom_arth_notable_3" text="Саморобний купець з Артедайну" />
+    <string id="aom_arth_notable_3b" text="Веселий купець з Артедайну" />
+    <string id="aom_arth_notable_4" text="Кмітливий купець з Артедайну" />
+    <string id="aom_arth_notable_4b" text="Підступний купець з Артедайну" />
+    <string id="aom_arth_notable_5" text="Завзятий знавець наук з Артедайну" />
+    <string id="aom_arth_notable_6" text="Суворий лорд з Артедайну" />
+    <string id="aom_arth_notable_7" text="Охоронець традицій Артедайну" />
+    <string id="aom_arth_notable_8" text="Буркотливий ремісник з Форносту" />
+    <string id="aom_arth_notable_9" text="Обдарований майстер з Артедайну" />
+    <string id="aom_arth_notable_gl1" text="Охоронний ватажок Артедайну" />
+    <string id="aom_arth_notable_gl4" text="Безжальний головоріз Артедайну" />
+    <string id="aom_arth_practice_1" text="Боєць для тренування" />
+    <string id="aom_arth_practice_2" text="Боєць для тренування" />
+    <string id="aom_arth_practice_3" text="Боєць для тренування" />
+    <string id="aom_arth_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_arth_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_arth_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_arth_shop_worker" text="Працівник крамниці" />
+    <string id="aom_arth_tavern_wench" text="Тавернянка" />
+    <string id="aom_arth_tavernkeeper" text="Господар таверни" />
+    <string id="aom_arth_townsman" text="Міщанин" />
+    <string id="aom_arth_townsman_child" text="Міщанин" />
+    <string id="aom_arth_townsman_infant" text="Міщанин" />
+    <string id="aom_arth_townsman_teen" text="Міщанин" />
+    <string id="aom_arth_townswoman" text="Міщанка" />
+    <string id="aom_arth_townswoman_child" text="Міщанка" />
+    <string id="aom_arth_townswoman_infant" text="Міщанка" />
+    <string id="aom_arth_townswoman_teen" text="Міщанка" />
+    <string id="aom_arth_vet_caravan_guard" text="Ветеранський охоронець каравану Артедайну" />
+    <string id="aom_arth_village_woman" text="Селючка" />
+    <string id="aom_arth_village_woman_child" text="Дитина села" />
+    <string id="aom_arth_village_woman_teen" text="Підліток із села" />
+    <string id="aom_arth_villager" text="Селянин" />
+    <string id="aom_arth_villager_child" text="Дитина села" />
+    <string id="aom_arth_villager_teen" text="Підліток із села" />
+    <string id="aom_arth_weaponsmith" text="Зброяр" />
+    <string id="aom_arthedain_lord_1" text="Сміливий лорд Артедайну" />
+    <string id="aom_arthedain_lord_2" text="Обережний лорд Артедайну" />
+  </strings>
+</base>

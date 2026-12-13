@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="5VBPoGYO" text="Асерайський легкий лучник" />
+    <string id="6UFEfIJV" text="Хузаїтський списник-піхотинець" />
+    <string id="6oc7CXbI" text="Асерайський фаріс-ветеран" />
+    <string id="AoFZUbun" text="Асерайський фаріс авангарду" />
+    <string id="B4ls6R2b" text="Асерайський лучник-майстер" />
+    <string id="B7oI7AZG" text="Гвардієць хузаїтського хана" />
+    <string id="DlIU2vJB" text="Хузаїтський влучник" />
+    <string id="Gvy2b4fa" text="Асерайський юнак" />
+    <string id="H5HJUejD" text="Асерайський новобранець" />
+    <string id="KAJKOooN" text="{.MA}Хузаїтський{.aj} {.MA}важкий{.aj} {.MA}кінний{.aj} {.MA}лучник{.n}" />
+    <string id="Loc1XOIk" text="Хузаїтський мисливець" />
+    <string id="LsHFY6p5" text="Асерайський регулярний мамлюк" />
+    <string id="P4lcbA0b" text="Асерайський важкий вершник-мамлюк" />
+    <string id="QhNpvW0Y" text="Хузаїтський торгуд" />
+    <string id="TCuNAyPG" text="Асерайський вершник-мамлюк" />
+    <string id="UYPaQP2j" text="Хузаїтський кангли" />
+    <string id="VqrQ096u" text="Хузаїтський кешик" />
+    <string id="ZKuabzhK" text="Син хузаїтського вельможі" />
+    <string id="ZSU7sMYX" text="Хузаїтський дархан" />
+    <string id="arb5nRri" text="Асерайський племінний воїн" />
+    <string id="bKBvFcVf" text="Асерайський мамлюк-сокирник" />
+    <string id="cP1bu5GK" text="Хузаїтський важкий вершник" />
+    <string id="dfv7E49q" text="Асерайський племінний вершник" />
+    <string id="eHVgfyPH" text="Хузаїтський кінний лучник" />
+    <string id="g1zvdEE3" text="Асерайський піхотинець-ветеран" />
+    <string id="iXjMfCyp" text="Хузаїтський вершник" />
+    <string id="jaK1A7CI" text="Асерайський фаріс" />
+    <string id="kppseK3N" text="Хузаїтський племінний воїн" />
+    <string id="lkrV8jZa" text="Хузаїтський лучник" />
+    <string id="lumFaIud" text="Хузаїтський улан" />
+    <string id="o1jvmi9P" text="Хузаїтський грабіжник" />
+    <string id="rIqwYlSK" text="Хузаїтський кочівник" />
+    <string id="sNXtQchk" text="Асерайський солдат-мамлюк" />
+    <string id="tIDOJvId" text="Асерайський мамлюк-гвардієць" />
+    <string id="tke6VCV6" text="Асерайський піхотинець" />
+    <string id="uzwfybTH" text="Хузаїтський піший воїн" />
+    <string id="w6YwFaG7" text="Хузаїтський списник" />
+    <string id="wrYJBc4g" text="Асерайський мамлюк палацової варти" />
+    <string id="wtmCSMrC" text="Асерайський піший воїн" />
+    <string id="yhBagy1Y" text="Асерайський лучник" />
+  </strings>
+</base>

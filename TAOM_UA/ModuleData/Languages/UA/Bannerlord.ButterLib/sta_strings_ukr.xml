@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+      xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/ModuleLanguage.xsd" >
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="BguqytVG3q" text="Попередження від Bannerlord.ButterLib!" />
+    <string id="FE6ya1gzZR" text="Модуль {REQUIRED_MODULE} не знайдено!" />
+    <string id="EvI6KPAqTT" text="Знайдено несумісний модуль {DENIED_MODULE}!" />
+    <string id="5G9zffrgMh" text="{MODULE} завантажується перед {REQUIRED_MODULE}!{NL}Переконайтеся, що {MODULE} завантажується після нього!" />
+    <string id="UZ8zfvudMs" text="{MODULE} завантажується після {REQUIRED_MODULE}!{NL}Переконайтеся, що {MODULE} завантажується перед ним!" />
+    <string id="FcR4BXnhx8" text="Для {MODULE} вказано взаємовиключні директиви порядку завантаження щодо {REQUIRED_MODULE}!" />
+    <string id="eXs6FLm5DP" text="Настійно рекомендується завершити гру зараз. Завершити її?" />
+
+    <string id="JLkq0ZkOSI" text="{START}{?IS_PLURAL} і {?}{\\?}{END}" />
+
+    <string id="B7bfrDNzIk" text="Вимикати, коли під’єднано налагоджувач" />
+    <string id="r3ktQzFMRz" text="Зупиняє обробник винятків, коли під’єднано налагоджувач." />
+
+    <string id="jorWb502pD" text="Перехоплювати винятки автозгенерованого коду (нижча продуктивність) (ВИМКНЕНО)" />
+    <string id="ji1brrsEZz" text="Перехоплює кожен виклик Native-&gt;Managed. Має перехоплювати всі винятки, які не перехоплюються стандартним способом. Може трохи знизити загальну продуктивність." />
+
+    <string id="ZD69h3IpF5" text="Використовувати ванільний обробник збоїв" />
+    <string id="o0DgSNv5V1" text="Вимикає обробники збоїв ButterLib і BEW на користь нового обробника збоїв Watchdog. Не вмикайте, якщо не впевнені." />
+
+    <string id="Ox6uK8fZWs" text="Матриця відстаней" />
+    <string id="WQ4r2n0mYj" text="Функція для розробників модів! Надає допоміжні засоби для обчислення відстані між об’єктами на мапі." />
+    <string id="MSJe8ih4yp" text="Враховувати села" />
+    <string id="kvR54SiOFn" text="Дозволяє використовувати села для вбудованих обчислень матриці відстаней. Може негативно вплинути на продуктивність." />
+    <string id="jvV6QDc7AJ" text="Гарячі клавіші" />
+    <string id="wNNYwgUeus" text="Функція для розробників модів! Надає модам кращий спосіб створення гарячих клавіш" />
+    <string id="JGylAT3SrB" text="Розширений MBSubModuleBase" />
+    <string id="XfveBQYVWH" text="Функція для розробників модів! Додає похідний від MBSubModuleBase абстрактний клас, який надає нові події SubModule." />
+    <string id="IA0mVgHJgo" text="Система об’єктів" />
+    <string id="mFZTv1nwOx" text="Функція для розробників модів!" />
+    <string id="66A5N9278w" text="Система збережень" />
+    <string id="9ybOxGpWb5" text="Розширює та виправляє систему збережень гри:{NL}* Виправляє можливу колізію назв збережень;{NL}* Виправляє пошкодження збережень і збої, коли визначено дублікати типів;{NL}* Додає підтримку збереження значно більшої кількості типів контейнерів;{NL}Це може змінити файл збереження; вимкнення цієї функції може зробити файл збереження непридатним для завантаження!" />
+    <string id="UsLlrwMTjJ" text="Завантажувач звітів про збої" />
+    <string id="hjeoN9NwZm" text="Завантажує звіти про збої на BUTR для зручного розміщення файлів." />
+    <string id="joCJ9xpDvM" text="Відкладений SubModule" />
+    <string id="Gznum6kuzv" text="Функція для розробників модів! Надає допоміжні засоби для запуску методів після подій SubModule." />
+    <string id="ZypQtNNcVN" text="Обробник винятків" />
+    <string id="UreeIeLQYS" text="Перехоплює збої гри та створює на їх основі звіти." />
+    <string id="NkAAB8EEu2" text="Обгортки SubModule" />
+    <string id="izmKJPjkjN" text="Функція для розробників модів! Обгортка для MBSubModuleBase на основі патчів Harmony." />
+
+  </strings>
+</base>

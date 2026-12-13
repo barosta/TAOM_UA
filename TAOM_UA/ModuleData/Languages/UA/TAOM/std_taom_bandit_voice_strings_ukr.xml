@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_bv_dunland_conclusion_1" text="Він підтримує вогонь узимку. Ідіть, і скажіть володарям долини, що пагорби ще мають господарів.[ib:closed][rf:convo_bemused]" />
+    <string id="taom_bv_dunland_conclusion_2" text="Чесна торгівля для чужинця. Тримайся дороги, і пагорби дозволять тобі пройти повз один раз." />
+    <string id="taom_bv_dunland_greeting_brothers" text="Краще розвернись, чужинце. Половина клану чекає в чагарниках за цими хребтами, і вони нетерплячі." />
+    <string id="taom_bv_dunland_greeting_harmless" text="Ми лише пастухи з гір, чужинцю, нічого вартого твого меча." />
+    <string id="taom_bv_dunland_pay_agreement_1" text="Мудро. Ми пам'ятаємо кожен дорожній податок, який долина брала з нас, тому ми беремо трохи назад. Назви ціну і зроби її доброю.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_dunland_pay_agreement_2" text="Торг? Добре. Мої родичі голодні, а голодні родичі нетерплячі. Скільки ти вартий?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_dunland_start_fight_1" text="Тоді ворони матимуть тебе. Пагорби пам'ятають, хто виступав проти них.[ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_dunland_start_fight_2" text="Хоробрий чи дурний, і ми ховали обидва. Покажи їм, що роблять пагорби з порушниками." />
+    <string id="taom_bv_dunland_threat_1" text="Стій, чужинцю. Ці гори були наші ще до того, як вершники-коні з'явилися в них, і кожен подорожній платить нам мито. Срібло зараз, або візьмемо його з твого мішка.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_dunland_threat_2" text="Ти йдеш старою дорогою чабанів, а стара дорога чабанів — наша. Монету, або твоя кров у вересі. Обирай швидко, погода псується." />
+    <string id="taom_bv_erebor_conclusion_1" text="Справедливе мито, чесно сплачене. Гора це пам'ятає. Йди далі й тримайся подалі від наших залів.[ib:closed][rf:convo_bemused]" />
+    <string id="taom_bv_erebor_conclusion_2" text="Сплачено повністю. Ми ніколи не забуваємо борг, ані боржника. Йди з миром і розкажи всім: дорога тепер має ренту." />
+    <string id="taom_bv_erebor_greeting_brothers" text="Подумай двічі, чужинцю. Решта клану чекає за тим пагорбом, сокири гострі й характери запальніші, чекаючи на наш сигнал." />
+    <string id="taom_bv_erebor_greeting_harmless" text="Лише шахтарі та ковалі, подорожній, повертаються додому зі своїми інструментами. Ми не хочемо клопоту." />
+    <string id="taom_bv_erebor_pay_agreement_1" text="Розумна відповідь для чужинця. Золото говорить усіма мовами. Покажи нам те, що носиш із собою, і порахуй чесно.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_erebor_pay_agreement_2" text="Гм. Розумно. Мало хто торгується перед тим, як витягнуть сокири. Що ти пропонуєш?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_erebor_start_fight_1" text="Тоді ми вирішимо це по-дворфському. Сокири вгору! Нехай гора почує.[ib:aggressive][if:convo_bared_teeth]" />
+    <string id="taom_bv_erebor_start_fight_2" text="Тоді ти потрапиш до книги образ. Сокири напоготові![ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_erebor_threat_1" text="Стій, чужинцю! Цей перевал був прокладений дворфськими руками, і всі, хто ходить ним, платять мито творцеві. Золото, або сокира. Ми віддаємо перевагу золоту, але не є вередливими.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_erebor_threat_2" text="Стій на місці. Наш клан був вигнаний зі своїх залів і залишився з мало чим, крім сокир та довгої пам'яті. Дорога — це все, що в нас є від залу, і ти йому винен ренту." />
+    <string id="taom_bv_gondor_conclusion_1" text="Нехай Валари пробачать нам обом. Йди й не розповідай гарнізону, що бачив нас.[ib:closed]" />
+    <string id="taom_bv_gondor_conclusion_2" text="Цього вистачить до перших заморозків. Ти добріший за самого Намісника щодо нас. Йди далі й тримай голову низько." />
+    <string id="taom_bv_gondor_greeting_brothers" text="Не намагайся нас спровокувати. Решта компанії окопалася на тому пагорбі, тятиви луків натягнуті, і вони відповідають лише на наш сигнал." />
+    <string id="taom_bv_gondor_greeting_harmless" text="Лише загін варти Намісника, подорожній, відпочиває в дорозі. Тут нічого не стосується тебе." />
+    <string id="taom_bv_gondor_pay_agreement_1" text="Дякую тобі. Я маю на увазі це щиро, і мені гидко від того факту. Назви ціну. Ми тиждень їли погано.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_gondor_pay_agreement_2" text="Розумно. Повір мені, ніхто з нас не хоче бійки. Ми поховали достатньо побратимів. Що ти можеш дати?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_gondor_start_fight_1" text="Тоді це сталь, і мені шкода цього. Ми воювали з гіршими шансами й давно втратили честь. Мало що залишилося для втрати.[ib:aggressive][if:convo_very_stern]" />
+    <string id="taom_bv_gondor_start_fight_2" text="Так тому і бути. Вишикуйтеся, як нас учили. Якщо це кінець, то хоча б воїнський.[ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_gondor_threat_1" text="Стій на місці, подорожній. Ми колись носили Біле Дерево й проливали за нього кров, і що нам заплатили? Срібло для дороги, а робити це гидким ми не повинні.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_gondor_threat_2" text="Стій. Ми марширували цими дорогами під прапором Намісника ще до того, як перестала надходити платня. Тепер ми збираємо свою плату з подорожніх. Плати." />
+    <string id="taom_bv_gundabad_conclusion_1" text="Досить. Іди. Біжи, поки не передумали. Ґундабад ще голодний.[ib:closed]" />
+    <string id="taom_bv_gundabad_conclusion_2" text="Іди далі, м'ясо. Наступна зграя може бути не такою доброзичливою. Або ситою." />
+    <string id="taom_bv_gundabad_greeting_brothers" text="Відійди, покидьку. Уся нора чекає на тебе в скелях вище, голодна, чекаючи сигналу." />
+    <string id="taom_bv_gundabad_greeting_harmless" text="Просто мисливці, ти. Полюємо кролів. Лише кролів. Нічого страшного, хі-хі." />
+    <string id="taom_bv_gundabad_pay_agreement_1" text="Хі-хі. Розумний, покидьку. Розумніший за попереднього. Витруси кишені й порахуємо. Швидко![ib:hip][rf:convo_angry]" />
+    <string id="taom_bv_gundabad_pay_agreement_2" text="Говори, говори. Гаразд. Скільки блискучого? Покажи нам і поспішай, холод робить нас жорстокими.[ib:hip][rf:convo_angry]" />
+    <string id="taom_bv_gundabad_start_fight_1" text="Добре! Зграя не їла з останнього снігопаду. Розтерзайте їх![ib:aggressive][if:convo_bared_teeth]" />
+    <string id="taom_bv_gundabad_start_fight_2" text="Ха-ха! Свіже м'ясо й бійка, найкращий день. Убивайте всіх." />
+    <string id="taom_bv_gundabad_threat_1" text="Стій, покидьку! Це дорога Ґундабаду. Ти платиш нам, або ми погриземо твої кістки на ній. Срібло першим, а потім вирішимо щодо решти.[rf:convo_angry]" />
+    <string id="taom_bv_gundabad_threat_2" text="Зачекай, м'ясо на ногах. Гора вимагає все, що перетинає її, і ми — зуби Гори. Монету й прикраси, усе блискуче або ж зуби." />
+    <string id="taom_bv_harad_conclusion_1" text="Сонце усміхається тобі сьогодні. Іди з миром, і скажи іншим, що південна дорога має охоронців.[ib:closed][rf:convo_bemused]" />
+    <string id="taom_bv_harad_conclusion_2" text="Справедлива угода. Нехай твоя дорога буде короткою й шкіра прохолодною. Ми запам'ятаємо твою подобу.[ib:closed]" />
+    <string id="taom_bv_harad_greeting_brothers" text="Будь обережний, мандрівнику. Уся ватага відпочиває в наступній ущелині, списи напоготові, чекаючи єдиного сигналу від нас." />
+    <string id="taom_bv_harad_greeting_harmless" text="Лише кочівники південних пісків, мандрівнику. Ми нікому не бажаємо зла." />
+    <string id="taom_bv_harad_pay_agreement_1" text="Мудра відповідь. Вода коштує дешевше, ніж кров, і прохід також. Назвіть свою ціну й зробіть її щедрою.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_harad_pay_agreement_2" text="Добре. Торг — це дихання півдня. Покажіть, що ви несете, і ми знайдемо суму разом.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_harad_start_fight_1" text="Тоді хижаки накинуться до заходу сонця. Підніміть списи.[ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_harad_start_fight_2" text="Отже, ви обираєте меч. Піски поглинули більші загони, ніж ваш." />
+    <string id="taom_bv_harad_threat_1" text="Сповільніть крок, мандрівнику. Пустеля нічого не дає задарма, а дорога через неї — наша для продажу. Сплатіть мито або пісок поглине решту." />
+    <string id="taom_bv_harad_threat_2" text="Радий зустрічі, незнайомцю довгого шляху. Ми пройшли довгий шлях між колодязями, і ви добре забезпечені. Ваше срібло та ваші бурдюки з водою або ми заберемо все ваше майно." />
+    <string id="taom_bv_mirkwood_conclusion_1" text="Ліс задоволений. Тримайтеся стежки, незнайомцю, і не озирайтесь на тіні. Не всі вони наші.[ib:closed]" />
+    <string id="taom_bv_mirkwood_conclusion_2" text="Зроблено. Ліс забув про вас тепер. Йдіть далі й тихо, бо інші речі тут не торгуються." />
+    <string id="taom_bv_mirkwood_greeting_brothers" text="Я б порадив повернутися назад, незнайомцю. Сотня луків уже націлена на тебе з гілок і чекає нашого сигналу." />
+    <string id="taom_bv_mirkwood_greeting_harmless" text="Лише лісоруби, мандрівнику, збирають дрова. Нема чого боятися нас." />
+    <string id="taom_bv_mirkwood_pay_agreement_1" text="Мудро. Ліс мало терпить гучних і ще менше — впертих. Покажіть нам, що ви несете.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_mirkwood_pay_agreement_2" text="Спокійна відповідь у темному місці. Ми це поважаємо. Назвіть пропозицію й тримайте руки на видноті.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_mirkwood_start_fight_1" text="Стріли вже натягнуто. Ви ніколи не були самі тут.[ib:aggressive][if:convo_very_stern]" />
+    <string id="taom_bv_mirkwood_start_fight_2" text="Тоді Ліс тримає тебе. Відпускай![ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_mirkwood_threat_1" text="Тихо тепер. Дерева рахують ваші кроки вже останню годину, і ми також. Залиште своє срібло на моху й рушайте далі.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_mirkwood_threat_2" text="Не тягніться до свого меча. Стріли випущені з п'яти дерев одразу, і жоден із нас не кліпнув оком. Ваше срібло за ваше життя." />
+    <string id="taom_bv_rhun_conclusion_1" text="Вершники Руну задоволені. Їдьте на захід і кажіть, що трава була до вас прихильною.[ib:closed][rf:convo_bemused]" />
+    <string id="taom_bv_rhun_conclusion_2" text="Чесно. Степи не забувають боргів, і ми також. Їдьте далі й швидко." />
+    <string id="taom_bv_rhun_greeting_brothers" text="Зійти зі шляху, мандрівнику. Двісті вершників чекають за тим пагорбом на мій сигнал, а їхні коні голодні до атаки." />
+    <string id="taom_bv_rhun_greeting_harmless" text="Ми лише пастухи східних трав, мандрівнику. Ганяємо коней на ярмарок. Не загроза для тебе." />
+    <string id="taom_bv_rhun_pay_agreement_1" text="Розумно. Що ти пропонуєш?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_rhun_pay_agreement_2" text="Мудро. Вершник поважає мандрівника, який рахує стріли перед тим, як говорити. Що ти пропонуєш?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_rhun_start_fight_1" text="Тоді трава вип'є твою кров, а мій рід оспіває це. Готуйся.[ib:aggressive][if:convo_bared_teeth]" />
+    <string id="taom_bv_rhun_start_fight_2" text="Тоді твоє ім'я загубиться у вітрі, і мій рід оспіває це. Звучи в роги і випускай стріли.[ib:aggressive][if:convo_insulted]" />
+    <string id="taom_bv_rhun_threat_1" text="Стій, чужинцю. Ця трава належить вершникам Руну, і кожна нога, що ступає на неї, винна у данині. Срібло, або ми візьмемо його разом зі шкурою.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_rhun_threat_2" text="Ти стоїш далеко від моря Руну, чужинцю, і далеко від друзів. Наші луки натягнуті, і ми втрачаємо терпіння. Залиш своє срібло на землі та йди далі." />
+    <string id="taom_bv_umbar_conclusion_1" text="Сприятливого вітру тобі. Частка за частку — Умбар пам'ятає чесну угоду.[ib:closed][rf:convo_bemused]" />
+    <string id="taom_bv_umbar_conclusion_2" text="Приємно мати справу. Стережись дороги, і моря, якщо ти настільки дурний, щоб його перетнути." />
+    <string id="taom_bv_umbar_greeting_brothers" text="Стережися, мандрівнику. Наші кораблі чекають у найближчій затоці з трьома сотнями клинків на борту, чекаючи нашого сигналу." />
+    <string id="taom_bv_umbar_greeting_harmless" text="Чесні купці Умбару, мандрівнику. Висадилися, щоб розім'яти ноги та полагодити вітрило. Жодних проблем тут." />
+    <string id="taom_bv_umbar_pay_agreement_1" text="Добре. Навіть сухопутник може прочитати приплив. Назви пропозицію і швидко, поки капітан не втратить терпіння.[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_umbar_pay_agreement_2" text="Так, ми можемо поговорити. Навіть пірат віддасть перевагу повній кишені кривавому палубі. Що ти пропонуєш?[ib:hip][rf:convo_bemused]" />
+    <string id="taom_bv_umbar_start_fight_1" text="Тоді ми візьмемо тебе старим способом. Клинки назовні, і забираємо те, що не взяло море.[ib:aggressive][if:convo_annoyed]" />
+    <string id="taom_bv_umbar_start_fight_2" text="Бунт проти здорового глузду — я з ним торгувати не буду. Ми потопимо тебе на місці.[ib:aggressive][if:convo_insulted]" />
+    <string id="taom_bv_umbar_threat_1" text="Гей, ти там на дорозі! Ми висадилися, щоб заповнити трюми, і ти здаєшся першим вантажем. Срібло зараз, і ми розійдемося без подряпин.[rf:convo_mocking_revenge]" />
+    <string id="taom_bv_umbar_threat_2" text="Чорні вітрила далеко, мандрівнику, але чорні клинки близько. Корсари Умбару вимагають кожну дорогу, якою йдуть. Сплати збір за прибуття або ми візьмемо його з твого мішка." />
+  </strings>
+</base>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="MissionLibrary_config_key" text="Клавіша налаштувань" />
+    <string id="MissionLibrary_open_menu_hint" text="Натисніть {KeyName} у бою, щоб відкрити меню." />
+    <string id="MissionLibrary_config_key_hint" text="Налаштувати гарячу клавішу." />
+    <string id="MissionLibrary_general_game_key" text="Загальна гаряча клавіша" />
+    <string id="MissionLibrary_openmenukey" text="Відкрити меню" />
+    <string id="MissionLibrary_openmenukey_description" text="Відкрити або закрити меню." />
+    <string id="MissionLibrary_show_usage" text="Показати інструкцію" />
+    <string id="MissionLibrary_show_usage_hint" text="Показати інструкцію до цього мода" />
+    <string id="MissionLibrary_usages" text="Інструкції" />
+    <string id="MissionLibrary_game_key_or" text=" або " />
+    <string id="MissionLibrary_configincompatible" text="Налаштування несумісні. Скидання налаштувань." />
+    <string id="MissionLibrary_hotkey_config_incompatible" text="Гаряча клавіша несумісна. Скидання до типового значення." />
+    <string id="MissionLibrary_hotkey_add_shortcut" text="Додати комбінацію" />
+    <string id="MissionLibrary_hotkey_remove_shortcut" text="Прибрати комбінацію" />
+    <string id="MissionLibrary_hotkey_add_key" text="Розширити комбінацію клавіш" />
+    <string id="MissionLibrary_hotkey_remove_key" text="Скоротити комбінацію клавіш" />
+  </strings>
+</base>

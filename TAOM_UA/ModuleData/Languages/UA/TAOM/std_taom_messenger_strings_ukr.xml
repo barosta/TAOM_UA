@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_messenger_already_sent" text="Вісника вже відправлено цій особі." />
+    <string id="taom_messenger_arrived" text="Прибув вісник від {HERO_NAME}. Ви бажаєте з ним поговорити?" />
+    <string id="taom_messenger_arrived_title" text="Прибув вісник" />
+    <string id="taom_messenger_cannot_send" text="Не можна надіслати гінця" />
+    <string id="taom_messenger_confused" text="Гінця здається збентеженим — він намагався зв'язатися з кимось у вашому загоні!" />
+    <string id="taom_messenger_dialog_decline" text="А, ні. Забудьте." />
+    <string id="taom_messenger_dialog_decline_ack" text="Як бажаєте." />
+    <string id="taom_messenger_dialog_init" text="Можливо, мені доведеться надіслати вам повідомлення пізніше. Чи можу я відправити гінця?" />
+    <string id="taom_messenger_dialog_npc_accept" text="Звісно. Я обов'язково прийму вашого гінця, коли він прибуде." />
+    <string id="taom_messenger_dialog_send" text="Відправити гінця ({COST} денарів)" />
+    <string id="taom_messenger_dialog_sent" text="Тоді я чекатиму на вашого гінця." />
+    <string id="taom_messenger_disabled" text="Система гінців вимкнена в налаштуваннях." />
+    <string id="taom_messenger_dismiss" text="Звільнити" />
+    <string id="taom_messenger_error" text="Помилка з гінцем" />
+    <string id="taom_messenger_hero_child" text="{HERO_NAME} надто молодий, щоб отримувати повідомлення." />
+    <string id="taom_messenger_hero_dead" text="{HERO_NAME} мертвий." />
+    <string id="taom_messenger_hero_fugitive" text="{HERO_NAME} — втікач і його неможливо знайти." />
+    <string id="taom_messenger_hero_prisoner" text="{HERO_NAME} ув'язнений і не може отримувати повідомлення." />
+    <string id="taom_messenger_invalid_target" text="Неправильна ціль." />
+    <string id="taom_messenger_lost" text="Вашого гінця до {HERO_NAME} перехопили розбійники, і він так і не прибув." />
+    <string id="taom_messenger_lost_title" text="Вісник втрачений" />
+    <string id="taom_messenger_no_gold" text="Недостатньо золота! Вам потрібно {COST} денарів." />
+    <string id="taom_messenger_not_available" text="Система гінців недоступна." />
+    <string id="taom_messenger_recipient_gone" text="Ваш гінця до {HERO_NAME} повернувся без повідомлення — неможливо дістатись адресата." />
+    <string id="taom_messenger_sent" text="Гінця відправлено до {HERO_NAME}. Він прибуде за {DAYS} [IF1]дні[ELSE1]день[END1]." />
+    <string id="taom_messenger_sent_title" text="Відправлено вісника" />
+    <string id="taom_messenger_speak" text="Поговорити" />
+    <string id="taom_messenger_target_unavailable" text="Цього чоловіка/жінку неможливо досягти гінцем у цей час." />
+    <string id="taom_send_messenger" text="Відправити гінця" />
+  </strings>
+</base>

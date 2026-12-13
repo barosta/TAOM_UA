@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_boromir_cloak_name" text="[Ґондор] Плащ Бороміра" />
+    <string id="aom_cts_roha_cape1_name" text="[Рохан] Плащ I" />
+    <string id="aom_cts_rohan_cape2_name" text="Плащ II Рохану" />
+    <string id="aom_cts_rohan_cape3_name" text="Плащ III Рохану" />
+    <string id="aom_cts_rohan_cape4_name" text="Плащ IV Рохану" />
+    <string id="aom_cts_rohan_captain_shoulder_name" text="Погони капітана I Рохану" />
+    <string id="aom_cts_rohan_royal_guard_shoulder_armor_name" text="Погони королівської гвардії Рохану" />
+    <string id="aom_cts_rohan_shoulder_captain1_name" text="Погони капітана II Рохану" />
+    <string id="aom_dunland_caerdh_cape_long_a_name" text="Довгий Плащ Арф-люта I (Дунланд)" />
+    <string id="aom_dunland_caerdh_cape_long_b_name" text="Довгий плащ Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_elite_a_name" text="Елітні наплічники Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_elite_cape_a_name" text="Плащ елітних воїнів Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_elite_cape_b_name" text="Плащ елітних воїнів Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_cape_a_name" text="Важкий плащ Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_cape_b_name" text="Важкий плащ Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_fur_a_name" text="Важкий хутряний плащ Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_fur_b_name" text="Важкий хутряний плащ Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_fur_c_name" text="Важкий хутряний плащ Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_heavy_fur_d_name" text="Важкий хутряний плащ Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_light_a_name" text="Легкі наплічники Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_light_b_name" text="Легкі наплічники Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_pauldron_light_cape_a_name" text="Легка накидка Каердха з Дунланду I" />
+    <string id="aom_dunland_wulf_cape_long_a_name" text="Довгий вовчий плащ I" />
+    <string id="aom_dunland_wulf_cape_long_b_name" text="Довгий вовчий плащ II" />
+    <string id="aom_dunland_wulf_cape_short_a_name" text="Короткий вовчий плащ I" />
+    <string id="aom_dunland_wulf_cape_short_b_name" text="Короткий вовчий плащ II" />
+    <string id="aom_dunland_wulf_pauldron_cape_a_name" text="Луската накидка Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_pauldron_cape_b_name" text="Луската накидка Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_pauldron_cape_c_name" text="Луската накидка Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_pauldron_cape_d_name" text="Луската накидка Вульфа з Дунланду IV" />
+    <string id="aom_dunland_wulf_pauldron_cape_short_a_name" text="Коротка луската накидка Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_pauldron_cape_short_b_name" text="Коротка луската накидка Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_pauldron_cape_short_c_name" text="Коротка луската накидка Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_pauldron_cape_short_d_name" text="Коротка луската накидка Вульфа з Дунланду IV" />
+    <string id="aom_erkenbrand_shoulder_name" text="Наплічники Еркенбранда [Рохан]" />
+    <string id="aom_gf_pauldrons_1_name" text="Нагрудник і Наплічники Золотої Квіткової Лицарки I" />
+    <string id="aom_gf_pauldrons_2_name" text="Нагрудник і Наплічники Золотої Квіткової Лицарки II" />
+    <string id="aom_gf_pauldrons_3_name" text="Наплічники Золотої Квіткової Лицарки I" />
+    <string id="aom_gf_pauldrons_4_name" text="Наплічники Золотої Квіткової Лицарки II" />
+    <string id="aom_glorfindel_pauldrons_name" text="Наплічники Ґлорфіндела Нолдору" />
+    <string id="aom_ithilien_cloak_name" text="Плащ Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_cloak_var_name" text="Плащ Ітілієну (другий) [Ґондор]" />
+    <string id="aom_legolas_shoulder_name" text="[Морок-ліс] Мантія Леголаса" />
+    <string id="aom_m_northern_cape_a_name" text="[Північна] Плащ" />
+    <string id="aom_mirkwood_shoulder_name" text="[Морок-ліс] Наплічник палацової варти" />
+    <string id="aom_mkwd_inf3_pauldrons_bronze_name" text="[Морок-ліс] Наплічники III" />
+    <string id="aom_mkwd_inf3_pauldrons_name" text="Наплічники Морок-лісу I" />
+    <string id="aom_mkwd_inf3_pauldrons_silver_name" text="Наплічники Морок-лісу II" />
+    <string id="aom_nazgul_pauldrons_name" text="Наплічники назгула (Мордор)" />
+    <string id="aom_nazgul_v1_pauldrons_name" text="Наплічники назгула I (Мордор)" />
+    <string id="aom_rivendell_cape_a_name" text="Плащ I (Нолдор)" />
+    <string id="aom_rivendell_cape_b_name" text="Плащ II (Нолдор)" />
+    <string id="aom_rivendell_pauldron_cape_name" text="Наплічний плащ I нолдорів" />
+    <string id="aom_rivendell_pauldron_elite_robe_name" text="Елітне вбрання з наплічниками I нолдорів" />
+    <string id="aom_rivendell_pauldron_elite_robe_silver_name" text="Срібне елітне вбрання з наплічниками I нолдорів" />
+    <string id="aom_rivendell_pauldron_elite_robe_silvergold_name" text="Срібно-золоте елітне вбрання з наплічниками I нолдорів" />
+    <string id="aom_rivendell_pauldron_leather_cape_name" text="Наплічний шкіряний плащ I нолдорів" />
+    <string id="aom_rivendell_pauldron_leather_robe_name" text="Наплічне шкіряне вбрання I нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_cape_name" text="Плащ першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_cape_silver_name" text="Срібний плащ першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_cape_silvergold_name" text="Срібно-золотий плащ першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_robe_name" text="Вбрання першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_robe_silver_name" text="Срібне вбрання першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier1_robe_silvergold_name" text="Срібно-золоте вбрання першого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_cape_name" text="Плащ другого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_cape_silver_name" text="Срібний плащ другого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_cape_silvergold_name" text="Срібно-золотий плащ другого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_robe_name" text="Вбрання другого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_robe_silver_name" text="Срібне вбрання другого рівня нолдорів" />
+    <string id="aom_rivendell_pauldron_tier2_robe_silvergold_name" text="Срібно-золоте вбрання другого рівня нолдорів" />
+    <string id="aom_roh_nbl_gorg_tst_6_name" text="Наплічники шляхетного роду I [Рохан]" />
+    <string id="aom_roh_nbl_shldr_c_name" text="Плащ шляхетного роду [Рохан]" />
+    <string id="aom_roh_nbl_shldr_cgs_2_name" text="Наплічники шляхетного роду II [Рохан]" />
+    <string id="aom_roh_nbl_shldr_cs_name" text="Наплічники шляхетного роду III [Рохан]" />
+    <string id="aom_roh_nbl_shldr_g_2_name" text="Наплічники шляхетного роду IV [Рохан]" />
+    <string id="aom_roh_nbl_shldr_gs_2_name" text="Наплічники шляхетного роду VI [Рохан]" />
+    <string id="aom_roh_nbl_shldr_gs_name" text="Наплічники шляхетного роду V [Рохан]" />
+    <string id="aom_roh_nbl_shldr_s_name" text="Наплічники шляхетного роду VII [Рохан]" />
+    <string id="aom_rohan_militia_pauldron_both_name" text="[Рохан] Шкіряні наплічники ополченця" />
+    <string id="aom_sauron_pauldrons_name" text="Наплічники Саурона" />
+    <string id="aom_sk_ar_art_cape_a_name" text="Плащ Арнору" />
+    <string id="aom_sk_ar_art_cape_b_name" text="Плащ Арнору" />
+    <string id="aom_sk_ar_art_pauld_cape_inf_elite_a_name" text="Елітний наплічник піхотинця Арнору з плащем" />
+    <string id="aom_sk_ar_art_pauld_cape_inf_elite_b_name" text="Елітний наплічник піхотинця Арнору з плащем" />
+    <string id="aom_sk_ar_art_pauld_cape_inf_elite_c_name" text="Елітний наплічник піхотинця Арнору з плащем" />
+    <string id="aom_sk_ar_art_pauld_cape_noble_elite_a_name" text="Елітний наплічник шляхтича Арнору з плащем" />
+    <string id="aom_sk_ar_art_pauld_cape_noble_elite_b_name" text="Елітний наплічник шляхтича Арнору з плащем" />
+    <string id="aom_sk_ar_art_pauld_inf_elite_a_name" text="Елітний наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_elite_b_name" text="Елітний наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_heavy_a_name" text="Важкий наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_light_a_name" text="Легкий наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_light_b_name" text="Легкий наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_med_a_name" text="Наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_inf_med_b_name" text="Наплічник піхотинця Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_elite_a_name" text="Елітний наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_elite_b_name" text="Елітний наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_heavy_a_name" text="Важкий наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_heavy_b_name" text="Важкий наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_med_a_name" text="Наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_med_b_name" text="Наплічник шляхтича Арнору" />
+    <string id="aom_sk_ar_art_pauld_noble_med_c_name" text="Наплічник шляхтича Арнору" />
+    <string id="aom_sk_dale_lake_town_shoulder_mariner_a01_name" text="Наплічники моряка Озера з Дейлу А01" />
+    <string id="aom_sk_dale_lake_town_shoulder_mariner_a03_name" text="Наплічники моряка Озера з Дейлу А03" />
+    <string id="aom_sk_dale_lake_town_shoulder_mariner_b01_name" text="Важкі наплічники моряка Озера з Дейлу Б01" />
+    <string id="aom_sk_dale_lake_town_shoulder_mariner_b03_name" text="Елітні наплічники моряка Озера з Дейлу Б03" />
+    <string id="aom_sk_dale_shoulder_archer_a01_name" text="Наплічники лучника А01" />
+    <string id="aom_sk_dale_shoulder_archer_a03_name" text="Наплічники лучника А03" />
+    <string id="aom_sk_dale_shoulder_archer_a04_name" text="Наплічники лучника А04" />
+    <string id="aom_sk_dale_shoulder_archer_b01_name" text="Важкі наплічники лучника Б01" />
+    <string id="aom_sk_dale_shoulder_archer_b03_name" text="Елітні наплічники лучника Б03" />
+    <string id="aom_sk_dale_shoulder_archer_b04_name" text="Елітні наплічники лучника Б04" />
+    <string id="aom_sk_dale_shoulder_chivlary_a01_name" text="Наплічники лицаря А01" />
+    <string id="aom_sk_dale_shoulder_chivlary_a02_name" text="Наплічники лицаря А02" />
+    <string id="aom_sk_dale_shoulder_chivlary_a03_name" text="Наплічники лицаря А03" />
+    <string id="aom_sk_dale_shoulder_chivlary_a04_name" text="Наплічники лицаря А04" />
+    <string id="aom_sk_dale_shoulder_chivlary_b01_name" text="Важкі наплічники лицаря Б01" />
+    <string id="aom_sk_dale_shoulder_chivlary_b02_name" text="Важкі наплічники лицаря Б02" />
+    <string id="aom_sk_dale_shoulder_chivlary_b03_name" text="Елітні наплічники лицаря Б03" />
+    <string id="aom_sk_dale_shoulder_chivlary_b04_name" text="Елітні наплічники лицаря Б04" />
+    <string id="aom_sk_dale_shoulder_infrantry_a01_name" text="Наплічники піхотинця А01" />
+    <string id="aom_sk_dale_shoulder_infrantry_a02_name" text="Наплічники піхотинця А02" />
+    <string id="aom_sk_dale_shoulder_infrantry_a03_name" text="Наплічники піхотинця А03" />
+    <string id="aom_sk_dale_shoulder_infrantry_a04_name" text="Наплічники піхотинця А04" />
+    <string id="aom_sk_dale_shoulder_infrantry_b01_name" text="Важкі наплічники піхотинця Б01" />
+    <string id="aom_sk_dale_shoulder_infrantry_b02_name" text="Важкі наплічники піхотинця Б02" />
+    <string id="aom_sk_dale_shoulder_infrantry_b03_name" text="Елітні наплічники піхотинця Б03" />
+    <string id="aom_sk_dale_shoulder_infrantry_b04_name" text="Елітні наплічники піхотинця Б04" />
+    <string id="aom_sk_dg_khml_cape_a_name" text="Благородний плащ Хамула з Руну" />
+    <string id="aom_sk_dg_khml_cape_b_name" text="Благородний плащ Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_cape_heavy_a_name" text="Важкий шипастий плащ Хамула з Руну" />
+    <string id="aom_sk_dg_khml_cape_heavy_b_name" text="Важкий шипастий плащ Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_cape_hplate_heavy_a_name" text="Важкий напівпластинчастий плащ Хамула з Руну" />
+    <string id="aom_sk_dg_khml_cape_plate_heavy_a_name" text="Пластинчастий плащ Хамула з Руну" />
+    <string id="aom_sk_dg_khml_cape_scale_heavy_a_name" text="Важкий лускатий плащ Хамула з Руну" />
+    <string id="aom_sk_dg_khml_pauldron_heavy_a_name" text="Рунічні плечові пластини Хамула, важкі з шипами" />
+    <string id="aom_sk_dg_khml_pauldron_heavy_b_name" text="Рунічні плечові пластини Хамула, важкі з шипами II" />
+    <string id="aom_sk_dg_khml_pauldron_heavy_c_name" text="Рунічні плечові пластини Хамула, важкі з шипами III" />
+    <string id="aom_sk_dg_khml_pauldron_hplate_heavy_a_name" text="Рунічні плечові пластини Хамула, важкі напівпластинчасті" />
+    <string id="aom_sk_dg_khml_pauldron_hplate_light_a_name" text="Рунічні плечові пластини Хамула, напівпластинчасті" />
+    <string id="aom_sk_dg_khml_pauldron_hplate_med_a_name" text="Рунічні плечові пластини Хамула, напівпластинчасті II" />
+    <string id="aom_sk_dg_khml_pauldron_lam_heavy_a_name" text="Рунічні плечові пластини Хамула, важкі лускаті" />
+    <string id="aom_sk_dg_khml_pauldron_lam_light_a_name" text="Рунічні плечові пластини Хамула, лускаті" />
+    <string id="aom_sk_dg_khml_pauldron_lam_med_a_name" text="Рунічні плечові пластини Хамула, лускаті II" />
+    <string id="aom_sk_dg_khml_pauldron_light_a_name" text="Рунічні плечові пластини Хамула, з шипами" />
+    <string id="aom_sk_dg_khml_pauldron_light_b_name" text="Рунічні плечові пластини Хамула, з шипами II" />
+    <string id="aom_sk_dg_khml_pauldron_light_c_name" text="Рунічні плечові пластини Хамула, з шипами III" />
+    <string id="aom_sk_dg_khml_pauldron_med_a_name" text="Рунічні плечові пластини Хамула, з шипами IV" />
+    <string id="aom_sk_dg_khml_pauldron_med_b_name" text="Рунічні плечові пластини Хамула, з шипами V" />
+    <string id="aom_sk_dg_khml_pauldron_med_c_name" text="Рунічні плечові пластини Хамула, з шипами VI" />
+    <string id="aom_sk_dg_khml_pauldron_plate_heavy_a_name" text="Рунічні плечові пластини Хамула, важкі пластинчасті" />
+    <string id="aom_sk_dg_khml_pauldron_plate_heavy_b_name" text="Рунічні плечові пластини Хамула, важкі пластинчасті II" />
+    <string id="aom_sk_dg_khml_pauldron_plate_light_a_name" text="Рунічні плечові пластини Хамула, пластинчасті" />
+    <string id="aom_sk_dg_khml_pauldron_plate_light_b_name" text="Рунічні плечові пластини Хамула, пластинчасті II" />
+    <string id="aom_sk_dg_khml_pauldron_scale_heavy_a_name" text="Рунічні плечові пластини Хамула, важкі лускуваті" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_a_name" text="Дол-Ґулдур. Наплічник еліти I" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_b_name" text="Наплічник еліти Дол-Ґулдура II" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_c_name" text="Наплічник еліти Дол-Ґулдура III" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_a_name" text="Плащ наплічника еліти Дол-Ґулдура I" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_b_name" text="Плащ наплічника еліти Дол-Ґулдура II" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_c_name" text="Плащ наплічника еліти Дол-Ґулдура III" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_d_name" text="Плащ наплічника еліти Дол-Ґулдура IV" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_e_name" text="Плащ наплічника еліти Дол-Ґулдура V" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_cape_f_name" text="Плащ наплічника еліти Дол-Ґулдура VI" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_d_name" text="Наплічник еліти Дол-Ґулдура IV" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_e_name" text="Наплічник еліти Дол-Ґулдура V" />
+    <string id="aom_sk_dg_uruk_pauldron_elite_f_name" text="Наплічник еліти Дол-Ґулдура VI" />
+    <string id="aom_sk_dg_uruk_pauldron_heavy_a_name" text="Важкий наплічник Дол-Ґулдура I" />
+    <string id="aom_sk_dg_uruk_pauldron_heavy_b_name" text="Важкий наплічник Дол-Ґулдура II" />
+    <string id="aom_sk_dg_uruk_pauldron_heavy_c_name" text="Важкий наплічник Дол-Ґулдура III" />
+    <string id="aom_sk_dg_uruk_pauldron_heavy_d_name" text="Важкий наплічник Дол-Ґулдура IV" />
+    <string id="aom_sk_dg_uruk_pauldron_med_a_name" text="Середній наплічник Дол-Ґулдура I" />
+    <string id="aom_sk_dg_uruk_pauldron_med_b_name" text="Середній наплічник Дол-Ґулдура II" />
+    <string id="aom_sk_dg_uruk_pauldron_med_c_name" text="Нарукавник урука Дол-Ґулдура, варіант C" />
+    <string id="aom_sk_dwarf_dain_cape_fur_a_name" text="Хутряний плащ Даїна I" />
+    <string id="aom_sk_dwarf_dain_pauldron_heavy_a_name" text="Важкий наплічник Даїна Eребору A" />
+    <string id="aom_sk_dwarf_dain_pauldron_heavy_b_name" text="Важкий наплічник Даїна Eребору B" />
+    <string id="aom_sk_dwarf_dain_pauldron_heavy_c_name" text="Наплічник Даїна Ереборський, тяжкий (C)" />
+    <string id="aom_sk_dwarf_dain_pauldron_heavy_d_name" text="Наплічник Даїна Ереборський, тяжкий (D)" />
+    <string id="aom_sk_dwarf_dain_pauldron_heavy_e_name" text="Наплічник Даїна Ереборський, тяжкий (E)" />
+    <string id="aom_sk_dwarf_dain_pauldron_med_a_name" text="Наплічник Даїна Ереборський, середній (A)" />
+    <string id="aom_sk_dwarf_dain_pauldron_med_b_name" text="Наплічник Даїна Ереборський, середній (B)" />
+    <string id="aom_sk_dwarf_dain_pauldron_med_c_name" text="Наплічник Даїна Ереборський, середній (C)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_a_name" text="Елітні наплічники лицарів I - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_b_name" text="Елітні наплічники лицарів II - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_a_name" text="Важкі наплічники лицарів I - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_b_name" text="Важкі наплічники лицарів II - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_c_name" text="Важкі наплічники лицарів III - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_d_name" text="Важкі наплічники лицарів IV - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_e_name" text="Важкі наплічники лицарів V - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_heavy_f_name" text="Важкі наплічники лицарів VI - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_elite_a_name" text="Елітні наплічники лицарів I (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_elite_b_name" text="Елітні наплічники лицарів II (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_a_name" text="Важкі наплічники лицарів I (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_b_name" text="Важкі наплічники лицарів II (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_c_name" text="Важкі наплічники лицарів III (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_d_name" text="Важкі наплічники лицарів IV (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_e_name" text="Важкі наплічники лицарів V (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_heavy_f_name" text="Важкі наплічники лицарів VI (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_med_a_name" text="Середні наплічники лицарів I (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_med_b_name" text="Середні наплічники лицарів II (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_a_name" text="Лускаті наплічники I (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_a_name" text="Лускаті наплічники I - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_b_name" text="Лускаті наплічники II - Плащ (з Еребору)" />
+    <string id="aom_sk_dwarf_iron_pauldron_elite_a_name" text="Елітні наплічники Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_elite_cape_a_name" text="Елітні наплічники з плащем Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_elite_cape_b_name" text="Елітні наплічники з плащем Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_elite_cape_c_name" text="Наплічник [Еребор] Еліти Залізних Пагорбів (Плащ) CAPE_C" />
+    <string id="aom_sk_dwarf_iron_pauldron_heavy_a_name" text="Важкі наплічники Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_heavy_b_name" text="Важкі наплічники Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_heavy_cape_a_name" text="Важкі наплічники з плащем Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_heavy_cape_b_name" text="Важкі наплічники з плащем Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_heavy_cape_c_name" text="Важкі наплічники з плащем Залізних Пагорбів В" />
+    <string id="aom_sk_dwarf_iron_pauldron_light_a_name" text="Легкі наплічники Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_light_b_name" text="Легкі наплічники Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_med_a_name" text="Наплічник [Еребор] Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_med_b_name" text="Наплічник [Еребор] Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_med_c_name" text="Наплічник [Еребор] Залізних Пагорбів В" />
+    <string id="aom_sk_dwarf_iron_pauldron_med_d_name" text="Наплічник [Еребор] Залізних Пагорбів Г" />
+    <string id="aom_sk_dwarf_iron_pauldron_medium_a_name" text="Середні наплічники Залізних Пагорбів А" />
+    <string id="aom_sk_dwarf_iron_pauldron_medium_b_name" text="Середні наплічники Залізних Пагорбів Б" />
+    <string id="aom_sk_dwarf_iron_pauldron_medium_c_name" text="Середні наплічники Залізних Пагорбів В" />
+    <string id="aom_sk_dwarf_iron_pauldron_medium_d_name" text="Середні наплічники Залізних Пагорбів Г" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_heavy_a_name" text="Важкий хутряний плащ Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_heavy_b_name" text="Важкий хутряний плащ Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_light_a_name" text="Легкий хутряний плащ Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_light_b_name" text="Легкий хутряний плащ Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_med_a_name" text="Хутряний плащ Снігового Орка з [Ґундабад] А" />
+    <string id="aom_sk_gb_orc_inf_pauld_cape_med_b_name" text="Хутряний плащ Снігового Орка з [Ґундабад] Б" />
+    <string id="aom_sk_gb_uruk_cape_a_name" text="Плащ Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_cape_b_name" text="Плащ Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_cape_c_name" text="Плащ Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_pauldron_cape_elite_a_name" text="Наплічник-плащ елітного урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_pauldron_cape_elite_b_name" text="Наплічник-плащ елітного урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_pauldron_cape_elite_c_name" text="Наплічник-плащ елітного урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_pauldron_cape_elite_d_name" text="Наплічник-плащ елітного урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_pauldron_elite_a_name" text="Елітний наплічник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_pauldron_elite_b_name" text="Елітний наплічник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_pauldron_elite_c_name" text="Елітний наплічник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_pauldron_elite_d_name" text="Елітний наплічник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_pauldron_heavy_a_name" text="Важкий наплічник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_pauldron_heavy_b_name" text="Важкий наплічник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_pauldron_heavy_c_name" text="Важкий наплічник урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_pauldron_heavy_d_name" text="Важкий наплічник урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_pauldron_light_a_name" text="Легкий наплічник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_pauldron_light_b_name" text="Легкий наплічник урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_pauldron_med_a_name" text="Середній наплічник урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_pauldron_med_b_name" text="Середній наплічник урука Ґундабаду II" />
+    <string id="aom_sk_gd_ano_cape_a_name" text="Плащ Анорієну I (Ґондор)" />
+    <string id="aom_sk_gd_ano_cape_b_name" text="Плащ Анорієну II (Ґондор)" />
+    <string id="aom_sk_gd_ano_cape_noble_a_name" text="Елітний плащ шляхетного воїна Анорієну I (Ґондор)" />
+    <string id="aom_sk_gd_ano_cape_noble_b_name" text="Елітний плащ шляхетного воїна Анорієну II (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_cape_fount_elite_a_name" text="Елітний наплічник варти фонтану - плащ (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_cape_inf_elite_a_name" text="Наплічник піхотинця Анорієну - плащ (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_cape_noble_elite_a_name" text="Елітний наплічник шляхетного воїна Анорієну I - плащ (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_cape_noble_elite_b_name" text="Елітний наплічник шляхетного воїна Анорієну II - плащ (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_fount_elite_a_name" text="Наплічник елітного варти фонтану (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_fount_heavy_a_name" text="Важкий наплічник варти фонтану (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_inf_elite_a_name" text="Елітний наплічник піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_inf_heavy_a_name" text="Важкий наплічник піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_inf_med_a_name" text="Наплічник піхотинця Анорієну I (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_inf_med_b_name" text="Наплічник піхотинця Анорієну II (Ґондор)" />
+    <string id="aom_sk_gd_ano_pauld_noble_elite_a_name" text="Наплічник шляхетного еліти Аннорієну А" />
+    <string id="aom_sk_gd_ano_pauld_noble_elite_b_name" text="Наплічник шляхетного еліти Аннорієну Б" />
+    <string id="aom_sk_gd_ano_pauld_noble_heavy_a_name" text="Важкий наплічник шляхетного Аннорієну А" />
+    <string id="aom_sk_gd_ano_pauld_noble_heavy_b_name" text="Важкий наплічник шляхетного Аннорієну Б" />
+    <string id="aom_sk_gd_ano_pauld_noble_med_a_name" text="Наплічник шляхетного Аннорієну I" />
+    <string id="aom_sk_gd_ano_pauld_noble_med_b_name" text="Наплічник шляхетного Аннорієну II" />
+    <string id="aom_sk_gd_ano_pauld_noble_med_c_name" text="Наплічник шляхетного Аннорієну III" />
+    <string id="aom_sk_gd_bel_cape_a_name" text="Плащ Бельфаласу I" />
+    <string id="aom_sk_gd_bel_pauld_cape_inf_elite_a_name" text="Наплічник еліти Бельфаласу I - Плащ" />
+    <string id="aom_sk_gd_bel_pauld_cape_inf_elite_b_name" text="Наплічник еліти Бельфаласу II - Плащ" />
+    <string id="aom_sk_gd_dol_pauld_cape_noble_elite_a_name" text="Наплічники елітних воїнів Дол-Амроту (Ґондор)" />
+    <string id="aom_sk_gd_dol_pauld_cape_noble_heavy_a_name" text="Наплічники воїнів Дол-Амроту (Ґондор)" />
+    <string id="aom_sk_gd_dol_pauld_noble_elite_a_name" text="Елітні наплічники Дол-Амроту (Ґондор)" />
+    <string id="aom_sk_gd_dol_pauld_noble_heavy_a_name" text="Важкі наплічники Дол-Амроту (Ґондор)" />
+    <string id="aom_sk_gd_dol_pauld_noble_med_a_name" text="Наплічники Дол-Амроту A (Ґондор)" />
+    <string id="aom_sk_gd_dol_pauld_noble_med_b_name" text="Наплічники Дол-Амроту B (Ґондор)" />
+    <string id="aom_sk_gd_lam_cape_a_name" text="Плащ Ламедону (Ґондор)" />
+    <string id="aom_sk_gd_lam_cape_noble_a_name" text="Шляхетний плащ Калембелю (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_elite_a_name" text="Елітні наплічники Ламедона I - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_elite_b_name" text="Елітні наплічники Ламедона II - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_heavy_a_name" text="Важкі наплічники Ламедона I - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_heavy_b_name" text="Важкі наплічники Ламедона II - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_noble_elite_a_name" text="Наплічники благородного Калембеля - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_noble_heavy_a_name" text="Важкі наплічники благородного Калембеля - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_cape_noble_lord_a_name" text="Наплічники лорда Калембеля - Плащ (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_noble_elite_a_name" text="Елітні наплічники благородного Калембеля I (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_noble_elite_b_name" text="Елітні наплічники благородного Калембеля II - Хутро (Ґондор)" />
+    <string id="aom_sk_gd_lam_pauld_noble_heavy_a_name" text="Важкі наплічники благородного Калембеля (Ґондор)" />
+    <string id="aom_sk_gd_lin_pauld_cape_noble_elite_a_name" text="Елітні наплічники та плащ Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_pauld_cape_noble_heavy_a_name" text="Наплічник Лінгіра Ґондору" />
+    <string id="aom_sk_gd_lin_pauld_noble_elite_a_name" text="Елітний наплічник Лінгіра Ґондору" />
+    <string id="aom_sk_gd_lin_pauld_noble_heavy_a_name" text="Важкий наплічник Лінгіра Ґондору" />
+    <string id="aom_sk_gd_lin_pauld_noble_med_a_name" text="Наплічник Лінгіра Ґондору" />
+    <string id="aom_sk_gd_los_pauld_cape_inf_elite_a_name" text="Наплічник варти Лінгіра Ґондору" />
+    <string id="aom_sk_gd_los_pauld_cape_nob_elite_a_name" text="Наплічник благородного варту Лінгіра Ґондору" />
+    <string id="aom_sk_gd_los_pauld_cape_nob_lord_a_name" text="Наплічник лорда благородного варту Лінгіра Ґондору" />
+    <string id="aom_sk_gd_los_pauld_inf_elite_a_name" text="Елітний наплічник Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_pauld_inf_heavy_a_name" text="Важкий наплічник Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_pauld_nob_elite_a_name" text="Елітний наплічник благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_los_pauld_nob_heavy_a_name" text="Важкий наплічник благородного Лоссарнаха Ґондору" />
+    <string id="aom_sk_gd_osg_pauld_cape_inf_elite_a_name" text="Осґіліатська елітна наплічна броня I з плащем Ґондору" />
+    <string id="aom_sk_gd_osg_pauld_cape_inf_elite_b_name" text="Осґіліатська елітна наплічна броня II з плащем Ґондору" />
+    <string id="aom_sk_gd_osg_pauld_inf_elite_a_name" text="Осґіліатська елітна наплічна броня Ґондору" />
+    <string id="aom_sk_gd_osg_pauld_inf_heavy_a_name" text="Осґіліатська важка наплічна броня Ґондору" />
+    <string id="aom_sk_gd_osg_pauld_inf_med_a_name" text="Осґіліатська наплічна броня Ґондору" />
+    <string id="aom_sk_gd_pin_pauld_cape_noble_elite_a_name" text="Наплічна броня з плащем шляхетного воїна Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_pauld_noble_elite_a_name" text="Елітна наплічна броня шляхетного воїна Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_pauld_noble_heavy_a_name" text="Важка наплічна броня шляхетного воїна Арндіра Ґондору" />
+    <string id="aom_sk_gd_pin_pauld_noble_med_a_name" text="Наплічна броня шляхетного воїна Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_pauld_noble_med_b_name" text="Наплічна броня шляхетного воїна Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_sere_pauld_cape_elite_a_name" text="Наплічники елітного плаща Серелонду" />
+    <string id="aom_sk_gd_sere_pauld_cape_heavy_a_name" text="Наплічники важкого плаща Серелонду" />
+    <string id="aom_sk_gd_sere_pauld_elite_a_name" text="Елітні наплічники Серелонду" />
+    <string id="aom_sk_gd_sere_pauld_heavy_a_name" text="Важкі наплічники Серелонду" />
+    <string id="aom_sk_gd_sere_pauld_light_a_name" text="Легкі наплічники Серелонду" />
+    <string id="aom_sk_gd_sere_pauld_med_a_name" text="Середні наплічники Серелонду" />
+    <string id="aom_sk_gd_vale_cape_a_name" text="Плащ А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_cape_b_name" text="Плащ Б Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_cape_c_name" text="Плащ В Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_pauld_cape_heavy_a_name" text="Наплічники важкого плаща А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_pauld_cape_heavy_b_name" text="Наплічники важкого плаща Б Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_pauld_cape_med_a_name" text="Полечник Чорнокореневої Долини Ґондору" />
+    <string id="aom_sk_gd_vale_pauld_heavy_a_name" text="Важкі Полечники Чорнокореневої Долини Ґондору" />
+    <string id="aom_sk_gd_vale_pauld_med_a_name" text="Полечники Чорнокореневої Долини Ґондору" />
+    <string id="aom_sk_hr_st_pauld_arc_elite_a_name" text="Елітні наплічники лучника А" />
+    <string id="aom_sk_hr_st_pauld_arc_elite_b_name" text="[Гаран] Елітний нагрудник лучника B" />
+    <string id="aom_sk_hr_st_pauld_arc_heavy_a_name" text="[Гаран] Важкий нагрудник лучника A" />
+    <string id="aom_sk_hr_st_pauld_arc_heavy_b_name" text="[Гаран] Важкий нагрудник лучника B" />
+    <string id="aom_sk_hr_st_pauld_arc_light_a_name" text="[Гаран] Легкий нагрудник лучника A" />
+    <string id="aom_sk_hr_st_pauld_arc_med_a_name" text="[Гаран] Середній нагрудник лучника A" />
+    <string id="aom_sk_hr_st_pauld_arc_med_b_name" text="[Гаран] Середній нагрудник лучника B" />
+    <string id="aom_sk_hr_st_pauld_cav_elite_a_name" text="[Гаран] Елітний нагрудник вершника A" />
+    <string id="aom_sk_hr_st_pauld_cav_elite_b_name" text="[Гаран] Елітний нагрудник вершника B" />
+    <string id="aom_sk_hr_st_pauld_cav_heavy_a_name" text="[Гаран] Важкий нагрудник вершника A" />
+    <string id="aom_sk_hr_st_pauld_cav_heavy_b_name" text="[Гаран] Важкий нагрудник вершника B" />
+    <string id="aom_sk_hr_st_pauld_cav_light_a_name" text="[Гаран] Легкий нагрудник вершника A" />
+    <string id="aom_sk_hr_st_pauld_cav_med_a_name" text="[Гаран] Середній нагрудник вершника A" />
+    <string id="aom_sk_hr_st_pauld_cav_med_b_name" text="[Гаран] Середній нагрудник вершника B" />
+    <string id="aom_sk_hr_st_pauld_inf_elite_a_name" text="[Гаран] Елітний нагрудник піхотинця A" />
+    <string id="aom_sk_hr_st_pauld_inf_elite_b_name" text="[Гаран] Елітний нагрудник піхотинця B" />
+    <string id="aom_sk_hr_st_pauld_inf_heavy_a_name" text="[Гаран] Важкий нагрудник піхотинця A" />
+    <string id="aom_sk_hr_st_pauld_inf_heavy_b_name" text="[Гаран] Важкий нагрудник піхотинця B" />
+    <string id="aom_sk_hr_st_pauld_inf_heavy_c_name" text="[Гаран] Важкий нагрудник піхотинця C" />
+    <string id="aom_sk_hr_st_pauld_inf_light_a_name" text="[Гаран] Легкий нагрудник піхотинця A" />
+    <string id="aom_sk_hr_st_pauld_inf_med_a_name" text="[Гаран] Середній нагрудник піхотинця A" />
+    <string id="aom_sk_hr_st_pauld_inf_med_b_name" text="[Гаран] Середній нагрудник піхотинця B" />
+    <string id="aom_sk_ll_gl_galad_pauld_a_name" text="Плащ Ґаладріелі з Лотлорієну" />
+    <string id="aom_sk_ll_gl_pauld_cape_heavy_a_name" text="Важкі наплічники з капюшонами ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_pauld_heavy_a_name" text="Важкі наплічники ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_pauld_med_a_name" text="Середні наплічники ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_pauld_cape_heavy_a_name" text="Важкі наплічники з капюшонами маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_pauld_heavy_a_name" text="Важкі наплічники маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_pauld_med_a_name" text="Середні наплічники маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_mw_pauld_elite_a_name" text="Елітні наплічники маршового воїна Лотлорієну" />
+    <string id="aom_sk_ll_mw_pauld_heavy_a_name" text="Важкі наплічники маршового воїна Лотлорієну" />
+    <string id="aom_sk_ll_mw_pauld_med_a_name" text="Середні наплічники маршового воїна Лотлорієну" />
+    <string id="aom_sk_ll_rg_pauld_light_a_name" text="Легкі наплічники Лорієнські" />
+    <string id="aom_sk_ll_rg_pauld_med_a_name" text="Середні наплічники Лорієнські" />
+    <string id="aom_sk_md_mor_arc_pauld_heavy_a_name" text="Важкі наплічники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_pauld_heavy_b_name" text="Важкі наплічники лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_pauld_light_a_name" text="Легкі наплічники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_pauld_light_b_name" text="Легкі наплічники лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_pauld_med_a_name" text="Середні наплічники лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_pauld_med_b_name" text="Наплічник лучника Мордорів середнього рангу II" />
+    <string id="aom_sk_md_mor_inf_pauld_heavy_a_name" text="Важкі наплічники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_pauld_heavy_b_name" text="Важкі наплічники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_pauld_light_a_name" text="Легкі наплічники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_pauld_light_b_name" text="Легкі наплічники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_pauld_med_a_name" text="Середні наплічники піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_pauld_med_b_name" text="Середні наплічники піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_pik_pauld_heavy_a_name" text="Наплічник I важкий для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_pauld_heavy_b_name" text="Наплічник II важкий для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_pauld_light_a_name" text="Наплічник I легкий для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_pauld_light_b_name" text="Наплічник II легкий для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_pauld_med_a_name" text="Наплічник I середній для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_pauld_med_b_name" text="Наплічник II середній для списоносців Мордору" />
+    <string id="aom_sk_md_orc_pauldron_heavy_a_name" text="Важкі наплічники мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_pauldron_heavy_b_name" text="Важкі наплічники мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_pauldron_light_a_name" text="Легкі наплічники мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_pauldron_light_b_name" text="Легкі наплічники мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_pauldron_light_c_name" text="Легкі наплічники мордорського орка, частина III" />
+    <string id="aom_sk_md_orc_pauldron_med_a_name" text="Наплічники мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_pauldron_med_b_name" text="Наплічники орка Мордору II" />
+    <string id="aom_sk_northern_pauldron_light_a_name" text="Легкі наплічники [Рунь]" />
+    <string id="aom_sk_northern_pauldron_light_b_name" text="Легкі наплічники [Рунь]" />
+    <string id="aom_sk_northern_pauldron_medium_a_name" text="Наплічники [Рунь]" />
+    <string id="aom_sk_northern_pauldron_medium_b_name" text="Наплічники [Рунь]" />
+    <string id="aom_sk_northern_pauldron_medium_c_name" text="Наплічники [Рунь]" />
+    <string id="aom_sk_northern_pauldron_medium_d_name" text="Наплічники [Рунь]" />
+    <string id="aom_sk_rh_drag_cape_a_name" text="Шовкова мантія шляхетного роду гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_cape_b_name" text="Шовкова мантія шляхетного роду гніву дракона II [Рунь]" />
+    <string id="aom_sk_rh_drag_cape_heavy_a_name" text="Важка шипаста мантія гніву дракона [Рунь]" />
+    <string id="aom_sk_rh_drag_cape_heavy_b_name" text="Накидка II «Гнів Дракона» з Руну, важка, гостроконечна" />
+    <string id="aom_sk_rh_drag_cape_hplate_heavy_a_name" text="Накидка з Руну, важка, напівпластинчата «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_cape_plate_heavy_a_name" text="Накидка з Руну, важка пластинчаста «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_cape_scale_heavy_a_name" text="Накидка з Руну, важка луската «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_pauldron_heavy_a_name" text="Важкі шипасті наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_heavy_b_name" text="Важкі шипасті наплічники II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_heavy_c_name" text="Важкі шипасті наплічники III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_hplate_heavy_a_name" text="Напівпанцерні наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_hplate_light_a_name" text="Напівпанцерні наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_hplate_med_a_name" text="Напівпанцерні наплічники II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_lam_heavy_a_name" text="Важкі ламілярні наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_lam_light_a_name" text="Ламілярні наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_lam_med_a_name" text="Ламілярні наплічники II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_light_a_name" text="Шипасті наплічники «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_light_b_name" text="Шипасті наплічники II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_light_c_name" text="Шипасті наплічники III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_med_a_name" text="Шипасті наплічники IV «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_pauldron_med_b_name" text="Наплічники «Люті Дракони Руну» V" />
+    <string id="aom_sk_rh_drag_pauldron_med_c_name" text="Наплічники «Люті Дракони Руну» VI" />
+    <string id="aom_sk_rh_drag_pauldron_plate_heavy_a_name" text="Важкі пластинчасті наплічники «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_pauldron_plate_heavy_b_name" text="Важкі пластинчасті наплічники «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_pauldron_plate_light_a_name" text="Пластинчасті наплічники «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_drag_pauldron_plate_light_b_name" text="Пластинчасті наплічники «Люті Дракони Руну» II" />
+    <string id="aom_sk_rh_drag_pauldron_scale_heavy_a_name" text="Важкі лускаті наплічники «Люті Дракони Руну»" />
+    <string id="aom_sk_rh_loke_cape_a_name" text="Шляхетний плащ Локе-Рім" />
+    <string id="aom_sk_rh_loke_cape_b_name" text="Шляхетний плащ Локе-Рім II" />
+    <string id="aom_sk_rh_loke_cape_heavy_a_name" text="Важкий шипастий плащ Локе-Рім" />
+    <string id="aom_sk_rh_loke_cape_heavy_b_name" text="Важкий шипастий плащ Локе-Рім II" />
+    <string id="aom_sk_rh_loke_cape_hplate_heavy_a_name" text="Важкий напівпластинчастий плащ Локе-Рім" />
+    <string id="aom_sk_rh_loke_cape_plate_heavy_a_name" text="Важкий пластинчастий плащ Локе-Рім" />
+    <string id="aom_sk_rh_loke_cape_scale_heavy_a_name" text="Важкий плащ лускової броні Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_pauldron_heavy_a_name" text="Важкі шиповані наплічники Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_heavy_b_name" text="Важкі шиповані наплічники Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_pauldron_heavy_c_name" text="Важкі шиповані наплічники Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_pauldron_hplate_heavy_a_name" text="Наплічники з важкого півпластинчастого панцира Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_hplate_light_a_name" text="Наплічники з півпластинчастого панцира Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_hplate_med_a_name" text="Наплічники з півпластинчастого панцира Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_pauldron_lam_heavy_a_name" text="Важкі наплічники з пластинчастої кольчуги Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_lam_light_a_name" text="Наплічники з пластинчастої кольчуги Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_lam_med_a_name" text="Наплічники з пластинчастої кольчуги Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_pauldron_light_a_name" text="Шиповані наплічники Локе-Ріму" />
+    <string id="aom_sk_rh_loke_pauldron_light_b_name" text="Шиповані наплічники Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_pauldron_light_c_name" text="Шиповані наплічники Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_pauldron_med_a_name" text="Шиповані наплічники Локе-Ріму IV" />
+    <string id="aom_sk_rh_loke_pauldron_med_b_name" text="Шиповані наплічники Локе-Ріму V" />
+    <string id="aom_sk_rh_loke_pauldron_med_c_name" text="[Рун] Шиписті наплічники Локе-Крима VI" />
+    <string id="aom_sk_rh_loke_pauldron_plate_heavy_a_name" text="[Рун] Важкі пластинчаті наплічники Локе-Крима" />
+    <string id="aom_sk_rh_loke_pauldron_plate_heavy_b_name" text="[Рун] Важкі пластинчаті наплічники Локе-Крима II" />
+    <string id="aom_sk_rh_loke_pauldron_plate_light_a_name" text="[Рун] Пластинчаті наплічники Локе-Крима" />
+    <string id="aom_sk_rh_loke_pauldron_plate_light_b_name" text="[Рун] Пластинчаті наплічники Локе-Крима II" />
+    <string id="aom_sk_rh_loke_pauldron_scale_heavy_a_name" text="[Рун] Важкі лускаті наплічники Локе-Крима" />
+    <string id="aom_sk_sg_st_pauld_arc_elite_a_name" text="[Шаґана] Елітні наплічники лучника A" />
+    <string id="aom_sk_sg_st_pauld_arc_elite_b_name" text="[Шаґана] Елітні наплічники лучника B" />
+    <string id="aom_sk_sg_st_pauld_arc_heavy_a_name" text="[Шаґана] Важкі наплічники лучника A" />
+    <string id="aom_sk_sg_st_pauld_arc_heavy_b_name" text="[Шаґана] Важкі наплічники лучника B" />
+    <string id="aom_sk_sg_st_pauld_arc_light_a_name" text="[Шаґана] Легкі наплічники лучника A" />
+    <string id="aom_sk_sg_st_pauld_arc_med_a_name" text="[Шаґана] Середні наплічники лучника A" />
+    <string id="aom_sk_sg_st_pauld_arc_med_b_name" text="[Шаґана] Середні наплічники лучника B" />
+    <string id="aom_sk_sg_st_pauld_cav_elite_a_name" text="[Шаґана] Елітні наплічники вершника A" />
+    <string id="aom_sk_sg_st_pauld_cav_elite_b_name" text="[Шаґана] Елітні наплічники вершника B" />
+    <string id="aom_sk_sg_st_pauld_cav_heavy_a_name" text="[Шаґана] Важкі наплічники вершника A" />
+    <string id="aom_sk_sg_st_pauld_cav_heavy_b_name" text="[Шаґана] Важкі наплічники вершника B" />
+    <string id="aom_sk_sg_st_pauld_cav_light_a_name" text="[Шаґана] Легкі наплічники вершника A" />
+    <string id="aom_sk_sg_st_pauld_cav_med_a_name" text="[Шаґана] Середні наплічники вершника A" />
+    <string id="aom_sk_sg_st_pauld_cav_med_b_name" text="[Шаґана] Середні наплічники вершника B" />
+    <string id="aom_sk_sg_st_pauld_inf_elite_a_name" text="[Шаґана] Елітні наплічники піхоти A" />
+    <string id="aom_sk_sg_st_pauld_inf_elite_b_name" text="[Шаґана] Елітні наплічники піхоти B" />
+    <string id="aom_sk_sg_st_pauld_inf_heavy_a_name" text="[Шаґана] Важкі наплічники піхоти A" />
+    <string id="aom_sk_sg_st_pauld_inf_heavy_b_name" text="[Шаґана] Важкі наплічники піхоти B" />
+    <string id="aom_sk_sg_st_pauld_inf_heavy_c_name" text="[Шаґана] Важкі наплічники піхоти C" />
+    <string id="aom_sk_sg_st_pauld_inf_light_a_name" text="[Шаґана] Легкі наплічники піхоти A" />
+    <string id="aom_sk_sg_st_pauld_inf_med_a_name" text="[Шаґана] Середні наплічники піхоти A" />
+    <string id="aom_sk_sg_st_pauld_inf_med_b_name" text="[Шаґана] Середні наплічники піхоти B" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_a1_name" text="Важкі наплічники I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_a2_name" text="Важкі наплічники II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_a3_name" text="Важкі наплічники III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_b1_name" text="Важкі наплічники IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_b2_name" text="Важкі наплічники V (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_b3_name" text="Важкі наплічники VI (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_br2_name" text="Важкі наплічники VII (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_heavy_br3_name" text="Важкі наплічники VIII (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_light_a1_name" text="Легкі наплічники I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_light_a2_name" text="Легкі наплічники II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_light_a3_name" text="Легкі наплічники III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_pauldron_med_a1_name" text="Середні наплічники Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_pauldron_med_a2_name" text="Середні наплічники Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_pauldron_med_a3_name" text="Середні наплічники Ізенґарду III" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_a_name" text="Наплічники важкого панцира Мордору I" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_b_name" text="Наплічники важкого панцира Мордору II" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_c_name" text="Наплічники важкого панцира Мордору III" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_d_name" text="Наплічники важкого панцира Мордору IV" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_e_name" text="Наплічники важкого панцира Мордору V" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_f_name" text="Наплічники важкого панцира Мордору VI" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_g_name" text="Наплічники важкого панцира Мордору VII" />
+    <string id="aom_sk_uruk_mordor_pauldron_heavy_h_name" text="Наплічники важкого панцира Мордору VIII" />
+    <string id="aom_sk_uruk_mordor_pauldron_medium_a_name" text="Наплічники середнього панцира Мордору I" />
+    <string id="aom_sk_uruk_mordor_pauldron_medium_b_name" text="Наплічники середнього панцира Мордору II" />
+    <string id="aom_sk_uruk_mordor_pauldron_medium_c_name" text="Наплічники середнього панцира Мордору III" />
+    <string id="aom_sk_uruk_mordor_pauldron_medium_d_name" text="Наплічники середнього панцира Мордору IV" />
+    <string id="aom_sm_md_num_arc_pauld_elite_a_name" text="Наплічник Еліти Чорного Нуменорського Лучника I (Мордор)" />
+    <string id="aom_sm_md_num_arc_pauld_elite_b_name" text="Наплічник Еліти Чорного Нуменорського Лучника II (Мордор)" />
+    <string id="aom_sm_md_num_arc_pauld_heavy_a_name" text="Важкий Наплічник Чорного Нуменорського Лучника I (Мордор)" />
+    <string id="aom_sm_md_num_arc_pauld_heavy_b_name" text="Важкий Наплічник Чорного Нуменорського Лучника II (Мордор)" />
+    <string id="aom_sm_md_num_arc_pauld_med_a_name" text="Наплічник Чорного Нуменорського Лучника I (Мордор)" />
+    <string id="aom_sm_md_num_cav_pauld_cape_elite_a_name" text="Наплічник Еліти Кавалерії Чорного Нуменорця з Плащем I (Мордор)" />
+    <string id="aom_sm_md_num_cav_pauld_cape_heavy_a_name" text="Важкий Наплічник Кавалерії Чорного Нуменорця з Плащем I (Мордор)" />
+    <string id="aom_sm_md_num_cav_pauld_elite_a_name" text="Наплічник Еліти Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_cav_pauld_heavy_a_name" text="Важкий Наплічник Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_cav_pauld_med_a_name" text="Наплічник Кавалерії Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_cape_elite_a_name" text="Наплічник Еліти Піхоти Чорного Нуменорця з Плащем I (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_cape_elite_b_name" text="Наплічник Еліти Піхоти Чорного Нуменорця з Плащем II (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_cape_heavy_a_name" text="Важкий Наплічник Піхоти Чорного Нуменорця з Плащем I (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_elite_a_name" text="Наплічник Еліти Піхоти Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_elite_b_name" text="Наплічник Еліти Піхоти Чорного Нуменорця II (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_heavy_a_name" text="Важкий Наплічник Піхоти Чорного Нуменорця I (Мордор)" />
+    <string id="aom_sm_md_num_inf_pauld_med_a_name" text="[Мордор] Черес з нагрудника чорного нуменорського піхотинця I" />
+    <string id="aom_thenn_cloak_name" text="Плащ Теннів" />
+    <string id="aom_thenn_necklace_name" text="Намисто Теннів" />
+    <string id="aom_theoden_shoulder_name" text="[Рохан] Наплічники Теодена I" />
+    <string id="aom_theodred_pauldrons_name" text="[Рохан] Наплічники Теодреда" />
+    <string id="aom_thranduil_shoulder_name" text="[Морок-ліс] Плащ Трандуїла" />
+    <string id="aom_whiterun_cloak_name" text="Королівський Вартовий Плащ" />
+    <string id="aom_witch_king_pauldrons_name" text="Наплічники Короля-Чаклуна" />
+  </strings>
+</base>

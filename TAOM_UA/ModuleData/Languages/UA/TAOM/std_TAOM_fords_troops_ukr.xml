@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_aux_basic_name" text="Найманець з Умбару" />
+    <string id="aom_cave_troll_name" text="Броньований троль [Мордор]" />
+    <string id="aom_dale_black_arrow_marksman_name" text="Броня Далеанського лучника Дейлу" />
+    <string id="aom_dale_bowman_name" text="Далеанський стрілець Дейлу" />
+    <string id="aom_dale_lake_town_hearthguard_name" text="Вартовий Дому Озерного Міста [Дейл]" />
+    <string id="aom_dale_longbowman_name" text="Лучник Дейльців [Дейл]" />
+    <string id="aom_dale_man_at_arms_name" text="Ополчення Дейлу" />
+    <string id="aom_dale_militia_archer_name" text="Лучник ополчення Дейлу" />
+    <string id="aom_dale_militia_name" text="Ополчення Озерного Міста" />
+    <string id="aom_dale_militia_spearman_name" text="Списоносець ополчення Дейлу" />
+    <string id="aom_dale_militia_veteran_archer_name" text="Ветеранський лучник ополчення Дейлу" />
+    <string id="aom_dale_militia_veteran_spearman_name" text="Ветеранський списоносець ополчення Дейлу" />
+    <string id="aom_dale_recruit_name" text="Селянин Озерного Міста" />
+    <string id="aom_dale_royal_cavalier_name" text="Кіннота Дейлу" />
+    <string id="aom_dale_royal_crossbowman_name" text="Королівський майстер-арбалетник Дейлу" />
+    <string id="aom_dale_spearman_name" text="Пікінер Озерного Міста" />
+    <string id="aom_dg_fell_warg_rider_name" text="Руйнівник Дол-Ґулдуру" />
+    <string id="aom_dg_goblin_crawler_name" text="Повзун-ґоблін з Дол-Ґулдуру" />
+    <string id="aom_dg_goblin_impaler_name" text="Колошник-ґоблін з Дол-Ґулдуру" />
+    <string id="aom_dg_goblin_skirmisher_name" text="Шукач-ґоблін з Дол-Ґулдуру" />
+    <string id="aom_dg_khamul_shadow_guard_name" text="Тіньова охорона Хамула" />
+    <string id="aom_dg_khamul_veiled_knight_name" text="Завуальований лицар Хамула" />
+    <string id="aom_dg_uruk_bowman_name" text="Лучник Урука з Дол-Ґулдуру" />
+    <string id="aom_dg_uruk_fell_archer_name" text="Урук Пекельний Стрілець з Дол-Ґулдуру" />
+    <string id="aom_dg_uruk_fell_fang_name" text="Урук Пекельна Іклозуб з Дол-Ґулдуру" />
+    <string id="aom_dg_uruk_foul_name" text="[Дол-Ґулдур] Урук-Брудний" />
+    <string id="aom_dg_uruk_skirmisher_name" text="[Дол-Ґулдур] Урук-Розвідник" />
+    <string id="aom_dg_uruk_swordsman_name" text="[Дол-Ґулдур] Урук-Мечник" />
+    <string id="aom_dg_uruk_veteran_warrior_name" text="[Дол-Ґулдур] Урук-Воїн" />
+    <string id="aom_dg_uruk_warrior_name" text="[Дол-Ґулдур] Урук-Бійця" />
+    <string id="aom_dg_warg_raider_name" text="[Дол-Ґулдур] Вершник на варгіві" />
+    <string id="aom_dragon_wrath_infantry_name" text="Піхотинець Драконячого Гніву" />
+    <string id="aom_dragon_wrath_obsidian_knight_name" text="Лицар Обсидіану Драконячого Гніву" />
+    <string id="aom_easterling_archer_new_name" text="[Рун] Лучник руна" />
+    <string id="aom_easterling_bowman_name" text="[Рун] Стрілець руна" />
+    <string id="aom_easterling_footman_new_name" text="[Рун] Піхотинець руна" />
+    <string id="aom_easterling_halberdier_new_name" text="[Рун] Алебардист руна" />
+    <string id="aom_easterling_militia_name" text="[Рун] Ополченець руна" />
+    <string id="aom_easterling_recruit_name" text="[Рун] Рекрут руна" />
+    <string id="aom_easterling_skirmisher_new_name" text="[Рун] Розвідник руна" />
+    <string id="aom_er_militia_archer" text="[Еребор] Стрілець ополчення" />
+    <string id="aom_er_militia_spear" text="[Еребор] Пікінер ополчення" />
+    <string id="aom_er_militia_vet_archer" text="[Еребор] Ветераний стрілець ополчення" />
+    <string id="aom_er_militia_vet_spear" text="[Еребор] Ветераний пікінер ополчення" />
+    <string id="aom_erebor_noble_royal_warden_name" text="[Еребор] королівський вартовий" />
+    <string id="aom_erebor_noble_shield_guard_name" text="[Еребор] охоронець щита" />
+    <string id="aom_erebor_oathsworn_legionary_name" text="[Еребор] легіонер" />
+    <string id="aom_erebor_reg_bowman_name" text="[Еребор] стрілець" />
+    <string id="aom_erebor_reg_company_name" text="[Еребор] загін" />
+    <string id="aom_erebor_reg_fighter_name" text="[Еребор] воїн" />
+    <string id="aom_erebor_reg_mattock_warrior_name" text="[Еребор] воїн з мотикою" />
+    <string id="aom_erebor_reg_militia_name" text="[Еребор] ополченець" />
+    <string id="aom_erebor_reg_miner_name" text="[Еребор] шахтар" />
+    <string id="aom_erebor_reg_skirmisher_name" text="[Еребор] розвідник" />
+    <string id="aom_far_rhun_cataphract_name" text="Катафрактар Далекого Руну [Рунь]" />
+    <string id="aom_far_rhun_iron_legionary_name" text="Залізний Легіонер Далекого Руну [Рунь]" />
+    <string id="aom_gb_militia_spear" text="[Ґундабад] Списник міліції" />
+    <string id="aom_goblin_spider_rider_name" text="Вершник на павуці (ґоблін)" />
+    <string id="aom_gondor_ano_archer_militia_name" text="Стрільці міліції Анорієну" />
+    <string id="aom_gondor_ano_bowman_name" text="Підстрільник Анорієну" />
+    <string id="aom_gondor_ano_footman_name" text="Піхотинець Анорієну" />
+    <string id="aom_gondor_ano_guardsman_name" text="Вартовий Анорієну" />
+    <string id="aom_gondor_ano_militia_name" text="Міліція Анорієну" />
+    <string id="aom_gondor_ano_mt_cavalry_name" text="Кіннота Анорієну" />
+    <string id="aom_gondor_ano_mt_knight_name" text="Лицар Анорієну" />
+    <string id="aom_gondor_ano_skirmisher_name" text="Розвідник Анорієну" />
+    <string id="aom_gondor_brv_archer_name" text="Лучник Долини Чорного Коріння" />
+    <string id="aom_gondor_brv_bowman_name" text="Підстрільник Долини Чорного Коріння" />
+    <string id="aom_gondor_brv_scout_name" text="Розвідник Долини Чорного Коріння" />
+    <string id="aom_gondor_brv_shadowbow_name" text="Тіньовий лучник Долини Чорного Коріння" />
+    <string id="aom_gondor_da_footman_name" text="Піхотинець Дол Амрот" />
+    <string id="aom_gondor_da_knight_name" text="Лицар Дол Амрот" />
+    <string id="aom_gondor_da_squire_name" text="Сквайр Дол Амрот" />
+    <string id="aom_gondor_da_swan_knight_name" text="Лицар Лебедя" />
+    <string id="aom_gondor_ith_longbowman_name" text="[Ґондор] Лучник варти Ітіль" />
+    <string id="aom_gondor_ith_sergeant_name" text="[Ґондор] Сержант варти Ітіль" />
+    <string id="aom_gondor_ith_watcher_name" text="[Ґондор] Вартовий варти Ітіль" />
+    <string id="aom_gondor_ithilien_ranger_name" text="[Ґондор] Слідопит Ітілену" />
+    <string id="aom_gondor_lam_footman_name" text="[Ґондор] Лямедонський піхотинець" />
+    <string id="aom_gondor_lam_hill_warden_name" text="[Ґондор] Лямедонський вартовий пагорбів" />
+    <string id="aom_gondor_lam_swordman_name" text="[Ґондор] Лямедонський мечник" />
+    <string id="aom_gondor_lam_vet_swordman_name" text="[Ґондор] Ветераний лямедонський мечник" />
+    <string id="aom_gondor_loss_axebearer_name" text="Сокироносець Лоссарнаха" />
+    <string id="aom_gondor_loss_noble_captain_name" text="Високий охоронець сокир Лоссарнаха" />
+    <string id="aom_gondor_loss_vet_axe_thrower_name" text="Ветеран-метальник сокир Лоссарнаха" />
+    <string id="aom_gondor_loss_woodsman_name" text="Лісник Лоссарнаха" />
+    <string id="aom_gondor_militia_spearman_name" text="Міліціонер-списник Ґондору" />
+    <string id="aom_gondor_militia_veteran_spearman_name" text="Ветеран-міліціонер-списник Ґондору" />
+    <string id="aom_gondor_mt_fountain_guard_name" text="Вартовий фонтану Ґондору" />
+    <string id="aom_gondor_mt_longbowman_name" text="Довголучник варти Цитаделі Ґондору" />
+    <string id="aom_gondor_mt_sergeant_name" text="Сержант варти Цитаделі Ґондору" />
+    <string id="aom_gondor_mt_trainee_name" text="Учень варти Цитаделі Ґондору" />
+    <string id="aom_gondor_osg_archer_name" text="Лучник Осґіліату Ґондору" />
+    <string id="aom_gondor_osg_dome_guard_name" text="Охоронець куполу Осґіліату Ґондору" />
+    <string id="aom_gondor_osg_infantry_name" text="Піхотинець Осґіліату Ґондору" />
+    <string id="aom_gondor_osg_veteran_name" text="Ветеран Осґіліату Ґондору" />
+    <string id="aom_gondor_pel_anchor_guard_name" text="Охоронець якоря Пеларґіру Ґондору" />
+    <string id="aom_gondor_pel_infantry_name" text="Піхотинець Пеларґіру Ґондору" />
+    <string id="aom_gondor_pel_skirmisher_name" text="Ґондорські шукачі з Пеларґіру" />
+    <string id="aom_gondor_pel_veteran_name" text="Ґондорський ветеран з Пеларґіру" />
+    <string id="aom_gondor_pg_archer_name" text="Ґондорський лучник Піннат Ґелін" />
+    <string id="aom_gondor_pg_cavalry_name" text="Ґондорський вершник легкої кавалерії Піннат Ґелін" />
+    <string id="aom_gondor_pg_spearman_name" text="Ґондорський списоносець Піннат Ґелін" />
+    <string id="aom_gondor_pg_spearwarden_name" text="Ґондорський охоронець списів Піннат Ґелін" />
+    <string id="aom_gondor_ser_phalanx_name" text="Фаланга Серелонду" />
+    <string id="aom_gondor_ser_pikeman_name" text="Півносець Серелонду" />
+    <string id="aom_gondor_ser_pikewarden_name" text="Вартовий пік Серелонду" />
+    <string id="aom_gondor_ser_veteran_name" text="Ґондорський ветеран Серелонду" />
+    <string id="aom_gondor_tol_arbalest_name" text="Арбалет Толфаласа" />
+    <string id="aom_gondor_tol_crossbowman_name" text="Стрілець з арбалета Толфаласа" />
+    <string id="aom_gondor_tol_sharpshooter_name" text="Влучний стрілець Толфаласа" />
+    <string id="aom_gondor_tol_vet_crossbowman_name" text="Ґондорський ветеран-стрілець з арбалета Толфаласа" />
+    <string id="aom_gundabad_archer_name" text="Лучник Ґундабаду" />
+    <string id="aom_gundabad_berserker_name" text="Блідий урук-руйнівник кісток з Ґундабаду" />
+    <string id="aom_gundabad_brute_name" text="Блідий урук-руйнівник з Ґундабаду" />
+    <string id="aom_gundabad_grunt_name" text="Ґундабад. Блідий бійців-орук" />
+    <string id="aom_gundabad_guard_name" text="Ґундабад. Блідий пронизувач-орук" />
+    <string id="aom_gundabad_hunter_name" text="Ґундабад. Мисливець" />
+    <string id="aom_gundabad_snaga_name" text="Ґундабад. Блідий воїн-орук" />
+    <string id="aom_gundabad_warg_tamer_name" text="Ґундабад. Вершник на вовку-оруку" />
+    <string id="aom_harad_militia_archer_name" text="[Харван] Охоронці лучники" />
+    <string id="aom_harad_militia_spearman_name" text="[Харван] Охоронці списники" />
+    <string id="aom_harad_militia_vet_arch_name" text="[Харван] Ветерани-лучники охорони" />
+    <string id="aom_harad_militia_vet_spear_name" text="[Харван] Ветерани-списники охорони" />
+    <string id="aom_harad_pz_camel_rider_name" text="[Харван] Вершники Пезарсана" />
+    <string id="aom_harad_reg_bowman_name" text="[Гараван] Південний стрілець" />
+    <string id="aom_harad_reg_levy_name" text="[Гараван] Ополченець півдня" />
+    <string id="aom_harad_reg_militia_name" text="[Гараван] Міліція півдня" />
+    <string id="aom_harad_reg_warrior_name" text="[Гараван] Воїн півдня" />
+    <string id="aom_harad_serp_archer_name" text="[Гараван] Стрілець Змії" />
+    <string id="aom_harad_serp_footman_name" text="[Гараван] Піхотинець Змії" />
+    <string id="aom_harad_serp_guard_name" text="[Гараван] Варта Змії" />
+    <string id="aom_harad_serp_lancer_name" text="[Гараван] Лансьєр Змії" />
+    <string id="aom_hill_troll_name" text="Пагорбовий троль Мордору" />
+    <string id="aom_imladris_archer_name" text="Рівендільський лучник Імладрісу" />
+    <string id="aom_imladris_blademaster_name" text="Рівендільський мечник Імладрісу" />
+    <string id="aom_imladris_bowman_name" text="Рівендільський лучник Імладрісу" />
+    <string id="aom_imladris_infantry_name" text="Рівендільська піхота Імладрісу" />
+    <string id="aom_imladris_marksman_name" text="Рівендільський стрілець Імладрісу" />
+    <string id="aom_imladris_recruit_name" text="Рівендільський рекрут Імладрісу" />
+    <string id="aom_imladris_spearman_name" text="Рівендільський списник Імладрісу" />
+    <string id="aom_imladris_swordguard_name" text="Рівендільський мечоносець Імладрісу" />
+    <string id="aom_ironpass_ram_rider_name" text="Вершник на Ремах з Залізної Брами" />
+    <string id="aom_isen_mil_arch_name" text="Лучник Ополчення Ізенґарду" />
+    <string id="aom_isen_mil_spear_name" text="Списоносець Ополчення Ізенґарду" />
+    <string id="aom_kharaghul_horse_archer_name" text="[Рун] Вершник-лучник Харагула" />
+    <string id="aom_mirkwood_borderwardens_name" text="Вартовий кордону Сильванів [Морок-ліс]" />
+    <string id="aom_mirkwood_recruit_name" text="[Морок-ліс] Сильванська подать" />
+    <string id="aom_mirkwood_rochenlas_name" text="[Морок-ліс] Морок-ліські Рохенласи" />
+    <string id="aom_mirkwood_sentinels_name" text="[Морок-ліс] Сильванські вартові" />
+    <string id="aom_mirkwood_thingolheir_name" text="[Морок-ліс] Нащадки Тінґола" />
+    <string id="aom_mk_militia_archer" text="[Морок-ліс] Ополченський лучник" />
+    <string id="aom_mk_militia_spear" text="[Морок-ліс] Ополченський списоносець" />
+    <string id="aom_mk_militia_vet_archer" text="[Морок-ліс] Ветераний ополченський лучник" />
+    <string id="aom_mk_militia_vet_spear" text="[Морок-ліс] Ветераний ополченський списоносець" />
+    <string id="aom_morannon_spearman_name" text="Списоносець Мораннону" />
+    <string id="aom_mordor_num_knight_name" text="Чорний нуменореєць-лицар з Мордору" />
+    <string id="aom_mordor_num_temple_guard_name" text="Охоронець храму чорних нуменорців" />
+    <string id="aom_mordor_orc_fighter_name" text="Боєць-орк з Мордору" />
+    <string id="aom_mordor_orc_hunter_name" text="Мисливець-орк з Мордору" />
+    <string id="aom_mordor_orc_impaler_name" text="Колючник-орк з Мордору" />
+    <string id="aom_mordor_orc_scout_name" text="Розвідник-орк з Мордору" />
+    <string id="aom_mordor_orc_warrior_name" text="Воїн-орк з Мордору" />
+    <string id="aom_mordor_uruk_baraddurguard_name" text="Охоронець Барад-дуру чорних уруків з Мордору" />
+    <string id="aom_mordor_uruk_crossbow_name" text="Арбалетчик чорних уруків з Мордору" />
+    <string id="aom_mordor_uruk_warrior_name" text="Воїн чорних уруків з Мордору" />
+    <string id="aom_mordor_warg_raider_name" text="Нападник на варгів Нурна (Мордор)" />
+    <string id="aom_noldorin_lancer_name" text="Лансмен нолдорський (Рівенділ)" />
+    <string id="aom_orc_warg_enforcer_name" text="Орк-вершник на вовку з Ізенгарду, примусник" />
+    <string id="aom_rhun_mil_arch_name" text="Ополченець Руну — лучник" />
+    <string id="aom_rhun_mil_spear_name" text="Ополченець Руну — списоносець" />
+    <string id="aom_rhun_mil_vspear_name" text="Ветеран ополчення Руну — списоносець" />
+    <string id="aom_rivendell_knight_golden_flower_name" text="Меґіл Маленлот з Рівенділу" />
+    <string id="aom_rohan_eastemnet_eorlingas_lancer_name" text="Східний Емнет, воїн-ланцюрник з роду Еорлінгів [Рохан]" />
+    <string id="aom_rohan_eastfold_bowman_name" text="Стрілець зі Східної Пагорбівщини [Рохан]" />
+    <string id="aom_rohan_eastfold_recruit_name" text="Вільний мешканець Східної Пагорбівщини [Рохан]" />
+    <string id="aom_rohan_eastfold_skirmisher_name" text="Стрілець-лучник зі Східної Пагорбівщини [Рохан]" />
+    <string id="aom_rohan_edoras_golden_hall_eorlingas_rider_name" text="Лицар короля [Рохан]" />
+    <string id="aom_rohan_edoras_golden_hall_rider_name" text="Вершник короля Рохану" />
+    <string id="aom_rohan_edoras_golden_hall_supreme_rider_name" text="Вершники Рохану" />
+    <string id="aom_rohan_westemnet_recruit_name" text="[Рохан] Рекрут Західного Емнету" />
+    <string id="aom_rohan_westemnet_rider_name" text="[Рохан] Вершник Західного Емнету" />
+    <string id="aom_rohan_westemnet_veteran_rider_name" text="[Рохан] Вершник Західного Емнету" />
+    <string id="aom_rohan_westfold_axeman_name" text="[Рохан] Мешканці Західної Марки" />
+    <string id="aom_rohan_westfold_militiaman_name" text="[Рохан] Ополченець Західної Марки" />
+    <string id="aom_rohan_westfold_recruit_name" text="[Рохан] Рекрут Західної Марки" />
+    <string id="aom_rohan_westfold_spearman_name" text="[Рохан] Списник Західної Марки" />
+    <string id="aom_rohan_wold_veteran_horse_archer_name" text="Ветеран-вершник з Поля Рохану" />
+    <string id="aom_rv_militia_archer" text="[Рівенділ] Ополченець-лучник" />
+    <string id="aom_umbar_elite_name" text="[Умбар] Найманець Адунaйму" />
+    <string id="aom_umbar_elite_root0000_name" text="[Умбар] Королівська гвардія Нару н'Ару" />
+    <string id="aom_umbar_elite_root0001_name" text="[Умбар] Королівські лицарі Нару н'Ару" />
+    <string id="aom_umbar_elite_root00_name" text="[Умбар] Піхотинці Розадaну" />
+    <string id="aom_umbar_elite_root01_name" text="[Умбар] Алебардисти Розадaну" />
+    <string id="aom_umbar_elite_root0_name" text="[Умбар] Піхотинці Адунaйму" />
+    <string id="aom_umbar_elite_root101_name" text="[Умбар] Слідопити Береутіель" />
+    <string id="aom_umbar_elite_root10_name" text="[Умбар] Лучники Розадaну" />
+    <string id="aom_umbar_elite_root1_name" text="[Умбар] Лучники Адунaйму" />
+    <string id="aom_urukhai_arbalest_name" text="[Ізенґард] Урук-хай арбалетник" />
+    <string id="aom_urukhai_berserker_name" text="[Ізенґард] Урук-хай берсерк" />
+    <string id="aom_urukhai_crossbowman_name" text="[Ізенґард] Урук-хай арканометальник" />
+    <string id="aom_urukhai_fighter_name" text="[Ізенґард] Урук-хай воїн" />
+    <string id="aom_urukhai_infantry_name" text="[Ізенґард] Урук-хай піхотинець" />
+    <string id="aom_urukhai_pikeman_name" text="урук-хаї Пікінер" />
+    <string id="aom_urukhai_skirmisher_name" text="урук-хаї Стрілець" />
+    <string id="aom_urukhai_spearman_name" text="урук-хаї Списник" />
+    <string id="aom_urukhai_swordman_name" text="урук-хаї Мечник" />
+    <string id="aom_urukhai_veterancrossbowman_name" text="урук-хаї Ветерани з Арбалетом" />
+    <string id="aom_urukhai_veteraninfantry_name" text="Чемпіони Білої Руки" />
+    <string id="aom_urukhai_veteranpikeman_name" text="урук-хаї Ветерани з Пікою" />
+    <string id="aom_urukhai_veteranspearman_name" text="урук-хаї Ветерани зі Списом" />
+    <string id="aom_urukhai_warrior_name" text="урук-хаї Воїн" />
+    <string id="harad_elephant_rider_name" text="[Агарад] Вершник слона" />
+    <string id="harad_mumakil_rider_name" text="[Агарад] Вершник мамукіла" />
+  </strings>
+</base>

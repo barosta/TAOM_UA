@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="realms_clan_telcontar" text="Дім Тельконтарів." />
+    <string id="realms_clan_telcontar_short" text="Тельконтари." />
+    <string id="realms_coronation_button" text="Хай живе король!" />
+    <string id="realms_coronation_heading" text="Повернення короля." />
+    <string id="realms_coronation_text" text="Перед брамою Мінас-Тіріт намісник Ґондору пропонує білий жезл своєї посади, а король повертає його йому. Тоді стародавню корону королів надягають на голову {HERO}.{newline}Після довгих років спадкоємець Ісільдура сідає на трон Ґондору, і клан {CLAN} править державою з {SEAT}." />
+    <string id="realms_duchy_aldmyrr" text="Алдимрір." />
+    <string id="realms_duchy_amex_kannu" text="Амех Канну." />
+    <string id="realms_duchy_anbarul" text="Анбарул." />
+    <string id="realms_duchy_anfalas" text="Анфалас." />
+    <string id="realms_duchy_anorien" text="Анорієн" />
+    <string id="realms_duchy_ansharan" text="Аншаран." />
+    <string id="realms_duchy_aradhrynd" text="Арадрінд." />
+    <string id="realms_duchy_arshalag" text="Аршалаґ." />
+    <string id="realms_duchy_balcoth" text="Балькот" />
+    <string id="realms_duchy_belfalas" text="Бельфалас" />
+    <string id="realms_duchy_bleakmere" text="Похмуре Озеро" />
+    <string id="realms_duchy_breelands" text="Пригір'я" />
+    <string id="realms_duchy_brownlands" text="Коричневі Землі" />
+    <string id="realms_duchy_buzra_dum" text="Бузрâ-дûм" />
+    <string id="realms_duchy_caradhras" text="Карадрас" />
+    <string id="realms_duchy_chajapun" text="Чаяпун" />
+    <string id="realms_duchy_chelkar" text="Челкар" />
+    <string id="realms_duchy_coresching" text="Корешчинг" />
+    <string id="realms_duchy_dalelands" text="Дейлські землі" />
+    <string id="realms_duchy_darsalan" text="Дâрсáлан" />
+    <string id="realms_duchy_dathabha" text="Дâтхаба" />
+    <string id="realms_duchy_dol_guldur" text="Дол-Ґулдур" />
+    <string id="realms_duchy_donfahan" text="Дôнфахан" />
+    <string id="realms_duchy_dragon_wrath" text="Гнів Дракона" />
+    <string id="realms_duchy_drownholt" text="Затоплене Болото" />
+    <string id="realms_duchy_drunin" text="Друнін" />
+    <string id="realms_duchy_dunfearan" text="Дуньферан" />
+    <string id="realms_duchy_dunlandfells" text="Пагорби Дунланду" />
+    <string id="realms_duchy_eastemnet" text="Східний Марк" />
+    <string id="realms_duchy_eastern_trollshaws" text="Східні Трольські Ліси" />
+    <string id="realms_duchy_eastfold" text="Східна Країна" />
+    <string id="realms_duchy_emyn_i_firith" text="Емін-і-Фіріт" />
+    <string id="realms_duchy_entwash_vale" text="Долина Ентвашу" />
+    <string id="realms_duchy_erebor" text="Еребор" />
+    <string id="realms_duchy_evendim" text="Евендім" />
+    <string id="realms_duchy_faerdor" text="Фаердор" />
+    <string id="realms_duchy_falyagash" text="Фâлягаш" />
+    <string id="realms_duchy_fanuidhol" text="Фануїдхол" />
+    <string id="realms_duchy_far_rhun" text="Далекий Рун" />
+    <string id="realms_duchy_forlindon" text="Форліндон" />
+    <string id="realms_duchy_gap_of_khand" text="Ущелина Ханду" />
+    <string id="realms_duchy_girithlin" text="Гірітлін" />
+    <string id="realms_duchy_glaudhol" text="Ґлаудхол" />
+    <string id="realms_duchy_goblin_town" text="Місто Ґоблінів" />
+    <string id="realms_duchy_gorgoroth" text="Ґоргарот" />
+    <string id="realms_duchy_gorogrod" text="Горогород" />
+    <string id="realms_duchy_gramavuld" text="Грамавулд" />
+    <string id="realms_duchy_gramberg" text="Ґрамберг" />
+    <string id="realms_duchy_gundalok" text="Гундолок" />
+    <string id="realms_duchy_harlindon" text="Гарліндон" />
+    <string id="realms_duchy_harondor" text="Гарондор" />
+    <string id="realms_duchy_haruzan" text="Харузан" />
+    <string id="realms_duchy_hearthlands" text="Серцевинні Землі" />
+    <string id="realms_duchy_herimundi" text="Герімунді" />
+    <string id="realms_duchy_imladris" text="Імладріс" />
+    <string id="realms_duchy_iron_gap" text="Залізний Прохід" />
+    <string id="realms_duchy_iron_hills" text="Залізні Пагорби" />
+    <string id="realms_duchy_ithilien" text="Ітілієн" />
+    <string id="realms_duchy_jelut" text="Єлут" />
+    <string id="realms_duchy_kanelemas" text="Канелемас" />
+    <string id="realms_duchy_ketex_ul" text="Кетех Ул" />
+    <string id="realms_duchy_khand_amu" text="Ханд-Аму" />
+    <string id="realms_duchy_khand_khuvesra" text="Ханд-Хуве́сра" />
+    <string id="realms_duchy_khigan" text="Хіган" />
+    <string id="realms_duchy_khur_khand" text="Хур-ханд" />
+    <string id="realms_duchy_kingstead" text="Кінгстед" />
+    <string id="realms_duchy_koanoz" text="Коаноз" />
+    <string id="realms_duchy_lamedon" text="Ламедон" />
+    <string id="realms_duchy_langfells" text="Лангфеллс" />
+    <string id="realms_duchy_lebennin" text="Лебеннін" />
+    <string id="realms_duchy_lithlad" text="Літлад" />
+    <string id="realms_duchy_lone_lands" text="Дикі Землі" />
+    <string id="realms_duchy_lorien" text="Лорієн" />
+    <string id="realms_duchy_lossarnach" text="Лоссарнач" />
+    <string id="realms_duchy_marsant" text="Марсант" />
+    <string id="realms_duchy_minhiriath" text="Мінгіріат" />
+    <string id="realms_duchy_mithelad" text="Мітелад" />
+    <string id="realms_duchy_mithlond" text="Мітлонд" />
+    <string id="realms_duchy_morgul_vale" text="Долина Моргулу" />
+    <string id="realms_duchy_nakar" text="Накар" />
+    <string id="realms_duchy_nan_angmar" text="Нан Ангмар" />
+    <string id="realms_duchy_nan_curunir" text="Нан Курунір" />
+    <string id="realms_duchy_nogrod" text="Ноґрод" />
+    <string id="realms_duchy_northdowns" text="Південні Пагорби" />
+    <string id="realms_duchy_nurn" text="Нурн" />
+    <string id="realms_duchy_nykkea" text="Никкеа" />
+    <string id="realms_duchy_parth_celebrant" text="Парт Селебрант" />
+    <string id="realms_duchy_pezarsan" text="Пезарсан" />
+    <string id="realms_duchy_pinnath_gelin" text="Піннат Ґелін" />
+    <string id="realms_duchy_sairthiuda" text="Саїртіуда" />
+    <string id="realms_duchy_seregost" text="Серегост" />
+    <string id="realms_duchy_shire" text="Шир" />
+    <string id="realms_duchy_starlurtsa" text="Старлуртса" />
+    <string id="realms_duchy_sunnarinna" text="Суннарінна" />
+    <string id="realms_duchy_szreliviod" text="Сзрелівод" />
+    <string id="realms_duchy_tal_bruinen" text="Тал Бруїнен" />
+    <string id="realms_duchy_taur_nu_fuin" text="Таур-ну-Фуїн" />
+    <string id="realms_duchy_the_wold" text="Світлий Ліс" />
+    <string id="realms_duchy_trollshaws" text="Троллшавс" />
+    <string id="realms_duchy_tubultarna" text="Тубультарна" />
+    <string id="realms_duchy_uda_khand" text="Уда-Кханд" />
+    <string id="realms_duchy_udun" text="Удун" />
+    <string id="realms_duchy_umbar_baharbel" text="Умбар Бахарбель" />
+    <string id="realms_duchy_vargfell" text="Варґфелл" />
+    <string id="realms_duchy_vestvineland" text="Вествінеленд" />
+    <string id="realms_duchy_vidufells" text="Відуфеллс" />
+    <string id="realms_duchy_west_bight" text="Західна Затока" />
+    <string id="realms_duchy_west_nan_amlug" text="Нам Амуг, Захід" />
+    <string id="realms_duchy_westemnet" text="Вестемнет" />
+    <string id="realms_duchy_westfold" text="Західний Край" />
+    <string id="realms_duchy_zirakzigil" text="Зіракзігіль" />
+    <string id="realms_holder_count_harad" text="Тарб {NAME}" />
+    <string id="realms_holder_countess_harad" text="Та́рбах {NAME}" />
+    <string id="realms_holder_duchess_harad" text="Авто́рбах {NAME}" />
+    <string id="realms_holder_duke_harad" text="Аутарб {NAME}" />
+    <string id="realms_holder_high_king" text="Високий король {NAME}" />
+    <string id="realms_holder_high_king_harad" text="Чак Таскрал {NAME}" />
+    <string id="realms_holder_high_queen" text="Висока королева {NAME}" />
+    <string id="realms_holder_high_queen_harad" text="Чак Таскралах {NAME}" />
+    <string id="realms_holder_king" text="Король {NAME}" />
+    <string id="realms_holder_king_elf" text="Аран {NAME}" />
+    <string id="realms_holder_king_harad" text="Таскрал {NAME}" />
+    <string id="realms_holder_lady" text="Пані {NAME}" />
+    <string id="realms_holder_lady_elf" text="Гіріл {NAME}" />
+    <string id="realms_holder_lord" text="Володарю {NAME}" />
+    <string id="realms_holder_lord_dwarf" text="Узбад {NAME}" />
+    <string id="realms_holder_lord_elf" text="Гір {NAME}" />
+    <string id="realms_holder_marshal" text="Маршал {NAME}" />
+    <string id="realms_holder_prince" text="Князь {NAME}" />
+    <string id="realms_holder_princess" text="Княгиня {NAME}" />
+    <string id="realms_holder_queen" text="Королева {NAME}" />
+    <string id="realms_holder_queen_elf" text="Берет {NAME}" />
+    <string id="realms_holder_queen_harad" text="Таскралах {NAME}" />
+    <string id="realms_holder_steward" text="Управитель {NAME}" />
+    <string id="realms_of_barad_dur" text="Барад-дур" />
+    <string id="realms_of_gondor" text="Ґондор" />
+    <string id="realms_of_the_mark" text="Марка" />
+    <string id="realms_office_lieutenant" text="Ле́йтенант Бара́д-дуру" />
+    <string id="realms_office_marshal_1" text="Перший Маршал Марки" />
+    <string id="realms_office_marshal_2" text="Другий Маршал Марки" />
+    <string id="realms_office_marshal_3" text="Третій Маршал Марки" />
+    <string id="realms_office_steward_gondor" text="Намісник Ґондору" />
+    <string id="realms_prefix_dol_amroth" text="Князівство {NAME}" />
+    <string id="realms_prefix_ered_luin" text="Садиба Еред-Луїн" />
+    <string id="realms_prefix_gabilgathol" text="Садиба Габілгатолу" />
+    <string id="realms_prefix_gondor_fief" text="Феод {NAME}" />
+    <string id="realms_prefix_harwan" text="Таскралан з Гарвана" />
+    <string id="realms_prefix_reunited" text="Відновлене Королівство" />
+    <string id="realms_rank_barony" text="Баронія {NAME}" />
+    <string id="realms_rank_barony_dwarf" text="Шахта {NAME}" />
+    <string id="realms_rank_county" text="Графство {NAME}" />
+    <string id="realms_rank_county_elf" text="Прихисток {NAME}" />
+    <string id="realms_rank_county_harad" text="Тарба {NAME}" />
+    <string id="realms_rank_county_orc" text="Фортеця {NAME}" />
+    <string id="realms_rank_duchy" text="Герцогство {NAME}" />
+    <string id="realms_rank_duchy_dwarf" text="Утримання {NAME}" />
+    <string id="realms_rank_duchy_elf" text="Прихисток {NAME}" />
+    <string id="realms_rank_duchy_harad" text="Аутара {NAME}" />
+    <string id="realms_rank_duchy_orc" text="Володарство {NAME}" />
+    <string id="realms_rank_empire" text="Високе королівство {NAME}" />
+    <string id="realms_rank_empire_dwarf" text="Королівство {NAME}" />
+    <string id="realms_rank_kingdom" text="Королівство {NAME}" />
+    <string id="realms_rank_kingdom_dwarf" text="Садиба {NAME}" />
+    <string id="realms_rank_kingdom_elf" text="Володіння {NAME}" />
+    <string id="realms_rank_kingdom_harad" text="Ташкралан {NAME}" />
+    <string id="realms_rank_kingdom_orc" text="Домінування {NAME}" />
+    <string id="realms_rank_lordship" text="Лордство {NAME}" />
+    <string id="realms_rank_union" text="Відновлене Королівство {NAME}" />
+    <string id="realms_rank_union_dwarf" text="Високе королівство {NAME}" />
+    <string id="realms_realm_greenwood" text="Зелений Ліс" />
+    <string id="realms_realm_misty_mountains" text="Імлисті гори" />
+    <string id="realms_realm_reunited" text="Відновлене Королівство" />
+    <string id="realms_title_arnor" text="Арнор" />
+    <string id="realms_title_durins_folk" text="Народ Дуріна" />
+    <string id="realms_title_eredluin" text="Еред-Луїн" />
+    <string id="realms_title_greenwood" text="Зелений Ліс" />
+    <string id="realms_title_haradwaith" text="Гарадвайт" />
+    <string id="realms_title_khazad_dum" text="Хазад-дум" />
+    <string id="realms_title_misty_mountains" text="Імлисті гори" />
+    <string id="realms_title_reunited" text="Ґондор і Арнор" />
+    <string id="realms_title_rhovanion" text="Рованіон" />
+  </strings>
+</base>

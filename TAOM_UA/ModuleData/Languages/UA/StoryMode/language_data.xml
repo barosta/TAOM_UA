@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Українська" name="Українська" supported_iso="ua,ukr,ua-ua" subtitle_extension="ua" under_development="false">
+  <LanguageFile xml_path="UA/StoryMode/std_module_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/StoryMode/std_story_mode_characters_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/StoryMode/std_story_mode_items_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/StoryMode/std_StoryMode_GauntletUI_ukr.xml" />
+  <LanguageFile xml_path="UA/StoryMode/std_StoryMode_ukr.xml" />
+  <LanguageFile xml_path="UA/StoryMode/std_StoryMode_View_ukr.xml" />
+</LanguageData>

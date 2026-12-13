@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_clan_abanissa_1_name" text="Дім Факшарану" />
+    <string id="aom_clan_abanissa_2_name" text="Дім Хошедарми" />
+    <string id="aom_clan_abanissa_3_name" text="Дім Васнараду" />
+    <string id="aom_clan_abanissa_4_name" text="Дім Горазехану" />
+    <string id="aom_clan_abanissa_5_name" text="Дім Азадафрозану" />
+    <string id="aom_clan_abanissa_6_name" text="Дім Артакшасану" />
+    <string id="aom_clan_abanissa_7_name" text="Дім Ардачарану" />
+    <string id="aom_clan_abanissa_8_name" text="Дім Тірдахани" />
+    <string id="aom_clan_anduinvale_1_name" text="Беорнінг" />
+    <string id="aom_clan_anduinvale_2_name" text="Мелбурґі" />
+    <string id="aom_clan_anduinvale_3_name" text="Саїртіуда" />
+    <string id="aom_clan_anduinvale_4_name" text="Герімунді" />
+    <string id="aom_clan_angaladh_1_name" text="Вальданінг" />
+    <string id="aom_clan_angaladh_2_name" text="Мероагінг" />
+    <string id="aom_clan_angaladh_3_name" text="Фадірінг" />
+    <string id="aom_clan_arthedain_1_name" text="Ісілдуріоні" />
+    <string id="aom_clan_arthedain_2_name" text="Тарманос" />
+    <string id="aom_clan_arthedain_3_name" text="Ломеар" />
+    <string id="aom_clan_arthedain_4_name" text="Ородот" />
+    <string id="aom_clan_arthedain_5_name" text="Нойрінін" />
+    <string id="aom_clan_bluecraig_1_name" text="Військовий загін Блакитних Скель" />
+    <string id="aom_clan_bluecraig_2_name" text="Породження скель" />
+    <string id="aom_clan_bluecraig_3_name" text="Засідателі Луни" />
+    <string id="aom_clan_bluecraig_4_name" text="Нападники Еред-Луїну" />
+    <string id="aom_clan_bluecraig_5_name" text="Плем'я Міркістону" />
+    <string id="aom_clan_cardolan_1_name" text="Каладір" />
+    <string id="aom_clan_cardolan_2_name" text="Ґунноріонат" />
+    <string id="aom_clan_cardolan_3_name" text="Ерутімарі" />
+    <string id="aom_clan_cardolan_4_name" text="Емераякіл" />
+    <string id="aom_clan_dolguldur_10_name" text="Друзґул" />
+    <string id="aom_clan_dolguldur_11_name" text="Врукмоґ" />
+    <string id="aom_clan_dolguldur_12_name" text="Глакурз" />
+    <string id="aom_clan_dolguldur_13_name" text="Трозбуз" />
+    <string id="aom_clan_dolguldur_14_name" text="Ргазґор" />
+    <string id="aom_clan_dolguldur_15_name" text="Узґул" />
+    <string id="aom_clan_dolguldur_1_name" text="Гіондрус" />
+    <string id="aom_clan_dolguldur_2_name" text="Ґурзрак" />
+    <string id="aom_clan_dolguldur_3_name" text="Мауґдур" />
+    <string id="aom_clan_dolguldur_4_name" text="Дурзан" />
+    <string id="aom_clan_dolguldur_5_name" text="Кразґот" />
+    <string id="aom_clan_dolguldur_6_name" text="Зурбак" />
+    <string id="aom_clan_dolguldur_7_name" text="Ґашруз" />
+    <string id="aom_clan_dolguldur_8_name" text="Морбгак" />
+    <string id="aom_clan_dolguldur_9_name" text="Скулґат" />
+    <string id="aom_clan_dorwinion_1_name" text="Колдана" />
+    <string id="aom_clan_dorwinion_2_name" text="Вієрлінг" />
+    <string id="aom_clan_dorwinion_3_name" text="Монтеґіан" />
+    <string id="aom_clan_dorwinion_4_name" text="Раудбарад" />
+    <string id="aom_clan_empire_south_10_name" text="Аркі" />
+    <string id="aom_clan_empire_south_11_name" text="Іхон" />
+    <string id="aom_clan_empire_south_12_name" text="Ахет" />
+    <string id="aom_clan_empire_south_13_name" text="Зарунік" />
+    <string id="aom_clan_empire_south_14_name" text="Уґрахур" />
+    <string id="aom_clan_empire_south_15_name" text="Бруґаш" />
+    <string id="aom_clan_empire_west_10_name" text="Дім Гіартуліоната" />
+    <string id="aom_clan_empire_west_11_name" text="Дім Каладіоната" />
+    <string id="aom_clan_empire_west_12_name" text="Дім Гарвіріоната" />
+    <string id="aom_clan_empire_west_13_name" text="Дім Гіліоната" />
+    <string id="aom_clan_empire_west_14_name" text="Дім Бараніоната" />
+    <string id="aom_clan_erebor_1_name" text="Біт Дурін" />
+    <string id="aom_clan_erebor_2_name" text="Біт Лоні" />
+    <string id="aom_clan_erebor_3_name" text="Біт Рар" />
+    <string id="aom_clan_erebor_4_name" text="Біт Ґрор" />
+    <string id="aom_clan_erebor_5_name" text="Біт Ґорлі" />
+    <string id="aom_clan_erebor_6_name" text="Біт Рорі" />
+    <string id="aom_clan_erebor_7_name" text="Біт Норін" />
+    <string id="aom_clan_eredluin_1_name" text="Дім Делінгура" />
+    <string id="aom_clan_eredluin_2_name" text="Дім Дваліна" />
+    <string id="aom_clan_eredluin_3_name" text="Дім Урі" />
+    <string id="aom_clan_eredluin_4_name" text="Дім Елдрана" />
+    <string id="aom_clan_goblin_1_name" text="Скрітак" />
+    <string id="aom_clan_goblin_2_name" text="Яґул" />
+    <string id="aom_clan_goblin_3_name" text="Ґоркіл" />
+    <string id="aom_clan_goblin_4_name" text="Воїнство Снаґа" />
+    <string id="aom_clan_goblin_5_name" text="Муґрат" />
+    <string id="aom_clan_gundabad_10_name" text="Трокмав" />
+    <string id="aom_clan_gundabad_1_name" text="Ашмоґ" />
+    <string id="aom_clan_gundabad_2_name" text="Ґундрук" />
+    <string id="aom_clan_gundabad_3_name" text="Зарбаґ" />
+    <string id="aom_clan_gundabad_4_name" text="Морзуґ" />
+    <string id="aom_clan_gundabad_5_name" text="Круґаш" />
+    <string id="aom_clan_gundabad_6_name" text="Ґрішук" />
+    <string id="aom_clan_gundabad_7_name" text="Луґдуш" />
+    <string id="aom_clan_gundabad_8_name" text="Маукрім" />
+    <string id="aom_clan_gundabad_9_name" text="Скарзаґ" />
+    <string id="aom_clan_isengard_10_name" text="Варта Попелу" />
+    <string id="aom_clan_isengard_11_name" text="Руйнівники Каменю" />
+    <string id="aom_clan_isengard_1_name" text="Біла Рука" />
+    <string id="aom_clan_isengard_2_name" text="Червоний Ешелон" />
+    <string id="aom_clan_isengard_3_name" text="Чорний Ешелон" />
+    <string id="aom_clan_isengard_4_name" text="Страхітлива Паща" />
+    <string id="aom_clan_isengard_5_name" text="Залізний Кулак" />
+    <string id="aom_clan_isengard_6_name" text="Кривава Варта" />
+    <string id="aom_clan_isengard_7_name" text="Пожирачі Тіней" />
+    <string id="aom_clan_isengard_8_name" text="Роздроблювачі Черепів" />
+    <string id="aom_clan_isengard_9_name" text="Військові Пси" />
+    <string id="aom_clan_khuzait_10_name" text="Іллнорія" />
+    <string id="aom_clan_khuzait_11_name" text="Шахаліан" />
+    <string id="aom_clan_khuzait_12_name" text="Гуз" />
+    <string id="aom_clan_khuzait_13_name" text="Адекіґ" />
+    <string id="aom_clan_khuzait_14_name" text="Кілзерон" />
+    <string id="aom_clan_khuzait_15_name" text="Калкіан" />
+    <string id="aom_clan_khuzait_16_name" text="Зоріан" />
+    <string id="aom_clan_khuzait_17_name" text="Мітрунтай" />
+    <string id="aom_clan_khuzait_18_name" text="Вазевіан" />
+    <string id="aom_clan_khuzait_19_name" text="Бозорґаніт" />
+    <string id="aom_clan_lindon_1_name" text="Нос Нове" />
+    <string id="aom_clan_lindon_2_name" text="Нос Артанор" />
+    <string id="aom_clan_lindon_3_name" text="Нос Тавн а Мінас Лосс" />
+    <string id="aom_clan_lindon_4_name" text="Нос Елдаломріл" />
+    <string id="aom_clan_lindon_5_name" text="Нос Ненвенділ" />
+    <string id="aom_clan_lindon_6_name" text="Нос Інґлор" />
+    <string id="aom_clan_lothlorien_1_name" text="Нос Фінарфін" />
+    <string id="aom_clan_lothlorien_2_name" text="Охоронці Наїта" />
+    <string id="aom_clan_lothlorien_3_name" text="Нос Малґалад" />
+    <string id="aom_clan_mirkwood_1_name" text="Нос Ласґален" />
+    <string id="aom_clan_mirkwood_2_name" text="Нос Орофер" />
+    <string id="aom_clan_mirkwood_3_name" text="Нос Тауріон" />
+    <string id="aom_clan_mirkwood_4_name" text="Нос Галенгрім" />
+    <string id="aom_clan_mirkwood_5_name" text="Нос Аленве" />
+    <string id="aom_clan_mirkwood_6_name" text="Нос Іміньє" />
+    <string id="aom_clan_mistymountainorcs_10_name" text="Луґбурз" />
+    <string id="aom_clan_mistymountainorcs_11_name" text="Гракдур" />
+    <string id="aom_clan_mistymountainorcs_12_name" text="Узґнаш" />
+    <string id="aom_clan_mistymountainorcs_13_name" text="Вракмав" />
+    <string id="aom_clan_mistymountainorcs_14_name" text="Ґашрім" />
+    <string id="aom_clan_mistymountainorcs_15_name" text="Морзук" />
+    <string id="aom_clan_mistymountainorcs_1_name" text="Бурзґаш" />
+    <string id="aom_clan_mistymountainorcs_2_name" text="Крімпаш" />
+    <string id="aom_clan_mistymountainorcs_3_name" text="Душнах" />
+    <string id="aom_clan_mistymountainorcs_4_name" text="Морґрім" />
+    <string id="aom_clan_mistymountainorcs_5_name" text="Варґрім" />
+    <string id="aom_clan_mistymountainorcs_6_name" text="Ґробурз" />
+    <string id="aom_clan_mistymountainorcs_7_name" text="Скарнак" />
+    <string id="aom_clan_mistymountainorcs_8_name" text="Мауґаш" />
+    <string id="aom_clan_mistymountainorcs_9_name" text="Троґмав" />
+    <string id="aom_clan_rhudaur_1_name" text="Ґаладіонат" />
+    <string id="aom_clan_rhudaur_2_name" text="Гунен" />
+    <string id="aom_clan_rhudaur_3_name" text="Ендріл" />
+    <string id="aom_clan_rivendell_1_name" text="Нос Передель" />
+    <string id="aom_clan_rivendell_2_name" text="Нос Ґлорфіндель" />
+    <string id="aom_clan_rivendell_3_name" text="Елен-Нолмаре" />
+    <string id="aom_clan_shaghana_1_name" text="Езаркія" />
+    <string id="aom_clan_shaghana_2_name" text="Кумара́кніс" />
+    <string id="aom_clan_shaghana_3_name" text="Тайїмака" />
+    <string id="aom_clan_shaghana_4_name" text="Заякнурі" />
+    <string id="aom_clan_shaghana_5_name" text="Селаркес" />
+    <string id="aom_clan_shaghana_6_name" text="Узареш" />
+    <string id="aom_clan_shaghana_7_name" text="Аларанін" />
+    <string id="aom_clan_shaghana_8_name" text="Бануґанд" />
+    <string id="aom_clan_shaghana_9_name" text="Акамес" />
+    <string id="aom_clan_southrhovanion_1_name" text="Токі" />
+    <string id="aom_clan_southrhovanion_2_name" text="Лукрекеа" />
+    <string id="aom_clan_southrhovanion_3_name" text="Ормінг" />
+    <string id="aom_clan_southrhovanion_4_name" text="Ґутму́ндінг" />
+    <string id="aom_clan_sturgia_10_name" text="Фалкес" />
+    <string id="aom_clan_sturgia_11_name" text="Калмар" />
+    <string id="aom_clan_sturgia_12_name" text="Махер" />
+    <string id="aom_clan_sturgia_13_name" text="Форікінг" />
+    <string id="aom_clan_sturgia_14_name" text="Гілл" />
+    <string id="aom_clan_umbar_1_name" text="Дім Касіміріо́ні" />
+    <string id="aom_clan_umbar_2_name" text="Дім Ярджаха" />
+    <string id="aom_clan_umbar_3_name" text="Дім Гешля" />
+    <string id="aom_clan_umbar_4_name" text="Дім Бель Інзу́л" />
+    <string id="aom_clan_umbar_5_name" text="Дім Галахраха" />
+    <string id="aom_clan_umbar_6_name" text="Дім Хатуґа" />
+    <string id="aom_clan_vlandia_12_name" text="Дім Ельфвігінґа" />
+    <string id="aom_clan_vlandia_13_name" text="Дім Целму́ндінг" />
+    <string id="aom_clan_vlandia_14_name" text="Дім Відму́ндінг" />
+    <string id="aom_clan_vlandia_15_name" text="Дім Ордґарінґа" />
+    <string id="aom_clan_vlandia_16_name" text="Дім Гунтельмінґа" />
+    <string id="aom_clan_vlandia_17_name" text="Дім Бреґданінґа" />
+    <string id="aom_clan_vlandia_18_name" text="Дім Де́афрінґас" />
+    <string id="aom_clan_vlandia_19_name" text="Дім Мархада" />
+    <string id="aom_clan_vlandia_20_name" text="Дім Моркарґас" />
+    <string id="aom_clan_vlandia_21_name" text="Дім Галетринґа" />
+    <string id="aom_clan_vlandia_22_name" text="Дім Рунгарінґа" />
+    <string id="taom_bandit_dunland_name" text="Набіги дунландеців" />
+    <string id="taom_bandit_erebor_name" text="Чорношкірі" />
+    <string id="taom_bandit_feral_name" text="Дикі орки" />
+    <string id="taom_bandit_gondor_name" text="Солдати Ґондору" />
+    <string id="taom_bandit_gundabad_name" text="Набіги орків Гундабаду" />
+    <string id="taom_bandit_harad_name" text="Набіги гарадримів" />
+    <string id="taom_bandit_mirkwood_name" text="Потайники Морок-лісу" />
+    <string id="taom_bandit_mirkwood_spiders_name" text="Павуки Морок-лісу" />
+    <string id="taom_bandit_rhun_name" text="Набіги рунівців" />
+    <string id="taom_bandit_umbar_name" text="Корсари Умбару" />
+    <string id="taom_bandit_wild_trolls_name" text="Дикі тролі" />
+  </strings>
+</base>

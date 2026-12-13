@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_m_northern_armor_a2_name" text="[Північна] Прошита броня II" />
+    <string id="aom_m_northern_armor_b2_name" text="[Північна] Броня II" />
+    <string id="aom_m_northern_armor_b4_name" text="[Північна] Броня IV" />
+  </strings>
+</base>

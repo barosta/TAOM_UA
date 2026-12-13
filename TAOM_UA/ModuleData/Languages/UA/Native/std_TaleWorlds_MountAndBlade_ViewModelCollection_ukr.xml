@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0Itt3bZM" text="Поточна версія документа прив’язок клавіш застаріла. Прив’язки клавіш повернено до типових."/>
+    <string id="1hlaGzGI" text="Огляд"/>
+    <string id="1hnq3Kb1" text="Ви певні, що хочете скинути всі властивості? Ваші зміни буде втрачено."/>
+    <string id="2AGvFYk9" text="Щоб розпочати місію, потрібно мати принаймні один стрій класу {FORMATION_CLASS}."/>
+    <string id="4gCU2ykB" text="Скинути всі прив’язки клавіш до типових"/>
+    <string id="5Ixsvn3s" text="Перемкнути таблицю рахунку"/>
+    <string id="61isYVW0" text="Гравця {USER_NAME} не знайдено"/>
+    <string id="6syoutpV" text="Від {WHISPER_TARGET}"/>
+    <string id="74PKmRWJ" text="Віддзеркалити зачіску"/>
+    <string id="76VR5o8h" text="Потрібно зачекати {SECONDS} с, перш ніж надсилати наступне повідомлення."/>
+    <string id="7jhe9cT9" text="Щоб змінити тип цього строю, потрібно мати ще принаймні один стрій цього типу."/>
+    <string id="7XtICVeZ" text="Поле зору"/>
+    <string id="82LuSDnd" text="Швидко перемістити курсор ліворуч"/>
+    <string id="9pCzjSTa" text="{PERCENTAGE}% від типу воїнів"/>
+    <string id="ADKHovtz" text="Скинути розгортання"/>
+    <string id="atUHbDeM" text="Поворот камери карти"/>
+    <string id="b1DHZsaH" text="Зараз не можна віддавати наказ."/>
+    <string id="bIcFZT6L" text="Тип брів"/>
+    <string id="bLPSaLNv" text="Швидко перемістити курсор праворуч"/>
+    <string id="bsiRNJtk" text="{NAME}:"/>
+    <string id="CCBcdzGa" text="Це скине ВСІ параметри цієї категорії до типових значень. Скасувати цю дію буде неможливо. {newline} {newline}Ви певні?"/>
+    <string id="cDzWYQrz" text="Скинути до типових налаштувань?"/>
+    <string id="cLJdeUWz" text="Зріст:"/>
+    <string id="D0TbQm4r" text="ПРОЛОМЛЕНО"/>
+    <string id="d1tCz15N" text="Утримуйте, щоб скинути"/>
+    <string id="d5SNB0HV" text="Взяти {ITEM_NAME}"/>
+    <string id="Dhb2N5JD" text="Натисніть '{KEY}', щоб перемикати канали"/>
+    <string id="DmaP2qaR" text="Тип шкіри"/>
+    <string id="DQvGNQ0g" text="Під командуванням немає жодного воїна."/>
+    <string id="DvnRkWQg" text="Перевести воїнів до {FORMATION_INDEX}"/>
+    <string id="eeJcVeQG" text="Кінець фокусу"/>
+    <string id="eGuQKRhb" text="Ви покидаєте зону!"/>
+    <string id="EUAKPHek" text="Статура:"/>
+    <string id="f64QfbTO" text="'{KEY}' щоб надіслати"/>
+    <string id="FRSGOfUJ" text="Перемкнути включення бойового журналу"/>
+    <string id="FTXx0aRp" text="Грати за"/>
+    <string id="G6hYIR5k" text="Тон голосу:"/>
+    <string id="gamepadActionKeybind" text="Дія"/>
+    <string id="gamepadMapKeybind" text="Карта"/>
+    <string id="gamevideo" text="Відео"/>
+    <string id="gb2S2aRq" text="Поміняно місцями {FIRST_KEY} і {SECOND_KEY}"/>
+    <string id="GMhOZGnb" text="Не можна віддавати наказ, коли ви мертві."/>
+    <string id="hdGay8xc" text="Рух курсора на мапі"/>
+    <string id="HEEZhL90" text="Натисніть, щоб спорядити"/>
+    <string id="hiKTvBgF" text="Ви певні, що хочете скинути зміни на цій вкладці? Ваші зміни буде втрачено."/>
+    <string id="i28Kjuay" text="Перемістити персонажа"/>
+    <string id="i4Oo6aoM" text="Завантаження вмісту..."/>
+    <string id="j5pLIV91" text="Початок фокусу"/>
+    <string id="J9V9YhkY" text="Капітан верхи!"/>
+    <string id="jS5rrX8M" text="Немає змін для застосування."/>
+    <string id="l2CNxPXG" text="Тип зубів"/>
+    <string id="lCZMJt2k" text="Параметри відео змінено"/>
+    <string id="LlrlE199" text="Ви все ще можете розгорнути облогові машини.{newline}Почати попри це?"/>
+    <string id="macpKFaG" text="Голос"/>
+    <string id="meFS5F4V" text="-{DAMAGE}"/>
+    <string id="mPCrz4rs" text="Зафіксувати відсоток воїнів, щоб відносні зміни на нього не впливали."/>
+    <string id="nEpZvaEl" text="Швидко перемістити курсор вниз"/>
+    <string id="ngyMTaqr" text="Призначити як воїна-героя"/>
+    <string id="Npqlj5Ln" text="Скасувати зміни"/>
+    <string id="NuMQvQxg" text="Вигуки"/>
+    <string id="ou5KJERr" text="Натисніть '{KEY}', щоб приховати"/>
+    <string id="oZc8oEAP" text="Скинути цю категорію до типових значень"/>
+    <string id="peUP9ZZj" text="Ви певні? Ви внесли деякі зміни, і їх буде втрачено."/>
+    <string id="photomodefocus" text="Фокус"/>
+    <string id="pK4EyTZC" text="Бажаєте зберегти ці налаштування?"/>
+    <string id="qmNeO8FG" text="Прив’язки клавіш"/>
+    <string id="qXxpITdc" text="Колір очей:"/>
+    <string id="QZd3VSmO" text="Ми випустили доповнення War Sails для гри, яке містить кораблі, морські битви та багато іншого. Воно доступне на платформах останнього покоління. Додавання посилань на сторінку продукту на деяких платформах також вимагає оновити нашу інформацію про рейтинг ESRB таким чином:"/>
+    <string id="RVIKFCno" text="Скинути до типових"/>
+    <string id="rx18kyZb" text="Бойовий журнал"/>
+    <string id="Sbb8YcJM" text="Зняти вибір із усіх вибраних героїв"/>
+    <string id="scnSXrYC" text="Прапороносці"/>
+    <string id="SfsnlbyK" text="Зміни застосовано."/>
+    <string id="SLY8z9fP" text="Усі строї вибрано!"/>
+    <string id="SQpGQzTI" text="Контролер"/>
+    <string id="suyl7WWa" text="Прапор не споряджено"/>
+    <string id="TGpbi44D" text="Взяти керування персонажем"/>
+    <string id="trPyg7mr" text="Бойовий дух"/>
+    <string id="TxphX8Uk" text="Розгортання"/>
+    <string id="U1rHNqOk" text="'{KEY}' щоб скасувати"/>
+    <string id="u78WUP9W" text="Швидко перемістити курсор вгору"/>
+    <string id="ufjypmaX" text="Капітан не верхи!"/>
+    <string id="UhB1jlua" text="Ми випустили доповнення War Sails для гри, яке містить кораблі, морські битви та багато іншого. Додавання посилань на сторінку продукту на деяких платформах також вимагає оновити нашу інформацію про рейтинг ESRB таким чином:"/>
+    <string id="Uma907CV" text="Ми випустили доповнення War Sails для гри, яке містить кораблі, морські битви та багато іншого. Ви можете скористатися посиланням у головному меню, щоб перейти на сторінку в крамниці, дізнатися більше та придбати доповнення. Додавання посилання на сторінку продукту також вимагає оновити нашу інформацію про рейтинг ESRB таким чином:"/>
+    <string id="VIdtkghu" text="Інформацію про рейтинг ESRB оновлено, додано інтерактивний елемент:{newline}Покупки в грі"/>
+    <string id="VyMD4iRV" text="Воїни-герої"/>
+    <string id="Wp6pM9ea" text="[{CURRENT_KEY}] також використовується як:{newline}{KEYS}"/>
+    <string id="xbk1WAt6" text="Вибрати"/>
+    <string id="YjbNtFcw" text="Це скине ВСІ прив’язки клавіш до типових значень. Скасувати цю дію буде неможливо. {newline} {newline}Ви певні?"/>
+    <string id="YwbymaBc" text="Вибрати всіх героїв"/>
+    <string id="zBld61ck" text="Вага:"/>
+    <string id="zjcZZgUY" text="Ефект прапора"/>
+  </strings>
+</base>

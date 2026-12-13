@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0gi1kEIR" text="25 перемог у «Капітані»"/>
+    <string id="16hLiz40" text="Бета-тестер"/>
+    <string id="1aW0gpRa" text="2.5K перемог у «Капітані»"/>
+    <string id="1CxYPryo" text="Цю відзнаку отримали гравці, які виграли 50 матчів у бета-тесті"/>
+    <string id="1lj8RujG" text="Здобудьте 2000 перемог у матчах «Капітан»."/>
+    <string id="1M6atKQR" text="Здобудьте 5 перемог у матчах «Сутичка»."/>
+    <string id="1WljM7iN" text="90K убивств у «Капітані»"/>
+    <string id="21oH4CWa" text="Мисливець на баги"/>
+    <string id="2ams0Tby" text="Проведіть 200 годин у мережевому режимі Bannerlord."/>
+    <string id="2haJ4Hcv" text="50K убивств у «Капітані»"/>
+    <string id="2hwRwqeu" text="Здобудьте 40000 убивств у матчах «Сутичка»."/>
+    <string id="2mQSbg16" text="Проведіть 400 годин у мережевому режимі Bannerlord."/>
+    <string id="2NKXox6B" text="5K убивств у «Сутичці»"/>
+    <string id="2UVIakHk" text="Здобудьте 10 убивств у матчах «Капітан»."/>
+    <string id="2Ys7hehK" text="Перемоги в «Сутичці»"/>
+    <string id="3fbcEJlU" text="Здобудьте 4000 перемог у матчах «Сутичка»."/>
+    <string id="3vVJJAln" text="Здобудьте 5 перемог у матчах «Капітан»."/>
+    <string id="3Vx61ntF" text="10K перемог у «Капітані»"/>
+    <string id="4a2bJT7g" text="Рівень 10"/>
+    <string id="4EblujXW" text="Убивства в «Капітані»"/>
+    <string id="4engYxiH" text="Здобудьте 7000 убивств у матчах «Сутичка»."/>
+    <string id="5IANKz8a" text="Альфа-тестер"/>
+    <string id="5KI42gNH" text="3K перемог у «Капітані»"/>
+    <string id="5mEy2fT0" text="Досягніть 10 рівня в мережевому режимі."/>
+    <string id="5yl9MDz7" text="Рівень 200"/>
+    <string id="5ZwXUBV5" text="Цю відзнаку отримали гравці, які виграли 500 матчів у ранньому доступі."/>
+    <string id="63MQh5P9" text="25 убивств у «Сутичці»"/>
+    <string id="6daSmmbC" text="15 годин"/>
+    <string id="6OKCtPMg" text="Проведіть 150 годин у мережевому режимі Bannerlord."/>
+    <string id="6rRGEebP" text="Здобудьте 20000 убивств у матчах «Капітан»."/>
+    <string id="7eyjmmLa" text="Проведіть 500 годин у мережевому режимі Bannerlord."/>
+    <string id="7rXPCdGp" text="Проведіть 800 годин у мережевому режимі Bannerlord."/>
+    <string id="7UyKTkzI" text="750 перемог у «Капітані»"/>
+    <string id="7zyLOgK9" text="5K перемог у «Капітані»"/>
+    <string id="82GOu9Xn" text="40K убивств у «Капітані»"/>
+    <string id="8lWsAP8q" text="100 перемог у «Капітані»"/>
+    <string id="8P5dVaj5" text="Здобудьте перемогу в матчі «Сутичка»."/>
+    <string id="8WIu29TL" text="500 убивств у «Сутичці»"/>
+    <string id="9C9Nbgbt" text="VIP"/>
+    <string id="9DtujqB6" text="Здобудьте 1500 перемог у матчах «Сутичка»."/>
+    <string id="a7e4pv1A" text="10 годин"/>
+    <string id="aCbpaHAc" text="Здобудьте 25 перемог у матчах «Капітан»."/>
+    <string id="agDGvi5z" text="Проведіть 5 годин у мережевому режимі Bannerlord."/>
+    <string id="aljK4VFt" text="20K убивств у «Сутичці»"/>
+    <string id="AMghdgij" text="100 перемог у «Сутичці»"/>
+    <string id="aNsV4LOg" text="Учасник раннього доступу"/>
+    <string id="ARada0oZ" text="1K перемог у «Капітані»"/>
+    <string id="arups4VQ" text="Здобудьте 60000 убивств у матчах «Капітан»."/>
+    <string id="aRVBEYdZ" text="Здобудьте 50 убивств у матчах «Капітан»."/>
+    <string id="ASi0dL8J" text="Проведіть 20 годин у мережевому режимі Bannerlord."/>
+    <string id="aubhe8Hk" text="Розробник TaleWorlds"/>
+    <string id="aUBWXr77" text="Здобудьте 10 перемог у матчах «Сутичка»."/>
+    <string id="AuEL61vN" text="Здобудьте 50 перемог у матчах «Капітан»."/>
+    <string id="aUmbvAcr" text="Здобудьте 10000 убивств у матчах «Капітан»."/>
+    <string id="auw7QI1b" text="Здобудьте 250 убивств у матчах «Капітан»."/>
+    <string id="aVCDFNDK" text="10 перемог у «Сутичці»"/>
+    <string id="B1OKU7jn" text="Здобудьте 6000 убивств у матчах «Сутичка»."/>
+    <string id="b239bdHe" text="100 убивств у «Капітані»"/>
+    <string id="b2m42VgN" text="2K перемог у «Сутичці»"/>
+    <string id="BCWVcO6k" text="Цю відзнаку отримали гравці, які взяли участь у бета-тесті мережевого режиму."/>
+    <string id="bFZBeN2j" text="Цю відзнаку отримав гравець з найбільшою кількістю вбивств у «Капітані» під час Gamescom 2020."/>
+    <string id="bGOprieT" text="150 годин"/>
+    <string id="bi4l3xYa" text="Здобудьте 9000 убивств у матчах «Сутичка»."/>
+    <string id="biOsjq1w" text="40K убивств у «Сутичці»"/>
+    <string id="bKmVrmzG" text="Цю відзнаку отримали гравці, які виграли 100 матчів у бета-тесті"/>
+    <string id="bNEEElAA" text="Одиночні вбивства"/>
+    <string id="BPo3gNAv" text="5 убивств у «Сутичці»"/>
+    <string id="bRoQydvY" text="80K убивств у «Капітані»"/>
+    <string id="btxP1EMZ" text="250 годин"/>
+    <string id="c66LlHlQ" text="Цю відзнаку отримав гравець з найбільшою кількістю вбивств у «Сутичці» під час Gamescom 2020."/>
+    <string id="cahoCHJ9" text="7K убивств у «Сутичці»"/>
+    <string id="CAu8v3YN" text="2.5K перемог у «Сутичці»"/>
+    <string id="Cbf52UqN" text="Цю відзнаку отримали гравці, які виграли 50 матчів у ранньому доступі."/>
+    <string id="cDUVLNma" text="500K убивств у «Капітані»"/>
+    <string id="cHRnWvHg" text="Здобудьте 1000 убивств у матчах «Сутичка»."/>
+    <string id="CibcLbAf" text="Здобудьте 9000 перемог у матчах «Капітан»."/>
+    <string id="CiGbxwdG" text="100 годин"/>
+    <string id="CJXW1DOs" text="Здобудьте 4000 перемог у матчах «Капітан»."/>
+    <string id="cl2YSg5u" text="Здобудьте 2500 убивств у матчах «Капітан»."/>
+    <string id="CLNUZhQv" text="Здобудьте 2500 перемог у матчах «Капітан»."/>
+    <string id="CNuW2VPr" text="900 годин"/>
+    <string id="CRzmSbSm" text="Здобудьте 500 убивств у матчах «Капітан»."/>
+    <string id="DgG681uF" text="1K перемог у «Сутичці»"/>
+    <string id="DgKnDhbf" text="Проведіть 50 годин у мережевому режимі Bannerlord."/>
+    <string id="dJdhMfBq" text="Здобудьте 30000 убивств у матчах «Сутичка»."/>
+    <string id="DKAH6hMC" text="EA: 20 перемог"/>
+    <string id="DNCJX1Eb" text="500 убивств у «Капітані»"/>
+    <string id="DSUsREnx" text="Здобудьте 25 убивств у матчах «Сутичка»."/>
+    <string id="dSWtiVLz" text="Цю відзнаку отримали учасники спільноти, які зробили внесок у гру та спільноту."/>
+    <string id="DWb2zRsZ" text="Бета: 100 перемог"/>
+    <string id="dYBrZKyV" text="Здобудьте 7000 перемог у матчах «Сутичка»."/>
+    <string id="E2ru1TH4" text="2.5K убивств у «Капітані»"/>
+    <string id="edlBQoLd" text="Здобудьте 50000 убивств у матчах «Сутичка»."/>
+    <string id="EihCSkXJ" text="8K перемог у «Сутичці»"/>
+    <string id="ekDx9ObU" text="Чемпіон «Капітана» Gamescom 2020"/>
+    <string id="ekqHONPb" text="4K перемог у «Капітані»"/>
+    <string id="eOZbwBg8" text="20K убивств у «Капітані»"/>
+    <string id="erM9uNiZ" text="Цю відзнаку отримали гравці, які вбили інших мисливців на людей."/>
+    <string id="ESevd38t" text="5 годин"/>
+    <string id="ESOkYFiD" text="Цю відзнаку отримали гравці, які виграли 750 матчів у ранньому доступі."/>
+    <string id="f8xQElFP" text="750 перемог у «Сутичці»"/>
+    <string id="fAaorpa8" text="EA: 50 перемог"/>
+    <string id="FDvwGjni" text="Бета: 50 перемог"/>
+    <string id="Fiy8XXGT" text="Здобудьте 500 перемог у матчах «Сутичка»."/>
+    <string id="FKZ3dYik" text="Здобудьте 6000 перемог у матчах «Сутичка»."/>
+    <string id="FPyc4kOa" text="Здобудьте 1000 перемог у матчах «Сутичка»."/>
+    <string id="FQQbLMZx" text="Здобудьте 100 убивств у матчах «Капітан»."/>
+    <string id="FXGZg2Tx" text="1 година"/>
+    <string id="g4BnT9UP" text="Убивства загону"/>
+    <string id="GjJgUYoG" text="100 убивств у «Сутичці»"/>
+    <string id="GKAzN0h7" text="Здобудьте 40000 убивств у матчах «Капітан»."/>
+    <string id="glHYOfzF" text="Досягніть 50 рівня в мережевому режимі."/>
+    <string id="GMXL5wfG" text="75 годин"/>
+    <string id="gNiQcEa9" text="Цю відзнаку отримали учасники спільноти, які суттєво допомогли нам у пошуку багів і проблем упродовж альфа- та бета-періоду мережевого режиму."/>
+    <string id="Gp504aSx" text="Досягніть 150 рівня в мережевому режимі."/>
+    <string id="GpTkaemG" text="Здобудьте 200000 убивств у матчах «Капітан»."/>
+    <string id="Gs3jlkbX" text="Здобудьте 5000 убивств у матчах «Сутичка»."/>
+    <string id="GTmPMoYe" text="Співробітник TaleWorlds"/>
+    <string id="GTrS1paG" text="Здобудьте 25 убивств у матчах «Капітан»."/>
+    <string id="gWfIlSn5" text="6K перемог у «Капітані»"/>
+    <string id="H1ayK1dU" text="50 убивств у «Капітані»"/>
+    <string id="H4Zlsiu1" text="Бета: 250 перемог"/>
+    <string id="H7Zorkna" text="Може користуватися панеллю адміністратора на офіційних серверах."/>
+    <string id="HDuvb5gA" text="5 перемог у «Капітані»"/>
+    <string id="hfv9Irc4" text="Здобудьте 750 перемог у матчах «Капітан»."/>
+    <string id="hiby7k7b" text="500 перемог у «Сутичці»"/>
+    <string id="hLBLn7Ex" text="Здобудьте 9000 перемог у матчах «Сутичка»."/>
+    <string id="HObaeaBL" text="Проведіть 15 годин у мережевому режимі Bannerlord."/>
+    <string id="hV8mjFzg" text="Здобудьте 100 перемог у матчах «Капітан»."/>
+    <string id="i5c6dD5U" text="500 годин"/>
+    <string id="iaej5Z8Z" text="Здобудьте 750 перемог у матчах «Сутичка»."/>
+    <string id="IcPNgbtl" text="Цю відзнаку отримали гравці, які виграли 100 матчів у ранньому доступі."/>
+    <string id="iGTJ4aQq" text="EA: 250 перемог"/>
+    <string id="IgvgHsKr" text="4K перемог у «Сутичці»"/>
+    <string id="IhSV1upf" text="Власник відзнаки «Мисливець на людей»"/>
+    <string id="iJz6blun" text="Проведіть 300 годин у мережевому режимі Bannerlord."/>
+    <string id="ikd2TZyJ" text="800 годин"/>
+    <string id="IskvXSLp" text="250 перемог у «Сутичці»"/>
+    <string id="ITT8aMtp" text="50 годин"/>
+    <string id="j7bQmC5H" text="Усього перемог"/>
+    <string id="Jd5biabt" text="25 годин"/>
+    <string id="Jebj20yv" text="10 перемог у «Капітані»"/>
+    <string id="JLj2CCGA" text="10K убивств у «Капітані»"/>
+    <string id="jneqTrQz" text="Заклик до зброї Gamescom 2020"/>
+    <string id="jqbTUIwm" text="Чемпіон «Сутички» Gamescom 2020"/>
+    <string id="jtBNkpp9" text="Цю відзнаку отримали гравці, які виграли 5 матчів під час подій Gamescom 2020."/>
+    <string id="jYb8lg8w" text="Проведіть 700 годин у мережевому режимі Bannerlord."/>
+    <string id="JZpZrzs2" text="Рівень 100"/>
+    <string id="K4wDSlNy" text="Здобудьте 250 перемог у матчах «Сутичка»."/>
+    <string id="KcPkbnu2" text="Бета: 20 перемог"/>
+    <string id="KDP7b4j4" text="Здобудьте 500000 убивств у матчах «Капітан»."/>
+    <string id="ke6inj1m" text="Здобудьте 500 перемог у матчах «Капітан»."/>
+    <string id="KLcbS5z4" text="Здобудьте 8000 убивств у матчах «Сутичка»."/>
+    <string id="KQgQNPpT" text="7K перемог у «Капітані»"/>
+    <string id="Krxm3Cez" text="Здобудьте 2000 убивств у матчах «Сутичка»."/>
+    <string id="kw6AUzv1" text="Здобудьте 70000 убивств у матчах «Капітан»."/>
+    <string id="l6EKgnEm" text="Проведіть у мережевому режимі Bannerlord понад 1000 годин."/>
+    <string id="lboBYXsb" text="4K убивств у «Сутичці»"/>
+    <string id="lFBFO2JE" text="6K перемог у «Сутичці»"/>
+    <string id="lLgpdKmz" text="8K убивств у «Сутичці»"/>
+    <string id="LoKo54kV" text="Здобудьте 400000 убивств у матчах «Капітан»."/>
+    <string id="LUMEtToo" text="700 годин"/>
+    <string id="lvNAopwh" text="9K перемог у «Сутичці»"/>
+    <string id="lymXO8Db" text="5 перемог у «Сутичці»"/>
+    <string id="M5IubkYP" text="50 перемог у «Сутичці»"/>
+    <string id="m7aASoPW" text="6K убивств у «Сутичці»"/>
+    <string id="mddRd5Qe" text="250 убивств у «Сутичці»"/>
+    <string id="MDp4BIa8" text="30K убивств у «Сутичці»"/>
+    <string id="medMGVme" text="Цю відзнаку отримали гравці, які виграли 250 матчів у ранньому доступі."/>
+    <string id="N39iqvud" text="Рівень 150"/>
+    <string id="NASCMzSY" text="1000+ годин"/>
+    <string id="natgsOuM" text="250 перемог у «Капітані»"/>
+    <string id="nELaOwh9" text="10 убивств у «Капітані»"/>
+    <string id="ngtErswq" text="Здобудьте 1500 перемог у матчах «Капітан»."/>
+    <string id="nnXbWJBo" text="Здобудьте 50000 убивств у матчах «Капітан»."/>
+    <string id="npUvlnJr" text="Мисливець на людей"/>
+    <string id="nVwxkgin" text="7K перемог у «Сутичці»"/>
+    <string id="NY7XxwgU" text="8K перемог у «Капітані»"/>
+    <string id="NZGkLSJ8" text="Рівень 50"/>
+    <string id="O29z0Yv7" text="Здобудьте 30000 убивств у матчах «Капітан»."/>
+    <string id="OasvPXuW" text="Цю відзнаку отримали гравці, які виграли 20 матчів у ранньому доступі."/>
+    <string id="OGsa2aC1" text="Цю відзнаку отримали гравці, які взяли участь у ранньому доступі."/>
+    <string id="oI8cKePA" text="Здобудьте 1 убивство у матчах «Сутичка»."/>
+    <string id="oJHTNWlw" text="Здобудьте 8000 перемог у матчах «Капітан»."/>
+    <string id="OUfaVmEN" text="200 годин"/>
+    <string id="OUSbYfU4" text="Адміністратор офіційних серверів"/>
+    <string id="oxLBMh0W" text="Убивства в «Сутичці»"/>
+    <string id="oZSZ3cJc" text="Здобудьте 300000 убивств у матчах «Капітан»."/>
+    <string id="pYaOSh9v" text="Здобудьте 6000 перемог у матчах «Капітан»."/>
+    <string id="PyYkJMHf" text="50 перемог у «Капітані»"/>
+    <string id="qAYRvltr" text="10K перемог у «Сутичці»"/>
+    <string id="qDKlHRMy" text="Здобудьте 5000 перемог у матчах «Капітан»."/>
+    <string id="qLpxrsFX" text="Цю відзнаку отримали гравці, які взяли участь в альфа-тесті мережевого режиму."/>
+    <string id="qrmZPjtc" text="Досягніть 200 рівня в мережевому режимі."/>
+    <string id="QtbKJGBi" text="Здобудьте 20000 убивств у матчах «Сутичка»."/>
+    <string id="qvYJuD83" text="EA: 100 перемог"/>
+    <string id="qy3LQq8J" text="50K убивств у «Сутичці»"/>
+    <string id="RMfCrI9a" text="Проведіть 1 годину у мережевому режимі Bannerlord."/>
+    <string id="RNef1ThS" text="Здобудьте 50 убивств у матчах «Сутичка»."/>
+    <string id="RqmF2yD2" text="50 убивств у «Сутичці»"/>
+    <string id="rXuZXrwG" text="10 убивств у «Сутичці»"/>
+    <string id="s3HTqoLB" text="Досягніть 250 рівня в мережевому режимі."/>
+    <string id="SbtOuQAF" text="Здобудьте 100000 убивств у матчах «Капітан»."/>
+    <string id="sfnOdmPN" text="30K убивств у «Капітані»"/>
+    <string id="SGWo5GWx" text="25 перемог у «Сутичці»"/>
+    <string id="sHkmKS9r" text="25 убивств у «Капітані»"/>
+    <string id="SHwXtSCs" text="Здобудьте 90000 убивств у матчах «Капітан»."/>
+    <string id="sli6QNV6" text="Цю відзнаку отримали гравці, які виграли 250 матчів у бета-тесті."/>
+    <string id="SMhnlsai" text="3K убивств у «Сутичці»"/>
+    <string id="sQBjQ148" text="Рівень 250"/>
+    <string id="SQn9Bnbu" text="Здобудьте 80000 убивств у матчах «Капітан»."/>
+    <string id="SR2gLFGN" text="20 годин"/>
+    <string id="SR3hy9Sv" text="Здобудьте перемогу в матчі «Капітан»."/>
+    <string id="StGMCKHX" text="Здобудьте 3000 перемог у матчах «Капітан»."/>
+    <string id="SXEkSfKt" text="Проведіть 100 годин у мережевому режимі Bannerlord."/>
+    <string id="SYCjLBXY" text="9K перемог у «Капітані»"/>
+    <string id="t1b3PE6O" text="5K убивств у «Капітані»"/>
+    <string id="t7BAQ0Ej" text="Здобудьте 10000 убивств у матчах «Сутичка»."/>
+    <string id="tAjuoucm" text="Проведіть 600 годин у мережевому режимі Bannerlord."/>
+    <string id="TEqD7Agb" text="Здобудьте 3000 перемог у матчах «Сутичка»."/>
+    <string id="tgCzP4m8" text="Проведіть 25 годин у мережевому режимі Bannerlord."/>
+    <string id="tI5cj3Qz" text="Цю відзнаку отримали гравці, які виграли 20 матчів у бета-тесті"/>
+    <string id="tiMGuZKv" text="60K убивств у «Капітані»"/>
+    <string id="Tj6uWbbm" text="Здобудьте 10000 перемог у матчах «Капітан»."/>
+    <string id="TN4rdjoD" text="1 убивство у «Сутичці»"/>
+    <string id="TRaCgBRE" text="Здобудьте 50 перемог у матчах «Сутичка»."/>
+    <string id="trfNdMJ5" text="3K перемог у «Сутичці»"/>
+    <string id="TROmMtTq" text="Здобудьте 7000 перемог у матчах «Капітан»."/>
+    <string id="TSItnVKH" text="Здобудьте 8000 перемог у матчах «Сутичка»."/>
+    <string id="u8vsd2TF" text="10K убивств у «Сутичці»"/>
+    <string id="uC8NaJMZ" text="250 убивств у «Капітані»"/>
+    <string id="uiAjbK8D" text="Здобудьте 1000 перемог у матчах «Капітан»."/>
+    <string id="uiecQRF7" text="Здобудьте 10 убивств у матчах «Сутичка»."/>
+    <string id="uNLRgURt" text="Здобудьте 100 убивств у матчах «Сутичка»."/>
+    <string id="UvZpq86E" text="Проведіть 250 годин у мережевому режимі Bannerlord."/>
+    <string id="uYaabiLM" text="300K убивств у «Капітані»"/>
+    <string id="VcG2HM7g" text="1K убивств у «Капітані»"/>
+    <string id="vdXMKLg8" text="5K перемог у «Сутичці»"/>
+    <string id="veWtR387" text="Здобудьте 100 перемог у матчах «Сутичка»."/>
+    <string id="ViPUN3eO" text="Здобудьте 250 перемог у матчах «Капітан»."/>
+    <string id="VjE8hOGO" text="70K убивств у «Капітані»"/>
+    <string id="vjybRGkC" text="Здобудьте 1000 убивств у матчах «Капітан»."/>
+    <string id="vmbD5mr9" text="Здобудьте 25 перемог у матчах «Сутичка»."/>
+    <string id="VqBh2CW4" text="Досягніть 100 рівня в мережевому режимі."/>
+    <string id="vWq3LN3z" text="Здобудьте 10000 перемог у матчах «Сутичка»."/>
+    <string id="wDeUhwkp" text="2K убивств у «Сутичці»"/>
+    <string id="WHoubQ0Q" text="1.5K перемог у «Капітані»"/>
+    <string id="WneNcpTy" text="Здобудьте 5000 убивств у матчах «Капітан»."/>
+    <string id="wqsDfPwv" text="1K убивств у «Сутичці»"/>
+    <string id="WS26SCJ9" text="Здобудьте 4000 убивств у матчах «Сутичка»."/>
+    <string id="wVCeT3Pn" text="300 годин"/>
+    <string id="x2IKk7Hc" text="Здобудьте 3000 убивств у матчах «Сутичка»."/>
+    <string id="x4hdxNCf" text="400 годин"/>
+    <string id="X5hIe3U8" text="Проведіть 75 годин у мережевому режимі Bannerlord."/>
+    <string id="Xaf1klxr" text="Здобудьте 5 убивств у матчах «Сутичка»."/>
+    <string id="xdrjQzQV" text="Здобудьте 5000 перемог у матчах «Сутичка»."/>
+    <string id="Xe6PwUSW" text="1.5K перемог у «Сутичці»"/>
+    <string id="XmoZWHY3" text="Здобудьте 250 убивств у матчах «Сутичка»."/>
+    <string id="xVCpomC8" text="1 перемога у «Капітані»"/>
+    <string id="Xws44eDL" text="EA: 500 перемог"/>
+    <string id="y1V6h76s" text="Здобудьте 500 убивств у матчах «Сутичка»."/>
+    <string id="y8Qucwo8" text="1 перемога у «Сутичці»"/>
+    <string id="yC2vtQdg" text="Здобудьте 2500 перемог у матчах «Сутичка»."/>
+    <string id="Ycm1tFco" text="100K убивств у «Капітані»"/>
+    <string id="yQMOACqA" text="400K убивств у «Капітані»"/>
+    <string id="YxGlexPJ" text="Перемоги в «Капітані»"/>
+    <string id="Z6c8GjOG" text="Проведіть 10 годин у мережевому режимі Bannerlord."/>
+    <string id="zaNLw3BW" text="200K убивств у «Капітані»"/>
+    <string id="zIZ6mnra" text="Зіграно годин"/>
+    <string id="ZLnOfWuV" text="Здобудьте 10 перемог у матчах «Капітан»."/>
+    <string id="zmLPZrnv" text="9K убивств у «Сутичці»"/>
+    <string id="ZodCgSL5" text="EA: 750 перемог"/>
+    <string id="ZOnqe9Ju" text="600 годин"/>
+    <string id="ZPmlRivY" text="Здобудьте 2000 перемог у матчах «Сутичка»."/>
+    <string id="zqJpbh3x" text="2K перемог у «Капітані»"/>
+    <string id="Zu1g7sv7" text="Проведіть 900 годин у мережевому режимі Bannerlord."/>
+    <string id="ZUJiO0qO" text="500 перемог у «Капітані»"/>
+  </strings>
+</base>

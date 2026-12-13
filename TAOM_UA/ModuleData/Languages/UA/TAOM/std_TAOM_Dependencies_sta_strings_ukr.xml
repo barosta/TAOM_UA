@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="MSJe8ih4yp" text="Враховувати села" />
+    <string id="kvR54SiOFn" text="Дозволяє використовувати села для вбудованих обчислень матриці відстаней. Може негативно вплинути на продуктивність." />
+  </strings>
+</base>

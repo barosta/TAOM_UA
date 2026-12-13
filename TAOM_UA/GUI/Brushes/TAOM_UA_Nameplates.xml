@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TAOM_UA: товстіші й контрастніші підписи поселень на мапі (перекриває однойменні пензлі TAOM).
+     Товщина: TextOutlineAmount; світла обводка: TextGlowColor/TextGlowRadius; розмір: FontSize. -->
+<Brushes>
+  <Brush Name="Settlement.Nameplate.Large.Text" Font="ringbearer" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#1A120BFF" TextOutlineColor="#1A120BFF" TextOutlineAmount="0.10" TextGlowColor="#F5ECD7B0" TextGlowRadius="0.12" TextBlur="0.15" FontSize="24" />
+    </Styles>
+  </Brush>
+  <Brush Name="Settlement.Nameplate.Medium.Text" Font="ringbearer" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#1A120BFF" TextOutlineColor="#1A120BFF" TextOutlineAmount="0.10" TextGlowColor="#F5ECD7B0" TextGlowRadius="0.12" TextBlur="0.15" FontSize="21" />
+    </Styles>
+  </Brush>
+  <Brush Name="Settlement.Nameplate.Small.Text" Font="ringbearer" TextHorizontalAlignment="Left" TextVerticalAlignment="Center">
+    <Styles>
+      <Style Name="Default" FontColor="#1A120BFF" TextOutlineColor="#1A120BFF" TextOutlineAmount="0.12" TextGlowColor="#F5ECD7B0" TextGlowRadius="0.14" TextBlur="0.15" FontSize="18" />
+    </Styles>
+  </Brush>
+</Brushes>

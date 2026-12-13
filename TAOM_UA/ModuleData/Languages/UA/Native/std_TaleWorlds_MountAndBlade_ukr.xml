@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="1cnJtNTt" text="{KEY} Тягнути"/>
+    <string id="1nKa4pQX" text="Решту ігрового вмісту завантажено."/>
+    <string id="3PP01vFv" text="Тримайтеся подалі від тієї зброї."/>
+    <string id="5oozsaIb" text="{KEY} Відкрити"/>
+    <string id="5wx4BF5h" text="{KEY} Повернути"/>
+    <string id="BFhMw4bl" text="Решту ігрового вмісту завантажено. Бажаєте повернутися до головного меню?"/>
+    <string id="bNYm3K6b" text="{KEY} Підібрати"/>
+    <string id="bWi4aMO9" text="Бочка зі стрілами"/>
+    <string id="CaSafuAH" text="Завантаження вмісту завершено"/>
+    <string id="DRNDtkP2" text="Надавати перевагу воїнам вищих рангів"/>
+    <string id="DWWa3aIb" text="Надавати перевагу воїнам із метальною зброєю"/>
+    <string id="DzAkCzwd" text="Вищий ранг"/>
+    <string id="Ea3K1PVR" text="Метальна зброя"/>
+    <string id="f83FU4X6" text="Держакова зброя"/>
+    <string id="F9AQxCax" text="Вила"/>
+    <string id="FNLfNWH3" text="Кіннота та кінні лучники"/>
+    <string id="gAfbULHM" text="Камера"/>
+    <string id="gqQPSAQZ" text="{KEY} Покинути зону"/>
+    <string id="ibC4xPoo" text="{KEY} Зарядити боєприпаси"/>
+    <string id="jfcceEoE" text="{PILE_TYPE} купа"/>
+    <string id="Jw0GMgzv" text="Важкі обладунки"/>
+    <string id="K3Cr70PY" text="Надавати перевагу воїнам із держаковою зброєю"/>
+    <string id="kbNcm68J" text="{KEY} Підняти"/>
+    <string id="L91XKoMD" text="{TEAM_LEADER}: {PLAYER_NAME}, {BEHAVIOR}"/>
+    <string id="m9KoYCv5" text="Керування"/>
+    <string id="mBDj5uG5" text="Піхота та стрільці"/>
+    <string id="MdQJxiGz" text="{KEY} Штовхнути"/>
+    <string id="MVOPbhNj" text="Надавати перевагу воїнам зі щитами"/>
+    <string id="Na81xuXn" text="{KEY} Переозброїтися"/>
+    <string id="Q1Ga032B" text="Не надавати переваги жодному типу воїнів."/>
+    <string id="qaPgbwZv" text="Нижчий ранг"/>
+    <string id="rwZAZSvX" text="{KEY} Пересунути"/>
+    <string id="sRTd3RI5" text="Графіка"/>
+    <string id="TJj71hPO" text="{KEY} Закрити"/>
+    <string id="ush8OHIw" text="Надавати перевагу воїнам у важких обладунках"/>
+    <string id="uZ6q4Qs2" text="Візуальні ефекти"/>
+    <string id="v5EqMSlD" text="Не можна змінювати пріоритет арени під час дуелі."/>
+    <string id="vDMe8SCV" text="Масштабування роздільної здатності"/>
+    <string id="w7Yrbi5t" text="Не встановлено"/>
+    <string id="WRMyiiYJ" text="Інтерфейс"/>
+    <string id="wY1qP2qj" text="{KEY} Вибрати"/>
+    <string id="XvSRoOzM" text="Гравці, з якими грали нещодавно"/>
+    <string id="ybGIoUvT" text="Бочки з боєприпасами"/>
+    <string id="ys9baYiQ" text="Кампанія"/>
+    <string id="zbpCRmuJ" text="Надавати перевагу воїнам нижчих рангів"/>
+  </strings>
+</base>

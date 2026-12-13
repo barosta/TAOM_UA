@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_harad_lord_archer_name" text="Володар Харвана (Стрілець)" />
+    <string id="aom_harad_lord_cavalry_name" text="Володар Харвана (Вершник)" />
+    <string id="aom_harad_lord_infantry_name" text="Володар Харвана (Піхотинець)" />
+    <string id="aom_shaghana_lord_archer_name" text="Лорд Шагани (Лучник)" />
+    <string id="aom_shaghana_lord_cavalry_name" text="Лорд Шагани (Вершник)" />
+    <string id="aom_shaghana_lord_infantry_name" text="Лорд Шагани (Піхотинець)" />
+  </strings>
+</base>

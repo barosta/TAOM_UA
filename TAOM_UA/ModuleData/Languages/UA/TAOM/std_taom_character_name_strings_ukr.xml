@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_spc_wanderer_ab_0_name" text="{FIRSTNAME} Факсар-дал" />
+    <string id="aom_spc_wanderer_ab_1_name" text="{FIRSTNAME} Хошед-ван" />
+    <string id="aom_spc_wanderer_ab_2_name" text="{FIRSTNAME} Васнар-тал" />
+    <string id="aom_spc_wanderer_ab_3_name" text="{FIRSTNAME} Горазе-шан" />
+    <string id="aom_spc_wanderer_ab_4_name" text="{FIRSTNAME} Азадаф-рен" />
+    <string id="aom_spc_wanderer_ab_5_name" text="{FIRSTNAME} Арташ-мір" />
+    <string id="aom_spc_wanderer_ab_6_name" text="{FIRSTNAME} Ардах-вен" />
+    <string id="aom_spc_wanderer_ab_7_name" text="{FIRSTNAME} Тірдаг-лан" />
+    <string id="aom_spc_wanderer_ab_8_name" text="{FIRSTNAME} Фашим-дур" />
+    <string id="aom_spc_wanderer_ab_9_name" text="{FIRSTNAME} Вашан-кір" />
+    <string id="aom_spc_wanderer_anduinvale_0_name" text="{FIRSTNAME} Гримлінг" />
+    <string id="aom_spc_wanderer_anduinvale_1_name" text="{FIRSTNAME} Освінссон" />
+    <string id="aom_spc_wanderer_anduinvale_2_name" text="{FIRSTNAME} Голлбеорн" />
+    <string id="aom_spc_wanderer_anduinvale_3_name" text="{FIRSTNAME} Фордлінг" />
+    <string id="aom_spc_wanderer_anduinvale_4_name" text="{FIRSTNAME} Валекрофт" />
+    <string id="aom_spc_wanderer_anduinvale_5_name" text="{FIRSTNAME} Лангфлудссон" />
+    <string id="aom_spc_wanderer_anduinvale_6_name" text="{FIRSTNAME} Гледвін" />
+    <string id="aom_spc_wanderer_anduinvale_7_name" text="{FIRSTNAME} Беаргільд" />
+    <string id="aom_spc_wanderer_anduinvale_8_name" text="{FIRSTNAME} Містіфелл" />
+    <string id="aom_spc_wanderer_anduinvale_9_name" text="{FIRSTNAME} Фелрайдер" />
+    <string id="aom_spc_wanderer_angaladh_0_name" text="{FIRSTNAME} Оклінг" />
+    <string id="aom_spc_wanderer_angaladh_1_name" text="{FIRSTNAME} Гартссон" />
+    <string id="aom_spc_wanderer_angaladh_2_name" text="{FIRSTNAME} Голлвуд" />
+    <string id="aom_spc_wanderer_angaladh_3_name" text="{FIRSTNAME} Івзлінг" />
+    <string id="aom_spc_wanderer_angaladh_4_name" text="{FIRSTNAME} Вудкрофт" />
+    <string id="aom_spc_wanderer_angaladh_5_name" text="{FIRSTNAME} Мірквудссон" />
+    <string id="aom_spc_wanderer_angaladh_6_name" text="{FIRSTNAME} Ешвін" />
+    <string id="aom_spc_wanderer_angaladh_7_name" text="{FIRSTNAME} Рованґільд" />
+    <string id="aom_spc_wanderer_angaladh_8_name" text="{FIRSTNAME} Даркфелл" />
+    <string id="aom_spc_wanderer_angaladh_9_name" text="{FIRSTNAME} Фелрайдер" />
+    <string id="aom_spc_wanderer_arthedain_0_name" text="{FIRSTNAME} Календоріонат" />
+    <string id="aom_spc_wanderer_arthedain_10_name" text="{FIRSTNAME} Морвеґіліонат" />
+    <string id="aom_spc_wanderer_arthedain_11_name" text="{FIRSTNAME} Арандуріонат" />
+    <string id="aom_spc_wanderer_arthedain_12_name" text="{FIRSTNAME} Телемаріонат" />
+    <string id="aom_spc_wanderer_arthedain_1_name" text="{FIRSTNAME} Мінастіріонат" />
+    <string id="aom_spc_wanderer_arthedain_2_name" text="{FIRSTNAME} Ереліонат" />
+    <string id="aom_spc_wanderer_arthedain_3_name" text="{FIRSTNAME} Морталіонат" />
+    <string id="aom_spc_wanderer_arthedain_4_name" text="{FIRSTNAME} Долмаріонат" />
+    <string id="aom_spc_wanderer_arthedain_5_name" text="{FIRSTNAME} Тарціліонат" />
+    <string id="aom_spc_wanderer_arthedain_6_name" text="{FIRSTNAME} Лауретіонат" />
+    <string id="aom_spc_wanderer_arthedain_7_name" text="{FIRSTNAME} Аннумінасіонат" />
+    <string id="aom_spc_wanderer_arthedain_8_name" text="{FIRSTNAME} Форостіріонат" />
+    <string id="aom_spc_wanderer_arthedain_9_name" text="{FIRSTNAME} Валанділіонат" />
+    <string id="aom_spc_wanderer_bluecraig_0_name" text="{FIRSTNAME} Кісткогриз" />
+    <string id="aom_spc_wanderer_bluecraig_1_name" text="{FIRSTNAME} Черепотрощувач" />
+    <string id="aom_spc_wanderer_bluecraig_2_name" text="{FIRSTNAME} Кровоік" />
+    <string id="aom_spc_wanderer_bluecraig_3_name" text="{FIRSTNAME} Залізна Рана" />
+    <string id="aom_spc_wanderer_bluecraig_4_name" text="{FIRSTNAME} Лютів Пазур" />
+    <string id="aom_spc_wanderer_bluecraig_5_name" text="{FIRSTNAME} М'ясоріз" />
+    <string id="aom_spc_wanderer_bluecraig_6_name" text="{FIRSTNAME} Тіньовий Зайда" />
+    <string id="aom_spc_wanderer_bluecraig_7_name" text="{FIRSTNAME} Проклятий Долею" />
+    <string id="aom_spc_wanderer_bluecraig_8_name" text="{FIRSTNAME} Жорстока Діва" />
+    <string id="aom_spc_wanderer_bluecraig_9_name" text="{FIRSTNAME} Кривомечник" />
+    <string id="aom_spc_wanderer_cardolan_0_name" text="{FIRSTNAME} Календоріонат" />
+    <string id="aom_spc_wanderer_cardolan_10_name" text="{FIRSTNAME} Морвеґіліонат" />
+    <string id="aom_spc_wanderer_cardolan_11_name" text="{FIRSTNAME} Арандуріонат" />
+    <string id="aom_spc_wanderer_cardolan_12_name" text="{FIRSTNAME} Телемаріонат" />
+    <string id="aom_spc_wanderer_cardolan_1_name" text="{FIRSTNAME} Мінастіріонат" />
+    <string id="aom_spc_wanderer_cardolan_2_name" text="{FIRSTNAME} Ереліонат" />
+    <string id="aom_spc_wanderer_cardolan_3_name" text="{FIRSTNAME} Морталіонат" />
+    <string id="aom_spc_wanderer_cardolan_4_name" text="{FIRSTNAME} Долмаріонат" />
+    <string id="aom_spc_wanderer_cardolan_5_name" text="{FIRSTNAME} Тарціліонат" />
+    <string id="aom_spc_wanderer_cardolan_6_name" text="{FIRSTNAME} Лауретіонат" />
+    <string id="aom_spc_wanderer_cardolan_7_name" text="Та́рбадіонат {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_cardolan_8_name" text="{FIRSTNAME} Форостіріонат" />
+    <string id="aom_spc_wanderer_cardolan_9_name" text="{FIRSTNAME} Валанділіонат" />
+    <string id="aom_spc_wanderer_dale_0_name" text="Байнлінг {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_1_name" text="Ґіріонсон {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_2_name" text="Го́лбранд {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_3_name" text="Есґаротінг {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_4_name" text="Далекрофт {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_5_name" text="Ло́нґлейксон {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_6_name" text="Брендвін {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_7_name" text="Раве́нгільд {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_8_name" text="Ло́неліфелл {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dale_9_name" text="{FIRSTNAME} Фелрайдер" />
+    <string id="aom_spc_wanderer_dolguldur_0_name" text="Ґашна́к {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_1_name" text="Крімґуль {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_2_name" text="Ду́рбатук {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_3_name" text="Назгаш {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_4_name" text="Ґрімбарґ {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_5_name" text="Ша́ркуль {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_6_name" text="Азго́т {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_7_name" text="Луґдуш {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_8_name" text="Крімпаш {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dolguldur_9_name" text="Ґорба́ґ {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_0_name" text="Вінлінг {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_1_name" text="Ерма́нсон {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_2_name" text="Голлвін {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_3_name" text="Карне́нлінг {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_4_name" text="Вайнкрофт {FIRSTNAME}" />
+    <string id="aom_spc_wanderer_dorwinion_5_name" text="{FIRSTNAME} Довгобережець" />
+    <string id="aom_spc_wanderer_dorwinion_6_name" text="{FIRSTNAME} Червонівець" />
+    <string id="aom_spc_wanderer_dorwinion_7_name" text="{FIRSTNAME} Винегільд" />
+    <string id="aom_spc_wanderer_dorwinion_8_name" text="{FIRSTNAME} Сонцепалий" />
+    <string id="aom_spc_wanderer_dorwinion_9_name" text="{FIRSTNAME} Фелрайдер" />
+    <string id="aom_spc_wanderer_dunland_0_name" text="{FIRSTNAME} Брегоріг" />
+    <string id="aom_spc_wanderer_dunland_1_name" text="{FIRSTNAME} Кердік" />
+    <string id="aom_spc_wanderer_dunland_2_name" text="{FIRSTNAME} Дунгере" />
+    <string id="aom_spc_wanderer_dunland_3_name" text="{FIRSTNAME} Вульфгар" />
+    <string id="aom_spc_wanderer_dunland_4_name" text="{FIRSTNAME} Еорлунд" />
+    <string id="aom_spc_wanderer_dunland_5_name" text="{FIRSTNAME} Гримбольд" />
+    <string id="aom_spc_wanderer_dunland_6_name" text="{FIRSTNAME} Гальдред" />
+    <string id="aom_spc_wanderer_dunland_7_name" text="{FIRSTNAME} Бріхан" />
+    <string id="aom_spc_wanderer_dunland_8_name" text="{FIRSTNAME} Моркар" />
+    <string id="aom_spc_wanderer_dunland_9_name" text="{FIRSTNAME} Турінґветіль" />
+    <string id="aom_spc_wanderer_erebor_0_name" text="{FIRSTNAME} Біт Барукхаз" />
+    <string id="aom_spc_wanderer_erebor_10_name" text="{FIRSTNAME} Біт Норін" />
+    <string id="aom_spc_wanderer_erebor_11_name" text="{FIRSTNAME} Біт Кар" />
+    <string id="aom_spc_wanderer_erebor_1_name" text="{FIRSTNAME} Біт Дуракун" />
+    <string id="aom_spc_wanderer_erebor_2_name" text="{FIRSTNAME} Біт Гамільзар" />
+    <string id="aom_spc_wanderer_erebor_3_name" text="{FIRSTNAME} Біт Бузрун" />
+    <string id="aom_spc_wanderer_erebor_4_name" text="{FIRSTNAME} Біт Тарін" />
+    <string id="aom_spc_wanderer_erebor_5_name" text="{FIRSTNAME} Біт Барин" />
+    <string id="aom_spc_wanderer_erebor_6_name" text="{FIRSTNAME} Біт Арґан" />
+    <string id="aom_spc_wanderer_erebor_7_name" text="{FIRSTNAME} Біт Ґор" />
+    <string id="aom_spc_wanderer_erebor_8_name" text="{FIRSTNAME} Біт Лоін" />
+    <string id="aom_spc_wanderer_erebor_9_name" text="{FIRSTNAME} Біт Ґарін" />
+    <string id="aom_spc_wanderer_eredluin_0_name" text="{FIRSTNAME} Біт Барукхаз" />
+    <string id="aom_spc_wanderer_eredluin_10_name" text="{FIRSTNAME} Біт Норін" />
+    <string id="aom_spc_wanderer_eredluin_11_name" text="{FIRSTNAME} Біт Кар" />
+    <string id="aom_spc_wanderer_eredluin_1_name" text="{FIRSTNAME} Біт Дуракун" />
+    <string id="aom_spc_wanderer_eredluin_2_name" text="{FIRSTNAME} Біт Гамільзар" />
+    <string id="aom_spc_wanderer_eredluin_3_name" text="{FIRSTNAME} Біт Бузрун" />
+    <string id="aom_spc_wanderer_eredluin_4_name" text="{FIRSTNAME} Біт Тарін" />
+    <string id="aom_spc_wanderer_eredluin_5_name" text="{FIRSTNAME} Біт Барин" />
+    <string id="aom_spc_wanderer_eredluin_6_name" text="{FIRSTNAME} Біт Арґан" />
+    <string id="aom_spc_wanderer_eredluin_7_name" text="{FIRSTNAME} Біт Ґор" />
+    <string id="aom_spc_wanderer_eredluin_8_name" text="{FIRSTNAME} Біт Лоін" />
+    <string id="aom_spc_wanderer_eredluin_9_name" text="{FIRSTNAME} Біт Ґарін" />
+    <string id="aom_spc_wanderer_goblin_0_name" text="{FIRSTNAME} Кісткогриз" />
+    <string id="aom_spc_wanderer_goblin_1_name" text="{FIRSTNAME} Черепотрощувач" />
+    <string id="aom_spc_wanderer_goblin_2_name" text="{FIRSTNAME} Кровоік" />
+    <string id="aom_spc_wanderer_goblin_3_name" text="{FIRSTNAME} Залізна Рана" />
+    <string id="aom_spc_wanderer_goblin_4_name" text="{FIRSTNAME} Лютів Пазур" />
+    <string id="aom_spc_wanderer_goblin_5_name" text="{FIRSTNAME} М'ясоріз" />
+    <string id="aom_spc_wanderer_goblin_6_name" text="{FIRSTNAME} Тіньовий Зайда" />
+    <string id="aom_spc_wanderer_goblin_7_name" text="{FIRSTNAME} Проклятий Долею" />
+    <string id="aom_spc_wanderer_goblin_8_name" text="{FIRSTNAME} Жорстока Діва" />
+    <string id="aom_spc_wanderer_goblin_9_name" text="{FIRSTNAME} Кривомечник" />
+    <string id="aom_spc_wanderer_gondor_0_name" text="{FIRSTNAME} Календоріонат" />
+    <string id="aom_spc_wanderer_gondor_10_name" text="{FIRSTNAME} Морвеґіліонат" />
+    <string id="aom_spc_wanderer_gondor_11_name" text="{FIRSTNAME} Арандуріонат" />
+    <string id="aom_spc_wanderer_gondor_12_name" text="{FIRSTNAME} Телемаріонат" />
+    <string id="aom_spc_wanderer_gondor_1_name" text="{FIRSTNAME} Мінастіріонат" />
+    <string id="aom_spc_wanderer_gondor_2_name" text="{FIRSTNAME} Ереліонат" />
+    <string id="aom_spc_wanderer_gondor_3_name" text="{FIRSTNAME} Морталіонат" />
+    <string id="aom_spc_wanderer_gondor_4_name" text="{FIRSTNAME} Долмаріонат" />
+    <string id="aom_spc_wanderer_gondor_5_name" text="{FIRSTNAME} Тарціліонат" />
+    <string id="aom_spc_wanderer_gondor_6_name" text="{FIRSTNAME} Лауретіонат" />
+    <string id="aom_spc_wanderer_gondor_7_name" text="{FIRSTNAME} Пеларґіріонат" />
+    <string id="aom_spc_wanderer_gondor_8_name" text="{FIRSTNAME} Форостіріонат" />
+    <string id="aom_spc_wanderer_gondor_9_name" text="{FIRSTNAME} Валанділіонат" />
+    <string id="aom_spc_wanderer_gundabad_0_name" text="{FIRSTNAME} Кісткогриз" />
+    <string id="aom_spc_wanderer_gundabad_1_name" text="{FIRSTNAME} Черепотрощувач" />
+    <string id="aom_spc_wanderer_gundabad_2_name" text="{FIRSTNAME} Кровоік" />
+    <string id="aom_spc_wanderer_gundabad_3_name" text="{FIRSTNAME} Залізна Рана" />
+    <string id="aom_spc_wanderer_gundabad_4_name" text="{FIRSTNAME} Лютів Пазур" />
+    <string id="aom_spc_wanderer_gundabad_5_name" text="{FIRSTNAME} М'ясоріз" />
+    <string id="aom_spc_wanderer_gundabad_6_name" text="{FIRSTNAME} Тіньовий Зайда" />
+    <string id="aom_spc_wanderer_gundabad_7_name" text="{FIRSTNAME} Проклятий Долею" />
+    <string id="aom_spc_wanderer_gundabad_8_name" text="{FIRSTNAME} Жорстока Діва" />
+    <string id="aom_spc_wanderer_gundabad_9_name" text="{FIRSTNAME} Кривомечник" />
+    <string id="aom_spc_wanderer_harad_0_name" text="{FIRSTNAME} аль-Гарушан" />
+    <string id="aom_spc_wanderer_harad_1_name" text="{FIRSTNAME} ібн Хамул" />
+    <string id="aom_spc_wanderer_harad_2_name" text="{FIRSTNAME} аль-Сутек" />
+    <string id="aom_spc_wanderer_harad_3_name" text="{FIRSTNAME} ібн Марушан" />
+    <string id="aom_spc_wanderer_harad_4_name" text="{FIRSTNAME} аль-Фахран" />
+    <string id="aom_spc_wanderer_harad_5_name" text="{FIRSTNAME} ібн Заркеш" />
+    <string id="aom_spc_wanderer_harad_6_name" text="{FIRSTNAME} аль-Рашадін" />
+    <string id="aom_spc_wanderer_harad_7_name" text="{FIRSTNAME} ібн Суладан" />
+    <string id="aom_spc_wanderer_harad_8_name" text="{FIRSTNAME} аль-Махтар" />
+    <string id="aom_spc_wanderer_harad_9_name" text="{FIRSTNAME} ібн Таракан" />
+    <string id="aom_spc_wanderer_isengard_0_name" text="{FIRSTNAME} Вракхул" />
+    <string id="aom_spc_wanderer_isengard_1_name" text="{FIRSTNAME} Арґаш" />
+    <string id="aom_spc_wanderer_isengard_2_name" text="{FIRSTNAME} Друзґак" />
+    <string id="aom_spc_wanderer_isengard_3_name" text="{FIRSTNAME} Ґракхурз" />
+    <string id="aom_spc_wanderer_isengard_4_name" text="{FIRSTNAME} Трхумаг" />
+    <string id="aom_spc_wanderer_isengard_5_name" text="{FIRSTNAME} Скарнук" />
+    <string id="aom_spc_wanderer_isengard_6_name" text="{FIRSTNAME} Бружак" />
+    <string id="aom_spc_wanderer_isengard_7_name" text="{FIRSTNAME} Крулдаш" />
+    <string id="aom_spc_wanderer_isengard_8_name" text="{FIRSTNAME} Урзмак" />
+    <string id="aom_spc_wanderer_isengard_9_name" text="{FIRSTNAME} Ґорхул" />
+    <string id="aom_spc_wanderer_khand_0_name" text="{FIRSTNAME} Варіаґор" />
+    <string id="aom_spc_wanderer_khand_1_name" text="{FIRSTNAME} Азракхан" />
+    <string id="aom_spc_wanderer_khand_2_name" text="{FIRSTNAME} Дунхазур" />
+    <string id="aom_spc_wanderer_khand_3_name" text="{FIRSTNAME} Карзуран" />
+    <string id="aom_spc_wanderer_khand_4_name" text="{FIRSTNAME} Газгудан" />
+    <string id="aom_spc_wanderer_khand_5_name" text="{FIRSTNAME} Сулмарака" />
+    <string id="aom_spc_wanderer_khand_6_name" text="{FIRSTNAME} Таркхазан" />
+    <string id="aom_spc_wanderer_khand_7_name" text="{FIRSTNAME} Остракан" />
+    <string id="aom_spc_wanderer_khand_8_name" text="{FIRSTNAME} Жульгарид" />
+    <string id="aom_spc_wanderer_khand_9_name" text="{FIRSTNAME} Бахрмахан" />
+    <string id="aom_spc_wanderer_lindon_0_name" text="{FIRSTNAME} Ерестеліоната" />
+    <string id="aom_spc_wanderer_lindon_1_name" text="{FIRSTNAME} Каленгльоріоната" />
+    <string id="aom_spc_wanderer_lindon_2_name" text="{FIRSTNAME} Нолдоріоната" />
+    <string id="aom_spc_wanderer_lindon_3_name" text="{FIRSTNAME} Ліндіоніоната" />
+    <string id="aom_spc_wanderer_lindon_4_name" text="{FIRSTNAME} Аранвіоната" />
+    <string id="aom_spc_wanderer_lindon_5_name" text="{FIRSTNAME} Целебріндіоната" />
+    <string id="aom_spc_wanderer_lindon_6_name" text="{FIRSTNAME} Ітіліоната" />
+    <string id="aom_spc_wanderer_lindon_7_name" text="{FIRSTNAME} Гільдоріоната" />
+    <string id="aom_spc_wanderer_lindon_8_name" text="{FIRSTNAME} Переділіоната" />
+    <string id="aom_spc_wanderer_lindon_9_name" text="{FIRSTNAME} Еаренділіоната" />
+    <string id="aom_spc_wanderer_lothlorien_0_name" text="{FIRSTNAME} Карасіоната" />
+    <string id="aom_spc_wanderer_lothlorien_1_name" text="{FIRSTNAME} Німротіоната" />
+    <string id="aom_spc_wanderer_lothlorien_2_name" text="{FIRSTNAME} Маллоріоната" />
+    <string id="aom_spc_wanderer_lothlorien_3_name" text="{FIRSTNAME} Амротіоната" />
+    <string id="aom_spc_wanderer_lothlorien_4_name" text="{FIRSTNAME} Целеборніоната" />
+    <string id="aom_spc_wanderer_lothlorien_5_name" text="{FIRSTNAME} Галадріоната" />
+    <string id="aom_spc_wanderer_lothlorien_6_name" text="{FIRSTNAME} Німлоделіоната" />
+    <string id="aom_spc_wanderer_lothlorien_7_name" text="{FIRSTNAME} Церініоната" />
+    <string id="aom_spc_wanderer_lothlorien_8_name" text="{FIRSTNAME} Гальдіріонат" />
+    <string id="aom_spc_wanderer_lothlorien_9_name" text="{FIRSTNAME} Ороферіонат" />
+    <string id="aom_spc_wanderer_mirkwood_0_name" text="{FIRSTNAME} Таваріонат" />
+    <string id="aom_spc_wanderer_mirkwood_1_name" text="{FIRSTNAME} Галадельіонат" />
+    <string id="aom_spc_wanderer_mirkwood_2_name" text="{FIRSTNAME} Ласгаліонат" />
+    <string id="aom_spc_wanderer_mirkwood_3_name" text="{FIRSTNAME} Трандуїліонат" />
+    <string id="aom_spc_wanderer_mirkwood_4_name" text="{FIRSTNAME} Леголіонат" />
+    <string id="aom_spc_wanderer_mirkwood_5_name" text="{FIRSTNAME} Морнеліонат" />
+    <string id="aom_spc_wanderer_mirkwood_6_name" text="{FIRSTNAME} Фаласгаліонат" />
+    <string id="aom_spc_wanderer_mirkwood_7_name" text="{FIRSTNAME} Целебіонат" />
+    <string id="aom_spc_wanderer_mirkwood_8_name" text="{FIRSTNAME} Араніонат" />
+    <string id="aom_spc_wanderer_mirkwood_9_name" text="{FIRSTNAME} Бретіліонат" />
+    <string id="aom_spc_wanderer_mistymountainorcs_0_name" text="{FIRSTNAME} Кісткогриз" />
+    <string id="aom_spc_wanderer_mistymountainorcs_1_name" text="{FIRSTNAME} Черепотрощувач" />
+    <string id="aom_spc_wanderer_mistymountainorcs_2_name" text="{FIRSTNAME} Кровоік" />
+    <string id="aom_spc_wanderer_mistymountainorcs_3_name" text="{FIRSTNAME} Залізна Рана" />
+    <string id="aom_spc_wanderer_mistymountainorcs_4_name" text="{FIRSTNAME} Лютів Пазур" />
+    <string id="aom_spc_wanderer_mistymountainorcs_5_name" text="{FIRSTNAME} М'ясоріз" />
+    <string id="aom_spc_wanderer_mistymountainorcs_6_name" text="{FIRSTNAME} Тіньовий Зайда" />
+    <string id="aom_spc_wanderer_mistymountainorcs_7_name" text="{FIRSTNAME} Проклятий Долею" />
+    <string id="aom_spc_wanderer_mistymountainorcs_8_name" text="{FIRSTNAME} Жорстока Діва" />
+    <string id="aom_spc_wanderer_mistymountainorcs_9_name" text="{FIRSTNAME} Кривомечник" />
+    <string id="aom_spc_wanderer_mordor_0_name" text="{FIRSTNAME} Дурзак" />
+    <string id="aom_spc_wanderer_mordor_10_name" text="{FIRSTNAME} Рукдар" />
+    <string id="aom_spc_wanderer_mordor_11_name" text="{FIRSTNAME} Морнук" />
+    <string id="aom_spc_wanderer_mordor_12_name" text="{FIRSTNAME} Скарнул" />
+    <string id="aom_spc_wanderer_mordor_13_name" text="{FIRSTNAME} Загул" />
+    <string id="aom_spc_wanderer_mordor_14_name" text="{FIRSTNAME} Думрад" />
+    <string id="aom_spc_wanderer_mordor_1_name" text="{FIRSTNAME} Моргулкін" />
+    <string id="aom_spc_wanderer_mordor_2_name" text="{FIRSTNAME} Ашракул" />
+    <string id="aom_spc_wanderer_mordor_3_name" text="{FIRSTNAME} Крулмар" />
+    <string id="aom_spc_wanderer_mordor_4_name" text="{FIRSTNAME} Ґортак" />
+    <string id="aom_spc_wanderer_mordor_5_name" text="{FIRSTNAME} Шагрук" />
+    <string id="aom_spc_wanderer_mordor_6_name" text="{FIRSTNAME} Узгот" />
+    <string id="aom_spc_wanderer_mordor_7_name" text="{FIRSTNAME} Думфель" />
+    <string id="aom_spc_wanderer_mordor_8_name" text="{FIRSTNAME} Азарідета" />
+    <string id="aom_spc_wanderer_mordor_9_name" text="{FIRSTNAME} Назгарт" />
+    <string id="aom_spc_wanderer_rhudaur_0_name" text="{FIRSTNAME} Календоріонат" />
+    <string id="aom_spc_wanderer_rhudaur_10_name" text="{FIRSTNAME} Морвеґіліонат" />
+    <string id="aom_spc_wanderer_rhudaur_11_name" text="{FIRSTNAME} Арандуріонат" />
+    <string id="aom_spc_wanderer_rhudaur_12_name" text="{FIRSTNAME} Телемаріонат" />
+    <string id="aom_spc_wanderer_rhudaur_1_name" text="{FIRSTNAME} Мінастіріонат" />
+    <string id="aom_spc_wanderer_rhudaur_2_name" text="{FIRSTNAME} Ереліонат" />
+    <string id="aom_spc_wanderer_rhudaur_3_name" text="{FIRSTNAME} Морталіонат" />
+    <string id="aom_spc_wanderer_rhudaur_4_name" text="{FIRSTNAME} Долмаріонат" />
+    <string id="aom_spc_wanderer_rhudaur_5_name" text="{FIRSTNAME} Тарціліонат" />
+    <string id="aom_spc_wanderer_rhudaur_6_name" text="{FIRSTNAME} Лауретіонат" />
+    <string id="aom_spc_wanderer_rhudaur_7_name" text="{FIRSTNAME} Егладіліонат" />
+    <string id="aom_spc_wanderer_rhudaur_8_name" text="{FIRSTNAME} Форостіріонат" />
+    <string id="aom_spc_wanderer_rhudaur_9_name" text="{FIRSTNAME} Валанділіонат" />
+    <string id="aom_spc_wanderer_rhun_0_name" text="{FIRSTNAME} Хамакул" />
+    <string id="aom_spc_wanderer_rhun_1_name" text="{FIRSTNAME} Дордаган" />
+    <string id="aom_spc_wanderer_rhun_2_name" text="{FIRSTNAME} Балхот" />
+    <string id="aom_spc_wanderer_rhun_3_name" text="{FIRSTNAME} Вайагар" />
+    <string id="aom_spc_wanderer_rhun_4_name" text="{FIRSTNAME} Хулдан" />
+    <string id="aom_spc_wanderer_rhun_5_name" text="{FIRSTNAME} Бортаган" />
+    <string id="aom_spc_wanderer_rhun_6_name" text="{FIRSTNAME} Вардамір" />
+    <string id="aom_spc_wanderer_rhun_7_name" text="{FIRSTNAME} Улгаріон" />
+    <string id="aom_spc_wanderer_rhun_8_name" text="{FIRSTNAME} Хандагар" />
+    <string id="aom_spc_wanderer_rhun_9_name" text="{FIRSTNAME} Рунагар" />
+    <string id="aom_spc_wanderer_rivendell_0_name" text="{FIRSTNAME} Ерестеліоната" />
+    <string id="aom_spc_wanderer_rivendell_1_name" text="{FIRSTNAME} Каленгльоріоната" />
+    <string id="aom_spc_wanderer_rivendell_2_name" text="{FIRSTNAME} Нолдоріоната" />
+    <string id="aom_spc_wanderer_rivendell_3_name" text="{FIRSTNAME} Ліндіоніоната" />
+    <string id="aom_spc_wanderer_rivendell_4_name" text="{FIRSTNAME} Аранвіоната" />
+    <string id="aom_spc_wanderer_rivendell_5_name" text="{FIRSTNAME} Целебріндіоната" />
+    <string id="aom_spc_wanderer_rivendell_6_name" text="{FIRSTNAME} Ітіліоната" />
+    <string id="aom_spc_wanderer_rivendell_7_name" text="{FIRSTNAME} Гільдоріоната" />
+    <string id="aom_spc_wanderer_rivendell_8_name" text="{FIRSTNAME} Переділіоната" />
+    <string id="aom_spc_wanderer_rivendell_9_name" text="{FIRSTNAME} Еаренділіоната" />
+    <string id="aom_spc_wanderer_rohan_0_name" text="{FIRSTNAME} Вульфариг" />
+    <string id="aom_spc_wanderer_rohan_1_name" text="{FIRSTNAME} Осрікдарн" />
+    <string id="aom_spc_wanderer_rohan_2_name" text="{FIRSTNAME} Танеґрім" />
+    <string id="aom_spc_wanderer_rohan_3_name" text="{FIRSTNAME} Фрітвайнесон" />
+    <string id="aom_spc_wanderer_rohan_4_name" text="{FIRSTNAME} Леофстанінг" />
+    <string id="aom_spc_wanderer_rohan_5_name" text="{FIRSTNAME} Геринбрандінг" />
+    <string id="aom_spc_wanderer_rohan_6_name" text="{FIRSTNAME} Ґодрікссон" />
+    <string id="aom_spc_wanderer_rohan_7_name" text="{FIRSTNAME} Телредвайн" />
+    <string id="aom_spc_wanderer_rohan_8_name" text="{FIRSTNAME} Гардінгар" />
+    <string id="aom_spc_wanderer_rohan_9_name" text="{FIRSTNAME} Вульфеортан" />
+    <string id="aom_spc_wanderer_sh_0_name" text="{FIRSTNAME} аль-Езаркі" />
+    <string id="aom_spc_wanderer_sh_1_name" text="{FIRSTNAME} ібн-Кумарака" />
+    <string id="aom_spc_wanderer_sh_2_name" text="{FIRSTNAME} аль-Таїм" />
+    <string id="aom_spc_wanderer_sh_3_name" text="{FIRSTNAME} ібн-Заяк" />
+    <string id="aom_spc_wanderer_sh_4_name" text="{FIRSTNAME} аль-Селар" />
+    <string id="aom_spc_wanderer_sh_5_name" text="{FIRSTNAME} ібн-Ужар" />
+    <string id="aom_spc_wanderer_sh_6_name" text="{FIRSTNAME} аль-Аран" />
+    <string id="aom_spc_wanderer_sh_7_name" text="{FIRSTNAME} ібн-Бануг" />
+    <string id="aom_spc_wanderer_sh_8_name" text="{FIRSTNAME} аль-Акам" />
+    <string id="aom_spc_wanderer_sh_9_name" text="{FIRSTNAME} ібн-Шакар" />
+    <string id="aom_spc_wanderer_southrhovanion_0_name" text="{FIRSTNAME} Мархалінг" />
+    <string id="aom_spc_wanderer_southrhovanion_1_name" text="{FIRSTNAME} Відуріксон" />
+    <string id="aom_spc_wanderer_southrhovanion_2_name" text="{FIRSTNAME} Гаїсаринг" />
+    <string id="aom_spc_wanderer_southrhovanion_3_name" text="{FIRSTNAME} Гродвульфссон" />
+    <string id="aom_spc_wanderer_southrhovanion_4_name" text="{FIRSTNAME} Ерманстанінг" />
+    <string id="aom_spc_wanderer_southrhovanion_5_name" text="{FIRSTNAME} Гарджабрандінг" />
+    <string id="aom_spc_wanderer_southrhovanion_6_name" text="{FIRSTNAME} Гунтарссон" />
+    <string id="aom_spc_wanderer_southrhovanion_7_name" text="{FIRSTNAME} Вейнбейн" />
+    <string id="aom_spc_wanderer_southrhovanion_8_name" text="{FIRSTNAME} Бальтінга́р" />
+    <string id="aom_spc_wanderer_southrhovanion_9_name" text="{FIRSTNAME} Сті́дгарт" />
+    <string id="aom_spc_wanderer_umbar_0_name" text="{FIRSTNAME} Кастамір" />
+    <string id="aom_spc_wanderer_umbar_1_name" text="{FIRSTNAME} Санґагіандо" />
+    <string id="aom_spc_wanderer_umbar_2_name" text="{FIRSTNAME} Анґамайте" />
+    <string id="aom_spc_wanderer_umbar_3_name" text="{FIRSTNAME} Фуїнур" />
+    <string id="aom_spc_wanderer_umbar_4_name" text="{FIRSTNAME} Ге́румор" />
+    <string id="aom_spc_wanderer_umbar_5_name" text="{FIRSTNAME} Ерніль" />
+    <string id="aom_spc_wanderer_umbar_6_name" text="{FIRSTNAME} Пелендур" />
+    <string id="aom_spc_wanderer_umbar_7_name" text="{FIRSTNAME} Фаластур" />
+    <string id="aom_spc_wanderer_umbar_8_name" text="{FIRSTNAME} Гіармендаціль" />
+    <string id="aom_spc_wanderer_umbar_9_name" text="{FIRSTNAME} Циріанділ" />
+  </strings>
+</base>

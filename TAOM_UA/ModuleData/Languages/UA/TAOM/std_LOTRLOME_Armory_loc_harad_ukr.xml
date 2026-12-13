@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_harad03_boots_name" text="Гарад. Чоботи III" />
+    <string id="aom_harad03_cape_name" text="Гарад. Наплічники - IV рівень" />
+    <string id="aom_harad03_glove_name" text="Гарад. Рукавиці - III рівень" />
+    <string id="aom_harad03_helmet_name" text="Гарад. Шолом III - Помаранчевий" />
+    <string id="aom_harad03_torso_name" text="Гарад. Панцир - Помаранчевий" />
+    <string id="aom_harad04_body_name" text="Гарад. Панцир - Чорний" />
+    <string id="aom_harad04_boots_name" text="Гарад. Чоботи IV" />
+    <string id="aom_harad04_cape_name" text="Гарад. Наплічники - V рівень" />
+    <string id="aom_harad04_glove_name" text="Гарад. Рукавиці - IV рівень" />
+    <string id="aom_harad04_helmet_name" text="Гарад. Шолом IV - Червоний" />
+    <string id="aom_harad05_v1_boots_name" text="Гарад. Чоботи V - Червоні" />
+    <string id="aom_harad05_v1_cape_name" text="Гарад. Наплічники для кавалерії - Червоні" />
+    <string id="aom_harad05_v1_gloves_name" text="Гарад. Рукавиці для кавалерії" />
+    <string id="aom_harad05_v1_helmet_name" text="Гарад. Шолом V" />
+    <string id="aom_harad05_v1_torso_name" text="Гарад. Панцир для кавалерії - Червоний" />
+    <string id="aom_harad05_v2_boots_name" text="Гарад. Чоботи V - Зелені" />
+    <string id="aom_harad05_v2_cape_name" text="Гарад. Наплічники для кавалерії - Зелені" />
+    <string id="aom_harad05_v2_torso_name" text="Гарад. Панцир для кавалерії - Зелений" />
+    <string id="aom_harad05_v3_boots_name" text="Гарад. Чоботи V - Сині" />
+    <string id="aom_harad05_v3_cape_name" text="Наплічники кінноти Гараду — Сині" />
+    <string id="aom_harad05_v3_torso_name" text="Броня кінноти Гараду — Синя" />
+    <string id="aom_harad05_v4_boots_name" text="Чоботи V — Чорні" />
+    <string id="aom_harad05_v4_cape_name" text="Наплічники кінноти Гараду — Чорні" />
+    <string id="aom_harad05_v4_torso_name" text="Броня кінноти Гараду — Чорна" />
+    <string id="aom_harad06_v1_boots_name" text="Чоботи Вартових Зміїв" />
+    <string id="aom_harad06_v1_cape_name" text="Наплічники Вартових Зміїв" />
+    <string id="aom_harad06_v1_glove_name" text="Рукавиці Вартових Зміїв" />
+    <string id="aom_harad06_v1_helmet_name" text="Шолом Вартових Зміїв" />
+    <string id="aom_harad06_v1_torso_name" text="Броня Вартових Зміїв" />
+    <string id="aom_harad07_boots_name" text="Кістяні чоботи" />
+    <string id="aom_harad07_cape_name" text="Кістяні наплічники" />
+    <string id="aom_harad07_glove_name" text="Рукавиці — Кісткові" />
+    <string id="aom_harad07_helmet_name" text="Кістяний шолом" />
+    <string id="aom_harad07_torso_name" text="Броня — Кісткова" />
+    <string id="aom_harad08_boots_name" text="Чоботи лучника" />
+    <string id="aom_harad08_gloves_name" text="Рукавиці лучника" />
+    <string id="aom_harad08_helmet_name" text="Шолом лучника" />
+    <string id="aom_harad08_torso_name" text="Броня лучника" />
+    <string id="aom_haradrim02_boots_name" text="Черевики II [Гарад]" />
+    <string id="aom_haradrim02_gloves_name" text="Рукавиці - Сірі [Гарад]" />
+    <string id="aom_haradrim02_head_name" text="Шолом II - Чорний [Гарад]" />
+    <string id="aom_haradrim02_pauldrons_name" text="Наплічники - III рівень [Гарад]" />
+    <string id="aom_haradrim02_toso_name" text="Луската броня - Марсала [Гарад]" />
+    <string id="aom_haradrim02a_gloves_name" text="Рукавиці - Коричневі [Гарад]" />
+    <string id="aom_haradrim02a_head_name" text="Шолом II - Марсала [Гарад]" />
+    <string id="aom_haradrim02a_toso_name" text="Луската броня - Зелена [Гарад]" />
+    <string id="aom_haradrim02b_gloves_name" text="Рукавиці - Марсала [Гарад]" />
+    <string id="aom_haradrim02b_head_name" text="Шолом II - Сірий [Гарад]" />
+    <string id="aom_haradrim02b_toso_name" text="Луската броня - Срібляста [Гарад]" />
+    <string id="aom_haradrim02c_gloves_name" text="Рукавиці - Помаранчеві [Гарад]" />
+    <string id="aom_haradrim02c_head_name" text="Шолом II - Золотий [Гарад]" />
+    <string id="aom_haradrim02c_toso_name" text="Луската броня Гараду - Золота" />
+    <string id="aom_haradrim_boots_name" text="Чоботи Гараду" />
+    <string id="aom_haradrim_gloves_name" text="Рукавиці Гараду" />
+    <string id="aom_haradrim_head_name" text="Шолом I Гараду" />
+    <string id="aom_haradrim_torso_name" text="Ланцюгова броня Гараду" />
+  </strings>
+</base>

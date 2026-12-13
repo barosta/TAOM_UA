@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="TAOM — Українською (All-in-One)" />
+  <Id value="TAOM_UA" />
+  <Version value="v1.1.0" />
+  <DefaultModule value="false" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <Author value="Kovalskyi (базова українізація), TAOM_UA" />
+  <Official value="false" />
+  <DependedModules>
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+    <DependedModule Id="TAOM" />
+    <DependedModule Id="TAOM_Map" />
+    <DependedModule Id="TAOM.Dependencies" />
+  </DependedModules>
+  <DependedModuleMetadatas>
+    <DependedModuleMetadata id="LOTRLOME_Armory" order="LoadBeforeThis" optional="true" />
+  </DependedModuleMetadatas>
+  <SubModules>
+    <SubModule>
+      <Name value="UkrainianTextProcessor" />
+      <DLLName value="UkrainianTextProcessor.dll" />
+      <SubModuleClassType value="UkrainianTextProcessor.SubModule" />
+      <Tags>
+        <Tag key="DedicatedServerType" value="none" />
+      </Tags>
+    </SubModule>
+  </SubModules>
+</Module>

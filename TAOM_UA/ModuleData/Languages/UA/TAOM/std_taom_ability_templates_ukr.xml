@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_ability_abanissa_house_guard" text="Клинок Іворі-Вард" />
+    <string id="taom_ability_abanissa_house_guard_tt" text="Покрийте зброю пустельними токсинами — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_abanissa_ivory_rider" text="Грім Мумакана" />
+    <string id="taom_ability_abanissa_ivory_rider_tt" text="Захопіть давній страх Мумакана — підвищує +25% шкоди від кінних атак, +20% швидкості коня та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_abanissa_jiret_javelineer" text="Салют Джірету" />
+    <string id="taom_ability_abanissa_jiret_javelineer_tt" text="Випустіть залп палаючих списів — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_archer_of_eastbank" text="Салют Кароку" />
+    <string id="taom_ability_archer_of_eastbank_tt" text="Випустіть стріли лісовиків: підвищує +20% шкоди в дальньому бою, +20% швидкості натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_avanc_luth_raider" text="Дикий Напад" />
+    <string id="taom_ability_avanc_luth_raider_tt" text="Вигукніть дунландський бойовий клич у бій — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_axe_warden_of_beorns_hall" text="Опір Кароку" />
+    <string id="taom_ability_axe_warden_of_beorns_hall_tt" text="Вкорініться та тримайте брід: підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_balchoth_kan" text="Непохитність" />
+    <string id="taom_ability_balchoth_kan_tt" text="Закличте залізну дисципліну Балхоту — підвищує +25% шкоди від кінних атак, +20% швидкості коня та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_black_uruk_captain" text="Кривавий Гнів" />
+    <string id="taom_ability_black_uruk_captain_tt" text="Увійдіть у божевілля, що живиться кров'ю, надихаючи чорних урків поблизу — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_blade_dancer" text="Тканина Зоряного Світла" />
+    <string id="taom_ability_blade_dancer_tt" text="Увійдіть у граційний нолдорський бойовий транс — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_blademaster_of_ren" text="Подвійний Удар" />
+    <string id="taom_ability_blademaster_of_ren_tt" text="Виконайте точну послідовність двома клинками — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_bowman_of_minhiriath" text="Засідка" />
+    <string id="taom_ability_bowman_of_minhiriath_tt" text="Засідка Смерті — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_bowman_of_redwater" text="Сіаґетський залп" />
+    <string id="taom_ability_bowman_of_redwater_tt" text="Випустіть стріли лучників Червоної Води: збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_captain_of_cameth_brin" text="Втримати лінію" />
+    <string id="taom_ability_captain_of_cameth_brin_tt" text="Підбадьорте своїх воїнів залізною дисципліною — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_captain_of_osgiliath" text="Втримати лінію" />
+    <string id="taom_ability_captain_of_osgiliath_tt" text="Підбадьорте своїх воїнів залізною дисципліною — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_cave_troll_master" text="Берсерк з Ґундабаду" />
+    <string id="taom_ability_cave_troll_master_tt" text="Введіть своїх тролів у шаленство — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_chariot_warlord" text="Косатий кидок" />
+    <string id="taom_ability_chariot_warlord_tt" text="Прорвіться колісницями з косами крізь ворожу лінію — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_clanguard_rider" text="Кидок з військового коня" />
+    <string id="taom_ability_clanguard_rider_tt" text="Очольте свій військовий кінь у скоординованому кидку — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_codyan_legionaire" text="Щитний стрій" />
+    <string id="taom_ability_codyan_legionaire_tt" text="Зчепіть щити в легіонерському строю — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_corsair_boarder" text="Абордажна атака" />
+    <string id="taom_ability_corsair_boarder_tt" text="Здійсніть жорстоку абордажну атаку — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_corsair_captain" text="Пограбування" />
+    <string id="taom_ability_corsair_captain_tt" text="Підбадьорте свою команду обіцянками здобичі — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_corsair_crossbow" text="Постріл по снастям" />
+    <string id="taom_ability_corsair_crossbow_tt" text="Влучіть з стійкої позиції корсара — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_craig_crag_stalker" text="Отруйна стріла" />
+    <string id="taom_ability_craig_crag_stalker_tt" text="Покрийте свої болти отрутою печерного гриба — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_craig_pit_driver" text="Френезія Блакитної Скелі" />
+    <string id="taom_ability_craig_pit_driver_tt" text="Введіть своїх тролів у шаленство — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_craig_warg_master" text="Альфа-виття" />
+    <string id="taom_ability_craig_warg_master_tt" text="Затвердіть свою перевагу гучним виттям зграї — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_crossbow_master" text="Точний залп" />
+    <string id="taom_ability_crossbow_master_tt" text="Зарядіть майстерно виготовлені дворфські болти — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_dale_guardsman" text="Утримання брами" />
+    <string id="taom_ability_dale_guardsman_tt" text="Міцно станьте на ногах і тримайте браму — збільшує +15% шкоди в ближньому бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_dale_marksman" text="Чорна Стріла" />
+    <string id="taom_ability_dale_marksman_tt" text="Зачерпніть спадок Барда Лучника — підвищує +20% шкоди від дальніх атак, +20% швидкості натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_dale_outrider" text="Спринт торговим шляхом" />
+    <string id="taom_ability_dale_outrider_tt" text="Підганяйте коня знайомими дорогами — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_elk_rider" text="Зіткнення рогами" />
+    <string id="taom_ability_elk_rider_tt" text="Опустіть великі роги та киньтеся в атаку — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_elven_archer" text="Ельфійський зір" />
+    <string id="taom_ability_elven_archer_tt" text="Зосередьтеся на давній ельфійській проникливості — підвищує +20% шкоди від дальніх атак, +20% швидкості натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_eotheod_windrider" text="Військовий клич Еорла" />
+    <string id="taom_ability_eotheod_windrider_tt" text="Підніміть давній військовий клич Еорла Молодого — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_falathrim_blade_dancer" text="Тканина Зоряного Світла" />
+    <string id="taom_ability_falathrim_blade_dancer_tt" text="Увійдіть у граційний нолдорський бойовий транс — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_falathrim_mariner" text="Останній Союз" />
+    <string id="taom_ability_falathrim_mariner_tt" text="Їдьте з відвагою Останнього Союзу — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_falathrim_sentinel" text="Ельфійський зір" />
+    <string id="taom_ability_falathrim_sentinel_tt" text="Зосередьтеся на давній ельфійській проникливості — підвищує +20% шкоди від дальніх атак, +20% швидкості натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_far_harad_halftroll" text="Підла жорстокість" />
+    <string id="taom_ability_far_harad_halftroll_tt" text="Впадіть у стан дикої жорстокості — підвищує +15% шкоди в ближньому бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_fell_rider" text="Страшна атака з розгону" />
+    <string id="taom_ability_fell_rider_tt" text="Атакуйте, оповиті тінню — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_galadhrim_archer" text="Срібний дощ" />
+    <string id="taom_ability_galadhrim_archer_tt" text="Випустіть залп стріл із срібними наконечниками — підвищує +20% шкоди від дальніх атак, +20% швидкості натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_goblin_sniper" text="Отруйна стріла" />
+    <string id="taom_ability_goblin_sniper_tt" text="Покрийте свої болти отрутою печерного гриба — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_goblin_troll_driver" text="Френезія Гоблінграду" />
+    <string id="taom_ability_goblin_troll_driver_tt" text="Введіть своїх тролів у шаленство — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_goblin_tunnel_stalker" text="Отруйна стріла" />
+    <string id="taom_ability_goblin_tunnel_stalker_tt" text="Покрийте свої болти отрутою печерного гриба — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_goblin_warg_master" text="Альфа-виття" />
+    <string id="taom_ability_goblin_warg_master_tt" text="Затвердіть свою перевагу гучним виттям зграї — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_hewer_of_belegost" text="Буря мотик" />
+    <string id="taom_ability_hewer_of_belegost_tt" text="Замахуйтеся великою мотокою разом із вашим народом: підвищує +15% шкоди в ближньому бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_hewer_of_ironwood_hall" text="Буря серцевини дерева" />
+    <string id="taom_ability_hewer_of_ironwood_hall_tt" text="Замахуйтеся великою сокирою разом із вашим народом: підвищує +15% шкоди в ближньому бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_ironguard" text="Мітрилова твердиня" />
+    <string id="taom_ability_ironguard_tt" text="Прикликай майстерність дворфів — збільшує шкоду на 15% в ближньому бою та зменшує отриману шкоду союзникам у радіусі 50 м на 10% протягом 8 с." />
+    <string id="taom_ability_knight_of_arthedain" text="Навальний ривок" />
+    <string id="taom_ability_knight_of_arthedain_tt" text="Кинься вперед з нестримним кінним зарядом — збільшує шкоду на 25% від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_knight_of_belfalas" text="Навальний ривок" />
+    <string id="taom_ability_knight_of_belfalas_tt" text="Кинься вперед з нестримним кінним зарядом — збільшує шкоду на 25% від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_knight_of_cardolan" text="Навальний ривок" />
+    <string id="taom_ability_knight_of_cardolan_tt" text="Кинься вперед з нестримним кінним зарядом — збільшує шкоду на 25% від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_lokhas_drus_marksman" text="Прошивний залп" />
+    <string id="taom_ability_lokhas_drus_marksman_tt" text="Випусти спеціально загартовані рогірські стріли — збільшує на 20% шкоду від дистанційної зброї, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_mahud_beast_rider" text="Відлуння Мумакану" />
+    <string id="taom_ability_mahud_beast_rider_tt" text="Захопіть давній страх Мумакана — підвищує +25% шкоди від кінних атак, +20% швидкості коня та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_marksman_of_aldburg" text="Легке оперення стріл" />
+    <string id="taom_ability_marksman_of_aldburg_tt" text="Випустіть залп легких, швидколітаючих стріл — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_marksman_of_westmark" text="Легке оперення стріл" />
+    <string id="taom_ability_marksman_of_westmark_tt" text="Випустіть залп легких, швидколітаючих стріл: підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_misty_deep_marksman" text="Отруйна стріла" />
+    <string id="taom_ability_misty_deep_marksman_tt" text="Покрийте свої болти отрутою печерного гриба — збільшує +20% шкоди від дистанційної зброї, +20% швидкості натягування лука та +15% швидкості пересування протягом 8 секунд." />
+    <string id="taom_ability_misty_troll_goad" text="Божевілля Морії" />
+    <string id="taom_ability_misty_troll_goad_tt" text="Введіть своїх тролів у шаленство — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_misty_warg_chieftain" text="Альфа-виття" />
+    <string id="taom_ability_misty_warg_chieftain_tt" text="Затвердіть свою перевагу гучним виттям зграї — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_mulkerhili_cultist" text="Голос Єдиного" />
+    <string id="taom_ability_mulkerhili_cultist_tt" text="Відчуй шепіт жаху від Персня — підсилює твої прокляті стріли, збільшуючи на 20% шкоду від дистанційної зброї, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_necromancer_acolyte" text="Темна стріла" />
+    <string id="taom_ability_necromancer_acolyte_tt" text="Пропусти некромантичну енергію крізь свої постріли — збільшує на 20% шкоду від дистанційної зброї, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_nogrod_arbalester" text="Вогняний залп Бороди" />
+    <string id="taom_ability_nogrod_arbalester_tt" text="Випусти стріли, викувані в Ноґроді: збільшує на 20% шкоду від дистанційної зброї, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_olog_hai_warchief" text="Удар молотом" />
+    <string id="taom_ability_olog_hai_warchief_tt" text="Зі страшною силою обруш удар бойового молота — збільшує на 15% шкоду в ближньому бою та зменшує отриману шкоду союзникам у радіусі 50 м на 10% протягом 10 с." />
+    <string id="taom_ability_pezarsani_javelineer" text="Сонячний залп" />
+    <string id="taom_ability_pezarsani_javelineer_tt" text="Випустіть залп палаючих списів — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_ram_rider" text="Гірський ривок" />
+    <string id="taom_ability_ram_rider_tt" text="Помчи вперед на своїй бойовій рамі — збільшує на 25% шкоду від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_ranger_of_ithilien" text="Засідка" />
+    <string id="taom_ability_ranger_of_ithilien_tt" text="Засідка Смерті — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_ranger_of_the_angle" text="Засідка" />
+    <string id="taom_ability_ranger_of_the_angle_tt" text="Засідка Смерті — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_ranger_of_the_north" text="Засідка" />
+    <string id="taom_ability_ranger_of_the_north_tt" text="Засідка Смерті — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_rider_of_the_fells" text="Навальний ривок" />
+    <string id="taom_ability_rider_of_the_fells_tt" text="Кинься вперед з нестримним кінним зарядом — збільшує шкоду на 25% від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_rider_of_the_vales" text="Галоп долиною" />
+    <string id="taom_ability_rider_of_the_vales_tt" text="Помчи свого коня по дорогах долини: збільшує на 25% шкоду від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_rider_of_vidugard" text="Бойовий клич Відуґарда" />
+    <string id="taom_ability_rider_of_vidugard_tt" text="Пролунай бойовим кличем конярів: збільшує на 25% шкоду від удару, швидкість коня на 20%, та шкоду в ближньому бою на 10% протягом 8 с." />
+    <string id="taom_ability_rivendell_knight" text="Останній Союз" />
+    <string id="taom_ability_rivendell_knight_tt" text="Їдьте з відвагою Останнього Союзу — підвищує +25% шкоди від атаки з розгону, +20% швидкості верхової їзди та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_river_rider_of_seagate" text="Брідка Рись" />
+    <string id="taom_ability_river_rider_of_seagate_tt" text="Підганяй коня по річкових дорогах: збільшує шкоду від удару в +25%, швидкість верхової їзди на +20% та шкоду у ближньому бою на +10% протягом 8 секунд." />
+    <string id="taom_ability_sentinel" text="Прудкість Еланор" />
+    <string id="taom_ability_sentinel_tt" text="Черпай силу з грації Золотого Лісу: збільшує шкоду від удару в +25%, швидкість верхової їзди на +20% та шкоду у ближньому бою на +10% протягом 8 секунд." />
+    <string id="taom_ability_shadow_walker" text="Лісовий Плащ" />
+    <string id="taom_ability_shadow_walker_tt" text="Зливайся з лісовими тінями: збільшує шкоду у ближньому бою на +15% та зменшує отриману шкоду союзникам в радіусі 50 м на +10% протягом 8 секунд." />
+    <string id="taom_ability_shadow_warrior" text="Висмоктування Душі" />
+    <string id="taom_ability_shadow_warrior_tt" text="Черпай силу з тіней Дол-Ґулдуру: збільшує шкоду у ближньому бою на +15% та зменшує отриману шкоду союзникам в радіусі 50 м на +10% протягом 8 секунд." />
+    <string id="taom_ability_shaghana_beast_rider" text="Роги Мумакана" />
+    <string id="taom_ability_shaghana_beast_rider_tt" text="Захопіть давній страх Мумакана — підвищує +25% шкоди від кінних атак, +20% швидкості коня та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_shaghana_chatak_javelineer" text="Салют Хатака" />
+    <string id="taom_ability_shaghana_chatak_javelineer_tt" text="Випустіть залп палаючих списів — підвищує на 20% шкоду в дальньому бою, швидкість взводу на 20%, та швидкість пересування на 15% протягом 8 с." />
+    <string id="taom_ability_shaghana_zajana_tribesman" text="Клинки, Отруєні Зміями" />
+    <string id="taom_ability_shaghana_zajana_tribesman_tt" text="Покрийте зброю пустельними токсинами — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_silvan_archer" text="Удар Покрівлі" />
+    <string id="taom_ability_silvan_archer_tt" text="Стріляй з піднесеної лісової позиції: збільшує шкоду від стрільби на +20%, швидкість взведення лука на +20% та швидкість пересування на +15% протягом 8 секунд." />
+    <string id="taom_ability_snaga_rider" text="Підкрадання у Тінях" />
+    <string id="taom_ability_snaga_rider_tt" text="Прослизай тінями по флангах ворога: збільшує шкоду від удару в +25%, швидкість верхової їзди на +20% та шкоду у ближньому бою на +10% протягом 8 секунд." />
+    <string id="taom_ability_spear_warden_of_vinewatch" text="Терасна Стіна" />
+    <string id="taom_ability_spear_warden_of_vinewatch_tt" text="Встань зі списом і тримай терасну стіну: збільшує шкоду у ближньому бою на +15% та зменшує отриману шкоду союзникам в радіусі 50 м на +10% протягом 8 секунд." />
+    <string id="taom_ability_steppe_bowmaster" text="Буря Стріл" />
+    <string id="taom_ability_steppe_bowmaster_tt" text="Випусти безперервну бурю стріл зі сідла: збільшує шкоду від стрільби на +20%, швидкість взведення лука на +20% та швидкість пересування на +15% протягом 8 секунд." />
+    <string id="taom_ability_tribesman_of_jelut" text="Отруєні Клинки" />
+    <string id="taom_ability_tribesman_of_jelut_tt" text="Покрийте зброю пустельними токсинами — підвищує +15% шкоди в ближньому бою та +10% зменшення шкоди союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_uruk_berserker" text="Кривавий Шаленець" />
+    <string id="taom_ability_uruk_berserker_tt" text="Впади у шалений порив люті урук-хая: збільшує шкоду у ближньому бою на +15% та зменшує отриману шкоду союзникам в радіусі 50 м на +10% протягом 8 секунд." />
+    <string id="taom_ability_uruk_crossbow" text="Залізний Дощ" />
+    <string id="taom_ability_uruk_crossbow_tt" text="Випусти залп болтів, викуваних в Орфенгалі: збільшує шкоду від стрільби на +20%, швидкість взведення лука на +20% та швидкість пересування на +15% протягом 8 секунд." />
+    <string id="taom_ability_warden" text="Благословення Німродел" />
+    <string id="taom_ability_warden_of_fornost" text="Втримати лінію" />
+    <string id="taom_ability_warden_of_fornost_tt" text="Підбадьорте своїх воїнів залізною дисципліною — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_warden_of_the_forest_gate" text="Тернясті мури" />
+    <string id="taom_ability_warden_of_the_forest_gate_tt" text="Встроміть свої списи на шляху та тримайте стрій: збільшує шкоду в ближньому бою союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_warden_of_thorins_halls" text="Бастіон залів" />
+    <string id="taom_ability_warden_of_thorins_halls_tt" text="Викличте силу гірських залів: підвищує +15% шкоди в ближньому бою союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_warden_of_tyrn_gorthad" text="Втримати лінію" />
+    <string id="taom_ability_warden_of_tyrn_gorthad_tt" text="Підбадьорте своїх воїнів залізною дисципліною — збільшує +15% шкоди від ближнього бою та +10% зменшення отриманої шкоди союзникам у радіусі 50 метрів протягом 8 секунд." />
+    <string id="taom_ability_warden_of_wainwatch" text="Міцно стійте" />
+    <string id="taom_ability_warden_of_wainwatch_tt" text="Вкорініться залізною волею: підвищує +15% шкоди в ближньому бою союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_warden_tt" text="Прикличте води Німродель — підвищує +15% шкоди в ближньому бою союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_warg_pack_leader" text="Альфа-виття" />
+    <string id="taom_ability_warg_pack_leader_tt" text="Затвердіть свою перевагу гучним виттям зграї — збільшує +25% шкоди від заряду, +20% швидкості вершника та +10% шкоди від ближнього бою протягом 8 секунд." />
+    <string id="taom_ability_warg_scout" text="Вовча зграя" />
+    <string id="taom_ability_warg_scout_tt" text="Випустіть жахливий вовчий виття — підвищує +25% шкоди від удару, +20% швидкість вершника та +10% шкоди в ближньому бою протягом 8 с." />
+    <string id="taom_ability_watchman_of_stangard" text="Міцно стійте" />
+    <string id="taom_ability_watchman_of_stangard_tt" text="Вкорініться залізною волею — підвищує +15% шкоди в ближньому бою союзникам у радіусі 50 м протягом 8 с." />
+    <string id="taom_ability_wolfskin_hunter" text="Помічена здобич" />
+    <string id="taom_ability_wolfskin_hunter_tt" text="Відзначте ціль крізь тумани — підвищує +20% шкоди від стріл, +20% швидкість натягування тятиви та +15% швидкості пересування протягом 8 с." />
+    <string id="taom_ability_woodward_of_the_forest_road" text="Салют з Івового лісу" />
+    <string id="taom_ability_woodward_of_the_forest_road_tt" text="Випустіть стріли вартівників: підвищує +20% шкоди від стріл, +20% швидкість натягування тятиви та +15% швидкості пересування протягом 8 с." />
+  </strings>
+</base>

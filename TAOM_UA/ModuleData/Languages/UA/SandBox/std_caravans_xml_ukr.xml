@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="7bjyJDaK" text="{.MA}Ватажок найманців фракції гравця{.n}"/>
+    <string id="EsJ3Drv7" text="{.MA}Ватажок найманців Стургії{.n}"/>
+    <string id="GIRpmax8" text="{.MA}Ватажок найманців Асераїв{.n}"/>
+    <string id="jHVTqyI4" text="{.MA}Ватажок найманців Імперії{.n}"/>
+    <string id="ugbfHGZ3" text="{.MA}Ватажок найманців світу{.n}"/>
+    <string id="VPis3atP" text="{.MA}Ватажок найманців Хузаїтів{.n}"/>
+    <string id="XhbgteUK" text="{.MA}Ватажок найманців Вландії{.n}"/>
+    <string id="y6E1CTsv" text="{.MA}Ватажок найманців Баттанії{.n}"/>
+  </strings>
+</base>

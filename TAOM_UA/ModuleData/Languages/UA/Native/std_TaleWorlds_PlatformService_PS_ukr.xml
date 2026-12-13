@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="Gq0BoJkh" text="Містить дані поступу, пов’язані з активністю"/>
+    <string id="nbQxQQDZ" text="Mount &amp; Blade II: Bannerlord — дані активності"/>
+    <string id="PZuqGtom" text="Дані поступу активності"/>
+    <string id="rGRbaAV3" text="Mount &amp; Blade II: Bannerlord — дані трофеїв"/>
+    <string id="SBK40pPW" text="Містить дані поступу, пов’язані з трофеями"/>
+    <string id="Vw9g7UtL" text="Дані поступу трофеїв"/>
+  </strings>
+</base>

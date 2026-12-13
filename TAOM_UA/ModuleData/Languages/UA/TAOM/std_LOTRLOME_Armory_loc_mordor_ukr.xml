@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_ar_ardunian_elite_hand_name" text="Елітний перчатий Ардуніану Мордору" />
+    <string id="aom_ar_ardunian_elite_helmet_name" text="Чорний нуменорський шолом Мордору" />
+    <string id="aom_ar_ardunian_elite_shoses_name" text="Чорні нуменорські чоботи Мордору" />
+    <string id="aom_moriaorc_v1_boots_name" text="Чоботи орка I (Мордор)" />
+    <string id="aom_moriaorc_v1_bracers_name" text="Наручі орка I (Мордор)" />
+    <string id="aom_moriaorc_v1_helmet_name" text="Шолом орка I (Мордор)" />
+    <string id="aom_moriaorc_v1_shoulder_name" text="Наплічники орка I (Мордор)" />
+    <string id="aom_moriaorc_v1_torso_name" text="Броня орка I (Мордор)" />
+    <string id="aom_moriaorc_v2_boots_name" text="Чоботи орка II (Мордор)" />
+    <string id="aom_moriaorc_v2_bracers_name" text="Наручі орка II (Мордор)" />
+    <string id="aom_moriaorc_v2_helmet_name" text="Шолом орка II (Мордор)" />
+    <string id="aom_moriaorc_v2_torso_name" text="Броня орка II (Мордор)" />
+    <string id="aom_moriaorc_v3_boots_name" text="Чоботи орка III (Мордор)" />
+    <string id="aom_moriaorc_v3_bracers_name" text="Наручі орка III (Мордор)" />
+    <string id="aom_moriaorc_v3_helmet_name" text="Шолом орка III (Мордор)" />
+    <string id="aom_moriaorc_v3_torso_name" text="Броня орка III (Мордор)" />
+    <string id="aom_moriaorc_v4_bracers_name" text="Наручі орка IV (Мордор)" />
+    <string id="aom_moriaorc_v4_torso_name" text="Броня орка IV (Мордор)" />
+    <string id="aom_sauron_helmet_name" text="Шолом Саурона - Не використовувати" />
+  </strings>
+</base>

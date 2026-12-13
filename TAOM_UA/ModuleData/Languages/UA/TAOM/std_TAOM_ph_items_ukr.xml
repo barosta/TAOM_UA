@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_ph_dale_great_axe_a_t5_name" text="[Дейл] Великий сокира Дейлу II" />
+    <string id="taom_ph_dale_poleaxe_a_t6_name" text="[Дейл] Алебарда Дейлу II" />
+    <string id="taom_ph_dale_poleaxe_a_t7_name" text="[Дейл] Алебарда Дейлу III" />
+    <string id="taom_ph_erebor_spear_a_t4_name" text="[Еребор] Військовий спис I" />
+    <string id="taom_ph_erebor_spear_a_t8_name" text="[Еребор] Королівський військовий спис I" />
+    <string id="taom_ph_erebor_spear_b_t4_name" text="[Еребор] Військовий спис II" />
+    <string id="taom_ph_erebor_spear_b_t8_name" text="[Еребор] Королівський військовий спис II" />
+    <string id="taom_ph_gondor_spear_a_t8_name" text="[Ґондор] Спис варти фонтану, загартований" />
+    <string id="taom_ph_gondor_spear_b_gondor_t5_name" text="[Ґондор] Важкий спис, загартований - Ґондор" />
+    <string id="taom_ph_gondor_spear_b_gondor_t8_name" text="[Ґондор] Спис варти - Ґондор" />
+    <string id="taom_ph_gondor_spear_b_pg_t5_name" text="[Ґондор] Важкий спис, загартований - Пінат Гілін" />
+    <string id="taom_ph_gondor_spear_b_pg_t8_name" text="[Ґондор] Спис варти - Пінат Гілін" />
+    <string id="taom_ph_gondor_spear_b_swan_t5_name" text="[Ґондор] Важкий спис, загартований - Лицар Лебедя" />
+    <string id="taom_ph_gondor_spear_b_swan_t8_name" text="[Ґондор] Спис варти - Лицар Лебедя" />
+    <string id="taom_ph_gondor_spear_b_t5_name" text="[Ґондор] Важкий спис, загартований" />
+    <string id="taom_ph_gondor_spear_b_t8_name" text="[Ґондор] Спис варти" />
+    <string id="taom_ph_gundabad_spear_a02_t4_name" text="[Ґундабад] Військовий спис" />
+    <string id="taom_ph_gundabad_spear_a03_t5_name" text="Спис Чорнощитів Ґундабаду" />
+    <string id="taom_ph_gundabad_spear_a03_t8_name" text="Загартований Спис Чорнощитів Ґундабаду" />
+    <string id="taom_ph_isengard_1h_sword_t7_name" text="Меч Ортоанку Ізенґарду" />
+    <string id="taom_ph_isengard_berserker_sword_2h_t5_name" text="Дворучний Берсеркський Меч Ізенґарду II" />
+    <string id="taom_ph_isengard_berserker_sword_2h_t6_name" text="Дворучний Берсеркський Меч Ізенґарду III" />
+    <string id="taom_ph_isengard_spear_b_t6_name" text="Спис Ізенґарду III" />
+    <string id="taom_ph_mirkwood_glaive_a01_t8_name" text="Главис Морок-лісу II" />
+    <string id="taom_ph_mirkwood_spear_a01_t2_name" text="Спис III Морок-лісу" />
+    <string id="taom_ph_mirkwood_spear_a01_t8_name" text="Спис V Морок-лісу" />
+    <string id="taom_ph_mirkwood_spear_a02_t2_name" text="Спис IV Морок-лісу" />
+    <string id="taom_ph_mirkwood_spear_a02_t8_name" text="Спис VI Морок-лісу" />
+    <string id="taom_ph_mirkwood_sword_t10_name" text="Королівський Меч Морок-лісу" />
+    <string id="taom_ph_mirkwood_sword_t8_name" text="Меч Варти Морок-лісу" />
+    <string id="taom_ph_numenorean_bastard_heavy_a_t4_name" text="Елітний Бастардовий Меч А II Нуменору" />
+    <string id="taom_ph_numenorean_bastard_heavy_b_t4_name" text="Елітний Бастардовий Меч Б II Нуменору" />
+    <string id="taom_ph_numenorean_greatsword_heavy_a_t7_name" text="Елітний Дворучний Великий Меч А II Нуменору" />
+    <string id="taom_ph_numenorean_greatsword_heavy_b_t6_name" text="Елітний Дворучний Великий Меч Б II Нуменору" />
+    <string id="taom_ph_numenorean_greatsword_heavy_b_t7_name" text="Елітний Дворучний Великий Меч Б III Нуменору" />
+    <string id="taom_ph_numenorean_greatsword_medium_a_t6_name" text="Дворучний Великий Меч Важкого Типу А II Нуменору" />
+    <string id="taom_ph_numenorean_greatsword_medium_b_t6_name" text="Дворучний Великий Меч Важкого Типу Б II Нуменору" />
+    <string id="taom_ph_numenorean_poleaxe_heavy_t8_name" text="Сокира з Довгим Рукояткою Важкого Типу II Нуменору" />
+    <string id="taom_ph_sm_dg_khml_1h_mace_a_t9_name" text="Булава Хамула III Руну" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_a_t2_name" text="Спис III Еребору" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_a_t6_name" text="Спис V Еребору" />
+    <string id="taom_ph_sm_dwarf_erebor_spear_b_t4_name" text="Спис IV Еребору" />
+    <string id="taom_ph_sm_dwarf_iron_sword_a_t6_name" text="Меч А II Залізних Пагорбів" />
+    <string id="taom_ph_sm_dwarf_iron_sword_b_t6_name" text="Меч Б II Залізних Пагорбів" />
+    <string id="taom_ph_sm_rh_drag_2h_mace_b_t9_name" text="Дворучна Булава Змія III Руну" />
+    <string id="taom_ph_sm_uruk_halberd_b_t9_name" text="Алебарда XIV Мордору, Уруків" />
+    <string id="taom_ph_sm_uruk_halberd_j_t7_name" text="Алебарда XIII Мордору, Уруків" />
+    <string id="taom_ph_wm_dol_goldur_1h_mace_a02_t7_name" text="Булава IV Дол-Ґулдуру, орків" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a01_t1_name" text="Алебарда VI Дол-Ґулдуру, орків" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a02_t1_name" text="[Дол-Ґулдур] Алебарда Дол-Ґулдур VII" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a03_t1_name" text="[Дол-Ґулдур] Алебарда Дол-Ґулдур IX" />
+    <string id="taom_ph_wm_dol_goldur_halberd_a04_t1_name" text="[Дол-Ґулдур] Алебарда Дол-Ґулдур VIII" />
+    <string id="taom_ph_wm_gondor_lamedon_2h_sword_c_t6_name" text="[Ґондор] Великий меч еліти Ламедон II" />
+    <string id="taom_ph_wm_gondor_lossarnach_1h_axe_black_ash_a_t6_name" text="[Ґондор] Важка сокира Лоссарнаха II" />
+    <string id="taom_ph_wm_gondor_spear_b_cardolan_t4_name" text="[Ґондор] Важке списа Кардолану II" />
+    <string id="taom_ph_wm_gondor_spear_b_t6_name" text="[Ґондор] Важке списа II" />
+    <string id="taom_ph_wm_gondor_sword_a03_t10_name" text="[Ґондор] Меч еліти II" />
+    <string id="taom_ph_wm_gundabad_axe_a01_t7_name" text="[Ґундабад] Сокира V" />
+    <string id="taom_ph_wm_gundabad_axe_a02_t6_name" text="[Ґундабад] Сокира IV" />
+    <string id="taom_ph_wm_gundabad_axe_a03_t8_name" text="[Ґундабад] Сокира VI" />
+    <string id="taom_ph_wm_gundabad_mace_a01_t7_name" text="[Ґундабад] Булава III" />
+    <string id="taom_ph_wm_gundabad_spear_a02_t3_name" text="[Ґундабад] Спис IV" />
+    <string id="taom_ph_wm_mordor_set1_polearm_a01_t4_name" text="[Мордор] Ординський спис V" />
+    <string id="taom_ph_wm_mordor_set1_polearm_a01_t6_name" text="[Мордор] Ординський спис VI" />
+    <string id="taom_ph_wm_rivendell_sword_a01_black_t10_name" text="[Рівенділ] Меч Рівенділу I Чорний II" />
+    <string id="taom_ph_wm_rohan_spear_a_t7_name" text="[Рохан] Спис XVI" />
+    <string id="taom_ph_wm_rohan_ws_axe_1h_a01_t5_name" text="[Рохан] Одноручна сокира II" />
+    <string id="taom_ph_wm_rohan_ws_spear_a01_t5_name" text="[Рохан] Спис XIII" />
+    <string id="taom_ph_wm_rohan_ws_spear_a02_t6_name" text="[Рохан] Спис XV" />
+    <string id="taom_ph_wm_rohan_ws_spear_a03_t6_name" text="[Рохан] Спис XIV" />
+    <string id="taom_ph_wm_rohan_ws_sword_a01_t5_name" text="[Рохан] Меч IV" />
+    <string id="taom_ph_wm_rohan_ws_sword_a02_t6_name" text="[Рохан] Меч VI" />
+    <string id="taom_ph_wm_rohan_ws_sword_a03_t6_name" text="[Рохан] Меч V" />
+    <string id="taom_ph_wm_swan_knight_lance_a_t5_name" text="[Ґондор] Спис лицаря Лебедя III" />
+    <string id="taom_ph_wm_swan_knight_lance_a_t6_name" text="[Ґондор] Спис лицаря Лебедя IV" />
+    <string id="taom_ph_wm_swan_knight_sworda_t7_name" text="[Ґондор] Меч лицаря Лебедя A II" />
+    <string id="taom_ph_wm_swan_knight_swordb_t9_name" text="[Ґондор] Меч лицаря Лебедя B II" />
+  </strings>
+</base>

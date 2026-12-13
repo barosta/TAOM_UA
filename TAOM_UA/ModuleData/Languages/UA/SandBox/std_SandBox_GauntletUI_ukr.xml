@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="312lNJTM" text="Налаштуйте свій особистий прапор, обравши герб свого клану"/>
+    <string id="3ZO5cMLu" text="Налаштувати герб прапора"/>
+    <string id="UAD5gWKK" text="Повернутися до навчання"/>
+  </strings>
+</base>

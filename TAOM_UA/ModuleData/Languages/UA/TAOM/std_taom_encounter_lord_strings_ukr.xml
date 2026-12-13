@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_enc_context_line_dunlendings_ally_first" text="Ви приходите до нас відкрито, тож я буду з вами відкритим. Дунланд тримає добру віру з тими, хто її першим зберігає." />
+    <string id="taom_enc_context_line_dunlendings_ally_met" text="Знову в дорогу. Місце біля наших вогнищ є для друга кланів, доки ви ним залишаєтеся." />
+    <string id="taom_enc_context_line_dunlendings_foe_first" text="Ви їдете через пагорби, які колись були нашими ще до того, як народився будь-який вершник. Кожен ваш крок тут — це борг, який я маю зібрати." />
+    <string id="taom_enc_context_line_dunlendings_foe_met" text="Я не забув тебе, і мої клани теж. Скажи, що ти прийшов сказати." />
+    <string id="taom_enc_context_line_dunlendings_kin_first" text="Дим торфу на твоєму плащі, як і мій. Посидь зі мною трохи; долинські вожді можуть почекати свою розплату." />
+    <string id="taom_enc_context_line_dunlendings_kin_met" text="Знову зустрілися. Вогнища у високих горах давно згасли, коли ти пішов, і добре бачити обличчя з дому." />
+    <string id="taom_enc_context_line_dunlendings_liege_first" text="Клани за тобою, мій вождь. Вкажи місце, де вершники повинні заплатити, і мої списи підуть туди." />
+    <string id="taom_enc_context_line_dunlendings_liege_met" text="Мій вождь. Пагорбові клани тримають віру з тобою, а мій загін чекає на твоє слово." />
+    <string id="taom_enc_context_line_dunlendings_rival_first" text="Я не знаю тебе, і в цих пагорбах чужинець — це те, що потрібно спостерігати. Говори та тримай руку подалі від меча." />
+    <string id="taom_enc_context_line_dunlendings_rival_met" text="Знову ти. Клани мають довгу пам'ять, і в моїй нічого доброго про тебе ще немає." />
+    <string id="taom_enc_context_line_dwarves_ally_first" text="Ви приходите відкрито, тож я буду говорити відкрито. Ми тримаємо віру з тими, хто її зберігає, і ми також ведемо облік." />
+    <string id="taom_enc_context_line_dwarves_ally_met" text="Зустрілися знову. Твоє ім'я добре стоїть у наших книгах досі. Дивись, щоб воно так залишалося." />
+    <string id="taom_enc_context_line_dwarves_foe_first" text="Стійте на місці. Ваша справа — ворог залів мого народу, і я поклявся на могилах своїх предків відповісти їй." />
+    <string id="taom_enc_context_line_dwarves_foe_met" text="Востаннє ми зустрілися, ви нам дорого коштували, і цей борг записаний у камені. Ми пережили гірших ворогів, ніж ти." />
+    <string id="taom_enc_context_line_dwarves_kin_first" text="Зустрілися знову, кузене. Це зігріває серце бачити обличчя з глибоких залів так далеко від кузень." />
+    <string id="taom_enc_context_line_dwarves_kin_met" text="Знову вітаю тебе, кузине. У возі є пиво та звістки з дому, якщо ти зможеш знайти час їх послухати." />
+    <string id="taom_enc_context_line_dwarves_liege_first" text="Мій володарю. Кузні мого маєтку палають за твоїм словом, і кожна сокира в них належить тобі на заклик." />
+    <string id="taom_enc_context_line_dwarves_liege_met" text="Знову в дорозі, мій володарю. Племена радіють твоєму правлінню, а твої вороги стають меншими через це." />
+    <string id="taom_enc_context_line_dwarves_rival_first" text="Про тебе говорили в наших залах, і недобре. Скажи, чого ти хочеш, і будь лаконічним." />
+    <string id="taom_enc_context_line_dwarves_rival_met" text="Знову ти. Кожен твій проступок викарбувано на камені, а камінь зберігається добре." />
+    <string id="taom_enc_context_line_easterlings_ally_first" text="Наші знамена не перетнулися, тож я послухаю тебе. Говори відверто, як вчить степ." />
+    <string id="taom_enc_context_line_easterlings_ally_met" text="Знову зустрічаємося на відкритій місцевості, і досі у мирі. Мої вершники не напружуватимуть тятиви луків, поки говоримо." />
+    <string id="taom_enc_context_line_easterlings_foe_first" text="Чужинець, який виступає проти справи мого володаря. Добре зваж свої слова, бо вони можуть бути останніми." />
+    <string id="taom_enc_context_line_easterlings_foe_met" text="Ми вже схрещували мечі, і мій клан ще не забув цей борг. Скажи, чого ти приїхав." />
+    <string id="taom_enc_context_line_easterlings_kin_first" text="Ласкаво просимо, дитино широких трав. Поділися моїм вогнем і напоєм, як завжди робили наші клани." />
+    <string id="taom_enc_context_line_easterlings_kin_met" text="Дорога привела тебе назад до моїх возів. Сідай і розкажи мені новини з таборів." />
+    <string id="taom_enc_context_line_easterlings_liege_first" text="Моя клятва належить тобі, як і кожен вершник під моїм прапором. Скажи, куди мають покотитися вози, і ми поїдемо." />
+    <string id="taom_enc_context_line_easterlings_liege_met" text="Мій військовий загін готовий, як я й обіцяв. Коні нагодовані, а списи гострі для твого наказу." />
+    <string id="taom_enc_context_line_easterlings_rival_first" text="Я знаю ваші кольори і не довіряю їм. Мої вершники стежать за твоїми руками." />
+    <string id="taom_enc_context_line_easterlings_rival_met" text="Знову ти. Вітер розносить чутки про тебе через кожен табір на Сході, і мало з них добрих." />
+    <string id="taom_enc_context_line_elves_ally_first" text="Ми знаємо про вас, хоча й не зустрічалися. Наше королівство зберігає мир із вашим, і ми будемо його підтримувати, поки ви це робите." />
+    <string id="taom_enc_context_line_elves_ally_met" text="Знову наші шляхи перетнулися, а роки між ними нічого не значать. Приходь, поділись тим, що ти бачив з того часу, як ми розійшлися." />
+    <string id="taom_enc_context_line_elves_foe_first" text="Ми стоїмо перед старим народом із довгою пам'яттю. Про тих, хто виступав проти нас зі зброєю в руках, мало хто пам'ятає, крім нас самих." />
+    <string id="taom_enc_context_line_elves_foe_met" text="Ми не забули нашої останньої зустрічі. Нічого не забувається серед нас, найменше шкоди, завданої нашій землі." />
+    <string id="taom_enc_context_line_elves_kin_first" text="Зоряне світло знаходить нас обох на цій дорозі. Радіє серце зустріти одного з наших так далеко від дерев рідного краю." />
+    <string id="taom_enc_context_line_elves_kin_met" text="Знову наші шляхи перетнулися, і роки між ними ніщо. Приходь, поділись тим, що ти бачив з того часу, як ми розійшлися." />
+    <string id="taom_enc_context_line_elves_liege_first" text="Ми чекали на твій прихід крізь багато ночей. Наші луки та наша порада належать тобі на командування, мій володарю." />
+    <string id="taom_enc_context_line_elves_liege_met" text="Мій володарю, дорога привела вас назад до нас. Говоріть, і ми почуємо вас так само, як чули небагатьох інших." />
+    <string id="taom_enc_context_line_elves_rival_first" text="Ви їдете шляхом, який наші розвідники відзначали вже кілька днів. Висловіть свою мету чітко; наша терплячість велика, хоча й має межу." />
+    <string id="taom_enc_context_line_elves_rival_met" text="Ми знову зустрілися на краю наших земель. Ми пам'ятаємо кожен шлях, яким ви проїхали біля наших кордонів, і ми ще не вирішили, що вони означають." />
+    <string id="taom_enc_context_line_northmen_ally_first" text="Добре вітати. У нас немає ворожнечі до вас, а північні дороги досить довгі для того, щоб дві компанії могли проїхати в мирі." />
+    <string id="taom_enc_context_line_northmen_ally_met" text="Знову ви, і все ще на хороших умовах. Торгівля цього сезону йшла добре по річках, і я сподіваюся, що ваша дорога ставилася до вас так само добре." />
+    <string id="taom_enc_context_line_northmen_foe_first" text="Ви їдете під прапором, який бажає зла Північній Волі. Мої тятиви натягнуті, а мої вершники неспокійні." />
+    <string id="taom_enc_context_line_northmen_foe_met" text="Знову у наших долинах? Ваш бік спалив достатньо наших врожаїв, і я маю намір змусити вас за них заплатити." />
+    <string id="taom_enc_context_line_northmen_kin_first" text="Добре вітати, сусіде. Мені приємно бачити обличчя з річкової країни тут, на дорозі." />
+    <string id="taom_enc_context_line_northmen_kin_met" text="Знову ви. Залишайтеся трохи, якщо можете знайти час, у возі є хліб і мед та новини з дому." />
+    <string id="taom_enc_context_line_northmen_liege_first" text="Мій володарю, добре вітати на дорозі. Господарства тихі й комори повні, а мої вершники — до ваших послуг куди ви накажете." />
+    <string id="taom_enc_context_line_northmen_liege_met" text="Радий знову бачити вас, мій володарю. Скажіть слово і мої списи підуть за вами, як присягала моя клятва." />
+    <string id="taom_enc_context_line_northmen_rival_first" text="Стійте на місці. Я не знаю вас, а в цих землях ми любимо знати, хто озброєний проїжджає повз наші господарства." />
+    <string id="taom_enc_context_line_northmen_rival_met" text="Ми вже перетиналися раніше, і я не забув, як це було. Тримайте руки там, де мої лучники можуть їх бачити." />
+    <string id="taom_enc_context_line_orcs_ally_first" text="Тримайте списи, ви всі! Цей — не наш ворог сьогодні. Залишайтеся там, де мої розвідники вас бачать, і все буде гаразд." />
+    <string id="taom_enc_context_line_orcs_ally_met" text="Знову ти. Востаннє ти дотримав слова й ніхто не постраждав, тож я вважаю це гарним початком." />
+    <string id="taom_enc_context_line_orcs_foe_first" text="Ну, гляньте, що вилізло з кущів. Свіжа здобич, і вона прийшла до нас на своїх ногах." />
+    <string id="taom_enc_context_line_orcs_foe_met" text="Знову ти, черв'яку. Востаннє тобі пощастило, а мій кухар тримає горщик теплим відтоді." />
+    <string id="taom_enc_context_line_orcs_kin_first" text="Га! Достойна фізіономія для раз на все, така ж шрамована й потворна, як і решта з нас. Сідайте біля вогнища, якщо можете витримати сморід." />
+    <string id="taom_enc_context_line_orcs_kin_met" text="Ще живий, ти старий каналізаційний пацюк? Хапай кістку, на цій ще м'ясо лишилося." />
+    <string id="taom_enc_context_line_orcs_liege_first" text="Великий! Ми чули, що ви на дорозі, і вся ватага кинулася вперед, щоб її очистити. Скажіть слово — голови полетять за вас!" />
+    <string id="taom_enc_context_line_orcs_liege_met" text="Знову тут, Великий. І кожен батіг мого загону ще тріщить у твоє ім'я. Ніхто тут не лінувався з минулого разу, я подбав про це." />
+    <string id="taom_enc_context_line_orcs_rival_first" text="Стій на місці. Ми служим одним і тим же панам, але мій загін все одно точить ножі об чужинців." />
+    <string id="taom_enc_context_line_orcs_rival_met" text="Знову нишпориш по моїх землях? Я пам'ятаю твоє обличчя і я пам'ятаю, хто забрав останню частку." />
+    <string id="taom_enc_context_line_rohirrim_ally_first" text="Добре зустріти тебе на відкритій рівнині. Ті, хто перетинають Марк у мирі, не мають до нас жодних претензій, а деякі знаходять тут друзів." />
+    <string id="taom_enc_context_line_rohirrim_ally_met" text="Радий знову бачити твій стяг на луках. Ми вже ділили дорогу раніше і я охоче поділив би її ще раз." />
+    <string id="taom_enc_context_line_rohirrim_foe_first" text="Ти стоїш із ворогами Марку. Кожен вершник тут поклявся вигнати тебе назад тим шляхом, яким ти прийшов." />
+    <string id="taom_enc_context_line_rohirrim_foe_met" text="Тож ти наважуєшся повернутися до наших рівнин. Мої вояки не забули про тебе, а їхні списи гострі." />
+    <string id="taom_enc_context_line_rohirrim_kin_first" text="Я впізнав у тобі друга по тому, як ти сидиш на коні. Подорожуй з нами трохи; рівнини широкі і вісті сумні." />
+    <string id="taom_enc_context_line_rohirrim_kin_met" text="Мені приємно бачити знайоме обличчя тут. Випий зі мною шкіру з пивом і розкажи, що ти побачив на берегах Ентвашу." />
+    <string id="taom_enc_context_line_rohirrim_liege_first" text="Мій володарю, воїни мого еореду в твоїх руках. Скажи, де Марк потребує нас і ми вирушимо." />
+    <string id="taom_enc_context_line_rohirrim_liege_met" text="Клятва, яку я дав тобі, все ще діє, мій володарю, а наші коні відпочили. Ми чекаємо на твоє слово." />
+    <string id="taom_enc_context_line_rohirrim_rival_first" text="Затримайся. Ти їдеш по траві Ріддермарку і чи радий я тебе тут бачити." />
+    <string id="taom_enc_context_line_rohirrim_rival_met" text="Знову ти. Мої вояки пам'ятають твій стяг, а до числа своїх друзів вони його не зараховують." />
+    <string id="taom_enc_context_line_southrons_ally_first" text="Ти їдеш під прапором, якого я маю причину ненавидіти. Говори відверто і Південь тебе вислухає." />
+    <string id="taom_enc_context_line_southrons_ally_met" text="Знову наші шляхи перетинаються. Ти поки що дотримувався вірності нам, а я рахував." />
+    <string id="taom_enc_context_line_southrons_foe_first" text="Стяг із зображенням змії не схиляється перед жодним чужинцем. Ти стоїш на шляху Півдня і це погане місце для тебе." />
+    <string id="taom_enc_context_line_southrons_foe_met" text="Я не забув нашу останню зустріч. Південь тримає свої образи так само довго, як він дотримується своїх клятв." />
+    <string id="taom_enc_context_line_southrons_kin_first" text="Добре зустріти під тим же сонцем. Приємно бачити обличчя, яке знає жар дому." />
+    <string id="taom_enc_context_line_southrons_kin_met" text="Знову наші дороги перетинаються і я радий цьому. Тут достатньо тіні для двох, хто має спільну батьківщину." />
+    <string id="taom_enc_context_line_southrons_liege_first" text="На мого володаря сходить сонце. Мої списи та мій дім готові до твого слова." />
+    <string id="taom_enc_context_line_southrons_liege_met" text="Знову вітаю, мій володарю. Південь спокійний під твоєю рукою і я маю намір зберегти його таким." />
+    <string id="taom_enc_context_line_southrons_rival_first" text="Я знаю ваш стяг, і не довіряю йому. Скажіть, що привели вас сюди, та тримайте руку подалі від меча." />
+    <string id="taom_enc_context_line_southrons_rival_met" text="Знову ви. Сьогодні сонце пече, а мій гнів ще більше, тож добирайте слова з розумом." />
+    <string id="taom_enc_context_line_west_ally_first" text="Вітаю вас, подорожній. Від Форносту до Мінас-Тіріт ті, хто стоїть проти Тьми, знайшли ввічливість серед нас, хоча я хочу знати вашу мету насамперед." />
+    <string id="taom_enc_context_line_west_ally_met" text="Знову вітаю. Дороги не стали лагіднішими з того часу, як ми востаннє зустрілися, тож привітний стяг на них є бажаним." />
+    <string id="taom_enc_context_line_west_foe_first" text="Ваш стяг мені відомий, і він ніколи не був другом цьому краю. Говоріть швидко, якщо взагалі маєте що сказати." />
+    <string id="taom_enc_context_line_west_foe_met" text="Знову ви. Кожна ліга шляху на цій землі вкрадена, і я маю намір змусити вас заплатити за кожну." />
+    <string id="taom_enc_context_line_west_kin_first" text="Радий зустрічі. Мені приємно знайти того, хто дотримується старих шляхів цими дорогами, бо їх стає все менше з кожним роком." />
+    <string id="taom_enc_context_line_west_kin_met" text="Знову радий зустрічі. Посидьте зі мною трохи, якщо зможете; є новини і з Півночі, і з Півдня, та мало що з них добре." />
+    <string id="taom_enc_context_line_west_liege_first" text="Мій володарю, ваш стяг майорить над моїм залом так само, як і над усім краєм. Мої вершники й мій меч до ваших послуг." />
+    <string id="taom_enc_context_line_west_liege_met" text="Знову радий зустрічі, мій володарю. Мій обов'язок стоїть так само твердо, як і в день моєї клятви, а сторожа пильнує." />
+    <string id="taom_enc_context_line_west_rival_first" text="Ви їдете зі зброєю через землі, що належать спадкоємцям Еленділа. Висловлюйтеся чітко й лаконічно." />
+    <string id="taom_enc_context_line_west_rival_met" text="Знову зустрілися. Я не забув нашої останньої розмови, і я стежитиму за вашими руками під час нашої бесіди." />
+    <string id="taom_enc_hero_leave_dunlendings_ally" text="Ідіть безпечно через пагорби. Тримайтеся відкритих доріг, де мої розвідники зможуть вас побачити." />
+    <string id="taom_enc_hero_leave_dunlendings_foe" text="Ідіть геть. Клани чекатимуть у кожній ущелині на вашому шляху." />
+    <string id="taom_enc_hero_leave_dunlendings_kin" text="Щасливої дороги, і нехай старі вогнища палають всюди, куди б вас дорога не привела." />
+    <string id="taom_enc_hero_leave_dunlendings_liege" text="За вашим дозволом, мій володарю. Клани будуть готові до вашого наказу." />
+    <string id="taom_enc_hero_leave_dunlendings_rival" text="Ідіть геть. І тримайтеся подалі від мого залу." />
+    <string id="taom_enc_hero_leave_dwarves_ally" text="Щасливої дороги вам. Нехай ваші справи з нами залишаться такими ж чесними, як і були." />
+    <string id="taom_enc_hero_leave_dwarves_foe" text="Забирайтеся геть поки ви це дозволите. Наступного разу мої воїни скажуть усе, що треба." />
+    <string id="taom_enc_hero_leave_dwarves_kin" text="Камінь під ногами, кузене, і вогонь у горні." />
+    <string id="taom_enc_hero_leave_dwarves_liege" text="За вашим дозволом. Мій замок завжди чекає вашого наказу." />
+    <string id="taom_enc_hero_leave_dwarves_rival" text="Ідіть геть. І пам'ятайте, чиї зали турбуєте." />
+    <string id="taom_enc_hero_leave_easterlings_ally" text="Ідіть з миром доки мир триває. Нехай ваша дорога буде сухою, а коні здорові." />
+    <string id="taom_enc_hero_leave_easterlings_foe" text="Їдьте далі. Степ широкий, але мої вершники знають кожен слід на ньому." />
+    <string id="taom_enc_hero_leave_easterlings_kin" text="Нехай трава буде зеленою всюди, куди б ви не їхали. Мій вогонь до ваших послуг щоразу, коли повернетеся." />
+    <string id="taom_enc_hero_leave_easterlings_liege" text="З вашого дозволу, я повертаюся до своїх вершників. Покличте мене, і військовий загін прийде." />
+    <string id="taom_enc_hero_leave_easterlings_rival" text="Тримайтеся на відстані від мого табору, а ми будемо тримати наш від вашого." />
+    <string id="taom_enc_hero_leave_elves_ally" text="Прощавайте до нової зустрічі. Дороги друзів перетинаються раніше, ніж очікуєш." />
+    <string id="taom_enc_hero_leave_elves_foe" text="Відійдіть від наших очей. Дерева розкажуть нам про ваш шлях." />
+    <string id="taom_enc_hero_leave_elves_kin" text="Прощавайте, доки наші шляхи не перетнуться знову. Світло тьмяніє в Середзем'ї, але ще не настільки, щоб друзі загубилися." />
+    <string id="taom_enc_hero_leave_elves_liege" text="Ваша воля — наша справа. Нехай зірки оберігають ваш шлях, мій володарю." />
+    <string id="taom_enc_hero_leave_elves_rival" text="Від'їжджайте і тримайтеся на відстані від наших кордонів. Ми будемо спостерігати." />
+    <string id="taom_enc_hero_leave_northmen_ally" text="Сприятливого вітру та повних комор вам. Знову зустрінемось десь на ринку." />
+    <string id="taom_enc_hero_leave_northmen_foe" text="Зникайте з наших доріг і моліться, щоб мої розвідники не знайшли ваш слід." />
+    <string id="taom_enc_hero_leave_northmen_kin" text="Будьте в безпеці, сусіде. Підтримуйте вогонь. Схід ніколи не такий тихий, як здається." />
+    <string id="taom_enc_hero_leave_northmen_liege" text="З вашого дозволу, мій володарю. Нехай дорога буде сухою і теплий зал чекає на вас в кінці її." />
+    <string id="taom_enc_hero_leave_northmen_rival" text="Їдьте далі. Я буду спостерігати, куди вона веде." />
+    <string id="taom_enc_hero_leave_orcs_ally" text="Ну що ж, їдьте. Тримайтеся подалі від моїх розвідників у темряві — вони першими б'ють і потім нюхають." />
+    <string id="taom_enc_hero_leave_orcs_foe" text="Геть з дороги, черв'яку. Дорога довга, а мій загін голодний." />
+    <string id="taom_enc_hero_leave_orcs_kin" text="Їдьте далі і стережіться батогів. Вони завжди шукають когось винного." />
+    <string id="taom_enc_hero_leave_orcs_liege" text="Ваша воля, Великий. Якщо хтось у моєму загоні буде халтурити, я сам їх провчу до крові." />
+    <string id="taom_enc_hero_leave_orcs_rival" text="Геть звідси. Затримайтеся біля мого табору надовго і подивіться, що станеться." />
+    <string id="taom_enc_hero_leave_rohirrim_ally" text="Хай сонце буде за вашою спиною і нехай дорога завжди знаходить воду." />
+    <string id="taom_enc_hero_leave_rohirrim_foe" text="Їдьте. Коли ми зустрінемося знову, наші списа будуть опущені для атаки." />
+    <string id="taom_enc_hero_leave_rohirrim_kin" text="Безпечної дороги вам. Завжди є місце біля нашого вогнища і свіжий кінь у наших стайнях." />
+    <string id="taom_enc_hero_leave_rohirrim_liege" text="З вашого дозволу, мій володарю. Мої вершники чекають на ваш заклик." />
+    <string id="taom_enc_hero_leave_rohirrim_rival" text="Їдьте далі і тримайте свої мечі в піхвах, поки перетинаєте Марку." />
+    <string id="taom_enc_hero_leave_southrons_ally" text="Їдьте з сонцем за спиною і нехай ваша дорога завжди знаходить воду." />
+    <string id="taom_enc_hero_leave_southrons_foe" text="Їдьте, і порахуйте дні до того моменту, як змій вас знайде." />
+    <string id="taom_enc_hero_leave_southrons_kin" text="Прощавайте. Нехай Південь оберігає вас до нашої нової зустрічі." />
+    <string id="taom_enc_hero_leave_southrons_liege" text="З вашого дозволу. Хай сонце сприяє вашому правлінню." />
+    <string id="taom_enc_hero_leave_southrons_rival" text="Досить балачок. Рушайте далі, поки моє терпіння не вичерпається остаточно." />
+    <string id="taom_enc_hero_leave_west_ally" text="Будьте здорові. Хай Валари оберігають вашу дорогу та приведуть вас до вашого дому цілими й неушкодженими." />
+    <string id="taom_enc_hero_leave_west_foe" text="Рушайте. Вогні будуть запалені для вас незабаром." />
+    <string id="taom_enc_hero_leave_west_kin" text="Ідіть з миром. І що б не сталося, пам'ятайте про Біле Дерево та королів, які його першими посадили." />
+    <string id="taom_enc_hero_leave_west_liege" text="З вашого дозволу, мій володарю. Я повертаюся до свого посту, і сторожа продовжує нести службу." />
+    <string id="taom_enc_hero_leave_west_rival" text="Ми тут закінчили. Рушайте далі та тримайтеся відкритої дороги, поки перебуваєте на нашій землі." />
+    <string id="taom_enc_prisoner_released_dunlendings_foe" text="Ти мене відпустив. Одна доброта не виправдовує старі образи, і клани їх не забудуть." />
+    <string id="taom_enc_prisoner_released_dunlendings_kin" text="Кров відповідає крові, здається. Тепер я тобі щось винен, а пагорби віддають те, що повинні." />
+    <string id="taom_enc_prisoner_released_dunlendings_rival" text="Звільнений з моїм мечем у руці. Я довго про це подумаю перед нашою наступною зустріччю." />
+    <string id="taom_enc_prisoner_released_dwarves_foe" text="Ти звільнив мене без викупу? Тоді я тобі щось винен, і завжди віддаю свої борги." />
+    <string id="taom_enc_prisoner_released_dwarves_kin" text="Звільнений власноруч, кузене. Мій клан почує про це, і порахує це твоїм честю." />
+    <string id="taom_enc_prisoner_released_dwarves_rival" text="Ти звільнив ворога, який поклявся тебе знищити? Тоді я тобі щось винен, і завжди віддаю свої борги." />
+    <string id="taom_enc_prisoner_released_easterlings_foe" text="Ти звільнив ворога, який поклявся тебе знищити. Схід тобі не подякує, і я теж ні." />
+    <string id="taom_enc_prisoner_released_easterlings_kin" text="Ти відпустив мене вільно. Я запам'ятаю це, хоча й не обіцяю тобі дружби." />
+    <string id="taom_enc_prisoner_released_easterlings_rival" text="Ти дозволив мені вільно їздити. Я запам'ятаю це, хоч і не обіцяю тобі дружби." />
+    <string id="taom_enc_prisoner_released_elves_foe" text="Ви звільнили нас, але нічого не виправили між нашими народами. Ідіть геть, поки ми не передумаємо щодо вашої вдячності." />
+    <string id="taom_enc_prisoner_released_elves_kin" text="Ви пам'ятаєте те, що поєднує нас навіть зараз. Нехай ця милість буде між нами, коли Морське Звання покличе нас додому." />
+    <string id="taom_enc_prisoner_released_elves_rival" text="Ви виявили більше ласки, ніж ми очікували. Ми це запам'ятаємо, як пам'ятаємо все." />
+    <string id="taom_enc_prisoner_released_northmen_foe" text="Я вільний? Візьму це, але не думайте, що одна доброта спокутує всі поля, які ви спалили." />
+    <string id="taom_enc_prisoner_released_northmen_kin" text="У вас добре серце, сусіде. Коли ця ворожнеча закінчиться, перша чаша на моєму столі буде за вами." />
+    <string id="taom_enc_prisoner_released_northmen_rival" text="Ви відпускаєте мене без викупу? Це борг, і в Півночі ми повертаємо борги." />
+    <string id="taom_enc_prisoner_released_orcs_foe" text="М'який ти. М'які речі затоптують. Наступного разу, коли зустрінемося, я не буду таким легковажним." />
+    <string id="taom_enc_prisoner_released_orcs_kin" text="Відпускаєте мене? Ха-ха. Я цього не забуду і не пробачу. Може, наступного разу, коли спіймаю вас зненацька, дозволю вам зберегти ваші вуха." />
+    <string id="taom_enc_prisoner_released_orcs_rival" text="Відпускаєте мене? Гм. Не забуду цього, а й не пробачу." />
+    <string id="taom_enc_prisoner_released_rohirrim_foe" text="Я не очікував милосердя від вас. Це нічого не змінює між нашими землями, але я подумаю над цим." />
+    <string id="taom_enc_prisoner_released_rohirrim_kin" text="Знову вільний і завдяки вам. Якщо колись вам знадобиться спис біля вашого боку, пошліть вістку до мого залу." />
+    <string id="taom_enc_prisoner_released_rohirrim_rival" text="Ви відпускаєте мене їхати далі. Я це запам'ятаю, і так само зроблять мої вершники." />
+    <string id="taom_enc_prisoner_released_southrons_foe" text="Ви відпустили мене, але не приймайте цього за мир. Коли наші знамена зустрінуться знову, я не буду тим, хто в кайданах." />
+    <string id="taom_enc_prisoner_released_southrons_kin" text="Ви виявили милість так, як навчають старі звичаї. Я це запам'ятаю, коли списи піднімуться знову." />
+    <string id="taom_enc_prisoner_released_southrons_rival" text="Ви відкриваєте браму і нічого не вимагаєте. Мій дім оцінить те, що це означає." />
+    <string id="taom_enc_prisoner_released_west_foe" text="Я не очікував милосердя від вас. Я подумаю над цим, хоча це нічого не змінює між нашими землями." />
+    <string id="taom_enc_prisoner_released_west_kin" text="Я сподівався, що ви проявите ласку роду наших предків, і ви це зробили. Ідіть з миром, і хай стара кров колись стане під одним прапором знову." />
+    <string id="taom_enc_prisoner_released_west_rival" text="Тоді я йду у вашому боргу, а боргів не забуваю, що б не сталося між нашими знаменами." />
+    <string id="taom_enc_surrender_demand_dunlendings_foe_1" text="Вершники-лорди забрали наші долини і назвали це своїм правом. За тим же правом я беру тебе сьогодні — кинь зброю." />
+    <string id="taom_enc_surrender_demand_dunlendings_foe_2" text="Біла Рука пообіцяла ці землі кланам назад, а ти стоїш на них. Здавайся або будеш похований у цих землях." />
+    <string id="taom_enc_surrender_demand_dunlendings_kin_1" text="У пагорбах і так достатньо свого в надрах. Здавайся — тебе триматимуть як родича, поки це не вирішиться." />
+    <string id="taom_enc_surrender_demand_dunlendings_kin_2" text="Ми пили з тих же струмків, що й ти. Віддай свій меч, перш ніж я доведеться пролити твою кров у них." />
+    <string id="taom_enc_surrender_demand_dunlendings_rival_1" text="Мої списи оточують тебе з трьох сторін. Кинь зброю — і ти підеш звідси живим." />
+    <string id="taom_enc_surrender_demand_dunlendings_rival_2" text="Пагорби дають одне попередження і не більше. Здавайся зараз, або ворони вирішать усе інше." />
+    <string id="taom_enc_surrender_demand_dwarves_foe_1" text="Кинь зброю. Наші зали чекали довго, щоб побачити тебе в кайданах, і я хотів би привести тебе живим." />
+    <string id="taom_enc_surrender_demand_dwarves_foe_2" text="Здавайся або будеш похований там, де стоїш. Гора бере мертвих наших ворогів і нічого не віддає взамін." />
+    <string id="taom_enc_surrender_demand_dwarves_kin_1" text="Опусти сокиру, кузене. Я не бажаю проливати кров нашої родини через це, але зроблю так, якщо ти мене до цього примусиш." />
+    <string id="taom_enc_surrender_demand_dwarves_kin_2" text="Віддай свою зброю. Наші клани можуть залагодити це золотом і клятвами, а розколений череп неможливо полагодити." />
+    <string id="taom_enc_surrender_demand_dwarves_rival_1" text="Твій шлях закінчується біля моєї стінобійної лінії. Кинь зброю — і тебе триматимуть чесно, поки викуп не буде сплачено повністю." />
+    <string id="taom_enc_surrender_demand_dwarves_rival_2" text="Між нами немає суперечки, вартого смерті. Здайтеся зараз і ми владнаємо це золотом." />
+    <string id="taom_enc_surrender_demand_easterlings_foe_1" text="Я дав клятву знищити тих, хто виступає проти мого пана, а ти стоїш переді мною. Впади на коліна або мої колісниці розчавлять тебе." />
+    <string id="taom_enc_surrender_demand_easterlings_foe_2" text="Мої вершники загнали вас у кут, як кульгавого лошати. Здайте меч і срібло, інакше ворони поласують вашими останками." />
+    <string id="taom_enc_surrender_demand_easterlings_kin_1" text="Війна розпалює чвари між кланами, і я мушу йти за нею. Здайтеся мені, і з вами поводяться з честю." />
+    <string id="taom_enc_surrender_demand_easterlings_kin_2" text="Наші пращури колись їздили під одним стягом, але ось ми тут. Опустіть спис і позбавте наші клани цієї скорботи." />
+    <string id="taom_enc_surrender_demand_easterlings_rival_1" text="Ваша маленька зграя оточена моїми вершниками. Киньте зброю, і я пам'ятатиму про вашу розсудливість." />
+    <string id="taom_enc_surrender_demand_easterlings_rival_2" text="Військові сурми засурмили, а мої списи опущені. Здайтеся зараз або станьте здобиччю під собою." />
+    <string id="taom_enc_surrender_demand_elves_foe_1" text="Ми тримали цю землю проти темніших ворогів ще до того, як почався ваш рід. Здайтеся або впадіть тут на цьому полі." />
+    <string id="taom_enc_surrender_demand_elves_foe_2" text="Ви оточені, і наші лучники не промахуються двічі. Киньте зброю та живіть, щоб побачити наступний світанок." />
+    <string id="taom_enc_surrender_demand_elves_kin_1" text="Нам боляче стріляти в одного з наших, але ми це зробимо. Здайтеся і не буде цього разу братовбивства." />
+    <string id="taom_enc_surrender_demand_elves_kin_2" text="Наші люди вже проливали кров один одного та оплакували її протягом довгих віків. Опустіть меч і позбавте нас цієї скорботи знову." />
+    <string id="taom_enc_surrender_demand_elves_rival_1" text="Тятиви натягнуті, а ваша компанія оточена. Киньте зброю, і ця земля не заплямується кров'ю." />
+    <string id="taom_enc_surrender_demand_elves_rival_2" text="Ви надто довго блукали там, де вам не раділи. Здайтеся нам зараз, і до вас поставляться з більшою милістю, ніж ви проявили." />
+    <string id="taom_enc_surrender_demand_northmen_foe_1" text="Досить топтати наші поля. Киньте зброю або мої лучники спустошать свої сагайдаки у ваші ряди." />
+    <string id="taom_enc_surrender_demand_northmen_foe_2" text="Кожна оселя, яку ви спалили, послала вершників під мій стяг. Киньте зброю зараз, бо я не питатиму вдруге." />
+    <string id="taom_enc_surrender_demand_northmen_kin_1" text="Мій обов'язок зобов'язує мене до цього, хоча мені це й важко. Здайтеся і сьогодні нам не потрібно проливати кров один одного." />
+    <string id="taom_enc_surrender_demand_northmen_kin_2" text="Ми обидва діти річки та лісу, і я не радію цьому. Опустіть меч і прийдіть спокійно." />
+    <string id="taom_enc_surrender_demand_northmen_rival_1" text="Вас більше, ніж нас, і ви далеко від допомоги. Здайте зброю, і до вас поставляться справедливо, як це у нашому звичаї." />
+    <string id="taom_enc_surrender_demand_northmen_rival_2" text="Я волів би владнати це чесною угодою, ніж стрілами. Здайтеся зараз, і ми зможемо поговорити про викуп, як розсудливі люди." />
+    <string id="taom_enc_surrender_demand_orcs_foe_1" text="Ніде сховатися, черв'яку. Ми тебе винюхали. Кинь свою залізяку в пилюку — може, доживеш до того дня, коли копатимеш ями." />
+    <string id="taom_enc_surrender_demand_orcs_foe_2" text="Впади на коліна та віддай зброю. Почнете бій — наша ватага поїсть сьогодні досхочу." />
+    <string id="taom_enc_surrender_demand_orcs_kin_1" text="Кинь це, покидьку. Ти ж знаєш правила: сильніший забирає здобич, а сьогодні вона моя." />
+    <string id="taom_enc_surrender_demand_orcs_kin_2" text="Здавайся зараз — візьму лише чоботи та твою частку. Змусиш мене битися за це — здеру ще й шкуру." />
+    <string id="taom_enc_surrender_demand_orcs_rival_1" text="Чи то одні господарі, чи ні, ти вже надто часто переходив дорогу моїй ватазі. Кинь клинки на землю або ми розберемося по-старому." />
+    <string id="taom_enc_surrender_demand_orcs_rival_2" text="Стій і віддай своє спорядження. Поведи себе пристойно, і я скажу наглядачам, що ти здався без бою." />
+    <string id="taom_enc_surrender_demand_rohirrim_foe_1" text="Досить вже тероризувати Марку. Киньте свою зброю — мої вершники затопчуть вас у траву." />
+    <string id="taom_enc_surrender_demand_rohirrim_foe_2" text="Клянуся кров'ю Еорла, ви не покинете ці рівнини зі зброєю. Здавайтеся або зустріньте атаку!" />
+    <string id="taom_enc_surrender_demand_rohirrim_kin_1" text="Я радше поділюся шкурою оленя за кухлем пива, ніж полем крові. Здайтеся — і я вчиню з вами чесно." />
+    <string id="taom_enc_surrender_demand_rohirrim_kin_2" text="Годі. Ми виросли на одній траві під одним небом, а я радше візьму твій меч, ніж твоє життя. Віддай його мені." />
+    <string id="taom_enc_surrender_demand_rohirrim_rival_1" text="Ми вас наздогнали — і жоден еоред не обжене моїх на відкритій місцевості. Здайтеся без бою, і з вами поводяться справедливо." />
+    <string id="taom_enc_surrender_demand_rohirrim_rival_2" text="Ваші коні виснажені, а мої — свіжі. Здавайтеся зараз — і сьогодні між нами не проллється кров." />
+    <string id="taom_enc_surrender_demand_southrons_foe_1" text="Під прапором змія для тих, хто воює з Півднем, немає милосердя. Киньте свої клинки на землю — шакали роздеруть вас до ночі." />
+    <string id="taom_enc_surrender_demand_southrons_foe_2" text="Південь чекав цього дня надто довго. Здайтеся та живіть у ланцюгах або бийтеся й помирайте в пилюці." />
+    <string id="taom_enc_surrender_demand_southrons_kin_1" text="Я не дозволю родичам убивати один одного сьогодні, якщо зможу цьому запобігти. Здавайтеся — і ми розберемося як рідні." />
+    <string id="taom_enc_surrender_demand_southrons_kin_2" text="Ми п'ємо з однієї води та проклинаємо тих самих ворогів, а тут стоїмо один проти одного. Сховайте свої мечі — не треба нам крові між собою." />
+    <string id="taom_enc_surrender_demand_southrons_rival_1" text="Ви заблукали в володіннях Півдня, і мої вершники переважають вас кількістю. Здайтеся без бою — я буду милосердний." />
+    <string id="taom_enc_surrender_demand_southrons_rival_2" text="Порахуй списи перед тим, як відповідати. Здавайтеся зараз — і ви можете ще побачити схід сонця." />
+    <string id="taom_enc_surrender_demand_west_foe_1" text="Клянуся клятвою, яку дав своєму королівству, ти не просунешся далі. Киньте зброю або загинете на місці!" />
+    <string id="taom_enc_surrender_demand_west_foe_2" text="Ви оточені — і в мене мало милосердя для ворогів Заходу. Здавайтеся, і ви можете ще дожити до камери." />
+    <string id="taom_enc_surrender_demand_west_kin_1" text="Мені боляче підіймати зброю проти одного з нашого роду, але моя клятва не залишає мені іншого шляху. Здайтеся, і я присягаюся, що до вас ставитимуться з честю." />
+    <string id="taom_enc_surrender_demand_west_kin_2" text="Припиніть бій, благаю вас. Наші пращури не перепливали Море заради того, щоб їхні нащадки вбивали один одного на багнюці дороги." />
+    <string id="taom_enc_surrender_demand_west_rival_1" text="Ви вийшли за межі дозволеного, і закон цієї землі чіткий. Здайте зброю, і вас утримають із честю доки не будуть узгоджені умови." />
+    <string id="taom_enc_surrender_demand_west_rival_2" text="Мій загін переважає ваш багато разів. Здайтеся зараз, і нікому не доведеться проливати кров через суперечку, яку можна вирішити словами." />
+    <string id="taom_enc_surrender_offer_dunlendings_foe" text="Тоді візьміть мій меч. Дунланд програвав битви й раніше та все ще стоїть, і він протримається довго після вас." />
+    <string id="taom_enc_surrender_offer_dunlendings_kin" text="Ви билися як той, хто народився у високих горах. Я здаюся, і менше сорому в тому, щоб капітулювати перед кров'ю гірських племен." />
+    <string id="taom_enc_surrender_offer_dunlendings_rival" text="Досить. Мій клан пролив за цей день багато крові, і я здаюся вам. Побачте до того, щоб ставитися до нас справедливо." />
+    <string id="taom_enc_surrender_offer_dwarves_foe" text="Я здаюся, хоча це викликає в мені огиду за межі слів. Мої родичі пам'ятатимуть ціну цього." />
+    <string id="taom_enc_surrender_offer_dwarves_kin" text="Я здаюся тобі, кузене. Нехай сором залишиться у кланах, де такі речі мають місце." />
+    <string id="taom_enc_surrender_offer_dwarves_rival" text="Досить. Я здаюся і заплачу те, що варта моя викупна ціна. Підрахуйте її справедливо, бо я перевірю ваші підсумки." />
+    <string id="taom_enc_surrender_offer_easterlings_foe" text="Тоді візьміть мій меч. Мій володар почує про цей день, і Схід нічого не забуває." />
+    <string id="taom_enc_surrender_offer_easterlings_kin" text="Ви билися так, як нас вчили наші предки, і я переможений. Я віддаю вам свій меч із честю мого клану на ньому." />
+    <string id="taom_enc_surrender_offer_easterlings_rival" text="Мій військовий загін розбитий, а мій кінь виснажений. Я здаюся тобі, хоча це й неприємно казати." />
+    <string id="taom_enc_surrender_offer_elves_foe" text="Наша сила вичерпана і поле програне. Ми здаємося, хоча зірки побачать цей кінець із сумом." />
+    <string id="taom_enc_surrender_offer_elves_kin" text="Досить. Я не дозволю нашим власним битися до останнього. Візьміть наші мечі; ми здаємося вам." />
+    <string id="taom_enc_surrender_offer_elves_rival" text="Ми опускаємо луки. Наші життя тепер у ваших руках." />
+    <string id="taom_enc_surrender_offer_northmen_foe" text="Мої вершники розбиті, і я не буду марнувати решту з них. Я здаюся, хоча це й застрягло в моєму горлі." />
+    <string id="taom_enc_surrender_offer_northmen_kin" text="Досить. Я не дозволю бачити більше наших у курганах через цю суперечку. Я здаюся тобі." />
+    <string id="taom_enc_surrender_offer_northmen_rival" text="Сьогодні ви маєте перевагу. Я здаюся і сподіваюся, що ви будете ставитися до мене так само справедливо, як я вчинив би з вами." />
+    <string id="taom_enc_surrender_offer_orcs_foe" text="Гаразд, опускайте меч, я здаюся! Живий полонений коштує дорожче, ніж труп." />
+    <string id="taom_enc_surrender_offer_orcs_kin" text="Ух, ти виграв, проклятий. Забирай здобич і дозволь мені відповзти з тим, що залишилося від мого загону." />
+    <string id="taom_enc_surrender_offer_orcs_rival" text="Досить, досить! Візьміть те, чого хочете, і вважайте це залагодженим. Майстри розберуться із чварою пізніше." />
+    <string id="taom_enc_surrender_offer_rohirrim_foe" text="Мій кінь збитий, а воїни розсіяні. Я здаюся, хоч це й ганьбить мене перед моїми предками." />
+    <string id="taom_enc_surrender_offer_rohirrim_kin" text="Ти їхав краще за мене сьогодні. Я здаюся, і я радий, що саме ти переміг мене, а не якийсь чужинець." />
+    <string id="taom_enc_surrender_offer_rohirrim_rival" text="Поле твоє. Я здаюся, і довіряю тобі зберегти старі звичаї рівнин." />
+    <string id="taom_enc_surrender_offer_southrons_foe" text="Мої воїни лежать у пилюці, і я не хочу витрачати більше життів нашого народу в цій битві. Візьми мій меч, візьми свою перемогу." />
+    <string id="taom_enc_surrender_offer_southrons_kin" text="Ти бився як справжній син сонця. Я здаюся тобі, і в цьому немає сорому." />
+    <string id="taom_enc_surrender_offer_southrons_rival" text="Я здаюся. Поводься зі мною справедливо, і мій рід про це пам'ятатиме." />
+    <string id="taom_enc_surrender_offer_west_foe" text="Мене переможено, я складаю зброю. Роби зі мною що хочеш, але Захід запам'ятає цей день." />
+    <string id="taom_enc_surrender_offer_west_kin" text="Досить. Я не хочу більше проливати кров нашого народу в цій битві і здаюся тобі." />
+    <string id="taom_enc_surrender_offer_west_rival" text="День твій. Я здаюся, і довіряю тобі зберегти звичаї чесної війни." />
+  </strings>
+</base>

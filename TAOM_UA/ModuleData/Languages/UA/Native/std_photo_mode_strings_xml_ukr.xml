@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0RRNliSj" text="Асераї: спека"/>
+    <string id="2vhjwPaN" text="Сільська місцевість"/>
+    <string id="4MiTBGqa" text="День норда"/>
+    <string id="7kFFXSuD" text="Темні хмари"/>
+    <string id="7UbviYSn" text="Стургія — м’який"/>
+    <string id="8fjSQ7HR" text="Світлі хмари"/>
+    <string id="9cu05mOt" text="Асераї — м’який"/>
+    <string id="9fBE1860" text="Кінематографічне тепло"/>
+    <string id="aANW0vf6" text="Баттанія — різкий"/>
+    <string id="aJMfnIEx" text="М’яке тепло"/>
+    <string id="an3FWmCf" text="Холодний вітер"/>
+    <string id="avaaYc8p" text="Баттанія — м’який"/>
+    <string id="cyfUXaO9" text="Асераї — різкий"/>
+    <string id="DHbyketz" text="Стургія — різкий"/>
+    <string id="dI09DMKh" text="Серце Рагаеї"/>
+    <string id="dQBd8xBj" text="У тіні"/>
+    <string id="etcyLg5M" text="Радощі масла"/>
+    <string id="FyYbkPtB" text="Імперія — різкий"/>
+    <string id="gxuy0cF0" text="Схил"/>
+    <string id="hrUJeG44" text="Гобелен"/>
+    <string id="IiSZhZpg" text="Північ"/>
+    <string id="J37tYBua" text="Вландія — м’який"/>
+    <string id="j5c3EDoH" text="Рамка"/>
+    <string id="jeEFhFbu" text="Імперія — м’який"/>
+    <string id="KEdtvTgH" text="Знебарвлено"/>
+    <string id="KWKghJYb" text="Комікс"/>
+    <string id="MWGyFNpt" text="Відтінки сірого"/>
+    <string id="pBD0xAgK" text="Ескіз"/>
+    <string id="Qe0GG34b" text="За замовчуванням"/>
+    <string id="qGUjoKD5" text="Вінтаж"/>
+    <string id="SBoBuW8I" text="Стургія — холод"/>
+    <string id="UKzBB1dc" text="Теплова смерть"/>
+    <string id="vnIZGwd8" text="Вландія — різкий"/>
+    <string id="vOpx5w0b" text="Накладки"/>
+    <string id="Xn2bpKRO" text="Кінематографічні смуги"/>
+    <string id="xnzDTCPv" text="Сепія"/>
+    <string id="XSUgdvyo" text="Поп"/>
+    <string id="ZFATTMmp" text="Нормандія"/>
+    <string id="Zz8ea3dU" text="Кінематографічна гострота"/>
+    <string id="ZzWwDCBS" text="Кальрадійська осінь"/>
+  </strings>
+</base>

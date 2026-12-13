@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_anduinvale_lord_1" text="Сміливий лорд Беорнінгів" />
+    <string id="aom_anduinvale_lord_2" text="Обережний лорд Беорнінгів" />
+    <string id="aom_av_arena" text="Борець на арені" />
+    <string id="aom_av_armed_trader" text="Збройний торговець Долини" />
+    <string id="aom_av_armorer" text="Зброяр" />
+    <string id="aom_av_barber" text="Цирульник" />
+    <string id="aom_av_beggar" text="Жебрак" />
+    <string id="aom_av_blacksmith" text="Коваль" />
+    <string id="aom_av_caravan_guard" text="Охоронець каравану Долини" />
+    <string id="aom_av_caravan_master" text="Господар каравану Долини" />
+    <string id="aom_av_dancer" text="Танцюрист" />
+    <string id="aom_av_edu_1" text="Юнак з Долини" />
+    <string id="aom_av_edu_2" text="Юнак з Долини" />
+    <string id="aom_av_edu_3" text="Юнак з Долини" />
+    <string id="aom_av_edu_4" text="Юнак з Долини" />
+    <string id="aom_av_edu_5" text="Юнак з Долини" />
+    <string id="aom_av_edu_6" text="Юнак з Долини" />
+    <string id="aom_av_female_beggar" text="Жебрак" />
+    <string id="aom_av_gamehost" text="Господар гри" />
+    <string id="aom_av_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_av_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_av_guard" text="Вартовий" />
+    <string id="aom_av_headman_1" text="Непохитний староста Долини" />
+    <string id="aom_av_headman_2" text="Обережний староста Беорнінгів" />
+    <string id="aom_av_headman_3" text="Голова села Долини" />
+    <string id="aom_av_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_av_merchant" text="Торговець" />
+    <string id="aom_av_musician" text="Музикант" />
+    <string id="aom_av_notable_0" text="Обережний беорнінг-торговець" />
+    <string id="aom_av_notable_0b" text="Досвідчений річковий купець" />
+    <string id="aom_av_notable_1" text="Безжальний хутровик з Долини" />
+    <string id="aom_av_notable_10" text="Зловтішний беорнінг-розбійник" />
+    <string id="aom_av_notable_11" text="Грізний примушувач з Долини" />
+    <string id="aom_av_notable_12" text="Хитрий контрабандист з Долини" />
+    <string id="aom_av_notable_13" text="Похмурий річковий інтриган" />
+    <string id="aom_av_notable_1b" text="Морозна беорнінг-торговка" />
+    <string id="aom_av_notable_2" text="Торговець коштовним камінням з Долини" />
+    <string id="aom_av_notable_21" text="Змучений беорнінг-землевласник" />
+    <string id="aom_av_notable_22" text="Привітний старійшина з Долини" />
+    <string id="aom_av_notable_2b" text="Мудрий беорнінг-торговець" />
+    <string id="aom_av_notable_3" text="Саморобний торговець з Долини" />
+    <string id="aom_av_notable_3b" text="Веселий річковий купець" />
+    <string id="aom_av_notable_4" text="Хитрий беорнінг-торговець" />
+    <string id="aom_av_notable_4b" text="Підступний торговець з Долини" />
+    <string id="aom_av_notable_5" text="Відданий старійшина з Долини" />
+    <string id="aom_av_notable_6" text="Суворий беорнінг-хранитель знань" />
+    <string id="aom_av_notable_7" text="Хранитель традицій з Долини" />
+    <string id="aom_av_notable_8" text="Вправний беорнінг-коваль" />
+    <string id="aom_av_notable_9" text="Обдарований майстер з Долини" />
+    <string id="aom_av_notable_gl1" text="Сміливий ватажок на березі річки" />
+    <string id="aom_av_notable_gl4" text="Безжальний беорнінг-бандит" />
+    <string id="aom_av_practice_1" text="Боєць для тренування" />
+    <string id="aom_av_practice_2" text="Боєць для тренування" />
+    <string id="aom_av_practice_3" text="Боєць для тренування" />
+    <string id="aom_av_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_av_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_av_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_av_shop_worker" text="Працівник крамниці" />
+    <string id="aom_av_tavern_wench" text="Тавернянка" />
+    <string id="aom_av_tavernkeeper" text="Господар таверни" />
+    <string id="aom_av_townsman" text="Міщанин" />
+    <string id="aom_av_townsman_child" text="Міщанин" />
+    <string id="aom_av_townsman_infant" text="Міщанин" />
+    <string id="aom_av_townsman_teen" text="Міщанин" />
+    <string id="aom_av_townswoman" text="Міщанка" />
+    <string id="aom_av_townswoman_child" text="Міщанка" />
+    <string id="aom_av_townswoman_infant" text="Міщанка" />
+    <string id="aom_av_townswoman_teen" text="Міщанка" />
+    <string id="aom_av_vet_caravan_guard" text="Досвідчений охоронець каравану з Долини" />
+    <string id="aom_av_village_woman" text="Селючка" />
+    <string id="aom_av_village_woman_child" text="Дитина села" />
+    <string id="aom_av_village_woman_teen" text="Підліток із села" />
+    <string id="aom_av_villager" text="Селянин" />
+    <string id="aom_av_villager_child" text="Дитина села" />
+    <string id="aom_av_villager_teen" text="Підліток із села" />
+    <string id="aom_av_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

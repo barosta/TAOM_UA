@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_cts_cts_rohan_royal_guard_helmet_tail_name" text="[Рохан] Шолом Королівської Варти I" />
+    <string id="aom_cts_rohan_helmet1_name" text="Шкіряний шолом I Рохану" />
+    <string id="aom_cts_rohan_helmet1a_name" text="Шкіряний шолом II Рохану" />
+    <string id="aom_cts_rohan_helmet1b_name" text="Шкіряний шолом III Рохану" />
+    <string id="aom_cts_rohan_helmet1c_name" text="Шкіряний шолом IV Рохану" />
+    <string id="aom_cts_rohan_helmet2_name" text="Шкіряний шолом V Рохану" />
+    <string id="aom_cts_rohan_helmet2a_name" text="Шкіряний шолом VI Рохану" />
+    <string id="aom_cts_rohan_helmet3_name" text="Шкіряний шолом VII Рохану" />
+    <string id="aom_cts_rohan_helmet3a_name" text="Шкіряний шолом VIII Рохану" />
+    <string id="aom_cts_rohan_helmet4_name" text="Шкіряний шолом IX Рохану" />
+    <string id="aom_cts_rohan_helmet4a_name" text="Шкіряний шолом X Рохану" />
+    <string id="aom_cts_rohan_helmet4b_name" text="Шкіряний шолом XI Рохану" />
+    <string id="aom_cts_rohan_helmet4c_name" text="Шкіряний шолом XII Рохану" />
+    <string id="aom_cts_rohan_helmet4d_name" text="Шкіряний шолом XIII Рохану" />
+    <string id="aom_cts_rohan_helmet_captain1_name" text="Шолом капітана I Рохану" />
+    <string id="aom_cts_rohan_helmet_captain_name" text="Шолом капітана II Рохану" />
+    <string id="aom_dunland_caerdh_helmet_elite_a_name" text="Елітний шолом Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_elite_b_name" text="Елітний шолом Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_elite_c_name" text="Елітний шолом Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_elite_d_name" text="Елітний шолом Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_elite_e_name" text="Елітний шолом Кайрдха V з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_elite_f_name" text="Елітний шолом Кайрдха VI з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_a_name" text="Важкий шолом Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_b_name" text="Важкий шолом Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_c_name" text="Важкий шолом Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_d_name" text="Важкий шолом Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_e_name" text="Важкий шолом Кайрдха V з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_heavy_f_name" text="Важкий шолом Кайрдха VI з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_a_name" text="Шолом лорда Кайрдха I з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_b_name" text="Шолом лорда Кайрдха II з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_c_name" text="Шолом лорда Кайрдха III з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_d_name" text="Шолом лорда Кайрдха IV з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_e_name" text="Шолом лорда Кайрдха V з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_f_name" text="Шолом лорда Кайрдха VI з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_g_name" text="Шолом лорда Кайрдха VII з Дунланду" />
+    <string id="aom_dunland_caerdh_helmet_lord_h_name" text="Шолом лорда Кайрдха VIII з Дунланду" />
+    <string id="aom_dunland_wulf_helmet_elite_a_name" text="Елітний вовчий шолом I" />
+    <string id="aom_dunland_wulf_helmet_elite_b_name" text="Елітний вовчий шолом II" />
+    <string id="aom_dunland_wulf_helmet_elite_c_name" text="Елітний шолом Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_helmet_elite_d_name" text="Елітний шолом Вульфа з Дунланду IV" />
+    <string id="aom_dunland_wulf_helmet_elite_e_name" text="Елітний шолом Вульфа з Дунланду V" />
+    <string id="aom_dunland_wulf_helmet_elite_f_name" text="Елітний шолом Вульфа з Дунланду VI" />
+    <string id="aom_dunland_wulf_helmet_heavy_a_name" text="Важкий шолом Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_helmet_heavy_b_name" text="Важкий шолом Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_helmet_heavy_c_name" text="Важкий шолом Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_helmet_heavy_d_name" text="Важкий шолом Вульфа з Дунланду IV" />
+    <string id="aom_dunland_wulf_helmet_heavy_e_name" text="Важкий шолом Вульфа з Дунланду V" />
+    <string id="aom_dunland_wulf_helmet_heavy_f_name" text="Важкий шолом Вульфа з Дунланду VI" />
+    <string id="aom_dunland_wulf_helmet_lord_a_name" text="Шолом лорда Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_helmet_lord_b_name" text="Шолом лорда Вульфа з Дунланду II" />
+    <string id="aom_dunland_wulf_helmet_lord_c_name" text="Шолом лорда Вульфа з Дунланду III" />
+    <string id="aom_dunland_wulf_helmet_lord_d_name" text="Шолом лорда Вульфа з Дунланду V" />
+    <string id="aom_dunland_wulf_helmet_lord_e_name" text="Шолом лорда Вульфа з Дунланду VI" />
+    <string id="aom_dunland_wulf_helmet_lord_f_name" text="Шолом лорда Вульфа з Дунланду VII" />
+    <string id="aom_dunland_wulf_helmet_medium_a_name" text="Середній шолом Вульфа з Дунланду I" />
+    <string id="aom_dunland_wulf_helmet_medium_b_name" text="Середній шолом Вульфа з Дунланду II" />
+    <string id="aom_erkenbrand_helmet_name" text="Шолом Еркенбранда I [Рохан]" />
+    <string id="aom_gf_helmet_1_name" text="Золота Квіткова Лицарка Нолдору I" />
+    <string id="aom_gf_helmet_2_name" text="Золота Квіткова Лицарка Нолдору II" />
+    <string id="aom_gf_helmet_3_name" text="Золота Квіткова Лицарка Нолдору III" />
+    <string id="aom_gf_helmet_4_name" text="Золота Квіткова Лицарка Нолдору IV" />
+    <string id="aom_gf_helmet_5_name" text="Золота Квіткова Лицарка Нолдору V" />
+    <string id="aom_gf_helmet_6_name" text="Золота Квіткова Лицарка Нолдору VI" />
+    <string id="aom_gf_helmet_7_name" text="Золота Квіткова Лицарка Нолдору VII" />
+    <string id="aom_gf_helmet_8_name" text="Золота Квіткова Лицарка Нолдору VIII" />
+    <string id="aom_glorfindel_helmet_name" text="Шолом Ґлорфіндела Нолдору" />
+    <string id="aom_gondor_king_crown_name" text="[Ґондор] Королівська корона" />
+    <string id="aom_ithilien_hood_masked_name" text="Каптур з маскою Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_hood_masked_var_name" text="Каптур з маскою Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_hood_name" text="Каптур Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_hood_var_name" text="Каптур Ітілієну (другий) [Ґондор]" />
+    <string id="aom_khamul_helmet_name" text="Шолом Хамула [Мордор]" />
+    <string id="aom_lotr_troll_helmet_name" text="Шолом печерного троля" />
+    <string id="aom_mirkwood_helmet_name" text="Палацовий шолом варти [Морок-ліс]" />
+    <string id="aom_mkwd_inf1_t1_helmet_gold_hc_name" text="[Морок-ліс] Шолом піхотинця T1-I" />
+    <string id="aom_mkwd_inf1_t1_helmet_silver_hc_name" text="[Морок-ліс] Шолом піхотинця T1-II" />
+    <string id="aom_mkwd_inf1_t2_helmet_gold_hc_name" text="[Морок-ліс] Шолом піхотинця T2-I" />
+    <string id="aom_mkwd_inf1_t2_helmet_silver_hc_name" text="[Морок-ліс] Шолом піхотинця T2-II" />
+    <string id="aom_mkwd_inf1_t3_helmet_gold_hc_name" text="[Морок-ліс] Шолом піхотинця T3-I" />
+    <string id="aom_mkwd_inf1_t3_helmet_silver_hc_name" text="[Морок-ліс] Шолом піхотинця T3-II" />
+    <string id="aom_mkwd_inf1_t4_helmet_gold_hc_name" text="[Морок-ліс] Шолом піхотинця T4-I" />
+    <string id="aom_mkwd_inf1_t4_helmet_silver_hc_name" text="[Морок-ліс] Шолом піхотинця T4-II" />
+    <string id="aom_mkwd_inf2_t1_helmet_silver_hc_name" text="[Морок-ліс] Шолом II-T1" />
+    <string id="aom_mkwd_inf2_t2_helmet_silver_hc_name" text="[Морок-ліс] Шолом II-T2" />
+    <string id="aom_mkwd_inf2_t3_helmet_silver_hc_name" text="[Морок-ліс] Шолом II-T3" />
+    <string id="aom_mkwd_inf2_t4_helmet_silver_hc_name" text="[Морок-ліс] Шолом II-T4" />
+    <string id="aom_mkwd_inf3_t1_helmet_gold_hc_name" text="Шолом піхотинця Морок-лісу III-T1" />
+    <string id="aom_mkwd_inf3_t2_helmet_gold_hc_name" text="Шолом піхотинця Морок-лісу III-T2" />
+    <string id="aom_mkwd_inf3_t3_helmet_gold_hc_name" text="Шолом піхотинця Морок-лісу III-T3" />
+    <string id="aom_mkwd_inf3_t4_helmet_gold_hc_name" text="Шолом піхотинця Морок-лісу III-T4" />
+    <string id="aom_mkwd_palace_t1_helmet_green_hc_name" text="Шолом палацової варти T1" />
+    <string id="aom_mkwd_palace_t2_helmet_green_hc_name" text="Шолом палацової варти T2" />
+    <string id="aom_mkwd_palace_t3_helmet_green_hc_name" text="Шолом палацової варти T3" />
+    <string id="aom_nazgul_helmet_name" text="Капюшон назгула (Мордор)" />
+    <string id="aom_nazgul_v1_helmet_name" text="Шолом назгула I (Мордор)" />
+    <string id="aom_rivendell_helmet_archer_tier1_name" text="Золотий шолом лучника I (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier1_silver_name" text="Срібний шолом лучника I (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier1_silvergold_name" text="Срібно-золотий шолом лучника I (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier2_name" text="Золотий шолом лучника II (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier2_silver_name" text="Срібний шолом лучника II (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier2_silvergold_name" text="Срібно-золотий шолом лучника II (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier3_name" text="Золотий шолом лучника III (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier3_silver_name" text="Срібний шолом лучника III (Нолдор)" />
+    <string id="aom_rivendell_helmet_archer_tier3_silvergold_name" text="Срібно-золотий шолом лучника III (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier1_name" text="Золотий кавалерійський шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier1_silver_name" text="Срібний кавалерійський шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier1_silvergold_name" text="Срібно-золотий кавалерійський шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier2_name" text="Золотий кавалерійський шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier2_silver_name" text="Срібний кавалерійський шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier2_silvergold_name" text="Срібно-золотий кавалерійський шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier3_name" text="Золотий кавалерійський шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier3_silver_name" text="Срібний кавалерійський шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_cavalry_tier3_silvergold_name" text="Срібно-золотий кавалерійський шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_elite_name" text="Золотий елітний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_elite_silver_name" text="Срібний елітний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_elite_silvergold_name" text="Срібно-золотий елітний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_gold_name" text="Шолом — золото (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_hood_name" text="Золотий піхотний шолом I з капюшоном (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_hood_silver_name" text="Срібний піхотний шолом I з капюшоном (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_hood_silvergold_name" text="Срібно-золотий піхотний шолом I з капюшоном (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_name" text="Золотий піхотний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_silver_name" text="Срібний піхотний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier1_silvergold_name" text="Срібно-золотий піхотний шолом I (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier2_name" text="Золотий піхотний шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier2_silver_name" text="Срібний піхотний шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier2_silvergold_name" text="Срібно-золотий піхотний шолом II (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier3_name" text="Золотий піхотний шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier3_silver_name" text="Срібний піхотний шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_infantry_tier3_silvergold_name" text="Срібно-золотий піхотний шолом III (Нолдор)" />
+    <string id="aom_rivendell_helmet_lord_circlet_name" text="Золота діадема лорда I (Нолдор)" />
+    <string id="aom_rivendell_helmet_lord_circlet_silver_name" text="Вінчана корона срібла I нолдорів" />
+    <string id="aom_rivendell_helmet_lord_circletmask_name" text="Золота вінчана корона II нолдорів" />
+    <string id="aom_rivendell_helmet_lord_circletmask_silver_name" text="Вінчана корона срібла II нолдорів" />
+    <string id="aom_rivendell_helmet_lord_circletmask_silvergold_name" text="Срібно-золота вінчана корона II нолдорів" />
+    <string id="aom_rivendell_helmet_mask_hood_name" text="Капюшон маски I нолдорів" />
+    <string id="aom_rivendell_helmet_silver_name" text="Шолом — срібло" />
+    <string id="aom_roh_nbl_hlm_cf_name" text="Шолом шляхетного роду [Рохан]" />
+    <string id="aom_sauron_helmet_player_name" text="Шолом Саурона" />
+    <string id="aom_sk_ar_art_crown_king_a_name" text="Корона короля Арнору" />
+    <string id="aom_sk_ar_art_helmet_cav_elite_a_name" text="Шолом елітного вершника Арнору I" />
+    <string id="aom_sk_ar_art_helmet_cav_elite_b_name" text="Шолом елітного вершника Арнору II" />
+    <string id="aom_sk_ar_art_helmet_cav_heavy_a_name" text="Важкий шолом елітного вершника Арнору I" />
+    <string id="aom_sk_ar_art_helmet_cav_heavy_b_name" text="Важкий шолом елітного вершника Арнору II" />
+    <string id="aom_sk_ar_art_helmet_guard_elite_a_name" text="Шолом елітної варти Арнору I" />
+    <string id="aom_sk_ar_art_helmet_guard_elite_b_name" text="Шолом елітної варти Арнору II" />
+    <string id="aom_sk_ar_art_helmet_guard_heavy_a_name" text="Важкий шолом елітної варти Арнору I" />
+    <string id="aom_sk_ar_art_helmet_guard_heavy_b_name" text="Важкий шолом елітної варти Арнору II" />
+    <string id="aom_sk_ar_art_helmet_inf_elite_a_name" text="Шолом елітного піхотинця Арнору I" />
+    <string id="aom_sk_ar_art_helmet_inf_elite_b_name" text="Шолом елітного піхотинця Арнору II" />
+    <string id="aom_sk_ar_art_helmet_inf_hvy_a_name" text="Важкий шолом елітного піхотинця Арнору I" />
+    <string id="aom_sk_ar_art_helmet_inf_hvy_b_name" text="Важкий шолом елітного піхотинця Арнору II" />
+    <string id="aom_sk_ar_art_helmet_inf_light_a_name" text="Легкий шолом піхотинця Арнору" />
+    <string id="aom_sk_ar_art_helmet_inf_med_a_name" text="Шолом піхотинця Арнору I" />
+    <string id="aom_sk_ar_art_helmet_inf_med_b_name" text="Шолом піхотинця Арнору II" />
+    <string id="aom_sk_ar_art_helmet_noble_elite_a_name" text="Шолом елітного шляхтича Арнору I" />
+    <string id="aom_sk_ar_art_helmet_noble_elite_b_name" text="Шолом елітного шляхтича Арнору II" />
+    <string id="aom_sk_ar_art_helmet_noble_heavy_a_name" text="Важкий шолом елітного шляхтича Арнору I" />
+    <string id="aom_sk_ar_art_helmet_noble_heavy_b_name" text="Важкий шолом елітного шляхтича Арнору II" />
+    <string id="aom_sk_ar_art_helmet_noble_light_a_name" text="Легкий шолом шляхтича Арнору" />
+    <string id="aom_sk_ar_art_helmet_noble_lord_b_name" text="Шолом лорда Арнору" />
+    <string id="aom_sk_ar_art_helmet_noble_med_a_name" text="Шолом шляхтича Арнору I" />
+    <string id="aom_sk_ar_art_helmet_noble_med_b_name" text="Шолом шляхтича Арнору II" />
+    <string id="aom_sk_ar_art_helmet_noble_prince_a_name" text="Шолом принца Арнору I" />
+    <string id="aom_sk_ar_art_helmet_noble_prince_b_name" text="Шолом принца Арнору II" />
+    <string id="aom_sk_ar_art_helmet_warden_elite_a_name" text="Шолом елітного вартового Арнору I" />
+    <string id="aom_sk_ar_art_helmet_warden_elite_b_name" text="Шолом елітного вартового Арнору II" />
+    <string id="aom_sk_ar_art_helmet_warden_heavy_a_name" text="Важкий шолом елітного вартового Арнору I" />
+    <string id="aom_sk_ar_art_helmet_warden_heavy_b_name" text="Важкий шолом елітного вартового Арнору II" />
+    <string id="aom_sk_dale_helmet_archer_a01_name" text="Шолом лучника Дейлу A01" />
+    <string id="aom_sk_dale_helmet_archer_a02_name" text="Шолом лучника Дейлу A02" />
+    <string id="aom_sk_dale_helmet_archer_a03_name" text="Шолом лучника Дейлу A03" />
+    <string id="aom_sk_dale_helmet_archer_a04_name" text="Шолом лучника Дейлу A04" />
+    <string id="aom_sk_dale_helmet_archer_b01_name" text="Важкий шолом лучника Дейлу B01" />
+    <string id="aom_sk_dale_helmet_archer_b02_name" text="Важкий шолом лучника Дейлу B02" />
+    <string id="aom_sk_dale_helmet_archer_b03_name" text="Шолом елітного лучника Дейлу B03" />
+    <string id="aom_sk_dale_helmet_archer_b04_name" text="Шолом елітного лучника Дейлу B04" />
+    <string id="aom_sk_dale_helmet_chivlary_a01_name" text="Шолом лицаря Дейлу A01" />
+    <string id="aom_sk_dale_helmet_chivlary_a02_name" text="Шолом лицаря Дейлу A02" />
+    <string id="aom_sk_dale_helmet_chivlary_a03_name" text="Шолом лицаря Дейлу A03" />
+    <string id="aom_sk_dale_helmet_chivlary_a04_name" text="Шолом лицаря Дейлу A04" />
+    <string id="aom_sk_dale_helmet_chivlary_b01_name" text="Важкий шолом лицаря Дейлу B01" />
+    <string id="aom_sk_dale_helmet_chivlary_b02_name" text="Важкий шолом лицаря Дейлу B02" />
+    <string id="aom_sk_dale_helmet_chivlary_b03_name" text="Шолом елітного лицаря Дейлу B03" />
+    <string id="aom_sk_dale_helmet_chivlary_b04_name" text="Шолом елітного лицаря Дейлу B04" />
+    <string id="aom_sk_dale_helmet_infrantry_a01_name" text="Шолом піхотинця Дейлу A01" />
+    <string id="aom_sk_dale_helmet_infrantry_a02_name" text="Шолом піхотинця Дейлу A02" />
+    <string id="aom_sk_dale_helmet_infrantry_a03_name" text="Шолом піхотинця Дейлу A03" />
+    <string id="aom_sk_dale_helmet_infrantry_a04_name" text="Шолом піхотинця Дейлу A04" />
+    <string id="aom_sk_dale_helmet_infrantry_b01_name" text="Важкий шолом піхотинця Дейлу B01" />
+    <string id="aom_sk_dale_helmet_infrantry_b02_name" text="Важкий шолом піхотинця Дейлу B02" />
+    <string id="aom_sk_dale_helmet_infrantry_b03_name" text="Шолом елітного піхотинця Дейлу B03" />
+    <string id="aom_sk_dale_helmet_infrantry_b04_name" text="Шолом елітного піхотинця Дейлу B04" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_a01_name" text="Шолом моряка Озера з Дейлу А01" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_a02_name" text="Шолом моряка Озера з Дейлу А02" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_a03_name" text="Шолом моряка Озера з Дейлу А03" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_a04_name" text="Шолом моряка Озера з Дейлу А04" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_b01_name" text="Важкий шолом моряка Озера з Дейлу Б01" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_b02_name" text="Важкий шолом моряка Озера з Дейлу Б02" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_b03_name" text="Елітний шолом моряка Озера з Дейлу Б03" />
+    <string id="aom_sk_dale_lake_town_helmet_mariner_b04_name" text="Елітний шолом моряка Озера з Дейлу Б04" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_a_name" text="Елітний шолом лучника Хамула I з Руну" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_b_name" text="Елітний шолом лучника Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_c_name" text="Елітний шолом лучника Хамула III з Руну" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_d_name" text="Елітний шолом лучника Хамула I з рогами з Руну" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_e_name" text="Шолом лучника еліти Руну з рогами II" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_f_name" text="Шолом лучника еліти Руну з рогами III" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_g_name" text="Шолом лучника еліти Руну з пір'ям I" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_h_name" text="Шолом лучника еліти Руну з пір'ям II" />
+    <string id="aom_sk_dg_khml_helmet_arch_elite_i_name" text="Шолом лучника еліти Руну з пір'ям III" />
+    <string id="aom_sk_dg_khml_helmet_arch_heavy_a_name" text="Важкий шолом лучника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_arch_heavy_b_name" text="Важкий шолом лучника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_arch_heavy_c_name" text="Важкий шолом лучника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_arch_light_a_name" text="Легкий шолом лучника Руну" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_a_name" text="Шолом лорда-лучника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_b_name" text="Шолом лорда-лучника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_c_name" text="Шолом лорда-лучника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_d_name" text="Шолом лорда-лучника Руну IV" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_e_name" text="Шолом лорда-лучника Руну V" />
+    <string id="aom_sk_dg_khml_helmet_arch_lord_f_name" text="Шолом лорда-лучника Руну VI" />
+    <string id="aom_sk_dg_khml_helmet_arch_med_a_name" text="Шолом лучника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_arch_med_b_name" text="Шолом лучника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_arch_med_c_name" text="Шолом лучника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_a_name" text="Шолом кіннотника еліти Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_b_name" text="Шолом кіннотника еліти Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_c_name" text="Шолом кіннотника еліти Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_d_name" text="Шолом кіннотника еліти Руну з рогами I" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_e_name" text="Шолом кіннотника еліти Руну з рогами II" />
+    <string id="aom_sk_dg_khml_helmet_cav_elite_f_name" text="Шолом кіннотника еліти Руну з рогами III" />
+    <string id="aom_sk_dg_khml_helmet_cav_heavy_a_name" text="Важкий шолом кіннотника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cav_heavy_b_name" text="Важкий шолом кіннотника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cav_heavy_c_name" text="Важкий шолом кіннотника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cav_light_a_name" text="Легкий шолом кіннотника Руну" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_a_name" text="Шолом лорда-кіннотника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_b_name" text="Шолом лорда-кіннотника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_c_name" text="Шолом лорда-кіннотника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_d_name" text="Шолом лорда-кіннотника Руну IV" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_e_name" text="Шолом лорда-кіннотника Руну V" />
+    <string id="aom_sk_dg_khml_helmet_cav_lord_f_name" text="Шолом лорда-кіннотника Руну VI" />
+    <string id="aom_sk_dg_khml_helmet_cav_med_a_name" text="Шолом кіннотника Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cav_med_b_name" text="Шолом кіннотника Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cav_med_c_name" text="Шолом кіннотника Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_a_name" text="Шолом культиста еліти Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_b_name" text="Шолом культиста еліти Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_c_name" text="Шолом культиста еліти Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_d_name" text="Шолом культиста еліти Руну з рогами I" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_e_name" text="Шолом культиста еліти Руну з рогами II" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_f_name" text="Шолом культиста еліти Руну з рогами III" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_g_name" text="Шолом культиста еліти Руну з пір'ям I" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_h_name" text="Шолом культиста еліти Руну з пір'ям II" />
+    <string id="aom_sk_dg_khml_helmet_cult_elite_i_name" text="Шолом культиста еліти Руну з пір'ям III" />
+    <string id="aom_sk_dg_khml_helmet_cult_heavy_a_name" text="Важкий шолом культиста Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cult_heavy_b_name" text="Важкий шолом культиста Руну II" />
+    <string id="aom_sk_dg_khml_helmet_cult_heavy_c_name" text="Важкий шолом культиста Руну III" />
+    <string id="aom_sk_dg_khml_helmet_cult_lord_a_name" text="Шолом лорда-культиста Руну I" />
+    <string id="aom_sk_dg_khml_helmet_cult_lord_b_name" text="Шолом Культиста Воєводи Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_cult_lord_c_name" text="Шолом Культиста Воєводи Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_cult_lord_d_name" text="Шолом Культиста Воєводи Хамула [Рун] IV" />
+    <string id="aom_sk_dg_khml_helmet_cult_med_a_name" text="Шолом Культиста Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_helmet_east_elite_a_name" text="Легка Шкіряна Шапка Еліти Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_east_elite_b_name" text="Легка Шкіряна Шапка Еліти Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_east_elite_c_name" text="Легка Шкіряна Шапка Еліти Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_east_heavy_a_name" text="Важка Шкіряна Шапка Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_east_heavy_b_name" text="Важка Шкіряна Шапка Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_east_heavy_c_name" text="Важка Шкіряна Шапка Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_east_light_a_name" text="Легка Шкіряна Шапка Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_helmet_east_med_a_name" text="Шкіряна Шапка Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_east_med_b_name" text="Шкіряна Шапка Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_east_med_c_name" text="Шкіряна Шапка Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_a_name" text="Шолом Піхотинця Еліти Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_b_name" text="Шолом Піхотинця Еліти Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_c_name" text="Шолом Піхотинця Еліти Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_d_name" text="Шолом Піхотинця Еліти Хамула з Рогами [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_e_name" text="Шолом Піхотинця Еліти Хамула з Рогами [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_f_name" text="Шолом Піхотинця Еліти Хамула з Рогами [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_g_name" text="Шолом Піхотинця Еліти Хамула з Пером [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_h_name" text="Шолом Піхотинця Еліти Хамула з Пером [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_elite_i_name" text="Шолом Піхотинця Еліти Хамула з Пером [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_heavy_a_name" text="Важкий Шолом Піхотинця Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_heavy_b_name" text="Важкий Шолом Піхотинця Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_heavy_c_name" text="Важкий Шолом Піхотинця Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_light_a_name" text="Легкий Шолом Піхотинця Хамула [Рун]" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_a_name" text="Шолом Воєводи Піхоти Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_b_name" text="Шолом Воєводи Піхоти Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_c_name" text="Шолом Воєводи Піхоти Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_d_name" text="Шолом Воєводи Піхоти Хамула [Рун] IV" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_e_name" text="Шолом Воєводи Піхоти Хамула [Рун] V" />
+    <string id="aom_sk_dg_khml_helmet_inf_lord_f_name" text="Шолом Воєводи Піхоти Хамула [Рун] VI" />
+    <string id="aom_sk_dg_khml_helmet_inf_med_a_name" text="Шолом Піхотинця Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_helmet_inf_med_b_name" text="Шолом Піхотинця Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_helmet_inf_med_c_name" text="Шолом Піхотинця Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_hood_heavy_a_name" text="Важка Шкіряна Шапка Слідопита Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_hood_heavy_b_name" text="Важка Шкіряна Шапка Слідопита Хамула [Рун] II" />
+    <string id="aom_sk_dg_khml_hood_heavy_c_name" text="Важка Шкіряна Шапка Слідопита Хамула [Рун] III" />
+    <string id="aom_sk_dg_khml_hood_heavy_d_name" text="Важка Шкіряна Шапка Слідопита Хамула [Рун] IV" />
+    <string id="aom_sk_dg_khml_hood_med_a_name" text="Шкіряна Шапка Слідопита Хамула [Рун] I" />
+    <string id="aom_sk_dg_khml_hood_med_b_name" text="Шкіряна Шапка Слідопита Хамула [Рун] II" />
+    <string id="aom_sk_dg_orc_arc_helmet_heavy_a_name" text="Важкий шолом лучника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_arc_helmet_med_a_name" text="Шолом лучника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_inf_helmet_heavy_a_name" text="Важкий шолом піхотинця орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_inf_helmet_med_a_name" text="Шолом піхотинця орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_mrd_helmet_light_a_name" text="Легкий шолом морських орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_mrd_helmet_med_a_name" text="Шолом морських орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_pik_helmet_heavy_a_name" text="Важкий шолом списоносця орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_pik_helmet_med_a_name" text="Шолом списоносця орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_rdr_helmet_light_a_name" text="Легкий шолом вершника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_rdr_helmet_med_a_name" text="Шолом вершника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_sct_helmet_heavy_a_name" text="Важкий шолом розвідника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_sct_helmet_med_a_name" text="Шолом розвідника орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_sly_helmet_heavy_a_name" text="Важкий шолом шапеля орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_orc_sly_helmet_med_a_name" text="Шолом шапеля орків Дол-Ґулдура" />
+    <string id="aom_sk_dg_uruk_helmet_elite_a_name" text="Дол-Ґулдур. Шолом елітного воїна урука I" />
+    <string id="aom_sk_dg_uruk_helmet_elite_b_name" text="Дол-Ґулдур. Шолом елітного воїна урука II" />
+    <string id="aom_sk_dg_uruk_helmet_elite_c_name" text="Дол-Ґулдур. Шолом елітного воїна урука III" />
+    <string id="aom_sk_dg_uruk_helmet_elite_d_name" text="Дол-Ґулдур. Шолом елітного воїна урука IV" />
+    <string id="aom_sk_dg_uruk_helmet_elite_e_name" text="Дол-Ґулдур. Шолом елітного воїна урука V" />
+    <string id="aom_sk_dg_uruk_helmet_elite_f_name" text="Дол-Ґулдур. Шолом елітного воїна урука VI" />
+    <string id="aom_sk_dg_uruk_helmet_elite_g_name" text="Дол-Ґулдур. Шолом елітного воїна урука VII" />
+    <string id="aom_sk_dg_uruk_helmet_elite_h_name" text="Дол-Ґулдур. Елітний шолом вершника на варга з Дол-Ґулдура H" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_a_name" text="Дол-Ґулдур. Важкий шолом урука I" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_b_name" text="Дол-Ґулдур. Важкий шолом урука II" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_c_name" text="Дол-Ґулдур. Важкий шолом урука III" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_d_name" text="Дол-Ґулдур. Важкий шолом урука IV" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_e_name" text="Дол-Ґулдур. Важкий шолом урука V" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_f_name" text="Дол-Ґулдур. Важкий шолом урука VI" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_g_name" text="Дол-Ґулдур. Важкий шолом вершника на варга з Дол-Ґулдура G" />
+    <string id="aom_sk_dg_uruk_helmet_heavy_h_name" text="Дол-Ґулдур. Важкий шолом вершника на варга з Дол-Ґулдура H" />
+    <string id="aom_sk_dg_uruk_helmet_light_a_name" text="Дол-Ґулдур. Легкий шолом урука I" />
+    <string id="aom_sk_dg_uruk_helmet_light_b_name" text="Дол-Ґулдур. Легкий шолом урука II" />
+    <string id="aom_sk_dg_uruk_helmet_light_c_name" text="Дол-Ґулдур. Легкий шолом урука III" />
+    <string id="aom_sk_dg_uruk_helmet_light_d_name" text="Дол-Ґулдур. Легкий шолом урука IV" />
+    <string id="aom_sk_dg_uruk_helmet_lord_a_name" text="Дол-Ґулдур. Шолом вождя урука I" />
+    <string id="aom_sk_dg_uruk_helmet_lord_b_name" text="Дол-Ґулдур. Шолом вождя урука II" />
+    <string id="aom_sk_dg_uruk_helmet_lord_c_name" text="Дол-Ґулдур. Шолом вождя урука III" />
+    <string id="aom_sk_dg_uruk_helmet_lord_d_name" text="Дол-Ґулдур. Шолом вождя урука IV" />
+    <string id="aom_sk_dg_uruk_helmet_lord_e_name" text="Дол-Ґулдур. Шолом вождя урука V" />
+    <string id="aom_sk_dg_uruk_helmet_lord_f_name" text="Дол-Ґулдур. Шолом вождя урука VI" />
+    <string id="aom_sk_dg_uruk_helmet_lord_g_name" text="Дол-Ґулдур. Шолом вождя урука VII" />
+    <string id="aom_sk_dg_uruk_helmet_lord_h_name" text="Дол-Ґулдур. Шолом вождя урука VIII" />
+    <string id="aom_sk_dg_uruk_helmet_med_a_name" text="Дол-Ґулдур. Середній шолом урука I" />
+    <string id="aom_sk_dg_uruk_helmet_med_b_name" text="Дол-Ґулдур. Середній шолом урука II" />
+    <string id="aom_sk_dg_uruk_helmet_med_c_name" text="Дол-Ґулдур. Середній шолом урука III" />
+    <string id="aom_sk_dg_uruk_helmet_med_d_name" text="Дол-Ґулдур. Середній шолом урука IV" />
+    <string id="aom_sk_dg_uruk_helmet_med_e_name" text="Дол-Ґулдур. Середній шолом урука V" />
+    <string id="aom_sk_dg_uruk_helmet_med_f_name" text="Дол-Ґулдур. Середній шолом урука VI" />
+    <string id="aom_sk_dg_uruk_helmet_med_g_name" text="Дол-Ґулдур. Середній шолом урука VII" />
+    <string id="aom_sk_dg_uruk_helmet_med_h_name" text="Дол-Ґулдур. Середній шолом урука VIII" />
+    <string id="aom_sk_dwarf_dain_crown_a_name" text="Корона-шолом Даїна, королівський варіант A" />
+    <string id="aom_sk_dwarf_dain_helmet_elite_a_name" text="Елітний шолом Даїна A" />
+    <string id="aom_sk_dwarf_dain_helmet_elite_b_name" text="Елітний шолом Даїна B" />
+    <string id="aom_sk_dwarf_dain_helmet_heavy_a_name" text="Важкий шолом Даїна A" />
+    <string id="aom_sk_dwarf_dain_helmet_heavy_b_name" text="Важкий шолом Даїна B" />
+    <string id="aom_sk_dwarf_dain_helmet_med_a_name" text="Середній шолом Даїна A" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_heavy_a_name" text="Шолом зі шкіри (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_heavy_b_name" text="Важкий шолом зі шкіри (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_heavy_c_name" text="Важкий шолом зі шкіри (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_heavy_d_name" text="Важкий шолом зі шкіри (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_light_a_name" text="Легкий шолом зі шкіри (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_light_b_name" text="Легкий шолом зі шкіри (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_med_a_name" text="Середній шолом зі шкіри (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_leather_med_b_name" text="Середній шолом зі шкіри (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_elite_a_name" text="Шолом лицарської пластини (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_elite_b_name" text="Шолом лицарської пластини (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_elite_c_name" text="Шолом лицарської пластини (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_elite_d_name" text="Шолом лицарської пластини (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_heavy_a_name" text="Важкий шолом лицарської пластини (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_heavy_b_name" text="Важкий шолом лицарської пластини (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_heavy_c_name" text="Важкий шолом лицарської пластини (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_heavy_d_name" text="Важкий шолом лицарської пластини (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_a2_name" text="Легіонерський шолом (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_a_name" text="Легіонерський шолом (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_b2_name" text="Легіонерський шолом (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_b_name" text="Легіонерський шолом (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_c2_name" text="Легіонерський шолом (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_c_name" text="Легіонерський шолом (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_d2_name" text="Легіонерський шолом (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_d_name" text="Легіонерський шолом (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_light_a_name" text="Легкий шолом лицарської пластини (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_light_b_name" text="Легкий шолом лицарської пластини (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_light_c_name" text="Легкий шолом лицарської пластини (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_light_d_name" text="Легкий шолом лицарської пластини (Еребор) IV" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_a2_name" text="Шолом лорда в лицарській пластині (Еребор) V" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_a_name" text="Шолом лорда в лицарській пластині (Еребор) I" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_b2_name" text="Шолом лорда в лицарській пластині (Еребор) VI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_b_name" text="Шолом лорда в лицарській пластині (Еребор) II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_c2_name" text="Шолом лорда в лицарській пластині (Еребор) VII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_c_name" text="Шолом лорда в лицарській пластині (Еребор) III" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_d2_name" text="Шолом лорда в лицарській пластині (Еребор) VIII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_d_name" text="Шолом лицаря IV з Еребору" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_med_a_name" text="Середній шолом лицаря I з Еребору" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_med_b_name" text="Середній шолом лицаря II з Еребору" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_med_c_name" text="Середній шолом лицаря III з Еребору" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_med_d_name" text="Середній шолом лицаря IV з Еребору" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_a1_name" text="Елітний шолом [Залізних Пагорбів] A1" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_a2_name" text="Елітний шолом [Залізних Пагорбів] A2" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_a3_name" text="Елітний шолом [Залізних Пагорбів] A3" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_a4_name" text="Елітний шолом [Залізних Пагорбів] A4" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_b1_name" text="Елітний шолом [Залізних Пагорбів] B1" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_b2_name" text="Елітний шолом [Залізних Пагорбів] B2" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_b3_name" text="Елітний шолом [Залізних Пагорбів] B3" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_b4_name" text="Елітний шолом [Залізних Пагорбів] B4" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_c1_name" text="Елітний шолом [Залізних Пагорбів] C1" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_c2_name" text="Елітний шолом [Залізних Пагорбів] C2" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_d1_name" text="Елітний шолом [Залізних Пагорбів] D1" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_d2_name" text="Елітний шолом [Залізних Пагорбів] D2" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_d3_name" text="Елітний шолом [Залізних Пагорбів] D3" />
+    <string id="aom_sk_dwarf_iron_helmet_elite_d4_name" text="Елітний шолом [Залізних Пагорбів] D4" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_a1_name" text="Важкий шолом [Залізних Пагорбів] A1" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_a2_name" text="Важкий шолом [Залізних Пагорбів] A2" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_b1_name" text="Важкий шолом [Залізних Пагорбів] B1" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_b2_name" text="Важкий шолом [Залізних Пагорбів] B2" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_c1_name" text="Важкий шолом [Залізних Пагорбів] C1" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_c2_name" text="Важкий шолом [Залізних Пагорбів] C2" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_d1_name" text="Важкий шолом [Залізних Пагорбів] D1" />
+    <string id="aom_sk_dwarf_iron_helmet_heavy_d2_name" text="Важкий шолом [Залізних Пагорбів] D2" />
+    <string id="aom_sk_dwarf_iron_helmet_light_a1_name" text="Легкий шолом [Залізних Пагорбів] A1" />
+    <string id="aom_sk_dwarf_iron_helmet_light_a2_name" text="Легкий шолом [Залізних Пагорбів] A2" />
+    <string id="aom_sk_dwarf_iron_helmet_light_b1_name" text="Легкий шолом [Залізних Пагорбів] B1" />
+    <string id="aom_sk_dwarf_iron_helmet_light_b2_name" text="Легкий шолом [Залізних Пагорбів] B2" />
+    <string id="aom_sk_dwarf_iron_helmet_light_c1_name" text="Легкий шолом [Залізних Пагорбів] C1" />
+    <string id="aom_sk_dwarf_iron_helmet_light_c2_name" text="Легкий шолом [Залізних Пагорбів] C2" />
+    <string id="aom_sk_dwarf_iron_helmet_light_d1_name" text="Легкий шолом [Залізних Пагорбів] D1" />
+    <string id="aom_sk_dwarf_iron_helmet_light_d2_name" text="Легкий шолом [Залізних Пагорбів] D2" />
+    <string id="aom_sk_dwarf_iron_helmet_lord_d1_name" text="Шолом лорда [Залізних Пагорбів] D1" />
+    <string id="aom_sk_dwarf_iron_helmet_lord_d2_name" text="Шолом лорда [Залізних Пагорбів] D2" />
+    <string id="aom_sk_dwarf_iron_helmet_med_a1_name" text="Середній шолом [Залізних Пагорбів] A1" />
+    <string id="aom_sk_dwarf_iron_helmet_med_a2_name" text="Середній шолом [Залізних Пагорбів] A2" />
+    <string id="aom_sk_dwarf_iron_helmet_med_b1_name" text="Середній шолом [Залізних Пагорбів] B1" />
+    <string id="aom_sk_dwarf_iron_helmet_med_b2_name" text="Середній шолом [Залізних Пагорбів] B2" />
+    <string id="aom_sk_dwarf_iron_helmet_med_c1_name" text="Середній шолом [Залізних Пагорбів] C1" />
+    <string id="aom_sk_dwarf_iron_helmet_med_c2_name" text="Середній шолом [Залізних Пагорбів] C2" />
+    <string id="aom_sk_dwarf_iron_helmet_med_d1_name" text="Середній шолом [Залізних Пагорбів] D1" />
+    <string id="aom_sk_dwarf_iron_helmet_med_d2_name" text="Середній шолом [Залізних Пагорбів] D2" />
+    <string id="aom_sk_gb_uruk_helmet_elite_a_name" text="Шолом елітного урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_helmet_elite_b_name" text="Шолом елітного урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_helmet_elite_c_name" text="Шолом елітного урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_helmet_elite_d_name" text="Шолом елітного урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_helmet_elite_e_name" text="Шолом елітного урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_helmet_elite_f_name" text="Шолом елітного урука Ґундабаду VII" />
+    <string id="aom_sk_gb_uruk_helmet_elite_g_name" text="Шолом елітного урука Ґундабаду VIII" />
+    <string id="aom_sk_gb_uruk_helmet_elite_h_name" text="Шолом елітного урука Ґундабаду IX" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_a_name" text="Важкий шолом урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_b_name" text="Важкий шолом урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_c_name" text="Важкий шолом урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_d_name" text="Важкий шолом урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_e_name" text="Важкий шолом урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_f_name" text="Важкий шолом урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_g_name" text="Важкий шолом урука Ґундабаду VII" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_h_name" text="Важкий шолом урука Ґундабаду VIII" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_j_name" text="Важкий шолом урука Ґундабаду IX" />
+    <string id="aom_sk_gb_uruk_helmet_heavy_k_name" text="Важкий шолом урука Ґундабаду X" />
+    <string id="aom_sk_gb_uruk_helmet_light_a_name" text="Легкий шолом урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_helmet_light_b_name" text="Легкий шолом урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_helmet_light_c_name" text="Легкий шолом урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_helmet_light_d_name" text="Легкий шолом урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_helmet_med_a_name" text="Середній шолом урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_helmet_med_b_name" text="Середній шолом урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_helmet_med_c_name" text="Середній шолом урука Ґундабаду III" />
+    <string id="aom_sk_gb_uruk_helmet_med_d_name" text="Середній шолом урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_helmet_med_e_name" text="Середній шолом урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_helmet_med_f_name" text="Середній шолом урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_helmet_med_g_name" text="Середній шолом урука Ґундабаду VII" />
+    <string id="aom_sk_gd_anf_cav_helmet_heavy_a_name" text="Кавалерійський шолом Анфаласу А" />
+    <string id="aom_sk_gd_anf_cav_helmet_heavy_b_name" text="Кавалерійський шолом Анфаласу Б" />
+    <string id="aom_sk_gd_anf_inf_helmet_heavy_a_name" text="Важкий шолом піхотинця Анфаласу А (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_helmet_heavy_b_name" text="Важкий шолом піхотинця Анфаласу Б (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_helmet_heavy_c_name" text="Важкий шолом піхотинця Анфаласу В (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_helmet_med_a_name" text="Шолом піхотинця Анфаласу А (Ґондор)" />
+    <string id="aom_sk_gd_anf_inf_helmet_med_b_name" text="Шолом піхотинця Анфаласу Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_cav_helmet_heavy_a_name" text="Шолом кіннотника Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_cav_helmet_heavy_b_name" text="Шолом кіннотника Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_helmet_heavy_a_name" text="Важкий шолом піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_inf_helmet_med_a_name" text="Шолом піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_noble_helmet_heavy_a_name" text="Важкий шолом елітного шляхетного воїна Анорієну А (Ґондор)" />
+    <string id="aom_sk_gd_ano_noble_helmet_heavy_b_name" text="Важкий шолом елітного шляхетного воїна Анорієну Б (Ґондор)" />
+    <string id="aom_sk_gd_ano_noble_helmet_med_a_name" text="Шолом шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_cair_noble_helmet_heavy_a_name" text="Шолом шляхетного Кайр Андос А" />
+    <string id="aom_sk_gd_cair_noble_helmet_heavy_b_name" text="Шолом шляхетного Кайр Андос Б" />
+    <string id="aom_sk_gd_cair_ward_helmet_heavy_a_name" text="Шолом вартового Кайр Андос А" />
+    <string id="aom_sk_gd_cair_ward_helmet_heavy_b_name" text="Шолом вартового Кайр Андос Б" />
+    <string id="aom_sk_gd_dol_cav_helmet_elite_a_name" text="Шолом лицаря Дол Амрот А" />
+    <string id="aom_sk_gd_dol_cav_helmet_elite_b_name" text="Шолом лицаря Дол Амрот Б" />
+    <string id="aom_sk_gd_dol_cav_helmet_elite_c_name" text="Шолом лицаря Дол Амрот В" />
+    <string id="aom_sk_gd_dol_cav_helmet_elite_d_name" text="Шолом лицаря Дол Амрот Г" />
+    <string id="aom_sk_gd_dol_helmet_heavy_a_name" text="Важкий шолом Дол Амрот А" />
+    <string id="aom_sk_gd_dol_helmet_heavy_b_name" text="Важкий шолом Дол Амрот Б" />
+    <string id="aom_sk_gd_dol_helmet_med_a_name" text="Шолом Дол Амрот" />
+    <string id="aom_sk_gd_dol_inf_helmet_elite_a_name" text="Шолом пішого лицаря Дол Амрот А" />
+    <string id="aom_sk_gd_dol_inf_helmet_elite_b_name" text="Шолом пішого лицаря Дол-Амроту B (Ґондор)" />
+    <string id="aom_sk_gd_dol_inf_helmet_elite_c_name" text="Шолом пішого лицаря Дол-Амроту C (Ґондор)" />
+    <string id="aom_sk_gd_dol_inf_helmet_elite_d_name" text="Шолом пішого лицаря Дол-Амроту D (Ґондор)" />
+    <string id="aom_sk_gd_dol_ward_helmet_elite_a_name" text="Шолом вартового Дол-Амроту A (Ґондор)" />
+    <string id="aom_sk_gd_dol_ward_helmet_elite_b_name" text="Шолом вартового Дол-Амроту B (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_elite_a_name" text="Елітний шолом вартових Ітілю A (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_elite_b_name" text="Елітний шолом вартових Ітілю B (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_heavy_a_name" text="Важкий шолом вартових Ітілю A (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_heavy_b_name" text="Важкий шолом вартових Ітілю B (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_light_a_name" text="Легкий шолом вартових Ітілю (Ґондор)" />
+    <string id="aom_sk_gd_har_inf_helmet_med_a_name" text="Середній шолом вартових Ітілю (Ґондор)" />
+    <string id="aom_sk_gd_ith_noble_helmet_heavy_a_name" text="Шолом варти Ітілю A (Ґондор)" />
+    <string id="aom_sk_gd_ith_noble_helmet_heavy_b_name" text="Шолом варти Ітілю B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_elite_a_name" text="Елітний шолом Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_elite_b_name" text="Елітний шолом Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_elite_c_name" text="Елітний шолом Ламедону C (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_elite_d_name" text="Елітний шолом Ламедону D (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_a_name" text="Важкий шолом Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_b_name" text="Важкий шолом Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_heavy_c_name" text="Важкий шолом Ламедону C (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_light_a_name" text="Легкий шолом Ламедону (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_med_a_name" text="Середній шолом Ламедону A (Ґондор)" />
+    <string id="aom_sk_gd_lam_inf_helmet_med_b_name" text="Середній шолом Ламедону B (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_elite_a_name" text="Елітний шолом благородного Калембеля А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_elite_b_name" text="Елітний шолом благородного Калембеля Б (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_heavy_a_name" text="Важкий шолом благородного Калембеля А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_heavy_b_name" text="Важкий шолом благородного Калембеля Б (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_lord_a_name" text="Шолом лорда Ламедона А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_lord_b_name" text="Шолом лорда Ламедона Б (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_lord_c_name" text="Шолом лорда Ламедона В (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_lord_d_name" text="Шолом лорда Ламедона Г (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_med_a_name" text="Середній шолом благородного Калембеля А (Ґондор)" />
+    <string id="aom_sk_gd_lam_nob_helmet_med_b_name" text="Середній шолом благородного Калембеля Б (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_elite_a_name" text="Елітний шолом благородного Лінхіра А (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_elite_b_name" text="Елітний шолом благородного Лінхіра Б (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_heavy_a_name" text="Важкий шолом благородного Лінхіра А (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_heavy_b_name" text="Важкий шолом благородного Лінхіра Б (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_lord_a_name" text="Шолом лорда Лінхіра А (Ґондор)" />
+    <string id="aom_sk_gd_lin_helmet_lord_b_name" text="Шолом лорда Лінхіра Б (Ґондор)" />
+    <string id="aom_sk_gd_lon_helmet_elite_a_name" text="Елітний шолом благородного Лонд-Ґалена А Ґондору" />
+    <string id="aom_sk_gd_lon_helmet_elite_b_name" text="Елітний шолом благородного Лонд-Ґалена Б Ґондору" />
+    <string id="aom_sk_gd_lon_helmet_heavy_a_name" text="Важкий шолом благородного Лонд-Ґалена А Ґондору" />
+    <string id="aom_sk_gd_lon_helmet_heavy_b_name" text="Важкий шолом благородного Лонд-Ґалена Б Ґондору" />
+    <string id="aom_sk_gd_lon_helmet_med_a_name" text="Шолом благородного Лонд-Ґалена А Ґондору" />
+    <string id="aom_sk_gd_lon_helmet_med_b_name" text="Шолом благородного Лонд-Ґалена Б Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_elite_a_name" text="Елітний шолом благородного Лоссарнаха А Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_elite_b_name" text="Елітний шолом благородного Лоссарнаха Б Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_heavy_a_name" text="Важкий шолом благородного Лоссарнаха А Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_heavy_b_name" text="Важкий шолом благородного Лоссарнаха Б Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_med_a_name" text="Шолом благородного Лоссарнаха А Ґондору" />
+    <string id="aom_sk_gd_los_noble_helmet_med_b_name" text="Шолом благородного Лоссарнаха Б Ґондору" />
+    <string id="aom_sk_gd_mns_cita_helmet_heavy_a_name" text="Шолом варти Цитаделі А Ґондору" />
+    <string id="aom_sk_gd_mns_cita_helmet_heavy_b_name" text="Шолом варти Цитаделі Б Ґондору" />
+    <string id="aom_sk_gd_mns_fount_helmet_heavy_a_name" text="Шолом варти Фонтану А Ґондору" />
+    <string id="aom_sk_gd_mns_fount_helmet_heavy_b_name" text="Шолом варти Фонтану Б Ґондору" />
+    <string id="aom_sk_gd_mns_noble_helmet_heavy_a_name" text="Важкий шолом благородного Мінас-Тіріту А Ґондору" />
+    <string id="aom_sk_gd_mns_noble_helmet_heavy_b_name" text="Важкий шолом благородного Мінас-Тіріту Б Ґондору" />
+    <string id="aom_sk_gd_mns_noble_helmet_med_a_name" text="Мінас-Тірітський шляхетний шолом Ґондору" />
+    <string id="aom_sk_gd_osg_noble_helmet_heavy_a_name" text="Осґіліатський шляхетний шолом А Ґондору" />
+    <string id="aom_sk_gd_osg_noble_helmet_heavy_b_name" text="Осґіліатський шляхетний шолом Б Ґондору" />
+    <string id="aom_sk_gd_osg_ward_helmet_heavy_a_name" text="Осґіліатський шолом вартового А Ґондору" />
+    <string id="aom_sk_gd_osg_ward_helmet_heavy_b_name" text="Осґіліатський шолом вартового Б Ґондору" />
+    <string id="aom_sk_gd_pin_arc_helmet_heavy_a_name" text="Шолом лучника Піннат Гелін А Ґондору" />
+    <string id="aom_sk_gd_pin_arc_helmet_heavy_b_name" text="Шолом лучника Піннат Гелін Б Ґондору" />
+    <string id="aom_sk_gd_pin_inf_helmet_med_a_name" text="Шолом піхотинця Піннат Гелін Ґондору" />
+    <string id="aom_sk_gd_pin_noble_cav_helmet_elite_a_name" text="Шолом пагорб-лицаря Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_noble_cav_helmet_elite_b_name" text="Шолом пагорб-лицаря Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_noble_cav_helmet_heavy_a_name" text="Шолом лицаря Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_noble_cav_helmet_heavy_b_name" text="Шолом лицаря Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_elite_a_name" text="Шолом елітного шляхтича Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_elite_b_name" text="Шолом елітного шляхтича Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_heavy_a_name" text="Важкий шолом шляхетного воїна Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_heavy_b_name" text="Важкий шолом шляхетного воїна Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_med_a_name" text="Шолом шляхетного воїна Арндіра А Ґондору" />
+    <string id="aom_sk_gd_pin_noble_helmet_med_b_name" text="Шолом шляхетного воїна Арндіра Б Ґондору" />
+    <string id="aom_sk_gd_pin_spear_helmet_heavy_a_name" text="Шолом списоносця Піннат Гелін А Ґондору" />
+    <string id="aom_sk_gd_pin_spear_helmet_heavy_b_name" text="Шолом списоносця Піннат Гелін Б Ґондору" />
+    <string id="aom_sk_gd_rin_nob_helmet_elite_a_name" text="Шолом елітного воїна Долини Рінґло А" />
+    <string id="aom_sk_gd_rin_nob_helmet_elite_b_name" text="Шолом елітного воїна Долини Рінґло Б" />
+    <string id="aom_sk_gd_rin_nob_helmet_heavy_a_name" text="Важкий шолом шляхетного воїна Долини Рінґло А" />
+    <string id="aom_sk_gd_rin_nob_helmet_heavy_b_name" text="Важкий шолом шляхетного воїна Долини Рінґло Б" />
+    <string id="aom_sk_gd_rin_nob_helmet_heavy_c_name" text="Важкий шолом шляхетного воїна Долини Рінґло В" />
+    <string id="aom_sk_gd_rin_nob_helmet_lord_a_name" text="Шолом лорда Долини Рінґло А" />
+    <string id="aom_sk_gd_rin_nob_helmet_lord_b_name" text="Шолом лорда Долини Рінґло Б" />
+    <string id="aom_sk_gd_sere_helmet_elite_a_name" text="Елітний шолом А Серелонду" />
+    <string id="aom_sk_gd_sere_helmet_elite_b_name" text="Елітний шолом Б Серелонду" />
+    <string id="aom_sk_gd_sere_helmet_elite_c_name" text="Елітний шолом В Серелонду" />
+    <string id="aom_sk_gd_sere_helmet_heavy_a_name" text="Важкий шолом Серелонду" />
+    <string id="aom_sk_gd_vale_helmet_elite_a_name" text="Елітний шолом А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_helmet_elite_b_name" text="Елітний шолом Б Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_helmet_heavy_a_name" text="Важкий шолом А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_helmet_heavy_b_name" text="Важкий шолом Б Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_helmet_med_a_name" text="Шолом Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_hood_a_name" text="Капюшон А Долини Чорного Коріння" />
+    <string id="aom_sk_gd_vale_hood_b_name" text="Капюшон Б Долини Чорного Коріння" />
+    <string id="aom_sk_gn_orc_arc_helmet_heavy_a_name" text="Важка Шолом Орка-Лучника Мордору I" />
+    <string id="aom_sk_gn_orc_arc_helmet_heavy_b_name" text="Важка Шолом Орка-Лучника Мордору II" />
+    <string id="aom_sk_gn_orc_arc_helmet_heavy_c_name" text="Важка Шолом Орка-Лучника Мордору III" />
+    <string id="aom_sk_gn_orc_arc_helmet_med_a_name" text="Шолом Орка-Лучника Мордору I" />
+    <string id="aom_sk_gn_orc_arc_helmet_med_b_name" text="Шолом Орка-Лучника Мордору II" />
+    <string id="aom_sk_gn_orc_arc_helmet_med_c_name" text="Шолом Орка-Лучника Мордору III" />
+    <string id="aom_sk_gn_orc_brt_helmet_heavy_a_name" text="Важка Шолом Орка-Покруча Мордору" />
+    <string id="aom_sk_gn_orc_brt_helmet_light_a_name" text="Легка Шолом Орка-Покруча Мордору" />
+    <string id="aom_sk_gn_orc_brt_helmet_med_a_name" text="Шолом Орка-Покруча Мордору I" />
+    <string id="aom_sk_gn_orc_brt_helmet_med_b_name" text="Шолом Орка-Покруча Мордору II" />
+    <string id="aom_sk_gn_orc_helmet_light_a_name" text="Шолом Орка Мордору I" />
+    <string id="aom_sk_gn_orc_helmet_light_b_name" text="Шолом Орка Мордору II" />
+    <string id="aom_sk_gn_orc_inf_helmet_heavy_a_name" text="Важка Шолом Піхотинця Орка Мордору I" />
+    <string id="aom_sk_gn_orc_inf_helmet_heavy_b_name" text="Важка Шолом Піхотинця Орка Мордору II" />
+    <string id="aom_sk_gn_orc_inf_helmet_heavy_c_name" text="Важка Шолом Піхотинця Орка Мордору III" />
+    <string id="aom_sk_gn_orc_inf_helmet_med_a_name" text="Шолом Піхотинця Орка Мордору I" />
+    <string id="aom_sk_gn_orc_inf_helmet_med_b_name" text="Шолом Піхотинця Орка Мордору II" />
+    <string id="aom_sk_gn_orc_inf_helmet_med_c_name" text="Шолом Піхотинця Орка Мордору III" />
+    <string id="aom_sk_gn_orc_mrd_helmet_light_a_name" text="Легка Шолом Орка Морії Мордору I" />
+    <string id="aom_sk_gn_orc_mrd_helmet_light_b_name" text="Легка Шолом Орка Морії Мордору II" />
+    <string id="aom_sk_gn_orc_mrd_helmet_med_a_name" text="Шолом Орка Морії Мордору I" />
+    <string id="aom_sk_gn_orc_mrd_helmet_med_b_name" text="Шолом Орка Морії Мордору II" />
+    <string id="aom_sk_gn_orc_pik_helmet_heavy_a_name" text="Важка Шолом Списника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_pik_helmet_heavy_b_name" text="Важка Шолом Списника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_pik_helmet_med_a_name" text="Шолом Списника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_pik_helmet_med_b_name" text="Шолом Списника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_rdr_helmet_light_a_name" text="Легка Шолом Вершника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_rdr_helmet_light_b_name" text="Легка Шолом Вершника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_rdr_helmet_med_a_name" text="Шолом Вершника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_rdr_helmet_med_b_name" text="Шолом Вершника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_sct_helmet_heavy_a_name" text="Важка Шолом Розвідника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_sct_helmet_heavy_b_name" text="Важка Шолом Розвідника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_sct_helmet_med_a_name" text="Шолом Розвідника Орка Мордору I" />
+    <string id="aom_sk_gn_orc_sct_helmet_med_b_name" text="Шолом Розвідника Орка Мордору II" />
+    <string id="aom_sk_gn_orc_sly_helmet_heavy_a_name" text="Важка Шолом Шолома Орка Мордору I" />
+    <string id="aom_sk_gn_orc_sly_helmet_heavy_b_name" text="Важка Шолом Шолома Орка Мордору II" />
+    <string id="aom_sk_gn_orc_sly_helmet_med_a_name" text="Шолом Шолома Орка Мордору I" />
+    <string id="aom_sk_gn_orc_sly_helmet_med_b_name" text="Шолом Шолома Орка Мордору II" />
+    <string id="aom_sk_gn_orc_vgd_helmet_heavy_a_name" text="Важка Шолом Авангарду Орка Мордору I" />
+    <string id="aom_sk_gn_orc_vgd_helmet_heavy_b_name" text="Важка Шолом Авангарду Орка Мордору II" />
+    <string id="aom_sk_gn_orc_vgd_helmet_med_a_name" text="Шолом Авангарду Орка Мордору I" />
+    <string id="aom_sk_gn_orc_vgd_helmet_med_b_name" text="Шолом Авангарду Орка Мордору II" />
+    <string id="aom_sk_hr_st_helmet_heavy_a_name" text="Важкий шолом А" />
+    <string id="aom_sk_hr_st_helmet_heavy_b_name" text="Важкий шолом Б" />
+    <string id="aom_sk_hr_st_helmet_heavy_c_name" text="Важкий шолом В" />
+    <string id="aom_sk_hr_st_helmet_heavy_d_name" text="Важкий шолом Г" />
+    <string id="aom_sk_hr_st_helmet_light_a_name" text="Легкий шолом А" />
+    <string id="aom_sk_hr_st_helmet_light_b_name" text="Легкий шолом Б" />
+    <string id="aom_sk_hr_st_helmet_light_c_name" text="Легкий шолом В" />
+    <string id="aom_sk_hr_st_helmet_light_d_name" text="Легкий шолом Г" />
+    <string id="aom_sk_hr_st_helmet_med_a_name" text="Середній шолом А" />
+    <string id="aom_sk_hr_st_helmet_med_b_name" text="Середній шолом Б" />
+    <string id="aom_sk_hr_st_helmet_med_c_name" text="Середній шолом В" />
+    <string id="aom_sk_hr_st_helmet_med_d_name" text="Середній шолом Г" />
+    <string id="aom_sk_is_orc_arc_helmet_heavy_a_name" text="[Ізенґард] Важкий шолом орка-лучника Ізенгарду" />
+    <string id="aom_sk_is_orc_arc_helmet_med_a_name" text="[Ізенґард] Шолом орка-лучника Ізенгарду" />
+    <string id="aom_sk_is_orc_brt_helmet_heavy_a_name" text="[Ізенґард] Важкий шолом орка-велетня Ізенгарду" />
+    <string id="aom_sk_is_orc_brt_helmet_light_a_name" text="[Ізенґард] Легкий шолом орка-велетня Ізенгарду" />
+    <string id="aom_sk_is_orc_brt_helmet_med_a_name" text="[Ізенґард] Шолом орка-велетня Ізенгарду" />
+    <string id="aom_sk_is_orc_inf_helmet_heavy_a_name" text="[Ізенґард] Важкий шолом піхотинця орка Ізенгарду" />
+    <string id="aom_sk_is_orc_inf_helmet_med_a_name" text="[Ізенґард] Шолом піхотинця орка Ізенгарду" />
+    <string id="aom_sk_is_orc_mrd_helmet_light_a_name" text="[Ізенґард] Легкий шолом орка Морії Ізенгарду" />
+    <string id="aom_sk_is_orc_mrd_helmet_med_a_name" text="[Ізенґард] Шолом орка Морії Ізенгарду" />
+    <string id="aom_sk_is_orc_sly_helmet_heavy_a_name" text="[Ізенґард] Важкий шолом-шапель орка Ізенгарду" />
+    <string id="aom_sk_is_orc_sly_helmet_med_a_name" text="[Ізенґард] Шолом-шапель орка Ізенгарду" />
+    <string id="aom_sk_is_orc_vgd_helmet_heavy_a_name" text="[Ізенґард] Важкий шолом авангарду орка Ізенгарду" />
+    <string id="aom_sk_is_orc_vgd_helmet_med_a_name" text="[Ізенґард] Шолом авангарду орка Ізенгарду" />
+    <string id="aom_sk_ll_gl_galad_crown_a_name" text="Вінчальний вінець Ґаладріелі з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_heavy_a_name" text="Важкий шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_heavy_b_name" text="Капюшонний важкий шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_heavy_c_name" text="Масковий важкий шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_med_a_name" text="Середній шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_med_b_name" text="Капюшонний середній шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_helmet_med_c_name" text="Масковий середній шолом ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_elite_a_name" text="Елітний шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_elite_b_name" text="Капюшонний елітний шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_elite_c_name" text="Масковий елітний шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_heavy_a_name" text="Важкий шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_heavy_b_name" text="Капюшонний важкий шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_heavy_c_name" text="Масковий важкий шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_med_a_name" text="Середній шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_med_b_name" text="Капюшонний середній шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_helmet_med_c_name" text="Масковий середній шолом маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_arc_heavy_a_name" text="Важкий шолом лучника А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_arc_heavy_b_name" text="Важкий шолом лучника Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_arc_med_a_name" text="Шолом лучника А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_arc_med_b_name" text="Шолом лучника Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_elite_a_name" text="Елітний шолом А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_elite_b_name" text="Елітний шолом Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_heavy_a_name" text="Важкий шолом А вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_heavy_b_name" text="Важкий шолом Б вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_helmet_lord_a_name" text="Шолом маршового лорда Лотлорієну А" />
+    <string id="aom_sk_ll_mw_helmet_lord_b_name" text="Шолом маршового лорда Лотлорієну Б" />
+    <string id="aom_sk_ll_mw_helmet_med_a_name" text="Середній шолом маршового воїна Лотлорієну" />
+    <string id="aom_sk_ll_rg_helmet_light_a_name" text="Легкий шолом Лорієнський" />
+    <string id="aom_sk_ll_rg_helmet_med_a_name" text="Середній шолом Лорієнський А" />
+    <string id="aom_sk_ll_rg_helmet_med_b_name" text="Середній шолом Лорієнський Б" />
+    <string id="aom_sk_md_mor_arc_helmet_elite_a_name" text="Елітний шолом лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_helmet_elite_b_name" text="Елітний шолом лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_helmet_heavy_a_name" text="Важкий шолом лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_helmet_heavy_b_name" text="Важкий шолом лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_helmet_heavy_c_name" text="Важкий шолом лучника Мораннону III" />
+    <string id="aom_sk_md_mor_arc_helmet_light_a_name" text="Легкий шолом лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_helmet_light_b_name" text="Легкий шолом лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_helmet_light_c_name" text="Легкий шолом лучника Мораннону III" />
+    <string id="aom_sk_md_mor_arc_helmet_med_a_name" text="Середній шолом лучника Мораннону I" />
+    <string id="aom_sk_md_mor_arc_helmet_med_b_name" text="Середній шолом лучника Мораннону II" />
+    <string id="aom_sk_md_mor_arc_helmet_med_c_name" text="Середній шолом лучника Мораннону III" />
+    <string id="aom_sk_md_mor_inf_helmet_elite_a_name" text="Елітний шолом піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_helmet_elite_b_name" text="Елітний шолом піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_helmet_heavy_a_name" text="Важкий шолом піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_helmet_heavy_b_name" text="Важкий шолом піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_helmet_heavy_c_name" text="Важкий шолом піхотинця Мордорів III" />
+    <string id="aom_sk_md_mor_inf_helmet_light_a_name" text="Легкий шолом піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_helmet_light_b_name" text="Легкий шолом піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_helmet_light_c_name" text="Легкий шолом піхотинця Мордорів III" />
+    <string id="aom_sk_md_mor_inf_helmet_med_a_name" text="Середній шолом піхотинця Мордорів I" />
+    <string id="aom_sk_md_mor_inf_helmet_med_b_name" text="Середній шолом піхотинця Мордорів II" />
+    <string id="aom_sk_md_mor_inf_helmet_med_c_name" text="Середній шолом піхотинця Мордорів III" />
+    <string id="aom_sk_md_mor_pik_helmet_elite_a_name" text="Елітний шолом списоносця Мордорів I" />
+    <string id="aom_sk_md_mor_pik_helmet_elite_b_name" text="Елітний шолом списоносця Мордорів II" />
+    <string id="aom_sk_md_mor_pik_helmet_heavy_a_name" text="Важкий шолом списоносця Мордорів I" />
+    <string id="aom_sk_md_mor_pik_helmet_heavy_b_name" text="Важкий шолом списоносця Мордорів II" />
+    <string id="aom_sk_md_mor_pik_helmet_heavy_c_name" text="Важкий шолом списоносця Мордорів III" />
+    <string id="aom_sk_md_mor_pik_helmet_light_a_name" text="Легкий шолом списоносця Мордорів I" />
+    <string id="aom_sk_md_mor_pik_helmet_light_b_name" text="Легкий шолом списоносця Мордорів II" />
+    <string id="aom_sk_md_mor_pik_helmet_light_c_name" text="Шолом III для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_helmet_med_a_name" text="Шолом I для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_helmet_med_b_name" text="Шолом II для списоносців Мордору" />
+    <string id="aom_sk_md_mor_pik_helmet_med_c_name" text="Шолом III для списоносців Мордору" />
+    <string id="aom_sk_md_num_cav_helmet_elite_a_name" text="Елітний шолом I кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_elite_b_name" text="Елітний шолом II кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_heavy_a_name" text="Важкий шолом I кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_heavy_b_name" text="Важкий шолом II кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_lord_a_name" text="Шолом лорда I кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_lord_b_name" text="Шолом лорда II кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_cav_helmet_med_a_name" text="Шолом I кіннотника Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_a_name" text="Простий капюшон I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_b_name" text="Простий капюшон II Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_elite_a_name" text="Елітний капюшон I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_elite_b_name" text="Елітний капюшон II Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_elite_c_name" text="Елітний капюшон III Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_elite_d_name" text="Елітний капюшон IV Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_heavy_a_name" text="Важкий капюшон I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_heavy_b_name" text="Важкий капюшон II Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_heavy_c_name" text="Важкий капюшон III Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_heavy_d_name" text="Важкий капюшон IV Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_light_a_name" text="Легкий капюшон I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_light_b_name" text="Легкий капюшон II Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_lord_a_name" text="Капюшон лорда I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_lord_b_name" text="Капюшон лорда II Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_med_a_name" text="Капюшон I Чорного Нуменору" />
+    <string id="aom_sk_md_num_hood_med_b_name" text="Капюшон II Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_elite_a_name" text="Елітний шолом I піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_elite_b_name" text="Елітний шолом II піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_heavy_a_name" text="Важкий шолом I піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_heavy_b_name" text="Важкий шолом II піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_lord_a_name" text="Шолом лорда I піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_lord_b_name" text="Шолом лорда II піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_num_inf_helmet_med_a_name" text="Шолом I піхотинця Чорного Нуменору" />
+    <string id="aom_sk_md_orc_arc_helmet_heavy_a_name" text="Важкий шолом для мордорського лучника-орка" />
+    <string id="aom_sk_md_orc_arc_helmet_med_a_name" text="Шолом для мордорського лучника-орка" />
+    <string id="aom_sk_md_orc_brt_helmet_heavy_a_name" text="Важкий шолом для грубого мордорського орка" />
+    <string id="aom_sk_md_orc_brt_helmet_light_a_name" text="Легкий шолом для грубого мордорського орка" />
+    <string id="aom_sk_md_orc_brt_helmet_med_a_name" text="Шолом для грубого мордорського орка" />
+    <string id="aom_sk_md_orc_inf_helmet_heavy_a_name" text="Важкий шолом для піхотинця-орка з Мордору" />
+    <string id="aom_sk_md_orc_inf_helmet_med_a_name" text="Шолом для піхотинця-орка з Мордору" />
+    <string id="aom_sk_md_orc_pik_helmet_heavy_a_name" text="Важка шолом-шишак пікінера орка Мордору" />
+    <string id="aom_sk_md_orc_pik_helmet_med_a_name" text="Шолом пікінера орка Мордору" />
+    <string id="aom_sk_md_orc_rdr_helmet_light_a_name" text="Легкий шолом вершника орка Мордору" />
+    <string id="aom_sk_md_orc_rdr_helmet_med_a_name" text="Шолом вершника орка Мордору" />
+    <string id="aom_sk_md_orc_sct_helmet_heavy_a_name" text="Важка шолом-шишак розвідника орка Мордору" />
+    <string id="aom_sk_md_orc_sct_helmet_med_a_name" text="Шолом розвідника орка Мордору" />
+    <string id="aom_sk_md_orc_vgd_helmet_heavy_a_name" text="Важка шолом-шишак авангарду орка Мордору" />
+    <string id="aom_sk_md_orc_vgd_helmet_med_a_name" text="Шолом авангарду орка Мордору" />
+    <string id="aom_sk_mordor_mouth_of_sauron_helm_name" text="Шолом Пащі Саурона" />
+    <string id="aom_sk_northern_head_mask_a_name" text="Лицева маска [Північні землі]" />
+    <string id="aom_sk_northern_helmet_light_a_name" text="Легкий шолом I [Північні землі]" />
+    <string id="aom_sk_northern_helmet_light_b_name" text="Легкий шолом II [Північні землі]" />
+    <string id="aom_sk_northern_helmet_medium_a_name" text="Шолом I [Північні землі]" />
+    <string id="aom_sk_northern_helmet_medium_b_name" text="Шолом II [Північні землі]" />
+    <string id="aom_sk_northern_helmet_medium_c_name" text="Шолом III [Північні землі]" />
+    <string id="aom_sk_northern_helmet_medium_d_name" text="Шолом IV [Північні землі]" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_a_name" text="Елітний шолом лучника з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_b_name" text="Елітний шолом лучника II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_c_name" text="Елітний шолом лучника III з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_d_name" text="Елітний шолом лучника IV з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_e_name" text="Елітний шолом лучника V з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_f_name" text="Елітний шолом лучника VI з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_g_name" text="Елітний шолом лучника VII з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_h_name" text="Елітний шолом лучника VIII з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_elite_i_name" text="Елітний шолом лучника IX з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_heavy_a_name" text="Важкий шолом лучника з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_heavy_b_name" text="Важкий шолом лучника II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_heavy_c_name" text="Важкий шолом лучника III з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_light_a_name" text="Легкий шолом лучника з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_a_name" text="Лордський шолом лучника з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_b_name" text="Лордський шолом лучника II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_c_name" text="Лордський шолом лучника III з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_d_name" text="Лордський шолом лучника IV з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_e_name" text="Шолом лучника лорда Гніву Дракона з Руну V" />
+    <string id="aom_sk_rh_drag_helmet_arch_lord_f_name" text="Шолом лучника лорда Гніву Дракона з Руну VI" />
+    <string id="aom_sk_rh_drag_helmet_arch_med_a_name" text="Шолом лучника Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_arch_med_b_name" text="Шолом лучника Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_arch_med_c_name" text="Шолом лучника Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_a_name" text="Шолом елітного кіннотника Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_b_name" text="Шолом елітного кіннотника Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_c_name" text="Шолом елітного кіннотника Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_d_name" text="Шолом елітного кіннотника Гніву Дракона з Руну IV" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_e_name" text="Шолом елітного кіннотника Гніву Дракона з Руну V" />
+    <string id="aom_sk_rh_drag_helmet_cav_elite_f_name" text="Шолом елітного кіннотника Гніву Дракона з Руну VI" />
+    <string id="aom_sk_rh_drag_helmet_cav_heavy_a_name" text="Шолом важкого кіннотника Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cav_heavy_b_name" text="Шолом важкого кіннотника Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cav_heavy_c_name" text="Шолом важкого кіннотника Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cav_light_a_name" text="Шолом легкого кіннотника Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_a_name" text="Шолом лорда кінноти Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_b_name" text="Шолом лорда кінноти Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_c_name" text="Шолом лорда кінноти Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_d_name" text="Шолом лорда кінноти Гніву Дракона з Руну IV" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_e_name" text="Шолом лорда кінноти Гніву Дракона з Руну V" />
+    <string id="aom_sk_rh_drag_helmet_cav_lord_f_name" text="Шолом лорда кінноти Гніву Дракона з Руну VI" />
+    <string id="aom_sk_rh_drag_helmet_cav_med_a_name" text="Шолом кіннотника Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cav_med_b_name" text="Шолом кіннотника Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cav_med_c_name" text="Шолом кіннотника Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_a_name" text="Шолом елітного культиста Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_b_name" text="Шолом елітного культиста Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_c_name" text="Шолом елітного культиста Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_d_name" text="Шолом елітного культиста Гніву Дракона з Руну IV" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_e_name" text="Шолом елітного культиста Гніву Дракона з Руну V" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_f_name" text="Шолом елітного культиста Гніву Дракона з Руну VI" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_g_name" text="Шолом елітного культиста Гніву Дракона з Руну VII" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_h_name" text="Шолом елітного культиста Гніву Дракона з Руну VIII" />
+    <string id="aom_sk_rh_drag_helmet_cult_elite_i_name" text="Шолом елітного культиста Гніву Дракона з Руну IX" />
+    <string id="aom_sk_rh_drag_helmet_cult_heavy_a_name" text="Шолом важкого культиста Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cult_heavy_b_name" text="Шолом важкого культиста Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cult_heavy_c_name" text="Шолом важкого культиста Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cult_lord_a_name" text="Шолом лорда-культиста Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_cult_lord_b_name" text="Шолом лорда-культиста Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_cult_lord_c_name" text="Шолом лорда-культиста Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_cult_lord_d_name" text="Шолом лорда-культиста Гніву Дракона з Руну IV" />
+    <string id="aom_sk_rh_drag_helmet_cult_med_a_name" text="Шолом культиста Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_east_elite_a_name" text="Шолом елітного шкіряного воїна Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_east_elite_b_name" text="Шолом елітного шкіряного воїна Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_east_elite_c_name" text="Шолом елітного шкіряного воїна Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_east_heavy_a_name" text="Шолом важкого шкіряного воїна Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_east_heavy_b_name" text="Шолом важкого шкіряного воїна Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_east_heavy_c_name" text="Шолом важкого шкіряного воїна Гніву Дракона з Руну III" />
+    <string id="aom_sk_rh_drag_helmet_east_light_a_name" text="Шолом легкого шкіряного воїна Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_east_med_a_name" text="Шолом шкіряного воїна Гніву Дракона з Руну" />
+    <string id="aom_sk_rh_drag_helmet_east_med_b_name" text="Шолом шкіряного воїна Гніву Дракона з Руну II" />
+    <string id="aom_sk_rh_drag_helmet_east_med_c_name" text="Шолом III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_a_name" text="Елітний інфантерійський шолом «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_b_name" text="Елітний інфантерійський шолом II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_c_name" text="Елітний інфантерійський шолом III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_d_name" text="Елітний інфантерійський шолом IV «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_e_name" text="Елітний інфантерійський шолом V «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_f_name" text="Елітний інфантерійський шолом VI «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_g_name" text="Елітний інфантерійський шолом VII «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_h_name" text="Елітний інфантерійський шолом VIII «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_elite_i_name" text="Елітний інфантерійський шолом IX «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_heavy_a_name" text="Важкий інфантерійський шолом «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_heavy_b_name" text="Важкий інфантерійський шолом II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_heavy_c_name" text="Важкий інфантерійський шолом III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_light_a_name" text="Легкий інфантерійський шолом «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_a_name" text="Шолом лорда-інфантера «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_b_name" text="Шолом лорда-інфантера II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_c_name" text="Шолом лорда-інфантера III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_d_name" text="Шолом лорда-інфантера IV «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_e_name" text="Шолом лорда-інфантера V «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_lord_f_name" text="Шолом лорда-інфантера VI «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_med_a_name" text="Інфантерійський шолом «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_med_b_name" text="Інфантерійський шолом II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_helmet_inf_med_c_name" text="Інфантерійський шолом III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_heavy_a_name" text="Важкий капюшон слідопита «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_heavy_b_name" text="Важкий капюшон слідопита II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_heavy_c_name" text="Важкий капюшон слідопита III «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_heavy_d_name" text="Важкий капюшон слідопита IV «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_med_a_name" text="Капюшон слідопита «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_drag_hood_med_b_name" text="Капюшон слідопита II «Люті Драконів» з Руну" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_a_name" text="Елітний шолом лучника Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_b_name" text="Елітний шолом лучника Локе-Ріму (з металевим гребенем) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_c_name" text="Елітний шолом лучника Локе-Ріму (рогатий) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_d_name" text="Елітний шолом лучника Локе-Ріму (оперений) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_e_name" text="Лучник Еліта Шолом E Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_f_name" text="Лучник Еліта Шолом F Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_g_name" text="Лучник Еліта Шолом G Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_h_name" text="Лучник Еліта Шолом H Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_elite_i_name" text="Лучник Еліта Шолом I Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_heavy_a_name" text="Важкий шолом лучника Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_heavy_b_name" text="Важкий шолом лучника Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_heavy_c_name" text="Важкий шолом лучника Локе-Ріму III [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_light_a_name" text="Легкий шолом лучника Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_a_name" text="Шолом лорда лучника Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_b_name" text="Шолом лорда лучника Локе-Ріму (з металевим гребенем) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_c_name" text="Шолом лорда лучника Локе-Ріму (рогатий) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_d_name" text="Шолом лорда лучника Локе-Ріму (оперений) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_e_name" text="Шолом лорда лучника Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_lord_f_name" text="Шолом лорда лучника Локе-Ріму II (з металевим гребенем) [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_med_a_name" text="Шолом лучника Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_med_b_name" text="Шолом лучника Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_helmet_arch_med_c_name" text="[Рун] Шоло́м лучника Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_a_name" text="[Рун] Шоло́м елітної кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_b_name" text="[Рун] Шоло́м елітної кінноти Локе-Криму (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_c_name" text="[Рун] Шоло́м елітної кінноти Локе-Криму (з рогами)" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_d_name" text="[Рун] Шоло́м D елітної кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_e_name" text="[Рун] Шоло́м E елітної кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_elite_f_name" text="[Рун] Шоло́м F елітної кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_heavy_a_name" text="[Рун] Важкий шолом кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_heavy_b_name" text="[Рун] Важкий шолом кінноти Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cav_heavy_c_name" text="[Рун] Важкий шолом кінноти Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cav_light_a_name" text="[Рун] Легкий шолом кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_a_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_b_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_c_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму (з рогами)" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_d_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_e_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму II (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_cav_lord_f_name" text="[Рун] Шоло́м лорда кінноти Локе-Криму II (з рогами)" />
+    <string id="aom_sk_rh_loke_helmet_cav_med_a_name" text="[Рун] Шолом кінноти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cav_med_b_name" text="[Рун] Шолом кінноти Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cav_med_c_name" text="[Рун] Шолом кінноти Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_a_name" text="[Рун] Шоло́м елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_b_name" text="[Рун] Шоло́м елітного культиста Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_c_name" text="[Рун] Шоло́м елітного культиста Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_d_name" text="[Рун] Шолом D елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_e_name" text="[Рун] Шолом E елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_f_name" text="[Рун] Шолом F елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_g_name" text="[Рун] Шолом G елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_h_name" text="[Рун] Шолом H елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_elite_i_name" text="[Рун] Шолом I елітного культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_heavy_a_name" text="[Рун] Важкий шолом культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_heavy_b_name" text="[Рун] Важкий шолом культиста Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cult_heavy_c_name" text="[Рун] Важкий шолом культиста Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cult_lord_a_name" text="[Рун] Шоло́м лорда культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_cult_lord_b_name" text="[Рун] Шоло́м лорда культиста Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_cult_lord_c_name" text="[Рун] Шоло́м лорда культиста Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_cult_lord_d_name" text="[Рун] Шоло́м лорда культиста Локе-Криму (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_cult_med_a_name" text="[Рун] Шолом культиста Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_elite_a_name" text="[Рун] Шоло́м елітної шкіряної броні Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_elite_b_name" text="[Рун] Шолом B східної еліти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_elite_c_name" text="[Рун] Шолом C східної еліти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_heavy_a_name" text="[Рун] Важкий шолом шкіряної броні Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_heavy_b_name" text="[Рун] Важкий шолом шкіряної броні Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_east_heavy_c_name" text="[Рун] Важкий шолом шкіряної броні Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_east_light_a_name" text="[Рун] Легкий шолом шкіряної броні Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_med_a_name" text="[Рун] Шолом шкіряної броні Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_east_med_b_name" text="[Рун] Шолом шкіряної броні Локе-Криму II" />
+    <string id="aom_sk_rh_loke_helmet_east_med_c_name" text="[Рун] Шолом шкіряної броні Локе-Криму III" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_a_name" text="[Рун] Шоло́м елітної піхоти Локе-Криму" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_b_name" text="[Рун] Шоло́м елітної піхоти Локе-Криму (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_c_name" text="[Рун] Шоло́м елітної піхоти Локе-Криму (з рогами)" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_d_name" text="Шолом елітного піхотинця Локе-Ріму (з пір'ям)" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_e_name" text="Шолом елітного піхотинця Локе-Ріму E" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_f_name" text="Шолом елітного піхотинця Локе-Ріму F" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_g_name" text="Шолом елітного піхотинця Локе-Ріму G" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_h_name" text="Шолом елітного піхотинця Локе-Ріму H" />
+    <string id="aom_sk_rh_loke_helmet_inf_elite_i_name" text="Шолом елітного піхотинця Локе-Ріму I" />
+    <string id="aom_sk_rh_loke_helmet_inf_heavy_a_name" text="Важкий шолом піхотинця Локе-Ріму" />
+    <string id="aom_sk_rh_loke_helmet_inf_heavy_b_name" text="Важкий шолом піхотинця Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_helmet_inf_heavy_c_name" text="Важкий шолом піхотинця Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_helmet_inf_light_a_name" text="Легкий шолом піхотинця Локе-Ріму" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_a_name" text="Шолом лорда елітної піхоти Локе-Ріму" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_b_name" text="Шолом лорда елітної піхоти Локе-Ріму (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_c_name" text="Шолом лорда елітної піхоти Локе-Ріму (з рогами)" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_d_name" text="Шолом лорда елітної піхоти Локе-Ріму (з пір'ям)" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_e_name" text="Шолом лорда елітної піхоти Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_helmet_inf_lord_f_name" text="Шолом лорда елітної піхоти Локе-Ріму II (з металевим гребенем)" />
+    <string id="aom_sk_rh_loke_helmet_inf_med_a_name" text="Шолом піхотинця Локе-Ріму" />
+    <string id="aom_sk_rh_loke_helmet_inf_med_b_name" text="Шолом піхотинця Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_helmet_inf_med_c_name" text="Шолом піхотинця Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_hood_heavy_a_name" text="Важкий капюшон слідопита Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hood_heavy_b_name" text="Важкий капюшон слідопита Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_hood_heavy_c_name" text="Важкий капюшон слідопита Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_hood_heavy_d_name" text="Важка шапка Локе-Ріму D" />
+    <string id="aom_sk_rh_loke_hood_light_a_name" text="Легкий капюшон слідопита Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hood_light_b_name" text="Легкий капюшон слідопита Локе-Ріму II" />
+    <string id="aom_sk_rh_loke_hood_light_c_name" text="Легкий капюшон слідопита Локе-Ріму III" />
+    <string id="aom_sk_rh_loke_hood_med_a_name" text="Капюшон слідопита Локе-Ріму" />
+    <string id="aom_sk_rh_loke_hood_med_b_name" text="Капюшон слідопита Локе-Ріму II" />
+    <string id="aom_sk_rhun_mask_a_name" text="[Рун] Маска Руна" />
+    <string id="aom_sk_rhun_mask_b_name" text="[Рун] Позолочена маска Руна" />
+    <string id="aom_sk_sg_st_helmet_heavy_a_name" text="[Шаґана] Важкий шолом A" />
+    <string id="aom_sk_sg_st_helmet_heavy_b_name" text="[Шаґана] Важкий шолом B" />
+    <string id="aom_sk_sg_st_helmet_heavy_c_name" text="[Шаґана] Важкий шолом C" />
+    <string id="aom_sk_sg_st_helmet_heavy_d_name" text="[Шаґана] Важкий шолом D" />
+    <string id="aom_sk_uruk_hai_helmet_bers_a1_name" text="Шолом берсерка з пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_helmet_bers_a2_name" text="Шолом берсерка з пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_helmet_bers_a3_name" text="Шолом берсерка з пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_helmet_bers_a4_name" text="Шолом берсерка з пластини Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_helmet_bers_ar1_name" text="Шолом берсерка з пластини Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_helmet_captain_a1_name" text="Капітанський шолом з пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_helmet_captain_a2_name" text="Капітанський шолом з пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_helmet_captain_a3_name" text="Капітанський шолом з пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_helmet_captain_a4_name" text="Капітанський шолом з пластини Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_helmet_captain_ar1_name" text="Капітанський шолом з пластини Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_helmet_command_a1_name" text="Командирський шолом з пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_helmet_command_a2_name" text="Командирський шолом з пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_helmet_command_a3_name" text="Командирський шолом з пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_helmet_command_ar1_name" text="Командирський шолом з пластини Ізенґарду VI" />
+    <string id="aom_sk_uruk_hai_helmet_command_b1_name" text="Командирський шолом з пластини Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_helmet_command_b2_name" text="Командирський шолом з пластини Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_helmet_command_b3_name" text="Командирський шолом з пластини Ізенґарду VII" />
+    <string id="aom_sk_uruk_hai_helmet_command_br1_name" text="Командирський шолом з пластини Ізенґарду VIII" />
+    <string id="aom_sk_uruk_hai_helmet_command_br2_name" text="Командирський шолом з пластини Ізенґарду IX" />
+    <string id="aom_sk_uruk_hai_helmet_cross_a1_name" text="Шолом хреста з пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_helmet_cross_a2_name" text="Шолом хреста з пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_helmet_cross_a3_name" text="Шолом хреста з пластини Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_helmet_cross_a4_name" text="Шолом хреста з пластини Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_helmet_nazg_a1_name" text="Назгульський шолом з пластини Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_helmet_nazg_a2_name" text="Назгульський шолом з пластини Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_helmet_nazg_a3_name" text="Шолом лицаря Назґула III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_nazg_a4_name" text="Шолом лицаря Назґула IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_nazg_ar1_name" text="Шолом лицаря Назґула V (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_officer_a1_name" text="Офіцерський шолом лицаря I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_officer_a2_name" text="Офіцерський шолом лицаря II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_officer_a3_name" text="Офіцерський шолом лицаря III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_officer_a4_name" text="Офіцерський шолом лицаря IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sapper_a1_name" text="Шолом сапера I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sapper_a2_name" text="Шолом сапера II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sapper_a3_name" text="Шолом сапера III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sapper_a4_name" text="Шолом сапера IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_skir_a1_name" text="Шолом стрільця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_skir_a2_name" text="Шолом стрільця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_skir_a3_name" text="Шолом стрільця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_skir_a4_name" text="Шолом стрільця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_heavy_a1_name" text="Важкий шолом списоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_heavy_a2_name" text="Важкий шолом списоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_heavy_a3_name" text="Важкий шолом списоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_heavy_a4_name" text="Важкий шолом списоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_light_a1_name" text="Легкий шолом списоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_light_a2_name" text="Легкий шолом списоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_light_a3_name" text="Легкий шолом списоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_light_a4_name" text="Легкий шолом списоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_med_a1_name" text="Середній шолом списоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_med_a2_name" text="Середній шолом списоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_med_a3_name" text="Середній шолом списоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_spear_med_a4_name" text="Середній шолом списоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_heavy_a1_name" text="Важкий шолом мечоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_heavy_a2_name" text="Важкий шолом мечоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_heavy_a3_name" text="Важкий шолом мечоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_heavy_a4_name" text="Важкий шолом мечоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_light_a1_name" text="Легкий шолом мечоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_light_a2_name" text="Легкий шолом мечоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_light_a3_name" text="Легкий шолом мечоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_light_a4_name" text="Легкий шолом мечоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_med_a1_name" text="Середній шолом мечоносця I (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_med_a2_name" text="Середній шолом мечоносця II (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_med_a3_name" text="Середній шолом мечоносця III (Ізенґард)" />
+    <string id="aom_sk_uruk_hai_helmet_sword_med_a4_name" text="Середній шолом мечоносця IV (Ізенґард)" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_a1_name" text="Елітний пластинчастий шолом Мордору I" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_a2_name" text="Елітний пластинчастий шолом Мордору II" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_b1_name" text="Елітний пластинчастий шолом Мордору III" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_b2_name" text="Елітний пластинчастий шолом Мордору IV" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_c1_name" text="Елітний пластинчастий шолом Мордору V" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_c2_name" text="Елітний пластинчастий шолом Мордору VI" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_d1_name" text="Елітний пластинчастий шолом Мордору VII" />
+    <string id="aom_sk_uruk_mordor_helmet_elite_d2_name" text="Елітний пластинчастий шолом Мордору VIII" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_a1_name" text="Важкий пластинчастий шолом Мордору I" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_a2_name" text="Важкий пластинчастий шолом Мордору II" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_b1_name" text="Важкий пластинчастий шолом Мордору III" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_b2_name" text="Важкий пластинчастий шолом Мордору IV" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_c1_name" text="Важкий пластинчастий шолом Мордору V" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_c2_name" text="Важкий пластинчастий шолом Мордору VI" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_d1_name" text="Важкий пластинчастий шолом Мордору VII" />
+    <string id="aom_sk_uruk_mordor_helmet_heavy_d2_name" text="Важкий пластинчастий шолом Мордору VIII" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_a1_name" text="Середній пластинчастий шолом Мордору I" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_a2_name" text="Середній пластинчастий шолом Мордору II" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_b1_name" text="Середній пластинчастий шолом Мордору III" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_b2_name" text="Середній пластинчастий шолом Мордору IV" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_c1_name" text="Середній пластинчастий шолом Мордору V" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_c2_name" text="Шолом середньопластинчастого панцира Мордору VI" />
+    <string id="aom_sk_uruk_mordor_helmet_medium_d1_name" text="Шолом середньопластинчастого панцира Мордору VII" />
+    <string id="aom_theoden_helmet_name" text="[Рохан] Шолом Теодена I" />
+    <string id="aom_theodred_helmet_name" text="[Рохан] Шолом Теодреда" />
+    <string id="aom_thranduil_helmet_name" text="[Морок-ліс] Корона Трандуїла" />
+    <string id="aom_urukscout_helmet_name" text="Урук-хайський Розвідувальний Шолом" />
+    <string id="aom_whiterun_helm_name" text="Королівський Вартовий Шолом II" />
+    <string id="aom_witch_king_helmet_name" text="Шолом Короля-Чаклуна" />
+  </strings>
+</base>

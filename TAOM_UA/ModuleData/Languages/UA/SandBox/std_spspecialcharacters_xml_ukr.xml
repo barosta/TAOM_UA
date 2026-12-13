@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="1OZBZZCi" text="{FIRSTNAME} {?FEMALE}Веприця{?}Вепр{\\?}"/>
+    <string id="28tWEFNi" text="{FIRSTNAME} {?FEMALE}Мандрівниця{?}Мандрівник{\\?}"/>
+    <string id="2U2Hy2Su" text="{FIRSTNAME} {?FEMALE}Світловолоса{?}Світловолосий{\\?}"/>
+    <string id="3wzexaA7" text="{FIRSTNAME} {?FEMALE}Вовчиця{?}Вовк{\\?}"/>
+    <string id="4GIoPUen" text="{FIRSTNAME} {?FEMALE}Мечниця{?}Мечник{\\?}"/>
+    <string id="6CAbkgS4" text="{FIRSTNAME} Стельмах"/>
+    <string id="7apnGFz7" text="{FIRSTNAME} {?FEMALE}Чорна{?}Чорний{\\?}"/>
+    <string id="7hrmlfxh" text="з Легіону"/>
+    <string id="7lg12a57" text="{FIRSTNAME} {?FEMALE}Хоробра{?}Хоробрий{\\?}"/>
+    <string id="8o5SDCCJ" text="{FIRSTNAME} Акула"/>
+    <string id="ACqta1a5" text="{FIRSTNAME} {?FEMALE}Інженерка{?}Інженер{\\?}"/>
+    <string id="aE8abvsQ" text="{FIRSTNAME} {?FEMALE}Щасливиця{?}Щасливець{\\?}"/>
+    <string id="agS5lIg7" text="{FIRSTNAME} Безбатченко"/>
+    <string id="akALDUs0" text="{FIRSTNAME} Довгий Ніж"/>
+    <string id="azCSz9QH" text="з «Потаємної руки»"/>
+    <string id="bPHbb7pc" text="{.MA}Самітник{.n}"/>
+    <string id="bpw8fOs5" text="з Карахузаїтів"/>
+    <string id="bvjFhiDr" text="{FIRSTNAME} {?FEMALE}Вчена{?}Вчений{\\?}"/>
+    <string id="cP1o8eUs" text="з племені Джаввал"/>
+    <string id="CQOlMayc" text="{FIRSTNAME} {?FEMALE}Обірвана{?}Обірваний{\\?}"/>
+    <string id="cud22JY1" text="{FIRSTNAME} {?FEMALE}Хірургиня{?}Хірург{\\?}"/>
+    <string id="e84pvBYI" text="{FIRSTNAME} {?FEMALE}Знедолена{?}Знедолений{\\?}"/>
+    <string id="eobXmmLg" text="з «Товариства»"/>
+    <string id="FceN76tW" text="з Озерних щурів"/>
+    <string id="femalethug" text="{.MA}Головоріз{.n}"/>
+    <string id="fJmGKlaO" text="{FIRSTNAME} {?FEMALE}Конокрадка{?}Конокрад{\\?}"/>
+    <string id="G8mawcBV" text="{FIRSTNAME} {?FEMALE}Знахарка{?}Знахар{\\?}"/>
+    <string id="gED0ZMhi" text="{.MA}Ілай{.n}"/>
+    <string id="H7eELtL6" text="Позичений воїн"/>
+    <string id="hrMatilh" text="{FIRSTNAME} Коваль"/>
+    <string id="IgOTjF4i" text="з Гільманів"/>
+    <string id="IVnvHF8S" text="з Елефтеріїв"/>
+    <string id="Ivx4uJVp" text="{FIRSTNAME} {?FEMALE}Мовчазна{?}Мовчазний{\\?}"/>
+    <string id="j2nVPqIX" text="{FIRSTNAME} {?FEMALE}Яструбка{?}Яструб{\\?}"/>
+    <string id="jepZ0btT" text="Упевнений суперник"/>
+    <string id="jG3duO7A" text="з Обраних"/>
+    <string id="jKAhAoVb" text="з Лісового народу"/>
+    <string id="JL8RBEu3" text="з Бені Зілаль"/>
+    <string id="JzEdv4Ol" text="{FIRSTNAME} Грубий"/>
+    <string id="KkStFl12" text="з «Вовчих шкур»"/>
+    <string id="KnTl4ESh" text="{FIRSTNAME} {?FEMALE}Худобокрадка{?}Худобокрад{\\?}"/>
+    <string id="KphYbafC" text="Зухвалий суперник"/>
+    <string id="KY2zbWkj" text="{FIRSTNAME} {?FEMALE}Швидка{?}Швидкий{\\?}"/>
+    <string id="LmlL8fVu" text="{FIRSTNAME} Кривава Сокира"/>
+    <string id="mcbREzPt" text="з Хранителів"/>
+    <string id="mtBA7sfk" text="Загартований суперник"/>
+    <string id="muC2SGlM" text="{FIRSTNAME} з Пусток"/>
+    <string id="N4taBJyx" text="{FIRSTNAME} {?FEMALE}Слідопитка{?}Слідопит{\?}"/>
+    <string id="nDtjEazo" text="{FIRSTNAME} Міхоподих"/>
+    <string id="nqE62lQW" text="{FIRSTNAME} {?FEMALE}Чорнозуба{?}Чорнозубий{\?}"/>
+    <string id="NSaetzNJ" text="{FIRSTNAME} {?FEMALE}Вуглегризка{?}Вуглегриз{\?}"/>
+    <string id="ntkipfCV" text="{FIRSTNAME} {?FEMALE}Гучна{?}Гучний{\?}"/>
+    <string id="NWuGUi4p" text="{FIRSTNAME} {?FEMALE}Леопардиця{?}Леопард{\?}"/>
+    <string id="OArAImbM" text="{FIRSTNAME} з Пагорбів"/>
+    <string id="OFWvD0xe" text="{FIRSTNAME} Гієна"/>
+    <string id="OIXub6bS" text="{FIRSTNAME} {?FEMALE}Одиначка{?}Одинак{\?}"/>
+    <string id="oJJPZOKf" text="{.MA}Вікрум{.n}"/>
+    <string id="OzjuQYGH" text="зі Скольдербродів"/>
+    <string id="PQkMcfAW" text="{FIRSTNAME} {?FEMALE}Вигнанка{?}Вигнанець{\?}"/>
+    <string id="PSwlXa0z" text="{?FEMALE}Зв'язкова{?}Зв'язковий{\?}"/>
+    <string id="pTuZB1Hj" text="{FIRSTNAME} {?FEMALE}Залізночерева{?}Залізночеревий{\?}"/>
+    <string id="pZSAdyC0" text="{FIRSTNAME} {?FEMALE}М’ясниця{?}М’ясник{\?}"/>
+    <string id="q5QjQyde" text="{FIRSTNAME} {?FEMALE}Навіжена{?}Навіжений{\?}"/>
+    <string id="QGcgQDqK" text="з Братства"/>
+    <string id="Qm5cstq3" text="{.MA}Улик{.n}"/>
+    <string id="qslA0bVb" text="{FIRSTNAME} {?FEMALE}Руда{?}Рудий{\?}"/>
+    <string id="QWbgE4bw" text="{FIRSTNAME} Залізне Око"/>
+    <string id="QyQPJJ9B" text="{FIRSTNAME} {?FEMALE}Проклята{?}Проклятий{\?}"/>
+    <string id="R0NM6lfm" text="{.FA}Раекель{.n}"/>
+    <string id="rgdi5Sxa" text="{FIRSTNAME} {?FEMALE}Принцеса{?}Принц{\?}"/>
+    <string id="rtsnnL2J" text="{FIRSTNAME} {?FEMALE}Діва Щита{?}Щитоносець{\?}"/>
+    <string id="S9skielR" text="Нервовий господар каравану"/>
+    <string id="S9z09NaN" text="Позичений воїн (вет.)"/>
+    <string id="sdzaip5J" text="{FIRSTNAME} {?FEMALE}Тямуща{?}Тямущий{\?}"/>
+    <string id="seS9ZZUW" text="{FIRSTNAME} {?FEMALE}Сіра Соколиця{?}Сірий Сокіл{\?}"/>
+    <string id="sk64gxdw" text="Гідний суперник"/>
+    <string id="t9e34kgH" text="{FIRSTNAME} {?FEMALE}Грабіжниця{?}Грабіжник{\?}"/>
+    <string id="TyxXbqVw" text="{FIRSTNAME} {?FEMALE}Соколиця{?}Сокіл{\?}"/>
+    <string id="vmwCdada" text="{.MA}Джихан{.n}"/>
+    <string id="vtXRptVa" text="{FIRSTNAME} {?FEMALE}Золота{?}Золотий{\?}"/>
+    <string id="W7aa22Yl" text="{FIRSTNAME} {?FEMALE}Череполомка{?}Череполом{\?}"/>
+    <string id="w9u2RUgm" text="{FIRSTNAME} {?FEMALE}Злощасна{?}Злощасний{\?}"/>
+    <string id="Wkp84g8U" text="{FIRSTNAME} Похмурий"/>
+    <string id="WU5GnkvR" text="{FIRSTNAME} Риба"/>
+    <string id="WvwWX4me" text="{FIRSTNAME} {?FEMALE}Бочкогруда{?}Бочкогрудий{\?}"/>
+    <string id="X2TtXlAq" text="{.FA}Періклея{.n}"/>
+    <string id="XBJtv4mD" text="{FIRSTNAME} {?FEMALE}Продавчиня спецій{?}Продавець спецій{\?}"/>
+    <string id="xTQPfmS9" text="{FIRSTNAME} {?FEMALE}Корова{?}Бик{\?}"/>
+    <string id="XuxARPTM" text="{FIRSTNAME} Гірчинка"/>
+    <string id="ykTARD4b" text="{FIRSTNAME} {?FEMALE}Вигнанка{?}Вигнанець{\?}"/>
+    <string id="yr5pa0hs" text="{FIRSTNAME} Вербова Кора"/>
+    <string id="ZCc3VFat" text="{FIRSTNAME} {?FEMALE}Сивочола{?}Сивочолий{\?}"/>
+    <string id="zoaTZMm7" text="{FIRSTNAME} {?FEMALE}Мисливиця{?}Мисливець{\?}"/>
+    <string id="zXjdb1zT" text="{FIRSTNAME} {?FEMALE}Морозоборода{?}Морозобородий{\?}"/>
+  </strings>
+</base>

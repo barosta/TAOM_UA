@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_rhud_arena" text="Борець на арені" />
+    <string id="aom_rhud_armed_trader" text="Рудаурський озброєний торговець" />
+    <string id="aom_rhud_armorer" text="Зброяр" />
+    <string id="aom_rhud_barber" text="Цирульник" />
+    <string id="aom_rhud_beggar" text="Жебрак" />
+    <string id="aom_rhud_blacksmith" text="Коваль" />
+    <string id="aom_rhud_caravan_guard" text="Караул Рудаура" />
+    <string id="aom_rhud_caravan_master" text="Начальник каравану з Рудаура" />
+    <string id="aom_rhud_dancer" text="Танцюрист" />
+    <string id="aom_rhud_female_beggar" text="Жебрак" />
+    <string id="aom_rhud_gamehost" text="Господар гри" />
+    <string id="aom_rhud_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_rhud_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_rhud_guard" text="Вартовий" />
+    <string id="aom_rhud_headman_1" text="Заколотний голова громади Рудаура" />
+    <string id="aom_rhud_headman_2" text="Консервативний голова громади Рудаура" />
+    <string id="aom_rhud_headman_3" text="Підступний голова громади Рудаура" />
+    <string id="aom_rhud_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_rhud_merchant" text="Торговець" />
+    <string id="aom_rhud_musician" text="Музикант" />
+    <string id="aom_rhud_notable_0" text="Розсудливий купець з Рудаура" />
+    <string id="aom_rhud_notable_0b" text="Винороб з Рудаура" />
+    <string id="aom_rhud_notable_1" text="Безжальний торговець з Рудауру" />
+    <string id="aom_rhud_notable_10" text="Зловтішний розбійник з Рудауру" />
+    <string id="aom_rhud_notable_11" text="Загрозливий примушувач з Рудауру" />
+    <string id="aom_rhud_notable_12" text="Хитрий контрабандист з Рудауру" />
+    <string id="aom_rhud_notable_13" text="Підступний інтриган з Рудауру" />
+    <string id="aom_rhud_notable_1b" text="Холодний торговець з Рудауру" />
+    <string id="aom_rhud_notable_2" text="Торговець коштовним камінням з Камет Бріну" />
+    <string id="aom_rhud_notable_21" text="Суворий землевласник з Рудауру" />
+    <string id="aom_rhud_notable_22" text="Привітний старійшина з Рудауру" />
+    <string id="aom_rhud_notable_2b" text="Мудрий торговець з Рудауру" />
+    <string id="aom_rhud_notable_3" text="Торговець, що зробив себе сам, з Рудауру" />
+    <string id="aom_rhud_notable_3b" text="Веселий торговець з Рудауру" />
+    <string id="aom_rhud_notable_4" text="Кмітливий торговець з Рудауру" />
+    <string id="aom_rhud_notable_4b" text="Підступний торговець з Рудауру" />
+    <string id="aom_rhud_notable_5" text="Завзятий знавець наук з Рудауру" />
+    <string id="aom_rhud_notable_6" text="Суворий лорд Рудауру" />
+    <string id="aom_rhud_notable_7" text="Хранитель традицій Рудауру" />
+    <string id="aom_rhud_notable_8" text="Буркотливий майстер з Камет Бріну" />
+    <string id="aom_rhud_notable_9" text="Обдарований ремісник з Рудауру" />
+    <string id="aom_rhud_notable_gl1" text="Захисний ватажок з Рудауру" />
+    <string id="aom_rhud_notable_gl4" text="Безжальний головоріз з Рудауру" />
+    <string id="aom_rhud_practice_1" text="Боєць для тренування" />
+    <string id="aom_rhud_practice_2" text="Боєць для тренування" />
+    <string id="aom_rhud_practice_3" text="Боєць для тренування" />
+    <string id="aom_rhud_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_rhud_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_rhud_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_rhud_shop_worker" text="Працівник крамниці" />
+    <string id="aom_rhud_tavern_wench" text="Тавернянка" />
+    <string id="aom_rhud_tavernkeeper" text="Господар таверни" />
+    <string id="aom_rhud_townsman" text="Міщанин" />
+    <string id="aom_rhud_townsman_child" text="Міщанин" />
+    <string id="aom_rhud_townsman_infant" text="Міщанин" />
+    <string id="aom_rhud_townsman_teen" text="Міщанин" />
+    <string id="aom_rhud_townswoman" text="Міщанка" />
+    <string id="aom_rhud_townswoman_child" text="Міщанка" />
+    <string id="aom_rhud_townswoman_infant" text="Міщанка" />
+    <string id="aom_rhud_townswoman_teen" text="Міщанка" />
+    <string id="aom_rhud_vet_caravan_guard" text="Ветерани охорони каравану з Рудауру" />
+    <string id="aom_rhud_village_woman" text="Селючка" />
+    <string id="aom_rhud_village_woman_child" text="Дитина села" />
+    <string id="aom_rhud_village_woman_teen" text="Підліток із села" />
+    <string id="aom_rhud_villager" text="Селянин" />
+    <string id="aom_rhud_villager_child" text="Дитина села" />
+    <string id="aom_rhud_villager_teen" text="Підліток із села" />
+    <string id="aom_rhud_weaponsmith" text="Зброяр" />
+    <string id="aom_rhudaur_lord_1" text="Сміливий володар Рудауру" />
+    <string id="aom_rhudaur_lord_2" text="Обережний володар Рудауру" />
+  </strings>
+</base>

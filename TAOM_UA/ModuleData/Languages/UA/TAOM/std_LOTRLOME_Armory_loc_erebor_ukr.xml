@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_sk_dwarf_erebor_bracers_elite_d_blue_name" text="Нарукавники елітного воїна X (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_d_green_name" text="Нарукавники елітного воїна XI (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_bracers_elite_d_red_name" text="Нарукавники елітного воїна X (Залізні Пагорби)" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_a_blue_name" text="Еребор. Елітні ламелярні обладунки VII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_a_green_name" text="Еребор. Елітні ламелярні обладунки XIII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_a_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XIII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_b_blue_name" text="Еребор. Елітні ламелярні обладунки VIII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_b_green_name" text="Еребор. Елітні ламелярні обладунки XIV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_b_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XIV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_c_blue_name" text="Еребор. Елітні ламелярні обладунки IX" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_c_green_name" text="Еребор. Елітні ламелярні обладунки XV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_c_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XV" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_d_blue_name" text="Еребор. Елітні ламелярні обладунки X" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_d_green_name" text="Еребор. Елітні ламелярні обладунки XVI" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_d_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XVI" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_e_blue_name" text="Еребор. Елітні ламелярні обладунки XI" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_e_green_name" text="Еребор. Елітні ламелярні обладунки XVII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_e_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XVII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_f_blue_name" text="Еребор. Елітні ламелярні обладунки XII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_f_green_name" text="Еребор. Елітні ламелярні обладунки XVIII" />
+    <string id="aom_sk_dwarf_erebor_chest_plate_elite_f_red_name" text="Залізні Пагорби. Елітні ламелярні обладунки XVIII" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_a_blue_name" text="Еребор. Поножі королівської варти I" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_a_green_name" text="Еребор. Поножі королівської варти III" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_a_red_name" text="Залізні Пагорби. Поножі королівської варти I" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_b_blue_name" text="Еребор. Поножі королівської варти II" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_b_green_name" text="Еребор. Поножі королівської варти IV" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_b_red_name" text="Залізні Пагорби. Поножі королівської варти II" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_a2_blue_name" text="Легіонерський шолом (Еребор) V" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_a2_green_name" text="Легіонерський шолом (Еребор) IX" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_a2_red_name" text="Легіонерський шолом (Залізні Пагорби) IX" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_b2_blue_name" text="Легіонерський шолом (Еребор) VI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_b2_green_name" text="Легіонерський шолом (Еребор) X" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_b2_red_name" text="Легіонерський шолом (Залізні Пагорби) X" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_c2_blue_name" text="Легіонерський шолом (Еребор) VII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_c2_green_name" text="Легіонерський шолом (Еребор) XI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_c2_red_name" text="Легіонерський шолом (Залізні Пагорби) XI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_d2_blue_name" text="Легіонерський шолом (Еребор) VIII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_d2_green_name" text="Легіонерський шолом (Еребор) XII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_legionary_d2_red_name" text="Легіонерський шолом (Залізні Пагорби) XII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_a2_blue_name" text="Шолом лорда в лицарській пластині (Еребор) V" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_a2_green_name" text="Шолом лорда в лицарській пластині (Еребор) IX" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_a2_red_name" text="Шолом лорда в лицарській пластині (Залізні Пагорби) IX" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_b2_blue_name" text="Шолом лорда в лицарській пластині (Еребор) VI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_b2_green_name" text="Шолом лорда в лицарській пластині (Еребор) X" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_b2_red_name" text="Шолом лорда в лицарській пластині (Залізні Пагорби) X" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_c2_blue_name" text="Шолом лорда в лицарській пластині (Еребор) VII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_c2_green_name" text="Шолом лорда в лицарській пластині (Еребор) XI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_c2_red_name" text="Шолом лорда в лицарській пластині (Залізні Пагорби) XI" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_d2_blue_name" text="Шолом лорда в лицарській пластині (Еребор) VIII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_d2_green_name" text="Шолом лорда в лицарській пластині (Еребор) XII" />
+    <string id="aom_sk_dwarf_erebor_helmet_plate_lord_d2_red_name" text="Шолом лицаря XII з Залізних Пагорбів" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_a_blue_name" text="Королівські наплічники лицарів I - Плащ - Блакитний (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_a_green_name" text="Королівські наплічники лицарів III - Плащ - Зелений (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_a_red_name" text="Королівські наплічники лицарів I - Плащ - Червоний (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_b_blue_name" text="Королівські наплічники лицарів II - Плащ - Блакитний (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_b_green_name" text="Королівські наплічники лицарів IV - Плащ - Зелений (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_plate_cape_elite_b_red_name" text="Королівські наплічники лицарів II - Плащ - Червоний (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_a_blue_name" text="Королівські лускаті наплічники гвардії I - Плащ - Блакитний (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_a_green_name" text="Королівські лускаті наплічники гвардії III - Плащ - Зелений (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_a_red_name" text="Королівські лускаті наплічники гвардії I - Плащ - Червоний (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_b_blue_name" text="Королівські лускаті наплічники гвардії II - Плащ - Блакитний (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_b_green_name" text="Королівські лускаті наплічники гвардії IV - Плащ - Зелений (з Еребору)" />
+    <string id="aom_sk_dwarf_erebor_pauldron_scale_cape_b_red_name" text="Королівські лускаті наплічники гвардії II - Плащ - Червоний (з Залізних Пагорбів)" />
+  </strings>
+</base>

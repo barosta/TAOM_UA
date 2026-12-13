@@ -1,0 +1,737 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="TAOM_dale" text="Дейл" />
+    <string id="TAOM_dale_desc" text="Там, де води Річки-що-Біжить зустрічаються з тінню Самотньої Гори, стоїть Дейл. Місто людей було відбудоване з руїн після Битви П'яти Армій. Колись це місце музики та веселощів, торгівлі й золотих торгових залів, Дейл процвітав під захистом Еребору. Його купці спускали швидкі човни по Кельдуїну, його вулиці лунали від сміху, а люди знали мир. Але мир був розбитий, коли прийшов дракон. Смоґ, крилате лихо з Півночі, зійшов на Еребор у полум'ї та люті, і Дейл першим постраждав. Місто горіло, його народ тікав, і майже два століття горді купольні вежі стояли мовчазними й поламаними — пам'ятником смутку. Але руїна не є кінцем історії Дейлу. Із смертю дракона Бард Лучник знову підняв свій стяг і покликав людей додому. З попелу та каменю Дейл постав знову, але вже не таким, як колись — більшим. Під владою Короля Барда й його сина Бейна місто процвітає заново: його мури міцні, народ гордий, а погляд пильний. Люди Дейлу не численні та не стародавні в магії, але вони непохитні й вірні." />
+    <string id="TAOM_dale_ruler" text="Король" />
+    <string id="TAOM_dale_short" text="Дейл" />
+    <string id="TAOM_dale_title" text="Королівство Дейл" />
+    <string id="TAOM_dunland" text="Дунланд" />
+    <string id="TAOM_dunland_desc" text="Дунланд, сувора і незбагненна земля з хвилястими пагорбами та густими лісами, є домом для запеклих і незалежних дунландців. Часто маргіналізовані й у протистоянні зі своїми сусідами, люди Дунланду загартовані століттями боротьби та виживання. Їхні вожді керують силою та хитрістю, об'єднуючи клани під спільним прапором помсти і свободи. Відомі своїми лютими воїнами та вправними мисливцями, дунландці віддають перевагу сокирам, списам і лукам, б'ючись із завзяттям, народженим їхнім глибоким зв'язком з рідною землею. Хоча їхні шляхи можуть здаватися примітивними іншим, дунландці пишаються та винахідливі, готові повернути собі законне місце в Середзем'ї." />
+    <string id="TAOM_dunland_ruler" text="Бренін" />
+    <string id="TAOM_dunland_short" text="Дунланд" />
+    <string id="TAOM_dunland_title" text="Клани Дунланду" />
+    <string id="TAOM_gondor" text="Ґондор" />
+    <string id="TAOM_gondor_desc" text="Ґондор стоїть як гордий бастіон сили й стійкості в Середзем'ї, відомий своїми величними білими кам'яними містами, давнім родом і вмілими арміями. Заснований Еленділом та його синами після падіння Нуменору, Ґондор довгий час оберігав землі людей від темряви, що зростала на сході. З Мінас-Тіріт як столицею, королівство славиться своєю доблестю, дисципліною та вірністю Вільним Народам. Хоча й потерпаючи від багаторічних конфліктів з Мордором, воїни Ґондору та його намісники підтримували надію, очікуючи повернення короля для відновлення колишньої слави." />
+    <string id="TAOM_gondor_ruler" text="Намісник" />
+    <string id="TAOM_gondor_short" text="Ґондор" />
+    <string id="TAOM_gondor_title" text="Стюардство Ґондору" />
+    <string id="TAOM_harad" text="Гарад" />
+    <string id="TAOM_harad_desc" text="Гарад — це величезний і різноманітний регіон на південь від Ґондору, що охоплює посушливі пустелі, пишні джунглі та оази з родючими землями. Його географія така ж різноманітна, як і його люди: розлогі піщані дюни змінюються густими лісами й ріками, повними життя. Історія Гараду просякнута давньою міфологією, з великими містами та фортецями, що прикрашають ландшафт, побудованими правителями, чиї спадщини відлунюють крізь віки. Велика Пустеля Гарадвайту відділяє його північний кордон від серцевини, тоді як південні береги кишать торгівлею та піратством. Об'єднаний під знаменами Саурона, численні племена й королівства Гараду вкладають свої глибоко укорінені традиції у військові зусилля, перетворюючи цю жваву землю на потужність культури та конфлікту." />
+    <string id="TAOM_harad_ruler" text="Таскрал" />
+    <string id="TAOM_harad_short" text="Гарад" />
+    <string id="TAOM_harad_title" text="Таскралан з Гарвана" />
+    <string id="TAOM_khand" text="Ханд" />
+    <string id="TAOM_khand_desc" text="Ханд — суворий край, що складається з хвилястих степів і посушливих рівнин. Він лежить на південний схід від Мордору й слугує важливим коридором між сходом і заходом. Його народ, варіаги, є войовничими кочівниками, відомі своїми швидкими кіньми та смертоносними кривими клинками. Живучи в суворому середовищі, вони відшліфували навички грабіжників і воїнів, часто конфліктуючи зі своїми сусідами й наймаючись як найманці для тих, хто пропонує найбільшу ціну. Хандом давно зацікавлений Темний Володар, і багато його воїнів їздили на війну під тінню Мордору. Проте варіаги — гордий і незалежний народ, відданий передусім своїм кланам і вождям, які правлять з укріплених таборів, розкиданих по вітряним рівнинам." />
+    <string id="TAOM_khand_ruler" text="Худріаг" />
+    <string id="TAOM_khand_short" text="Ханд" />
+    <string id="TAOM_khand_title" text="Вітроносці Ханду" />
+    <string id="TAOM_mordor" text="Мордор" />
+    <string id="TAOM_mordor_desc" text="Мордор — це темне, безлюдне царство, створене в тіні й кероване Темним Володарем Сауроном. Розташоване за величними чорними горами, це королівство кишить орчими арміями, жорстокими тролями та вогняними кузнями, що виготовляють зброю війни. З його фортеці в Барад-дурі Саурон командує нестримною силою, готовою поширити своє панування на все Середзем'я. Небо Мордору затягнуте попелом, а землі безплідні — гідне володіння для викривлених амбіцій і темної магії Саурона." />
+    <string id="TAOM_mordor_ruler" text="Темний Володарю" />
+    <string id="TAOM_mordor_short" text="Мордор" />
+    <string id="TAOM_mordor_title" text="Домініон Мордору" />
+    <string id="TAOM_rhun" text="Рун" />
+    <string id="TAOM_rhun_desc" text="Далеко за морем Руну, повз в'ялі степи та червоний пил забутих імперій, лежить безмежний і прихований Схід. Тут живуть східняки — гордий і давній народ, чия історія передує навіть піднесенню Ґондору. Їхні землі простягаються нескінченно під широкими небесами від берегів внутрішнього моря до затінених гір, що позначають край відомого світу. Східняки — це не єдина нація, а гобелен племен і королівств, об'єднаних лише їхньою шаною до сили та довгою пам'яттю про образи проти Заходу. Деякі добровільно служили Темному Володарю, спокушені обіцянками влади й помсти; інші чинять опір, тримаючись за старі звичаї та давніх богів. Їхні воїни викликають страх своєю дисципліною та майстерністю у володінні колісницями і луком, а їхня золота броня сяє як полум'я під східним сонцем." />
+    <string id="TAOM_rhun_ruler" text="Локе-Кан" />
+    <string id="TAOM_rhun_short" text="Рун" />
+    <string id="TAOM_rhun_title" text="Золота Держава Руну" />
+    <string id="TAOM_rohan" text="Рохан" />
+    <string id="TAOM_rohan_desc" text="Відомий як Ріддермарк, Рохан — це величезне й широке королівство відкритих рівнин і пагорбів, де живуть могутні рохірими — вправні вершники та люті воїни. Заснований Еорлом Молодим після його легендарної поїздки на допомогу Ґондору, Рохан давно стоїть як непохитний союзник Ґондору проти темряви Мордору. З золотих залів Медусельда в Едорасі їхні королі правлять над гордою та стійкою людиною, яка живе у зв'язку коня і вершника. Рохірими славляться своїми кінними атаками, піснями про доблесть і непохитною мужністю. Хоча тінь Сарумана загрожувала їхнім кордонам, сини та дочки Рохану завжди готові відповісти на заклик зброї, захищаючи свою батьківщину та вільні народи Середзем'я." />
+    <string id="TAOM_rohan_ruler" text="Король" />
+    <string id="TAOM_rohan_short" text="Рохан" />
+    <string id="TAOM_rohan_title" text="Королівство Рохан" />
+    <string id="aom_dale_clan_name_01" text="К'яртансони" />
+    <string id="aom_dale_clan_name_02" text="Інгвальдосони" />
+    <string id="aom_dale_clan_name_03" text="Галлстайнсони" />
+    <string id="aom_dale_clan_name_04" text="Штайнарсони" />
+    <string id="aom_dale_clan_name_05" text="Рагнвальдсони" />
+    <string id="aom_dale_clan_name_06" text="Даґфінссони" />
+    <string id="aom_dale_clan_name_07" text="Торвальдсони" />
+    <string id="aom_dale_clan_name_08" text="Ейстейнсони" />
+    <string id="aom_dale_clan_name_09" text="Сіґвардсони" />
+    <string id="aom_dale_clan_name_10" text="Асмундсони" />
+    <string id="aom_dale_female_name_1" text="Галлвейґ" />
+    <string id="aom_dale_female_name_10" text="Йорунн" />
+    <string id="aom_dale_female_name_11" text="Кетильрід" />
+    <string id="aom_dale_female_name_12" text="Лів" />
+    <string id="aom_dale_female_name_13" text="Мальфрід" />
+    <string id="aom_dale_female_name_14" text="Одні" />
+    <string id="aom_dale_female_name_15" text="Грефна" />
+    <string id="aom_dale_female_name_16" text="Ранвейґ" />
+    <string id="aom_dale_female_name_17" text="Інґрун" />
+    <string id="aom_dale_female_name_18" text="Сіґюн" />
+    <string id="aom_dale_female_name_19" text="Асгерд" />
+    <string id="aom_dale_female_name_2" text="Берґльйот" />
+    <string id="aom_dale_female_name_20" text="Турид" />
+    <string id="aom_dale_female_name_21" text="Торгільд" />
+    <string id="aom_dale_female_name_22" text="Ульфгільд" />
+    <string id="aom_dale_female_name_23" text="Унн" />
+    <string id="aom_dale_female_name_24" text="Вільборґ" />
+    <string id="aom_dale_female_name_25" text="Ільва" />
+    <string id="aom_dale_female_name_26" text="Альфгільд" />
+    <string id="aom_dale_female_name_27" text="Асні" />
+    <string id="aom_dale_female_name_28" text="Боділ" />
+    <string id="aom_dale_female_name_29" text="Едда" />
+    <string id="aom_dale_female_name_3" text="Даґні" />
+    <string id="aom_dale_female_name_30" text="Ембла" />
+    <string id="aom_dale_female_name_31" text="Фрідгерд" />
+    <string id="aom_dale_female_name_32" text="Ґерд" />
+    <string id="aom_dale_female_name_33" text="Ґуннґільд" />
+    <string id="aom_dale_female_name_34" text="Гердіс" />
+    <string id="aom_dale_female_name_35" text="Гервор" />
+    <string id="aom_dale_female_name_36" text="Ідун" />
+    <string id="aom_dale_female_name_37" text="Йофрід" />
+    <string id="aom_dale_female_name_38" text="Люфа" />
+    <string id="aom_dale_female_name_39" text="Маґнґільд" />
+    <string id="aom_dale_female_name_4" text="Ельдрід" />
+    <string id="aom_dale_female_name_40" text="Нанна" />
+    <string id="aom_dale_female_name_41" text="Рондіс" />
+    <string id="aom_dale_female_name_42" text="Сальдіс" />
+    <string id="aom_dale_female_name_43" text="Сіґні" />
+    <string id="aom_dale_female_name_44" text="Штейнанн" />
+    <string id="aom_dale_female_name_45" text="Тордіс" />
+    <string id="aom_dale_female_name_46" text="Торунн" />
+    <string id="aom_dale_female_name_47" text="Вальдіс" />
+    <string id="aom_dale_female_name_48" text="Вебйорґ" />
+    <string id="aom_dale_female_name_49" text="Інґвільд" />
+    <string id="aom_dale_female_name_5" text="Ґуннвор" />
+    <string id="aom_dale_female_name_50" text="Од" />
+    <string id="aom_dale_female_name_6" text="Ґудні" />
+    <string id="aom_dale_female_name_7" text="Галла" />
+    <string id="aom_dale_female_name_8" text="Гільдеґунн" />
+    <string id="aom_dale_female_name_9" text="Інґрід" />
+    <string id="aom_dale_male_name_1" text="Арнульф" />
+    <string id="aom_dale_male_name_10" text="Віґмар" />
+    <string id="aom_dale_male_name_11" text="Асмунд" />
+    <string id="aom_dale_male_name_12" text="Даґфінн" />
+    <string id="aom_dale_male_name_13" text="Еґіль" />
+    <string id="aom_dale_male_name_14" text="Фіннвальд" />
+    <string id="aom_dale_male_name_15" text="Ґіслі" />
+    <string id="aom_dale_male_name_16" text="Галльстейн" />
+    <string id="aom_dale_male_name_17" text="Гролф" />
+    <string id="aom_dale_male_name_18" text="Івар" />
+    <string id="aom_dale_male_name_19" text="Йорунд" />
+    <string id="aom_dale_male_name_2" text="Б'яркі" />
+    <string id="aom_dale_male_name_20" text="Кольґрім" />
+    <string id="aom_dale_male_name_21" text="Лейдольф" />
+    <string id="aom_dale_male_name_22" text="Морд" />
+    <string id="aom_dale_male_name_23" text="Ньял" />
+    <string id="aom_dale_male_name_24" text="Оддвар" />
+    <string id="aom_dale_male_name_25" text="Раґнвалд" />
+    <string id="aom_dale_male_name_26" text="Сіндрі" />
+    <string id="aom_dale_male_name_27" text="Стейнар" />
+    <string id="aom_dale_male_name_28" text="Торґрім" />
+    <string id="aom_dale_male_name_29" text="Триґве" />
+    <string id="aom_dale_male_name_3" text="Ейрік" />
+    <string id="aom_dale_male_name_30" text="Вемунд" />
+    <string id="aom_dale_male_name_31" text="Альфвін" />
+    <string id="aom_dale_male_name_32" text="Берсі" />
+    <string id="aom_dale_male_name_33" text="Ейстейн" />
+    <string id="aom_dale_male_name_34" text="Ґуннар" />
+    <string id="aom_dale_male_name_35" text="Грейдар" />
+    <string id="aom_dale_male_name_36" text="Гджалмар" />
+    <string id="aom_dale_male_name_37" text="Інґольф" />
+    <string id="aom_dale_male_name_38" text="Карі" />
+    <string id="aom_dale_male_name_39" text="Льот" />
+    <string id="aom_dale_male_name_4" text="Гальбйорн" />
+    <string id="aom_dale_male_name_40" text="Ормар" />
+    <string id="aom_dale_male_name_41" text="Ранулф" />
+    <string id="aom_dale_male_name_42" text="Скеґґі" />
+    <string id="aom_dale_male_name_43" text="Свейн" />
+    <string id="aom_dale_male_name_44" text="Транд" />
+    <string id="aom_dale_male_name_45" text="Торстейн" />
+    <string id="aom_dale_male_name_46" text="Вебранд" />
+    <string id="aom_dale_male_name_47" text="Вестар" />
+    <string id="aom_dale_male_name_48" text="Инґвар" />
+    <string id="aom_dale_male_name_49" text="Асґейр" />
+    <string id="aom_dale_male_name_5" text="Інгвальд" />
+    <string id="aom_dale_male_name_50" text="Гакон" />
+    <string id="aom_dale_male_name_6" text="К'яртан" />
+    <string id="aom_dale_male_name_7" text="Сіґвард" />
+    <string id="aom_dale_male_name_8" text="Гравнкель" />
+    <string id="aom_dale_male_name_9" text="Ульфрік" />
+    <string id="aom_dunland_clan_name_01" text="Червоні Вовки" />
+    <string id="aom_dunland_clan_name_02" text="Залізні Ікла" />
+    <string id="aom_dunland_clan_name_03" text="Каменеламки" />
+    <string id="aom_dunland_clan_name_04" text="Мисливці на Тіней" />
+    <string id="aom_dunland_clan_name_05" text="Руйнівники Пагорбів" />
+    <string id="aom_dunland_clan_name_06" text="Дикі Клини" />
+    <string id="aom_dunland_clan_name_07" text="Заклиначі Бурі" />
+    <string id="aom_dunland_clan_name_08" text="Криваві Ворони" />
+    <string id="aom_dunland_clan_name_09" text="Костяні Списи" />
+    <string id="aom_dunland_clan_name_10" text="Землетруси" />
+    <string id="aom_dunland_clan_name_11" text="Тернові Щити" />
+    <string id="aom_dunland_clan_name_12" text="Тіньові Вовки" />
+    <string id="aom_dunland_clan_name_13" text="Поламані Сокири" />
+    <string id="aom_dunland_clan_name_14" text="Орлине Візія" />
+    <string id="aom_dunland_clan_name_15" text="Клан Морозного Виття" />
+    <string id="aom_dunland_clan_name_16" text="Залізні В'язні" />
+    <string id="aom_dunland_clan_name_17" text="Кам'яні Кулаки" />
+    <string id="aom_dunland_clan_name_18" text="Виючий Вітер" />
+    <string id="aom_dunland_clan_name_19" text="Гірські Тіні" />
+    <string id="aom_dunland_female_name_1" text="Бриндіс" />
+    <string id="aom_dunland_female_name_10" text="Тальда" />
+    <string id="aom_dunland_female_name_11" text="Грельвін" />
+    <string id="aom_dunland_female_name_12" text="Харвін" />
+    <string id="aom_dunland_female_name_13" text="Альдіс" />
+    <string id="aom_dunland_female_name_14" text="Вінла" />
+    <string id="aom_dunland_female_name_15" text="Брітея" />
+    <string id="aom_dunland_female_name_16" text="Еорра" />
+    <string id="aom_dunland_female_name_17" text="Тільда" />
+    <string id="aom_dunland_female_name_18" text="Гранна" />
+    <string id="aom_dunland_female_name_19" text="Елвін" />
+    <string id="aom_dunland_female_name_2" text="Ейдіс" />
+    <string id="aom_dunland_female_name_20" text="Морла" />
+    <string id="aom_dunland_female_name_21" text="Гарла" />
+    <string id="aom_dunland_female_name_22" text="Фінла" />
+    <string id="aom_dunland_female_name_23" text="Ґрисса" />
+    <string id="aom_dunland_female_name_24" text="Трісса" />
+    <string id="aom_dunland_female_name_25" text="Галвін" />
+    <string id="aom_dunland_female_name_26" text="Каелін" />
+    <string id="aom_dunland_female_name_27" text="Грельвін" />
+    <string id="aom_dunland_female_name_28" text="Тара" />
+    <string id="aom_dunland_female_name_29" text="Морра" />
+    <string id="aom_dunland_female_name_3" text="Морвін" />
+    <string id="aom_dunland_female_name_30" text="Бріна" />
+    <string id="aom_dunland_female_name_31" text="Тільда" />
+    <string id="aom_dunland_female_name_32" text="Еліс" />
+    <string id="aom_dunland_female_name_33" text="Каелвін" />
+    <string id="aom_dunland_female_name_34" text="Альдра" />
+    <string id="aom_dunland_female_name_35" text="Гарра" />
+    <string id="aom_dunland_female_name_36" text="Вінла" />
+    <string id="aom_dunland_female_name_37" text="Тільда" />
+    <string id="aom_dunland_female_name_38" text="Ґресла" />
+    <string id="aom_dunland_female_name_39" text="Фінвін" />
+    <string id="aom_dunland_female_name_4" text="Ґрісла" />
+    <string id="aom_dunland_female_name_40" text="Елра" />
+    <string id="aom_dunland_female_name_41" text="Морвін" />
+    <string id="aom_dunland_female_name_42" text="Галда" />
+    <string id="aom_dunland_female_name_43" text="Каедла" />
+    <string id="aom_dunland_female_name_44" text="Танна" />
+    <string id="aom_dunland_female_name_45" text="Бріндел" />
+    <string id="aom_dunland_female_name_46" text="Ґрісвін" />
+    <string id="aom_dunland_female_name_47" text="Ейдіс" />
+    <string id="aom_dunland_female_name_48" text="Фінла" />
+    <string id="aom_dunland_female_name_49" text="Харвін" />
+    <string id="aom_dunland_female_name_5" text="Галда" />
+    <string id="aom_dunland_female_name_50" text="Вінна" />
+    <string id="aom_dunland_female_name_6" text="Тіра" />
+    <string id="aom_dunland_female_name_7" text="Каедвін" />
+    <string id="aom_dunland_female_name_8" text="Елрін" />
+    <string id="aom_dunland_female_name_9" text="Фінвін" />
+    <string id="aom_dunland_male_name_1" text="Бродар" />
+    <string id="aom_dunland_male_name_10" text="Торлан" />
+    <string id="aom_dunland_male_name_11" text="Раґнор" />
+    <string id="aom_dunland_male_name_12" text="Елдрік" />
+    <string id="aom_dunland_male_name_13" text="Галрік" />
+    <string id="aom_dunland_male_name_14" text="Вульрік" />
+    <string id="aom_dunland_male_name_15" text="Цернок" />
+    <string id="aom_dunland_male_name_16" text="Брінор" />
+    <string id="aom_dunland_male_name_17" text="Ґорран" />
+    <string id="aom_dunland_male_name_18" text="Тордок" />
+    <string id="aom_dunland_male_name_19" text="Фінрік" />
+    <string id="aom_dunland_male_name_2" text="Дункрік" />
+    <string id="aom_dunland_male_name_20" text="Гаррок" />
+    <string id="aom_dunland_male_name_21" text="Каелан" />
+    <string id="aom_dunland_male_name_22" text="Вулдар" />
+    <string id="aom_dunland_male_name_23" text="Торран" />
+    <string id="aom_dunland_male_name_24" text="Ґрельрік" />
+    <string id="aom_dunland_male_name_25" text="Брадор" />
+    <string id="aom_dunland_male_name_26" text="Морлан" />
+    <string id="aom_dunland_male_name_27" text="Ардрік" />
+    <string id="aom_dunland_male_name_28" text="Кадрох" />
+    <string id="aom_dunland_male_name_29" text="Ґралдор" />
+    <string id="aom_dunland_male_name_3" text="Еоґан" />
+    <string id="aom_dunland_male_name_30" text="Фарнок" />
+    <string id="aom_dunland_male_name_31" text="Ульрік" />
+    <string id="aom_dunland_male_name_32" text="Брендок" />
+    <string id="aom_dunland_male_name_33" text="Едрік" />
+    <string id="aom_dunland_male_name_34" text="Тралдор" />
+    <string id="aom_dunland_male_name_35" text="Вулґан" />
+    <string id="aom_dunland_male_name_36" text="Ґорран" />
+    <string id="aom_dunland_male_name_37" text="Раґнальд" />
+    <string id="aom_dunland_male_name_38" text="Дунор" />
+    <string id="aom_dunland_male_name_39" text="Торлік" />
+    <string id="aom_dunland_male_name_4" text="Ґрімдал" />
+    <string id="aom_dunland_male_name_40" text="Фінвалд" />
+    <string id="aom_dunland_male_name_41" text="Брильдан" />
+    <string id="aom_dunland_male_name_42" text="Ґрантар" />
+    <string id="aom_dunland_male_name_43" text="Галмод" />
+    <string id="aom_dunland_male_name_44" text="Трідан" />
+    <string id="aom_dunland_male_name_45" text="Еорлунд" />
+    <string id="aom_dunland_male_name_46" text="Ґарет" />
+    <string id="aom_dunland_male_name_47" text="Гарвік" />
+    <string id="aom_dunland_male_name_48" text="Ґільдан" />
+    <string id="aom_dunland_male_name_49" text="Вулфрам" />
+    <string id="aom_dunland_male_name_5" text="Тарн" />
+    <string id="aom_dunland_male_name_50" text="Тораґ" />
+    <string id="aom_dunland_male_name_6" text="Каддок" />
+    <string id="aom_dunland_male_name_7" text="Мордран" />
+    <string id="aom_dunland_male_name_8" text="Фінрік" />
+    <string id="aom_dunland_male_name_9" text="Каедок" />
+    <string id="aom_harad_clan_name_01" text="Піски, що палають" />
+    <string id="aom_harad_clan_name_02" text="Золоті Клинки" />
+    <string id="aom_harad_clan_name_03" text="Пустельні Сонця" />
+    <string id="aom_harad_clan_name_04" text="Червоні Списи" />
+    <string id="aom_harad_clan_name_05" text="Вершники Пісків" />
+    <string id="aom_harad_clan_name_06" text="Вітер, що палить" />
+    <string id="aom_harad_clan_name_07" text="Воїни Піщаної Бурі" />
+    <string id="aom_harad_clan_name_08" text="Ікла Зміїв" />
+    <string id="aom_harad_clan_name_09" text="Чорні Скорпіони" />
+    <string id="aom_harad_clan_name_10" text="Охоронці Мамуків" />
+    <string id="aom_harad_clan_name_11" text="Вартові Оазисів" />
+    <string id="aom_harad_clan_name_12" text="Полум'яні Серця" />
+    <string id="aom_harad_clan_name_13" text="Багряні Щити" />
+    <string id="aom_harad_clan_name_14" text="Золотий Півмісяць" />
+    <string id="aom_harad_clan_name_15" text="Тихі Тіні" />
+    <string id="aom_harad_clan_name_16" text="Сонячні Ударники" />
+    <string id="aom_harad_clan_name_17" text="Вартові Пісків" />
+    <string id="aom_harad_clan_name_18" text="Вершники Зміїв" />
+    <string id="aom_harad_clan_name_19" text="Копита, що палають" />
+    <string id="aom_harad_clan_name_20" text="Сутінковий Пісок" />
+    <string id="aom_harad_female_name_1" text="Захіра" />
+    <string id="aom_harad_female_name_10" text="Аміна" />
+    <string id="aom_harad_female_name_11" text="Саліма" />
+    <string id="aom_harad_female_name_12" text="Ламія" />
+    <string id="aom_harad_female_name_13" text="Саміра" />
+    <string id="aom_harad_female_name_14" text="Назіра" />
+    <string id="aom_harad_female_name_15" text="Рукая" />
+    <string id="aom_harad_female_name_16" text="Халіма" />
+    <string id="aom_harad_female_name_17" text="Азіза" />
+    <string id="aom_harad_female_name_18" text="Хадіджа" />
+    <string id="aom_harad_female_name_19" text="Фадва" />
+    <string id="aom_harad_female_name_2" text="Надія" />
+    <string id="aom_harad_female_name_20" text="Сафія" />
+    <string id="aom_harad_female_name_21" text="Аалія" />
+    <string id="aom_harad_female_name_22" text="Наваль" />
+    <string id="aom_harad_female_name_23" text="Бушра" />
+    <string id="aom_harad_female_name_24" text="Захра" />
+    <string id="aom_harad_female_name_25" text="Ріхана" />
+    <string id="aom_harad_female_name_26" text="Сумая" />
+    <string id="aom_harad_female_name_27" text="Наїма" />
+    <string id="aom_harad_female_name_28" text="Рашида" />
+    <string id="aom_harad_female_name_29" text="Зайнаб" />
+    <string id="aom_harad_female_name_3" text="Ясмін" />
+    <string id="aom_harad_female_name_30" text="Шайма" />
+    <string id="aom_harad_female_name_31" text="Муніра" />
+    <string id="aom_harad_female_name_32" text="Фатіма" />
+    <string id="aom_harad_female_name_33" text="Ширін" />
+    <string id="aom_harad_female_name_34" text="Санія" />
+    <string id="aom_harad_female_name_35" text="Маліка" />
+    <string id="aom_harad_female_name_36" text="Афія" />
+    <string id="aom_harad_female_name_37" text="Заїн" />
+    <string id="aom_harad_female_name_38" text="Феріда" />
+    <string id="aom_harad_female_name_39" text="Амані" />
+    <string id="aom_harad_female_name_4" text="Аміра" />
+    <string id="aom_harad_female_name_40" text="Назіра" />
+    <string id="aom_harad_female_name_41" text="Худа" />
+    <string id="aom_harad_female_name_42" text="Рахма" />
+    <string id="aom_harad_female_name_43" text="Яміла" />
+    <string id="aom_harad_female_name_44" text="Шама" />
+    <string id="aom_harad_female_name_45" text="Таміна" />
+    <string id="aom_harad_female_name_46" text="Зубаїда" />
+    <string id="aom_harad_female_name_47" text="Рабія" />
+    <string id="aom_harad_female_name_48" text="Асма" />
+    <string id="aom_harad_female_name_49" text="Латіфа" />
+    <string id="aom_harad_female_name_5" text="Лайла" />
+    <string id="aom_harad_female_name_50" text="Саїда" />
+    <string id="aom_harad_female_name_6" text="Ранія" />
+    <string id="aom_harad_female_name_7" text="Джаміла" />
+    <string id="aom_harad_female_name_8" text="Хафса" />
+    <string id="aom_harad_female_name_9" text="Зулейка" />
+    <string id="aom_harad_male_name_1" text="Азаран" />
+    <string id="aom_harad_male_name_10" text="Тарік" />
+    <string id="aom_harad_male_name_11" text="Басім" />
+    <string id="aom_harad_male_name_12" text="Карім" />
+    <string id="aom_harad_male_name_13" text="Салім" />
+    <string id="aom_harad_male_name_14" text="Раян" />
+    <string id="aom_harad_male_name_15" text="Зафар" />
+    <string id="aom_harad_male_name_16" text="Ясір" />
+    <string id="aom_harad_male_name_17" text="Хаким" />
+    <string id="aom_harad_male_name_18" text="Ібрагім" />
+    <string id="aom_harad_male_name_19" text="Файсал" />
+    <string id="aom_harad_male_name_2" text="Замір" />
+    <string id="aom_harad_male_name_20" text="Наджіб" />
+    <string id="aom_harad_male_name_21" text="Мунір" />
+    <string id="aom_harad_male_name_22" text="Ашраф" />
+    <string id="aom_harad_male_name_23" text="Закван" />
+    <string id="aom_harad_male_name_24" text="Азім" />
+    <string id="aom_harad_male_name_25" text="Сулейман" />
+    <string id="aom_harad_male_name_26" text="Хаким" />
+    <string id="aom_harad_male_name_27" text="Джибрил" />
+    <string id="aom_harad_male_name_28" text="Тахір" />
+    <string id="aom_harad_male_name_29" text="Рафік" />
+    <string id="aom_harad_male_name_3" text="Халід" />
+    <string id="aom_harad_male_name_30" text="Малік" />
+    <string id="aom_harad_male_name_31" text="Захір" />
+    <string id="aom_harad_male_name_32" text="Асім" />
+    <string id="aom_harad_male_name_33" text="Набіль" />
+    <string id="aom_harad_male_name_34" text="Омар" />
+    <string id="aom_harad_male_name_35" text="Касім" />
+    <string id="aom_harad_male_name_36" text="Халім" />
+    <string id="aom_harad_male_name_37" text="Мансур" />
+    <string id="aom_harad_male_name_38" text="Ях'я" />
+    <string id="aom_harad_male_name_39" text="Шакир" />
+    <string id="aom_harad_male_name_4" text="Рашид" />
+    <string id="aom_harad_male_name_40" text="Аділь" />
+    <string id="aom_harad_male_name_41" text="Магді" />
+    <string id="aom_harad_male_name_42" text="Фахім" />
+    <string id="aom_harad_male_name_43" text="Латіф" />
+    <string id="aom_harad_male_name_44" text="Раміз" />
+    <string id="aom_harad_male_name_45" text="Тамем" />
+    <string id="aom_harad_male_name_46" text="Язид" />
+    <string id="aom_harad_male_name_47" text="Камар" />
+    <string id="aom_harad_male_name_48" text="Хасан" />
+    <string id="aom_harad_male_name_49" text="Азім" />
+    <string id="aom_harad_male_name_5" text="Назир" />
+    <string id="aom_harad_male_name_50" text="Зубаїд" />
+    <string id="aom_harad_male_name_6" text="Джаміль" />
+    <string id="aom_harad_male_name_7" text="Хасім" />
+    <string id="aom_harad_male_name_8" text="Фарадж" />
+    <string id="aom_harad_male_name_9" text="Сахім" />
+    <string id="aom_khand_clan_name_01" text="Червоні вершники" />
+    <string id="aom_khand_clan_name_02" text="Бронзові списи" />
+    <string id="aom_khand_clan_name_03" text="Піщані вовки" />
+    <string id="aom_khand_clan_name_04" text="Багряні намети" />
+    <string id="aom_khand_clan_name_05" text="Попелясті копита" />
+    <string id="aom_khand_clan_name_06" text="Сини обпаленого степу" />
+    <string id="aom_khand_clan_name_07" text="Чорні хвости коней" />
+    <string id="aom_khand_clan_name_08" text="Мідні луки" />
+    <string id="aom_khand_clan_name_09" text="Піщані яструби" />
+    <string id="aom_khand_clan_name_10" text="Залізні вуздечки" />
+    <string id="aom_khand_female_name_1" text="Айсулу" />
+    <string id="aom_khand_female_name_10" text="Явра" />
+    <string id="aom_khand_female_name_11" text="Каміла" />
+    <string id="aom_khand_female_name_12" text="Лалех" />
+    <string id="aom_khand_female_name_13" text="Магса" />
+    <string id="aom_khand_female_name_14" text="Нергіс" />
+    <string id="aom_khand_female_name_15" text="Оюна" />
+    <string id="aom_khand_female_name_16" text="Паріса" />
+    <string id="aom_khand_female_name_17" text="Торегене" />
+    <string id="aom_khand_female_name_18" text="Роксана" />
+    <string id="aom_khand_female_name_19" text="Сагіра" />
+    <string id="aom_khand_female_name_2" text="Бану" />
+    <string id="aom_khand_female_name_20" text="Тамар" />
+    <string id="aom_khand_female_name_21" text="Ульдуз" />
+    <string id="aom_khand_female_name_22" text="Варда" />
+    <string id="aom_khand_female_name_23" text="Ясіра" />
+    <string id="aom_khand_female_name_24" text="Зульфія" />
+    <string id="aom_khand_female_name_25" text="Айбіке" />
+    <string id="aom_khand_female_name_26" text="Болормоа" />
+    <string id="aom_khand_female_name_27" text="Чагра" />
+    <string id="aom_khand_female_name_28" text="Дінара" />
+    <string id="aom_khand_female_name_29" text="Есенкул" />
+    <string id="aom_khand_female_name_3" text="Чічек" />
+    <string id="aom_khand_female_name_30" text="Фарах" />
+    <string id="aom_khand_female_name_31" text="Гульзар" />
+    <string id="aom_khand_female_name_32" text="Хулан" />
+    <string id="aom_khand_female_name_33" text="Інара" />
+    <string id="aom_khand_female_name_34" text="Ярка" />
+    <string id="aom_khand_female_name_35" text="Кесіра" />
+    <string id="aom_khand_female_name_36" text="Марджан" />
+    <string id="aom_khand_female_name_37" text="Нілуфар" />
+    <string id="aom_khand_female_name_38" text="Октя" />
+    <string id="aom_khand_female_name_39" text="Кандра" />
+    <string id="aom_khand_female_name_4" text="Ділара" />
+    <string id="aom_khand_female_name_40" text="Рагіла" />
+    <string id="aom_khand_female_name_41" text="Саназ" />
+    <string id="aom_khand_female_name_42" text="Туяна" />
+    <string id="aom_khand_female_name_43" text="Умай" />
+    <string id="aom_khand_female_name_44" text="Вашті" />
+    <string id="aom_khand_female_name_45" text="Йилдиз" />
+    <string id="aom_khand_female_name_46" text="Зейнаб" />
+    <string id="aom_khand_female_name_47" text="Ардана" />
+    <string id="aom_khand_female_name_48" text="Бурла" />
+    <string id="aom_khand_female_name_49" text="Сорая" />
+    <string id="aom_khand_female_name_5" text="Еліф" />
+    <string id="aom_khand_female_name_50" text="Теміра" />
+    <string id="aom_khand_female_name_6" text="Феруза" />
+    <string id="aom_khand_female_name_7" text="Гюльнар" />
+    <string id="aom_khand_female_name_8" text="Гадія" />
+    <string id="aom_khand_female_name_9" text="Ілсу" />
+    <string id="aom_khand_male_name_1" text="Арвак" />
+    <string id="aom_khand_male_name_10" text="Кайдар" />
+    <string id="aom_khand_male_name_11" text="Кутлу" />
+    <string id="aom_khand_male_name_12" text="Мазар" />
+    <string id="aom_khand_male_name_13" text="Арслан" />
+    <string id="aom_khand_male_name_14" text="Озган" />
+    <string id="aom_khand_male_name_15" text="Корчі" />
+    <string id="aom_khand_male_name_16" text="Расул" />
+    <string id="aom_khand_male_name_17" text="Садрак" />
+    <string id="aom_khand_male_name_18" text="Таркан" />
+    <string id="aom_khand_male_name_19" text="Толуй" />
+    <string id="aom_khand_male_name_2" text="Баган" />
+    <string id="aom_khand_male_name_20" text="Уджин" />
+    <string id="aom_khand_male_name_21" text="Вардан" />
+    <string id="aom_khand_male_name_22" text="Єсун" />
+    <string id="aom_khand_male_name_23" text="Зайдар" />
+    <string id="aom_khand_male_name_24" text="Альтан" />
+    <string id="aom_khand_male_name_25" text="Бекир" />
+    <string id="aom_khand_male_name_26" text="Чорман" />
+    <string id="aom_khand_male_name_27" text="Дарук" />
+    <string id="aom_khand_male_name_28" text="Есен" />
+    <string id="aom_khand_male_name_29" text="Газан" />
+    <string id="aom_khand_male_name_3" text="Чагир" />
+    <string id="aom_khand_male_name_30" text="Гарзан" />
+    <string id="aom_khand_male_name_31" text="Ілгиз" />
+    <string id="aom_khand_male_name_32" text="Йочар" />
+    <string id="aom_khand_male_name_33" text="Керту" />
+    <string id="aom_khand_male_name_34" text="Мерген" />
+    <string id="aom_khand_male_name_35" text="Насир" />
+    <string id="aom_khand_male_name_36" text="Октай" />
+    <string id="aom_khand_male_name_37" text="Парван" />
+    <string id="aom_khand_male_name_38" text="Кадан" />
+    <string id="aom_khand_male_name_39" text="Рустам" />
+    <string id="aom_khand_male_name_4" text="Дастан" />
+    <string id="aom_khand_male_name_40" text="Сартак" />
+    <string id="aom_khand_male_name_41" text="Таврік" />
+    <string id="aom_khand_male_name_42" text="Узбар" />
+    <string id="aom_khand_male_name_43" text="Варзан" />
+    <string id="aom_khand_male_name_44" text="Ямур" />
+    <string id="aom_khand_male_name_45" text="Закар" />
+    <string id="aom_khand_male_name_46" text="Акбар" />
+    <string id="aom_khand_male_name_47" text="Борджан" />
+    <string id="aom_khand_male_name_48" text="Дальвар" />
+    <string id="aom_khand_male_name_49" text="Ферох" />
+    <string id="aom_khand_male_name_5" text="Еркхан" />
+    <string id="aom_khand_male_name_50" text="Гурзан" />
+    <string id="aom_khand_male_name_6" text="Газур" />
+    <string id="aom_khand_male_name_7" text="Халдар" />
+    <string id="aom_khand_male_name_8" text="Ількар" />
+    <string id="aom_khand_male_name_9" text="Ямук" />
+    <string id="aom_rhun_clan_name_01" text="Залізні списи" />
+    <string id="aom_rhun_clan_name_02" text="Золоті кинджали" />
+    <string id="aom_rhun_clan_name_03" text="Червоні стяги" />
+    <string id="aom_rhun_clan_name_04" text="Полум'яні леза" />
+    <string id="aom_rhun_clan_name_05" text="Кров Руну" />
+    <string id="aom_rhun_clan_name_06" text="Багряні воїни" />
+    <string id="aom_rhun_clan_name_07" text="Чорні щити" />
+    <string id="aom_rhun_clan_name_08" text="Заклиначі бурі" />
+    <string id="aom_rhun_clan_name_09" text="Шикарні охоронці" />
+    <string id="aom_rhun_clan_name_10" text="Золота орда" />
+    <string id="aom_rhun_female_name_1" text="Разіра" />
+    <string id="aom_rhun_female_name_10" text="Таріла" />
+    <string id="aom_rhun_female_name_11" text="Варіла" />
+    <string id="aom_rhun_female_name_12" text="Дазіра" />
+    <string id="aom_rhun_female_name_13" text="Раміра" />
+    <string id="aom_rhun_female_name_14" text="Фазіра" />
+    <string id="aom_rhun_female_name_15" text="Узріла" />
+    <string id="aom_rhun_female_name_16" text="Жаліна" />
+    <string id="aom_rhun_female_name_17" text="Хуліса" />
+    <string id="aom_rhun_female_name_18" text="Бархіра" />
+    <string id="aom_rhun_female_name_19" text="Наріза" />
+    <string id="aom_rhun_female_name_2" text="Тазміна" />
+    <string id="aom_rhun_female_name_20" text="Тарніла" />
+    <string id="aom_rhun_female_name_21" text="Рашіра" />
+    <string id="aom_rhun_female_name_22" text="Мазара" />
+    <string id="aom_rhun_female_name_23" text="Варшіра" />
+    <string id="aom_rhun_female_name_24" text="Жаріна" />
+    <string id="aom_rhun_female_name_25" text="Саркіра" />
+    <string id="aom_rhun_female_name_26" text="Фарніза" />
+    <string id="aom_rhun_female_name_27" text="Горіза" />
+    <string id="aom_rhun_female_name_28" text="Назіра" />
+    <string id="aom_rhun_female_name_29" text="Харніла" />
+    <string id="aom_rhun_female_name_3" text="Вазіра" />
+    <string id="aom_rhun_female_name_30" text="Торіла" />
+    <string id="aom_rhun_female_name_31" text="Дхуріна" />
+    <string id="aom_rhun_female_name_32" text="Вашіла" />
+    <string id="aom_rhun_female_name_33" text="Наріза" />
+    <string id="aom_rhun_female_name_34" text="Фазрім" />
+    <string id="aom_rhun_female_name_35" text="Мажіра" />
+    <string id="aom_rhun_female_name_36" text="Халія" />
+    <string id="aom_rhun_female_name_37" text="Сарніза" />
+    <string id="aom_rhun_female_name_38" text="Орліна" />
+    <string id="aom_rhun_female_name_39" text="Рухана" />
+    <string id="aom_rhun_female_name_4" text="Мазріка" />
+    <string id="aom_rhun_female_name_40" text="Тарніза" />
+    <string id="aom_rhun_female_name_41" text="Жаліра" />
+    <string id="aom_rhun_female_name_42" text="Разіна" />
+    <string id="aom_rhun_female_name_43" text="Дуршіра" />
+    <string id="aom_rhun_female_name_44" text="Бархіра" />
+    <string id="aom_rhun_female_name_45" text="Тарніза" />
+    <string id="aom_rhun_female_name_46" text="Мазіна" />
+    <string id="aom_rhun_female_name_47" text="Нарілія" />
+    <string id="aom_rhun_female_name_48" text="Фарніна" />
+    <string id="aom_rhun_female_name_49" text="Жаліма" />
+    <string id="aom_rhun_female_name_5" text="Захріна" />
+    <string id="aom_rhun_female_name_50" text="Орзіна" />
+    <string id="aom_rhun_female_name_6" text="Халіра" />
+    <string id="aom_rhun_female_name_7" text="Орзіла" />
+    <string id="aom_rhun_female_name_8" text="Дурзанна" />
+    <string id="aom_rhun_female_name_9" text="Наріма" />
+    <string id="aom_rhun_male_name_1" text="Халурід" />
+    <string id="aom_rhun_male_name_10" text="Фазрік" />
+    <string id="aom_rhun_male_name_11" text="Орзун" />
+    <string id="aom_rhun_male_name_12" text="Хулгар" />
+    <string id="aom_rhun_male_name_13" text="Дургаз" />
+    <string id="aom_rhun_male_name_14" text="Марок" />
+    <string id="aom_rhun_male_name_15" text="Захгрім" />
+    <string id="aom_rhun_male_name_16" text="Нараш" />
+    <string id="aom_rhun_male_name_17" text="Тахрік" />
+    <string id="aom_rhun_male_name_18" text="Вазрік" />
+    <string id="aom_rhun_male_name_19" text="Узра́д" />
+    <string id="aom_rhun_male_name_2" text="Торгаш" />
+    <string id="aom_rhun_male_name_20" text="Жорам" />
+    <string id="aom_rhun_male_name_21" text="Рашад" />
+    <string id="aom_rhun_male_name_22" text="Бархан" />
+    <string id="aom_rhun_male_name_23" text="Саргул" />
+    <string id="aom_rhun_male_name_24" text="Турган" />
+    <string id="aom_rhun_male_name_25" text="Ворім" />
+    <string id="aom_rhun_male_name_26" text="Мазрік" />
+    <string id="aom_rhun_male_name_27" text="Хальзар" />
+    <string id="aom_rhun_male_name_28" text="Нашор" />
+    <string id="aom_rhun_male_name_29" text="Ґулаш" />
+    <string id="aom_rhun_male_name_3" text="Васкір" />
+    <string id="aom_rhun_male_name_30" text="Дургаз" />
+    <string id="aom_rhun_male_name_31" text="Жаркал" />
+    <string id="aom_rhun_male_name_32" text="Торах" />
+    <string id="aom_rhun_male_name_33" text="Фарнул" />
+    <string id="aom_rhun_male_name_34" text="Марзук" />
+    <string id="aom_rhun_male_name_35" text="Жарун" />
+    <string id="aom_rhun_male_name_36" text="Нарук" />
+    <string id="aom_rhun_male_name_37" text="Сарґан" />
+    <string id="aom_rhun_male_name_38" text="Турмік" />
+    <string id="aom_rhun_male_name_39" text="Дазрік" />
+    <string id="aom_rhun_male_name_4" text="Ргазір" />
+    <string id="aom_rhun_male_name_40" text="Харнул" />
+    <string id="aom_rhun_male_name_41" text="Вашкір" />
+    <string id="aom_rhun_male_name_42" text="Родан" />
+    <string id="aom_rhun_male_name_43" text="Тазрук" />
+    <string id="aom_rhun_male_name_44" text="Ґораш" />
+    <string id="aom_rhun_male_name_45" text="Назрін" />
+    <string id="aom_rhun_male_name_46" text="Тхаркал" />
+    <string id="aom_rhun_male_name_47" text="Мазад" />
+    <string id="aom_rhun_male_name_48" text="Орзрік" />
+    <string id="aom_rhun_male_name_49" text="Жарнак" />
+    <string id="aom_rhun_male_name_5" text="Назрук" />
+    <string id="aom_rhun_male_name_50" text="Фарзук" />
+    <string id="aom_rhun_male_name_6" text="Тхарун" />
+    <string id="aom_rhun_male_name_7" text="Даґрім" />
+    <string id="aom_rhun_male_name_8" text="Зарнаш" />
+    <string id="aom_rhun_male_name_9" text="Варлек" />
+    <string id="aom_rohan_clan_name_01" text="Гарольдинг" />
+    <string id="aom_rohan_clan_name_02" text="Еарфенінг" />
+    <string id="aom_rohan_clan_name_03" text="Альдоринґас" />
+    <string id="aom_rohan_clan_name_04" text="Гамаїнґас" />
+    <string id="aom_rohan_clan_name_05" text="Арнґримінг" />
+    <string id="aom_rohan_clan_name_06" text="Свеордбора" />
+    <string id="aom_rohan_clan_name_07" text="Вундемінг" />
+    <string id="aom_rohan_clan_name_08" text="Маровандинг" />
+    <string id="aom_rohan_clan_name_09" text="Кальмундас" />
+    <string id="aom_rohan_clan_name_10" text="Еарминдінг" />
+    <string id="aom_rohan_female_name_1" text="Еадґіфу" />
+    <string id="aom_rohan_female_name_10" text="Еовінна" />
+    <string id="aom_rohan_female_name_11" text="Леофвінна" />
+    <string id="aom_rohan_female_name_12" text="Еалгільда" />
+    <string id="aom_rohan_female_name_13" text="Теовіна" />
+    <string id="aom_rohan_female_name_14" text="Вінфріда" />
+    <string id="aom_rohan_female_name_15" text="Альдгіфу" />
+    <string id="aom_rohan_female_name_16" text="Герелінда" />
+    <string id="aom_rohan_female_name_17" text="Брінґільда" />
+    <string id="aom_rohan_female_name_18" text="Сігевінна" />
+    <string id="aom_rohan_female_name_19" text="Еадвін" />
+    <string id="aom_rohan_female_name_2" text="Теовіна" />
+    <string id="aom_rohan_female_name_20" text="Кінвін" />
+    <string id="aom_rohan_female_name_21" text="Гільдред" />
+    <string id="aom_rohan_female_name_22" text="Етельвінна" />
+    <string id="aom_rohan_female_name_23" text="Кеолвінна" />
+    <string id="aom_rohan_female_name_24" text="Фрітлінда" />
+    <string id="aom_rohan_female_name_25" text="Теодіта" />
+    <string id="aom_rohan_female_name_26" text="Етельфріда" />
+    <string id="aom_rohan_female_name_27" text="Беоргільда" />
+    <string id="aom_rohan_female_name_28" text="Еормгільда" />
+    <string id="aom_rohan_female_name_29" text="Леофгільда" />
+    <string id="aom_rohan_female_name_3" text="Ательгільда" />
+    <string id="aom_rohan_female_name_30" text="Альдвін" />
+    <string id="aom_rohan_female_name_31" text="Вінґільда" />
+    <string id="aom_rohan_female_name_32" text="Гільдвінна" />
+    <string id="aom_rohan_female_name_33" text="Еадфріда" />
+    <string id="aom_rohan_female_name_34" text="Теодін" />
+    <string id="aom_rohan_female_name_35" text="Кінфріт" />
+    <string id="aom_rohan_female_name_36" text="Ґутвінна" />
+    <string id="aom_rohan_female_name_37" text="Гільдвіна" />
+    <string id="aom_rohan_female_name_38" text="Еалфріда" />
+    <string id="aom_rohan_female_name_39" text="Сіґіта" />
+    <string id="aom_rohan_female_name_4" text="Кінетріта" />
+    <string id="aom_rohan_female_name_40" text="Вінфрітія" />
+    <string id="aom_rohan_female_name_41" text="Еадґіта" />
+    <string id="aom_rohan_female_name_42" text="Ательреда" />
+    <string id="aom_rohan_female_name_43" text="Беортвін" />
+    <string id="aom_rohan_female_name_44" text="Фрітгіфу" />
+    <string id="aom_rohan_female_name_45" text="Теодфріт" />
+    <string id="aom_rohan_female_name_46" text="Винґільда" />
+    <string id="aom_rohan_female_name_47" text="Еалфріт" />
+    <string id="aom_rohan_female_name_48" text="Кінетільд" />
+    <string id="aom_rohan_female_name_49" text="Еалвін" />
+    <string id="aom_rohan_female_name_5" text="Беортільд" />
+    <string id="aom_rohan_female_name_50" text="Еадвінна" />
+    <string id="aom_rohan_female_name_6" text="Фрітвін" />
+    <string id="aom_rohan_female_name_7" text="Винфріт" />
+    <string id="aom_rohan_female_name_8" text="Еорменгільд" />
+    <string id="aom_rohan_female_name_9" text="Гільдіт" />
+    <string id="aom_rohan_male_name_1" text="Еадред" />
+    <string id="aom_rohan_male_name_10" text="Бригтвульф" />
+    <string id="aom_rohan_male_name_11" text="Теодвін" />
+    <string id="aom_rohan_male_name_12" text="Кінерик" />
+    <string id="aom_rohan_male_name_13" text="Еорменрік" />
+    <string id="aom_rohan_male_name_14" text="Еадгельм" />
+    <string id="aom_rohan_male_name_15" text="Альдульф" />
+    <string id="aom_rohan_male_name_16" text="Фрітгар" />
+    <string id="aom_rohan_male_name_17" text="Освін" />
+    <string id="aom_rohan_male_name_18" text="Леофвін" />
+    <string id="aom_rohan_male_name_19" text="Теобальд" />
+    <string id="aom_rohan_male_name_2" text="Еомунд" />
+    <string id="aom_rohan_male_name_20" text="Винфріт" />
+    <string id="aom_rohan_male_name_21" text="Гераврд" />
+    <string id="aom_rohan_male_name_22" text="Еотайн" />
+    <string id="aom_rohan_male_name_23" text="Ґутрік" />
+    <string id="aom_rohan_male_name_24" text="Теовульф" />
+    <string id="aom_rohan_male_name_25" text="Фрамрік" />
+    <string id="aom_rohan_male_name_26" text="Еадгар" />
+    <string id="aom_rohan_male_name_27" text="Геремод" />
+    <string id="aom_rohan_male_name_28" text="Беорнгельм" />
+    <string id="aom_rohan_male_name_29" text="Сіґефред" />
+    <string id="aom_rohan_male_name_3" text="Чеорл" />
+    <string id="aom_rohan_male_name_30" text="Теоденрик" />
+    <string id="aom_rohan_male_name_31" text="Еалвульф" />
+    <string id="aom_rohan_male_name_32" text="Ґармунд" />
+    <string id="aom_rohan_male_name_33" text="Гротгар" />
+    <string id="aom_rohan_male_name_34" text="Еовальд" />
+    <string id="aom_rohan_male_name_35" text="Чеовульф" />
+    <string id="aom_rohan_male_name_36" text="Фарамунд" />
+    <string id="aom_rohan_male_name_37" text="Етельгельм" />
+    <string id="aom_rohan_male_name_38" text="Еофор" />
+    <string id="aom_rohan_male_name_39" text="Вінстан" />
+    <string id="aom_rohan_male_name_4" text="Етельрик" />
+    <string id="aom_rohan_male_name_40" text="Геревін" />
+    <string id="aom_rohan_male_name_41" text="Ґутвін" />
+    <string id="aom_rohan_male_name_42" text="Кіневін" />
+    <string id="aom_rohan_male_name_43" text="Елфрік" />
+    <string id="aom_rohan_male_name_44" text="Вульстан" />
+    <string id="aom_rohan_male_name_45" text="Беорхтвін" />
+    <string id="aom_rohan_male_name_46" text="Теомунд" />
+    <string id="aom_rohan_male_name_47" text="Чеовін" />
+    <string id="aom_rohan_male_name_48" text="Феодхельм" />
+    <string id="aom_rohan_male_name_49" text="Леофхельм" />
+    <string id="aom_rohan_male_name_5" text="Беорхтхельм" />
+    <string id="aom_rohan_male_name_50" text="Ельвін" />
+    <string id="aom_rohan_male_name_51" text="Вульфнот" />
+    <string id="aom_rohan_male_name_52" text="Фелвард" />
+    <string id="aom_rohan_male_name_53" text="Фелме" />
+    <string id="aom_rohan_male_name_54" text="Еормред" />
+    <string id="aom_rohan_male_name_55" text="Ельвін" />
+    <string id="aom_rohan_male_name_56" text="Ілфгар" />
+    <string id="aom_rohan_male_name_57" text="Альфгар" />
+    <string id="aom_rohan_male_name_58" text="Улфар" />
+    <string id="aom_rohan_male_name_59" text="Леофар" />
+    <string id="aom_rohan_male_name_6" text="Еалдульф" />
+    <string id="aom_rohan_male_name_60" text="Леофрід" />
+    <string id="aom_rohan_male_name_7" text="Вульфгар" />
+    <string id="aom_rohan_male_name_8" text="Феодрік" />
+    <string id="aom_rohan_male_name_9" text="Еалрік" />
+  </strings>
+</base>

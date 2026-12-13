@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="3JaHZA3Y" text="Великий сагайдак {._}{ITEMNAME}{.gp}"/>
+    <string id="5yVgXqQr" text="Зношен{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="85WO1MKG" text="Добротн{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="8Pd6fLoy" text="Розщеплен{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="8Tal0XIj" text="{ITEMNAME} майстерної роботи"/>
+    <string id="BA9c7gPb" text="Товст{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="bAdxUq7s" text="Якісн{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="br0N6SSH" text="Тріснут{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="bWhJwHA1" text="Вільн{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="eb4miTUB" text="Погнут{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="fdgcpipH" text="Збалансован{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="geUpgQI5" text="Кульгав{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="l7QEpVwU" text="Іржав{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="LmzHz4CG" text="Туп{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="lRf4t9Qg" text="Легендарн{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="Pbb94NdW" text="Розірван{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="PobRGG9S" text="Вм'ят{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="Q5HVyNWJ" text="Підігнан{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="TePk4BSJ" text="Побит{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="VbxJPJGe" text="Незбалансован{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="w3jn7Ahz" text="Панськ{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="WbaIorOh" text="Відрегульован{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="xeb1b5PQ" text="Вишукан{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="y3TvYqhG" text="Стар{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+    <string id="zPqPvf0o" text="Навощен{adjectiveGenderCreator(ITEMNAME)}{?IS_PLURAL_WORD_GROUP(ITEMNAME)}{.jp}{?}{.j}{\?} {._}{ITEMNAME}{.n}"/>
+  </strings>
+</base>

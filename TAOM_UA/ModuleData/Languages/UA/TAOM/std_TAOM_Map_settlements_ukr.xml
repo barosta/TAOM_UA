@@ -1,0 +1,1520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="0cZmKO76" text="Місто, відоме сьогодні як Шарас, традиційно вважають першою кальрадійською колонією на узбережжі їхнього нового континенту. За розквіту Імперії, коли столицю перенесли на північ до Паравеноса, Шарасея залишалася ключовим осередком мореплавства й торгівлі, а імперські аристократи будували літні маєтки на теплих берегах сусідньої затоки та ходили на прогулянкових човнах довкола її островів. Коли прийшли вландійці, Шарас потрапив до рук безжального Дому дей Кортайн, а його багатства фінансують їхні амбіції." />
+    <string id="1ImuW3My" text="Куяз колись був купецькою республікою, що панувала над торгівлею між західним океаном і Перасським морем, розмовляючи нині майже зниклою канніцькою мовою, спорідненою з нахасавійською. Але імперська гегемонія поволі задушила його торгівлю, і владу перебрали найманці з Нахаси. Час від часу він опинявся під імперським ярмом, та нині є коштовним володінням Бану Гульян — провідного клану асерайського султанату." />
+    <string id="4ENGzVaC" text="Оповідь про Сарпею з Оніри — одна з епічних поем східного порубіжжя. Як і багато таких творів, вона, схоже, мала виправдати завоювання Імперії. Сарпею, доньку сенатора, захопив палайський вождь і привіз до своєї тутешньої цитаделі. Коли за кілька років під її мурами з'явилися імперські війська, щоб урятувати її, вона благала їх відступити заради свого немовляти-сина, якого її грізний чоловік погрожував скинути з мурів, аби тільки не дати захопити й виховати серед народу його матері. Легіони відступили, так каже переказ, але хлопчик виріс воїном, вступив на службу Імперії й убив свого батька. Нині це осередок конярства на східних рівнинах." />
+    <string id="4UNOQQRa" text="Місто, яке хузаїти звуть Аккалат — Білою фортецею, — звів грізний падишах Гоштар під час однієї зі своїх чергових спроб підкорити Девсег. Десятиліттями священний вогонь, що палав на верхівці цитаделі, символізував його зверхність над тутешніми племенами. Та володіння падишаха, як і Імперія, нині обороняються й відступили на схід. Тепер на його місці майорять ханські прапори з кінськими хвостами." />
+    <string id="66Mzk0NZ" text="{.MI}Чагарник{.nn}" />
+    <string id="79R6gi4l" text="Галенд височіє над прибитим хвилями узбережжям Біскана. Він приймає улов відчайдушних бісканських рибалок, що виходять далеко в західний океан, а також вовну овець із зелених, укритих туманом пагорбів. Сучасна династія вландійських королів походить із кланів, що оселилися в цих краях під час вторгнення Осрика Залізнорукого." />
+    <string id="8dDNWHR4" text="{.MI}Прихисток{.n}" />
+    <string id="=Settlements.Settlement.text.town_EW1" text="Вежа Вартових — столиця Ґондору та найбільше фортечне місто, збудоване у сім концентричних рівнів на Пагорбі Вартових на східному кінці Білих Гір із горою Міндоллуїн позаду. Біле Місто містить Цитадель із Вежею Ектеліона, Двір Фонтану з Білим Деревом і слугує резиденцією Намісників Ґондору (а пізніше короля Елессара). Оточене родючими Пеленнорськими Полями, огородженими великою оборонною стіною під назвою Раммас Ехор." />
+    <string id="=Settlements.Settlement.text.town_EW2" text="Західні руїни давньої столиці на Анорієнському березі Андуїну, утримувані ґондорськими силами як передова оборонна позиція попри те, що більшість їх було залишено після Великої Чуми. Західний бік зруйнованого мосту веде до насипу, який тягнеться до Мінас-Тіріт, а слідопити підтримують гарнізон серед руїн, щоб не допустити Мордору використовувати переправу. Овіяне спогадами про колишню славу, коли воно було найбільшим містом Ґондору понад тисячу років." />
+    <string id="=Settlements.Settlement.text.town_EW3" text="Східні руїни давньої столиці Ґондору на протилежному березі Андуїну від Західного Осґіліату, тепер перетворене на прокляте поле бою між силами Ґондору та Мордору. Зруйнована східна половина великого мосту веде до обвалених будівель і затоплених вулиць, де орки ховаються серед повалених башт. Стратегічний пункт переправи, що контролює доступ до Ітілієну та дороги до Мінас-Морґулу." />
+    <string id="=Settlements.Settlement.text.town_EW4" text="Пеларґір розташований у місці злиття річки Сіріт та Великої Ріки Андуїн, в самому серці Лебенніну. Місто займає обидва береги Сіріту там, де він впадає в Андуїн, приблизно за 160 кілометрів від гирла Андуїну (Етір Андуїн), куди Велика Ріка виливається у затоку Бельфалас, і орієнтовно за 203 кілометри вниз по течії від руїн Осґіліату та підходу до Мінас-Тіріт. Таке розташування надає Пеларґіру надзвичайну стратегічну цінність. Андуїн тут протікає широким, глибоким і спокійним — ідеальним для великих кораблів та розгалужених портових об'єктів. Місто слугує вузловим пунктом між внутрішніми територіями Ґондору та морем, де товари з Мінас-Тіріт, Лоссарнаху та північних провінцій зустрічаються з вантажами прибережних регіонів і далеких портів. Найважливіше те, що Пеларґір є воротами, які контролюють доступ до серця Ґондору через Велику Ріку — будь-який флот, який рухається вгору по Андуїну з метою загрози Мінас-Тіріт, мусить пройти або обминути води Пеларґіра. Коли місто було вперше засноване у Другу Епоху, Пеларґір стояв лише за кілька миль від узбережжя затоки Бельфалас. Однак після катастрофічного падіння Нуменору, яке змінило географію світу, берегова лінія різко відступила на захід і південь, залишивши Пеларґір далеко в глибині суші біля витоку того, що стало розлогою дельтою Андуїну. Ця географічна трансформація насправді посилила безпеку міста — корсарські нападники більше не могли завдавати ударів безпосередньо з моря, а мусили пробиратися крізь небезпечні канали Етір Андуїн або підніматися далеко вгору за течією, щоб досягти міста, даючи захисникам час для підготовки та відповіді." />
+    <string id="=Settlements.Settlement.text.town_EW5" text="Бельфалас височіє як фортеця-місто на вершині мису, що виступає в західному напрямку у затоку Бельфаласу, з величним авторитетом контролюючи південне узбережжя Ґондору. Місто займає південний кінець невеликої бухти під назвою Кобас-Гевен, де річка Рінґло впадає у море. Це півострівне розташування дарує Бельфаласу природні оборонні переваги — високі скелі захищають морські підходи, а масивні стіни охороняють сухопутні сторони. Піднесена позиція міста дозволяє вартам на Морській Вежі оглядати величезні простори океану у пошуках ворожих кораблів — чи то дружніх купців, чи то корсарських розбійників. Назва вшановує трагічну любовну історію з далекого минулого. У 1981 році Третьої Епохи Амрот, останній король Лоріену, прибув до Едельонду (ельфійської гавані за п'ятдесят миль на північ), шукаючи проходу в Аман разом зі своєю коханою Німродель. Вона покинула темряву Лоріену після пробудження Бальга у Морії, і Амрот поклявся слідувати за нею на Захід. Але Німродель заблукала у Білих Горах, так ніколи й не досягнувши узбережжя. Амрот чекав на останньому кораблі з Едельонду, але коли великий осінній шторм виніс судно в море, він стрибнув за борт у відчайдушній спробі доплисти до берега і пошукати її. Він потонув у холодних водах затоки, а Німродель так ніколи й не знайшли. Пагорб, на якому стояла фортеця князів, згодом назвали Бельфалас в пам'ять про останні миті загиблого ельфійського короля — зворушливе нагадування про те, що навіть безсмертні істоти можуть піддатися горю та невблаганній силі моря. Князівство відоме кількома назвами. Офіційно володіння називається Бельфалас або інколи Дор-ен-Ерніл, відбиваючи його унікальний статус як спадкового князівства в межах королівства Ґондор. У Загальній Мові регіон іноді називають Лангстранд, хоча ця назва більш правильно належить Анфаласу на заході." />
+    <string id="=Settlements.Settlement.text.town_EW6" text="Лонд Кіріон стоїть біля гирла могутньої річки Лаґордуїн, де вона впадає у Белфалаську затоку, контролюючи центральне узбережжя Анфаласу — Довгого Пляжу, також відомого як Лангстранд у Загальній мові. Місто має унікальну відзнаку бути найдавнішим нуменорським поселенням в усьому Ґондорі, що передує навіть великим містам Пеларґіру та Мінас Анору, заснованим першою хвилею нуменорських мореплавців, які відкрили Белфалаську затоку під час Другої Епохи. Спочатку назване Кіріалонде тими давніми моряками, поселення стало першим постійним оплотом Нуменору на материковій частині Середзем'я в цьому регіоні. Протягом тисячоліть, коли квенійська мова зникла із загального вжитку і сіндарин став основною ельфійською мовою Ґондору, стара назва вийшла з пам'яті та була замінена на Лонд Кіріон. Нинішня назва вшановує Кіріона, дванадцятого Намісника Ґондору (Т.А. 2489-2567), який уклав легендарний союз з Еотеодом, що призвів до заснування Рохану — хоча чи місто було перейменовано під час його життя або посмертно на вшанування його діянь залишається непевним в історичних записах. Місто здіймається драматичними терасами від гавані, збудоване у скелястих схилах, що характеризують цю ділянку узбережжя. Стародавня нуменорська інженерія очевидна у масивних підпірних стінах і кам'яних фундаментах, які підтримують верхні рівні, свідчення майстерності будівельників, що працювали тут понад чотири тисячі років тому. Багаторівнева конструкція міста дозволяє йому максимально використовувати обороноздатність, зберігаючи при цьому доступ до важливої гавані внизу, з геніальними підйомними системами, які сполучають верхні, середні та нижні райони." />
+    <string id="=Settlements.Settlement.text.town_EW7" text="Арнах є традиційним місцем перебування та фортецею лорда Форлонга. Хоча цей огрядний володар підтримує тісніші особисті зв'язки з Імлот Мелуї через свій шлюб із леді Ванялос, місто представляє собою адміністративний і військовий центр Лоссарнаху, де стягуються податки, здійснюється правосуддя та формуються військові сили феоду. Назва поселення походить від стародавнього донуменорського королівства Арнах, яке колись контролювало ці долини, зберігаючи зв'язок із народами, що жили тут тисячоліття тому до заснування Ґондору. Ця давнина проявляється в плануванні міста — нерегулярні вулиці слідують стародавнім стежкам замість упорядкованого планування, типового для нуменорських міст, і фундаменти включають кам'яну кладку, чиє походження втрачене у часі." />
+    <string id="=Settlements.Settlement.text.town_EW8" text="Ост Арндір є головною фортецею та центром влади в Пінат Гелін — одній із тих гірських земель південного Ґондору, що славляться родючими зеленими пасовищами. Фортеця слугує столичною садибою цього важливого сільськогосподарського регіону, який функціонує як житниця королівства." />
+    <string id="=Settlements.Settlement.text.town_EW9" text="Калембель є головним містом Ламедону, яке височіє на невеликому, але помітному пагорбі над бродами річки Ціріл у північному Ґондорі. Розташування міста робить його критично важливим пунктом на стародавній дорозі, що з'єднує Ерек у долині Мортонду із великим портовим містом Пеларґір, слугуючи як охоронцем бродів через річку та брамою між гірською місцевістю і родючими низовинами південного Ґондору. Броди Ціріл нижче міста є одним з небагатьох надійних місць переправи в регіоні, а контроль над Калембелем історично означав контроль над рухом через західний Ламедон. Місто піднімається терасами по схилу пагорба, причому величний замок Ангбора — лорда Ламедону — вінчає вершину. З цієї висоти вартові можуть спостерігати за рухом на дорозі за багато миль в обох напрямках і контролювати річкові долини, де з північних Білих Гір спускаються притоки. Підвищення також забезпечує природні оборонні переваги, хоча Калембель давно був більше адміністративним центром, ніж фортецею; його сила полягає у вірності народу Ламедону, а не в неприступних мурах." />
+    <string id="Dxnj5JQE" text="Ортонгард стоїть у посушливому центрі плато Девсег, яке сухе більшість року, зате навесні дає щедрі пасовища. Заснований торговцями, що говорили даршійською, він збагатився тим, що скуповував коней, овець і худобу в довколишніх скотарських сіл та гнав її на захід — на ринки Імперії — величезними гуртами під охороною, щоб відбиватися від степових грабіжників. Та ані його мури, ані наймані війська не встояли перед приходом хана Урхуна: місто він передав клану кергітів на знак пошани до їхньої звитяги." />
+    <string id="E3rYg96K" text="Це місце відходу на спочинок." />
+    <string id="EJZLzhJk" text="Санеопа лежить на низькому перевалі, що веде з долини Невіс на північ до плеса Офтіс. Давні палайські народи цього краю, як і баттанійці, вважали озера священними місцями, а Офтіс зокрема — брамою в інший світ. Метушня Санеопи, одного з головних торговельних центрів внутрішньої Кальрадії, різко контрастує з темними й мовчазними водами внизу." />
+    <string id="F5HlQdgf" text="Тіал стоїть у західних передгір'ях гори Ілтан, на східному пограниччі стургійських земель. Цей край довго тримався осторонь міжусобної боротьби інших стургійських князівств. Його люди відомі як мандрівники, торговці, конярі та мисливці на хутро. Місцева знать часом обмінювалася княжнами зі степовими племенами на сході — щоб зміцнити перемир'я або торгову угоду — і гордо вписує до свого родоводу імена кількох великих ханів." />
+    <string id="GChIoZdd" text="Аскар контролює середню течію річки Дамар, що в'ється між уступами ескарпменту Джарджара. Цей край густо заселений уже тисячі років, але річка неспокійна й раз на кілька століть виходить з берегів, змиваючи все, що було до того. Остання столиця цього регіону починалася як імперський табір за часів їхнього найглибшого просування в Нахасу кілька століть тому, а після відходу легіонів її перебрали племена асераїв." />
+    <string id="IIMWPVhU" text="Кажуть, що внутрішнє місто Губ'яр збудоване на руїнах розкішного мисливського маєтку, який звів розпусний і жорстокий король Туран. Патріарх Асера вбив його, мстячись за поневолення своєї родини. Ця пам'ять, можливо, пояснює світогляд лютого й суворого Бану Кілд, які нині тримають замок і зневажають будь-яку легковажність. Та запах жасмину, що відчувається тут у нічних вітрах, несе в собі нотку спокуси. Саме тут герой Німр зазнав лиха: його застали в покої дівчини з Бану Кілд і лишили висіти в клітці на ринку, доки він не помер." />
+    <string id="J4bgNT0r" text="Кажуть, легендарна королева Ешора покарала джинів, що дошкуляли її народові: ув'язнила їх в одній із печер над Касірою, вирізьбивши в камені містичну восьмипроменеву зірку, аби запечатати їх усередині. Вона присудила їм носити воду з глибин землі, живлячи джерела, що б'ють із каменю й упродовж століть зрошують фінікові сади Касіри та довколишніх сіл." />
+    <string id="LWHIVshb" text="{.FI}Галявина{.nn}" />
+    <string id="NFIYqaab" text="Іякіс лежить у розколині ескарпменту Джарджара, де воду лютих, але коротких пустельних злив можна затримувати й використовувати для зрошення. Багато поколінь тому це була автономна імперська застава, відома як Яхіос, під владою клану Карасіос. П'ятдесят років тому вони зрозуміли, що панування Імперії на півдні хилиться до занепаду, й почали поріднюватися з племенами Нахаси. Сьогодні, відомі як Караз, вони посідають місця в радах султанату нарівні з будь-якою іншою родиною асераїв." />
+    <string id="Nx0qK2g6" text="Паравенос був другою великою колонією, заснованою Калрадіосом Великим, і невдовзі витіснив Харасею як столицю кальрадійців. Згодом центр ваги Імперії змістився на схід, але Паравенос зберіг першість як економічний центр Заходу. Коли вландієць Осрик Залізнорукий вторгся сюди, він зрозумів: Паравенос значно цінніший як осередок влади, ніж просто джерело здобичі, — і домовився про його здачу з місцевими сенаторами. Місто перейшло до молодшої гілки роду Осрика — клану дей Тір, — і нині відоме як Правенд." />
+    <string id="R6YJsK89" text="Джакулан лежить у тепліших південних краях Бісканського узбережжя, серед хвилястих пагорбів, відомих своїми оливковими деревами. Колись це був улюблений курорт імперської аристократії, що полювала на диких вепрів у дубових лісах. Незалежне селянство цього краю славиться своїми нетрадиційними поглядами. «Братство Лісу» — лише найновіше з низки повстань, що спалахували тут, інколи за підтримки аристократії, яка вбачає в них знаряддя проти суперницьких вландійських домів." />
+    <string id="RL2vacqv" text="Фікаон стоїть на чолі долини Сетіс — одного з головних зернових районів центральної Імперії. Колись найбільше з палайських міст, його правителі очолили союз племен проти імперського проникнення в край. Але коли перемога Імперії стала неминучою, вони пішли на мир. Люди тут, тепер цілком кальрадізовані, мають репутацію серйозних, поважних і ділових — надійних, хоч і трохи без гумору." />
+    <string id="Rr1cy5Sk" text="Набережна" />
+    <string id="Settlements.Settlement.name.castle_A1" text="Наґахеді" />
+    <string id="Settlements.Settlement.name.castle_A11" text="Дан Шатаґан" />
+    <string id="Settlements.Settlement.name.castle_A12" text="Хацала" />
+    <string id="Settlements.Settlement.name.castle_A13" text="Бадрасаґ" />
+    <string id="Settlements.Settlement.name.castle_A14" text="Кана" />
+    <string id="Settlements.Settlement.name.castle_A15" text="Ладжор" />
+    <string id="Settlements.Settlement.name.castle_A16" text="Ґатур" />
+    <string id="Settlements.Settlement.name.castle_A17" text="Сахазай" />
+    <string id="Settlements.Settlement.name.castle_A18" text="Калмахіла" />
+    <string id="Settlements.Settlement.name.castle_A19" text="Хаб Кітакс" />
+    <string id="Settlements.Settlement.name.castle_A2" text="Кес Шадоул" />
+    <string id="Settlements.Settlement.name.castle_A3" text="Кадар Караба" />
+    <string id="Settlements.Settlement.name.castle_A4" text="Яну" />
+    <string id="Settlements.Settlement.name.castle_A5" text="Пазахера" />
+    <string id="Settlements.Settlement.name.castle_A6" text="Сул Мадаш" />
+    <string id="Settlements.Settlement.name.castle_A7" text="Гармака" />
+    <string id="Settlements.Settlement.name.castle_A8" text="Сар Марсаґ" />
+    <string id="Settlements.Settlement.name.castle_A9" text="Хаб Антакс" />
+    <string id="Settlements.Settlement.name.castle_AN10" text="Емин Уїал" />
+    <string id="Settlements.Settlement.name.castle_AN11" text="Форохель" />
+    <string id="Settlements.Settlement.name.castle_AN4" text="Амон Сул" />
+    <string id="Settlements.Settlement.name.castle_AN5" text="Морозний Пост" />
+    <string id="Settlements.Settlement.name.castle_AN6" text="Брандівинський Міст" />
+    <string id="Settlements.Settlement.name.castle_AN8" text="Емин Берайд" />
+    <string id="Settlements.Settlement.name.castle_AN9" text="Барад Форн" />
+    <string id="Settlements.Settlement.name.castle_AND1" text="Терновий Замок" />
+    <string id="Settlements.Settlement.name.castle_AND2" text="Пост Емін-Дуїр" />
+    <string id="Settlements.Settlement.name.castle_AND3" text="Лісова Брама" />
+    <string id="Settlements.Settlement.name.castle_AND4" text="Зал Залізного Лісу" />
+    <string id="Settlements.Settlement.name.castle_AV1" text="Карок" />
+    <string id="Settlements.Settlement.name.castle_AV2" text="Пост Високого Перевалу" />
+    <string id="Settlements.Settlement.name.castle_AV3" text="Укріплення Гледдену" />
+    <string id="Settlements.Settlement.name.castle_AV4" text="Східний Берег" />
+    <string id="Settlements.Settlement.name.castle_CA1" text="Тирн Ґортад" />
+    <string id="Settlements.Settlement.name.castle_CA2" text="Брід Сарну" />
+    <string id="Settlements.Settlement.name.castle_DG1" text="Амон Анґедет" />
+    <string id="Settlements.Settlement.name.castle_DG2" text="Мауфулуґ" />
+    <string id="Settlements.Settlement.name.castle_DG3" text="Бурзкала" />
+    <string id="Settlements.Settlement.name.castle_DG4" text="Данненґлор" />
+    <string id="Settlements.Settlement.name.castle_DG5" text="Ашурз" />
+    <string id="Settlements.Settlement.name.castle_DO1" text="Виноградний Пост" />
+    <string id="Settlements.Settlement.name.castle_DO2" text="Північна Брама-Фортеця" />
+    <string id="Settlements.Settlement.name.castle_DO3" text="Твердиня Східної Марки" />
+    <string id="Settlements.Settlement.name.castle_DO4" text="Соняна Стіна" />
+    <string id="Settlements.Settlement.name.castle_E1" text="Залізна Щілина" />
+    <string id="Settlements.Settlement.name.castle_E2" text="Флоґаліт" />
+    <string id="Settlements.Settlement.name.castle_E3" text="Анатрад" />
+    <string id="Settlements.Settlement.name.castle_E4" text="Бузра-салан" />
+    <string id="Settlements.Settlement.name.castle_E5" text="Месем-ґарак" />
+    <string id="Settlements.Settlement.name.castle_E6" text="Ґриммклуд" />
+    <string id="Settlements.Settlement.name.castle_E7" text="Зул-мазал" />
+    <string id="Settlements.Settlement.name.castle_E8" text="Фростхель" />
+    <string id="Settlements.Settlement.name.castle_E9" text="Берґфаст" />
+    <string id="Settlements.Settlement.name.castle_EL1" text="Залізний Виступ" />
+    <string id="Settlements.Settlement.name.castle_EL2" text="Укріплення Долмед" />
+    <string id="Settlements.Settlement.name.castle_EL3" text="Молотна Глибина" />
+    <string id="Settlements.Settlement.name.castle_EL4" text="Кам'яний Пост" />
+    <string id="Settlements.Settlement.name.castle_EL5" text="Двері Ґварадів" />
+    <string id="Settlements.Settlement.name.castle_EN3" text="Тур Морва" />
+    <string id="Settlements.Settlement.name.castle_EN4" text="Лганух" />
+    <string id="Settlements.Settlement.name.castle_EN5" text="Метедрас" />
+    <string id="Settlements.Settlement.name.castle_EN6" text="Барнавон" />
+    <string id="Settlements.Settlement.name.castle_EN7" text="Трор'с Коомб" />
+    <string id="Settlements.Settlement.name.castle_EN8" text="Дуводаїад" />
+    <string id="Settlements.Settlement.name.castle_ES1" text="Моронон" />
+    <string id="Settlements.Settlement.name.castle_ES2" text="Карах Анґрен" />
+    <string id="Settlements.Settlement.name.castle_ES3" text="Кіріт Унґол" />
+    <string id="Settlements.Settlement.name.castle_ES4" text="Морнаур" />
+    <string id="Settlements.Settlement.name.castle_ES5" text="Барад Нурн" />
+    <string id="Settlements.Settlement.name.castle_ES6" text="Кіріт Нарґіл" />
+    <string id="Settlements.Settlement.name.castle_ES7" text="Барад Ват" />
+    <string id="Settlements.Settlement.name.castle_ES8" text="Луґлураґ" />
+    <string id="Settlements.Settlement.name.castle_EW1" text="Причали Гаронду" />
+    <string id="Settlements.Settlement.name.castle_EW10" text="Метраст" />
+    <string id="Settlements.Settlement.name.castle_EW11" text="Барад Гарн" />
+    <string id="Settlements.Settlement.name.castle_EW12" text="Лінгір" />
+    <string id="Settlements.Settlement.name.castle_EW13" text="Мерегарн" />
+    <string id="Settlements.Settlement.name.castle_EW14" text="Тумладен" />
+    <string id="Settlements.Settlement.name.castle_EW15" text="Амоност" />
+    <string id="Settlements.Settlement.name.castle_EW16" text="Еретір" />
+    <string id="Settlements.Settlement.name.castle_EW2" text="Ґлангір" />
+    <string id="Settlements.Settlement.name.castle_EW3" text="Еделлонд" />
+    <string id="Settlements.Settlement.name.castle_EW4" text="Кайр Андрос" />
+    <string id="Settlements.Settlement.name.castle_EW5" text="Мін-Ріммон" />
+    <string id="Settlements.Settlement.name.castle_EW6" text="Морлад" />
+    <string id="Settlements.Settlement.name.castle_EW7" text="Бар-ен-Сіріл" />
+    <string id="Settlements.Settlement.name.castle_EW8" text="Гьярпенде" />
+    <string id="Settlements.Settlement.name.castle_EW9" text="Карас Толфалас" />
+    <string id="Settlements.Settlement.name.castle_FH1" text="Архадазар" />
+    <string id="Settlements.Settlement.name.castle_FH2" text="Еракундо" />
+    <string id="Settlements.Settlement.name.castle_FH3" text="Ґебаракор" />
+    <string id="Settlements.Settlement.name.castle_FH4" text="Шалагін" />
+    <string id="Settlements.Settlement.name.castle_FH5" text="Кот Рау" />
+    <string id="Settlements.Settlement.name.castle_FH6" text="Онабога" />
+    <string id="Settlements.Settlement.name.castle_FH7" text="Тарідім" />
+    <string id="Settlements.Settlement.name.castle_FH8" text="Урутуш" />
+    <string id="Settlements.Settlement.name.castle_FH9" text="Захур" />
+    <string id="Settlements.Settlement.name.castle_G1" text="Баґбурз" />
+    <string id="Settlements.Settlement.name.castle_G2" text="Дуґларшун" />
+    <string id="Settlements.Settlement.name.castle_G3" text="Мазоґлод" />
+    <string id="Settlements.Settlement.name.castle_G4" text="Фрамсбург" />
+    <string id="Settlements.Settlement.name.castle_G5" text="Шурдмул" />
+    <string id="Settlements.Settlement.name.castle_G6" text="Літур" />
+    <string id="Settlements.Settlement.name.castle_GBC1" text="Кратол" />
+    <string id="Settlements.Settlement.name.castle_GBC2" text="Ґорґрім" />
+    <string id="Settlements.Settlement.name.castle_GBC3" text="Скарнак" />
+    <string id="Settlements.Settlement.name.castle_GBC4" text="Болґкраґ" />
+    <string id="Settlements.Settlement.name.castle_I1" text="Нан Анґраност" />
+    <string id="Settlements.Settlement.name.castle_I2" text="Фортбронде" />
+    <string id="Settlements.Settlement.name.castle_K1" text="Сірансіра" />
+    <string id="Settlements.Settlement.name.castle_K2" text="Варнах" />
+    <string id="Settlements.Settlement.name.castle_K3" text="Оватікор" />
+    <string id="Settlements.Settlement.name.castle_K4" text="Крук Ажанна" />
+    <string id="Settlements.Settlement.name.castle_K5" text="Даґматар" />
+    <string id="Settlements.Settlement.name.castle_K6" text="Хондур" />
+    <string id="Settlements.Settlement.name.castle_K7" text="Клаґул" />
+    <string id="Settlements.Settlement.name.castle_L1" text="Керін Амрот" />
+    <string id="Settlements.Settlement.name.castle_L2" text="Талас Дуїрен" />
+    <string id="Settlements.Settlement.name.castle_L3" text="Тол Калан" />
+    <string id="Settlements.Settlement.name.castle_LN1" text="Ост Фалас" />
+    <string id="Settlements.Settlement.name.castle_LN2" text="Барад Луїн" />
+    <string id="Settlements.Settlement.name.castle_LN3" text="Тіріт Аеар" />
+    <string id="Settlements.Settlement.name.castle_M1" text="Ґлад Тав" />
+    <string id="Settlements.Settlement.name.castle_M2" text="Ґвіґар" />
+    <string id="Settlements.Settlement.name.castle_M3" text="Торех Емель" />
+    <string id="Settlements.Settlement.name.castle_M4" text="Ласґалор" />
+    <string id="Settlements.Settlement.name.castle_M5" text="Імнаґат" />
+    <string id="Settlements.Settlement.name.castle_MM1" text="Карадрас" />
+    <string id="Settlements.Settlement.name.castle_MM2" text="Келебділ" />
+    <string id="Settlements.Settlement.name.castle_MM3" text="Фануїдхол" />
+    <string id="Settlements.Settlement.name.castle_MM4" text="Червонорізька Брама" />
+    <string id="Settlements.Settlement.name.castle_MM5" text="Метедрас" />
+    <string id="Settlements.Settlement.name.castle_MM6" text="Брама Голліну" />
+    <string id="Settlements.Settlement.name.castle_MM7" text="Сіраннон" />
+    <string id="Settlements.Settlement.name.castle_R2" text="Гітаеґріст" />
+    <string id="Settlements.Settlement.name.castle_R3" text="Нан Торнает" />
+    <string id="Settlements.Settlement.name.castle_R4" text="Барахарн" />
+    <string id="Settlements.Settlement.name.castle_R5" text="Феннас Друнін" />
+    <string id="Settlements.Settlement.name.castle_RH1" text="Еґладіл" />
+    <string id="Settlements.Settlement.name.castle_RH2" text="Укріплення Еттендейлу" />
+    <string id="Settlements.Settlement.name.castle_RH3" text="Холодні Пагорби" />
+    <string id="Settlements.Settlement.name.castle_RU1" text="Мардун" />
+    <string id="Settlements.Settlement.name.castle_RU10" text="Нірах" />
+    <string id="Settlements.Settlement.name.castle_RU11" text="Улбарат" />
+    <string id="Settlements.Settlement.name.castle_RU12" text="Хея" />
+    <string id="Settlements.Settlement.name.castle_RU2" text="Тарлат Арлан" />
+    <string id="Settlements.Settlement.name.castle_RU3" text="Хусар" />
+    <string id="Settlements.Settlement.name.castle_RU4" text="Самарнул" />
+    <string id="Settlements.Settlement.name.castle_RU5" text="Улатар" />
+    <string id="Settlements.Settlement.name.castle_RU6" text="Руартар" />
+    <string id="Settlements.Settlement.name.castle_RU7" text="Торкайн" />
+    <string id="Settlements.Settlement.name.castle_RU8" text="Карашун" />
+    <string id="Settlements.Settlement.name.castle_RU9" text="Карндур" />
+    <string id="Settlements.Settlement.name.castle_S1" text="Вестофт" />
+    <string id="Settlements.Settlement.name.castle_S2" text="Ґартнос" />
+    <string id="Settlements.Settlement.name.castle_S3" text="Бріджторп" />
+    <string id="Settlements.Settlement.name.castle_S4" text="Там Аелдір" />
+    <string id="Settlements.Settlement.name.castle_S5" text="Торндал" />
+    <string id="Settlements.Settlement.name.castle_S6" text="Тайґбарн" />
+    <string id="Settlements.Settlement.name.castle_S7" text="Йолдбрин" />
+    <string id="Settlements.Settlement.name.castle_SRH1" text="Пост Візників" />
+    <string id="Settlements.Settlement.name.castle_SRH2" text="Конячий Луг" />
+    <string id="Settlements.Settlement.name.castle_SRH3" text="Північна Марка" />
+    <string id="Settlements.Settlement.name.castle_SRH4" text="Західна Марка" />
+    <string id="Settlements.Settlement.name.castle_U1" text="Бедж Маґа" />
+    <string id="Settlements.Settlement.name.castle_U2" text="Азруфар" />
+    <string id="Settlements.Settlement.name.castle_U3" text="Белузір" />
+    <string id="Settlements.Settlement.name.castle_U4" text="Зімратор" />
+    <string id="Settlements.Settlement.name.castle_U5" text="Замарзір" />
+    <string id="Settlements.Settlement.name.castle_U6" text="Гатаб" />
+    <string id="Settlements.Settlement.name.castle_U7" text="Хутра" />
+    <string id="Settlements.Settlement.name.castle_U8" text="Рахакс" />
+    <string id="Settlements.Settlement.name.castle_V1" text="Мартон" />
+    <string id="Settlements.Settlement.name.castle_V2" text="Клівінг" />
+    <string id="Settlements.Settlement.name.castle_V3" text="Болотна Марка" />
+    <string id="Settlements.Settlement.name.castle_V4" text="Старкмур" />
+    <string id="Settlements.Settlement.name.castle_V5" text="Гілтболт" />
+    <string id="Settlements.Settlement.name.castle_V6" text="Замок Калеус" />
+    <string id="Settlements.Settlement.name.castle_V7" text="Ґрамбург" />
+    <string id="Settlements.Settlement.name.castle_orthanc_gate" text="Брама Ортеанку" />
+    <string id="Settlements.Settlement.name.castle_village_A11_1" text="Шатаґ-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_A11_2" text="Шатаґ-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_A12_1" text="Хац-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_A12_2" text="Хац-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_A13_1" text="Бодрас-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_A13_2" text="Бодрас-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_A14_1" text="Кона-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_A14_2" text="Кона-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_A15_1" text="Ладжор-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_A15_2" text="Ладжор-Арґун" />
+    <string id="Settlements.Settlement.name.castle_village_A16_1" text="Ґатор-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_A16_2" text="Ґатор-Сер" />
+    <string id="Settlements.Settlement.name.castle_village_A17_1" text="Сохаз-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_A17_2" text="Сохаз-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_A18_1" text="Калмох-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_A18_2" text="Калмох-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_A19_1" text="Кітокс-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_A19_2" text="Кітокс-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_A1_1" text="Тубіліс" />
+    <string id="Settlements.Settlement.name.castle_village_A1_2" text="Фанаб" />
+    <string id="Settlements.Settlement.name.castle_village_A2_1" text="Сагель" />
+    <string id="Settlements.Settlement.name.castle_village_A2_2" text="Асмайт" />
+    <string id="Settlements.Settlement.name.castle_village_A3_1" text="Айн Балік" />
+    <string id="Settlements.Settlement.name.castle_village_A3_2" text="Дейр Гава" />
+    <string id="Settlements.Settlement.name.castle_village_A4_1" text="Медені" />
+    <string id="Settlements.Settlement.name.castle_village_A4_2" text="Кіднар" />
+    <string id="Settlements.Settlement.name.castle_village_A5_1" text="Джамає" />
+    <string id="Settlements.Settlement.name.castle_village_A5_2" text="Гунаб" />
+    <string id="Settlements.Settlement.name.castle_village_A6_1" text="Шібал Зумр" />
+    <string id="Settlements.Settlement.name.castle_village_A6_2" text="Ламеса" />
+    <string id="Settlements.Settlement.name.castle_village_A7_1" text="Укба" />
+    <string id="Settlements.Settlement.name.castle_village_A7_2" text="Бунказ" />
+    <string id="Settlements.Settlement.name.castle_village_A8_1" text="Тамну" />
+    <string id="Settlements.Settlement.name.castle_village_A8_2" text="Кука" />
+    <string id="Settlements.Settlement.name.castle_village_A9_1" text="Барігал" />
+    <string id="Settlements.Settlement.name.castle_village_A9_2" text="Вадар" />
+    <string id="Settlements.Settlement.name.castle_village_AN10_1" text="Уїал Фолд" />
+    <string id="Settlements.Settlement.name.castle_village_AN11_1" text="Пляж Лоссотів" />
+    <string id="Settlements.Settlement.name.castle_village_AN11_2" text="Край Льоду" />
+    <string id="Settlements.Settlement.name.castle_village_AN4_1" text="Середзем'я" />
+    <string id="Settlements.Settlement.name.castle_village_AN5_1" text="Брід Мігейтелу" />
+    <string id="Settlements.Settlement.name.castle_village_AN5_2" text="Равнина Рау" />
+    <string id="Settlements.Settlement.name.castle_village_AN6_1" text="Кам'яні Луки" />
+    <string id="Settlements.Settlement.name.castle_village_AN6_2" text="Лука Барандуїну" />
+    <string id="Settlements.Settlement.name.castle_village_AN6_3" text="Мостові Поля" />
+    <string id="Settlements.Settlement.name.castle_village_AN8_1" text="Підвежі" />
+    <string id="Settlements.Settlement.name.castle_village_AN8_2" text="Долина Бераїд" />
+    <string id="Settlements.Settlement.name.castle_village_AN9_1" text="Північна Брама" />
+    <string id="Settlements.Settlement.name.castle_village_AND1_1" text="Терновий Потік" />
+    <string id="Settlements.Settlement.name.castle_village_AND1_2" text="Колючий Куток" />
+    <string id="Settlements.Settlement.name.castle_village_AND1_3" text="Гладка Галявина" />
+    <string id="Settlements.Settlement.name.castle_village_AND2_1" text="Похмура Долина" />
+    <string id="Settlements.Settlement.name.castle_village_AND2_2" text="Сіроскелі" />
+    <string id="Settlements.Settlement.name.castle_village_AND3_1" text="Млинова Брама" />
+    <string id="Settlements.Settlement.name.castle_village_AND3_2" text="Валунський Ліс" />
+    <string id="Settlements.Settlement.name.castle_village_AND4_1" text="Залізний Корінь" />
+    <string id="Settlements.Settlement.name.castle_village_AND4_2" text="Попільна Долина" />
+    <string id="Settlements.Settlement.name.castle_village_AND4_3" text="Палацовий Куток" />
+    <string id="Settlements.Settlement.name.castle_village_AV1_1" text="Каррокфоот" />
+    <string id="Settlements.Settlement.name.castle_village_AV1_2" text="Кам'яна Вода" />
+    <string id="Settlements.Settlement.name.castle_village_AV1_3" text="Досягнення Орлів" />
+    <string id="Settlements.Settlement.name.castle_village_AV2_1" text="Перевальний Куток" />
+    <string id="Settlements.Settlement.name.castle_village_AV2_2" text="Соснова Варта" />
+    <string id="Settlements.Settlement.name.castle_village_AV3_1" text="Озеро Гледден" />
+    <string id="Settlements.Settlement.name.castle_village_AV3_2" text="Іршольм" />
+    <string id="Settlements.Settlement.name.castle_village_AV4_1" text="Східна Луга" />
+    <string id="Settlements.Settlement.name.castle_village_AV4_2" text="Банксіде" />
+    <string id="Settlements.Settlement.name.castle_village_CA1_1" text="Пагорб Даунс" />
+    <string id="Settlements.Settlement.name.castle_village_CA1_2" text="Андрат" />
+    <string id="Settlements.Settlement.name.castle_village_CA1_3" text="Старі Схили Лісу" />
+    <string id="Settlements.Settlement.name.castle_village_CA2_1" text="Лука Сарн" />
+    <string id="Settlements.Settlement.name.castle_village_CA2_2" text="Ґірдлей" />
+    <string id="Settlements.Settlement.name.castle_village_CA2_3" text="Кам'яний Ліс" />
+    <string id="Settlements.Settlement.name.castle_village_CA2_4" text="Бранди Реах" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_1" text="Ґашнак" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_2" text="Крімпдур" />
+    <string id="Settlements.Settlement.name.castle_village_DG1_3" text="Нарґул" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_1" text="Маузбурз" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_2" text="Маудаш" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_3" text="Маукріш" />
+    <string id="Settlements.Settlement.name.castle_village_DG2_4" text="Маулуґ" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_1" text="Бурзнар" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_2" text="Бурзтрак" />
+    <string id="Settlements.Settlement.name.castle_village_DG3_3" text="Бурзґош" />
+    <string id="Settlements.Settlement.name.castle_village_DG4_1" text="Скарнмузґ" />
+    <string id="Settlements.Settlement.name.castle_village_DG4_2" text="Тракгріш" />
+    <string id="Settlements.Settlement.name.castle_village_DG5_1" text="Ашарнак" />
+    <string id="Settlements.Settlement.name.castle_village_DG5_2" text="Ашкрімп" />
+    <string id="Settlements.Settlement.name.castle_village_DO1_1" text="Схил Виноградної Варти" />
+    <string id="Settlements.Settlement.name.castle_village_DO1_2" text="Гравієвий Брід" />
+    <string id="Settlements.Settlement.name.castle_village_DO1_3" text="Оаккаск" />
+    <string id="Settlements.Settlement.name.castle_village_DO2_1" text="Північний Прес" />
+    <string id="Settlements.Settlement.name.castle_village_DO2_2" text="Руннінґреах" />
+    <string id="Settlements.Settlement.name.castle_village_DO2_3" text="Ґраперов" />
+    <string id="Settlements.Settlement.name.castle_village_DO3_1" text="Східний Виноградник" />
+    <string id="Settlements.Settlement.name.castle_village_DO3_2" text="Маршова Комора" />
+    <string id="Settlements.Settlement.name.castle_village_DO4_1" text="Тераса Сонячної Стіни" />
+    <string id="Settlements.Settlement.name.castle_village_DO4_2" text="Ґуллгите" />
+    <string id="Settlements.Settlement.name.castle_village_DO4_3" text="Виноградні Поля" />
+    <string id="Settlements.Settlement.name.castle_village_E1_1" text="Молотний Стоянець" />
+    <string id="Settlements.Settlement.name.castle_village_E1_2" text="Клейгольд" />
+    <string id="Settlements.Settlement.name.castle_village_E1_3" text="Соляна Садиба" />
+    <string id="Settlements.Settlement.name.castle_village_E2_1" text="Скоґфолд" />
+    <string id="Settlements.Settlement.name.castle_village_E2_2" text="Вепр'ячий Дім" />
+    <string id="Settlements.Settlement.name.castle_village_E3_1" text="Беорґснар" />
+    <string id="Settlements.Settlement.name.castle_village_E3_2" text="Корнгольд" />
+    <string id="Settlements.Settlement.name.castle_village_E4_1" text="Бізар-мунд" />
+    <string id="Settlements.Settlement.name.castle_village_E4_2" text="Ан-барук" />
+    <string id="Settlements.Settlement.name.castle_village_E4_3" text="Зарам-ґун" />
+    <string id="Settlements.Settlement.name.castle_village_E5_1" text="Кібілул" />
+    <string id="Settlements.Settlement.name.castle_village_E5_2" text="Мазалбунд" />
+    <string id="Settlements.Settlement.name.castle_village_E5_3" text="Хеледнар" />
+    <string id="Settlements.Settlement.name.castle_village_E6_1" text="Ґриммстад" />
+    <string id="Settlements.Settlement.name.castle_village_E6_2" text="Ґрітгалла" />
+    <string id="Settlements.Settlement.name.castle_village_E7_1" text="Зул-ґатол" />
+    <string id="Settlements.Settlement.name.castle_village_E7_2" text="Зул-зіґіл" />
+    <string id="Settlements.Settlement.name.castle_village_E7_3" text="Зул-бунд" />
+    <string id="Settlements.Settlement.name.castle_village_E8_1" text="Фрьосткорн" />
+    <string id="Settlements.Settlement.name.castle_village_E8_2" text="Шоломна Садиба" />
+    <string id="Settlements.Settlement.name.castle_village_E9_1" text="Вангольд" />
+    <string id="Settlements.Settlement.name.castle_village_E9_2" text="Ґроннар" />
+    <string id="Settlements.Settlement.name.castle_village_E9_3" text="Саеварн" />
+    <string id="Settlements.Settlement.name.castle_village_EL1_1" text="Кам'яний Пагорб" />
+    <string id="Settlements.Settlement.name.castle_village_EL1_2" text="Козлова Гора" />
+    <string id="Settlements.Settlement.name.castle_village_EL1_3" text="Кам'яна Облямівка" />
+    <string id="Settlements.Settlement.name.castle_village_EL2_1" text="Долмедська Хатина" />
+    <string id="Settlements.Settlement.name.castle_village_EL2_2" text="Срібний Потік" />
+    <string id="Settlements.Settlement.name.castle_village_EL3_1" text="Кузня" />
+    <string id="Settlements.Settlement.name.castle_village_EL3_2" text="Похмурий Луг" />
+    <string id="Settlements.Settlement.name.castle_village_EL4_1" text="Південна Долина" />
+    <string id="Settlements.Settlement.name.castle_village_EL4_2" text="Сіра Пасіка" />
+    <string id="Settlements.Settlement.name.castle_village_EL4_3" text="Флінт-Болото" />
+    <string id="Settlements.Settlement.name.castle_village_EL5_1" text="Дваргова Твердиня" />
+    <string id="Settlements.Settlement.name.castle_village_EL5_2" text="Тепла Дорога" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_1" text="Бринбуарт" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_2" text="Маесвен" />
+    <string id="Settlements.Settlement.name.castle_village_EN3_3" text="Каер Дунвир" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_1" text="Бринмавр" />
+    <string id="Settlements.Settlement.name.castle_village_EN4_2" text="Ваунфавр" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_1" text="Нантґлас" />
+    <string id="Settlements.Settlement.name.castle_village_EN5_2" text="Бринкох" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_1" text="Нантален" />
+    <string id="Settlements.Settlement.name.castle_village_EN6_2" text="Бринкелин" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_1" text="Бринду" />
+    <string id="Settlements.Settlement.name.castle_village_EN7_2" text="Коедмавр" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_1" text="Маесґвин" />
+    <string id="Settlements.Settlement.name.castle_village_EN8_2" text="Ґлингаеарн" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_1" text="Дуртрак" />
+    <string id="Settlements.Settlement.name.castle_village_ES1_2" text="Нурнгай" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_1" text="Ґортум" />
+    <string id="Settlements.Settlement.name.castle_village_ES2_2" text="Анґ-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_1" text="Бурзум" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_2" text="Дур-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_ES3_3" text="Лгуґсен" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_1" text="Луґнен" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_2" text="Нурн-мад" />
+    <string id="Settlements.Settlement.name.castle_village_ES4_3" text="Ґул-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_1" text="Бурз-ґлоб" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_2" text="Ґул-салт" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_3" text="Наурґай" />
+    <string id="Settlements.Settlement.name.castle_village_ES5_4" text="Нурн-калан" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_1" text="Крімп-бурз" />
+    <string id="Settlements.Settlement.name.castle_village_ES6_2" text="Наерґур" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_1" text="Таур-бурз" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_2" text="Ґул-нурн" />
+    <string id="Settlements.Settlement.name.castle_village_ES7_3" text="Ват-бурз" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_1" text="Сереґ-нурн" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_2" text="Наер-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_3" text="Луґ-салт" />
+    <string id="Settlements.Settlement.name.castle_village_ES8_4" text="Луґтрак" />
+    <string id="Settlements.Settlement.name.castle_village_EW10_1" text="Андуїнмір" />
+    <string id="Settlements.Settlement.name.castle_village_EW10_2" text="Келебнір" />
+    <string id="Settlements.Settlement.name.castle_village_EW11_1" text="Лін-Гарн" />
+    <string id="Settlements.Settlement.name.castle_village_EW11_2" text="Ідрен-Гарн" />
+    <string id="Settlements.Settlement.name.castle_village_EW12_1" text="Лінност" />
+    <string id="Settlements.Settlement.name.castle_village_EW12_2" text="Аеарнір" />
+    <string id="Settlements.Settlement.name.castle_village_EW13_1" text="Таваргірн" />
+    <string id="Settlements.Settlement.name.castle_village_EW13_2" text="Беор-Гарн" />
+    <string id="Settlements.Settlement.name.castle_village_EW14_1" text="Тумлонн" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_1" text="Амонбайн" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_2" text="Рох-Амон" />
+    <string id="Settlements.Settlement.name.castle_village_EW15_3" text="Анґост" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_1" text="Ейтелтір" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_2" text="Келеберейн" />
+    <string id="Settlements.Settlement.name.castle_village_EW16_3" text="Еренґват" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_1" text="Нан Гарлонд" />
+    <string id="Settlements.Settlement.name.castle_village_EW1_2" text="Бар Гарлонд" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_1" text="Верхній Рінґло" />
+    <string id="Settlements.Settlement.name.castle_village_EW2_2" text="Селище в Долині" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_1" text="Селище Мортонду" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_2" text="Гавань Кобаса" />
+    <string id="Settlements.Settlement.name.castle_village_EW3_3" text="Прибережна Хатина Чорного Коріння" />
+    <string id="Settlements.Settlement.name.castle_village_EW4_1" text="Східний Берег" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_1" text="Ост Ріммон" />
+    <string id="Settlements.Settlement.name.castle_village_EW5_2" text="Селище Маяка" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_1" text="Алаґрант" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_2" text="Сардол" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_3" text="Тінґобель" />
+    <string id="Settlements.Settlement.name.castle_village_EW6_4" text="Доронлад" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_1" text="Верхній Селґален" />
+    <string id="Settlements.Settlement.name.castle_village_EW7_4" text="Амон Ґелін" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_1" text="Іант Іаур" />
+    <string id="Settlements.Settlement.name.castle_village_EW8_2" text="Сант-і-Дірнен" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_1" text="Фаслонд" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_2" text="Амрунбар" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_3" text="Анґород" />
+    <string id="Settlements.Settlement.name.castle_village_EW9_4" text="Еринбар" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_1" text="Архад-Хот" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_2" text="Архад-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_FH1_3" text="Дізар-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_1" text="Ерак-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_2" text="Ерак-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_FH2_3" text="Конд-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_1" text="Бара-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_2" text="Бара-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_FH3_3" text="Бара-Пош" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_1" text="Шола-Крім" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_2" text="Шола-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_FH4_3" text="Шола-Арґун" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_1" text="Кот-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_2" text="Рау-Кріш" />
+    <string id="Settlements.Settlement.name.castle_village_FH5_3" text="Рау-Ґлоб" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_1" text="Онаб-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_2" text="Онаб-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_FH6_3" text="Онаб-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_1" text="Тарід-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_2" text="Тарід-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_FH7_3" text="Тарід-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_1" text="Урут-Крім" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_2" text="Урут-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_FH8_3" text="Урут-Арґун" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_1" text="Зах-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_2" text="Закх-Кріш" />
+    <string id="Settlements.Settlement.name.castle_village_FH9_3" text="Зах-Ґлоб" />
+    <string id="Settlements.Settlement.name.castle_village_G1_1" text="Баґмош" />
+    <string id="Settlements.Settlement.name.castle_village_G1_2" text="Скарн-урук" />
+    <string id="Settlements.Settlement.name.castle_village_G2_1" text="Дуґлар-танґ" />
+    <string id="Settlements.Settlement.name.castle_village_G2_2" text="Дуґлар-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_G2_3" text="Крімп-Дуґ" />
+    <string id="Settlements.Settlement.name.castle_village_G3_1" text="Мазуґ-зар" />
+    <string id="Settlements.Settlement.name.castle_village_G3_2" text="Мазуґ-мір" />
+    <string id="Settlements.Settlement.name.castle_village_G3_4" text="Мазуґ-баш" />
+    <string id="Settlements.Settlement.name.castle_village_G4_1" text="Фрам-бурз" />
+    <string id="Settlements.Settlement.name.castle_village_G4_2" text="Фрам-бош" />
+    <string id="Settlements.Settlement.name.castle_village_G5_1" text="Шорд-кріш" />
+    <string id="Settlements.Settlement.name.castle_village_G5_2" text="Шорд-ґлоб" />
+    <string id="Settlements.Settlement.name.castle_village_G5_3" text="Шорд-салт" />
+    <string id="Settlements.Settlement.name.castle_village_G5_4" text="Шорд-трак" />
+    <string id="Settlements.Settlement.name.castle_village_G6_1" text="Літ-бош" />
+    <string id="Settlements.Settlement.name.castle_village_G6_2" text="Літ-мауз" />
+    <string id="Settlements.Settlement.name.castle_village_G6_3" text="Літ-мір" />
+    <string id="Settlements.Settlement.name.castle_village_GBC1_1" text="Ґрішмор" />
+    <string id="Settlements.Settlement.name.castle_village_GBC1_2" text="Наздуш" />
+    <string id="Settlements.Settlement.name.castle_village_GBC2_1" text="Мокра" />
+    <string id="Settlements.Settlement.name.castle_village_GBC2_2" text="Ворбаґ" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_1" text="Луґбол" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_2" text="Снаґрі" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_3" text="Дурґол" />
+    <string id="Settlements.Settlement.name.castle_village_GBC3_4" text="Мазґар" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_1" text="Уфтак" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_2" text="Радбуґ" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_3" text="Ґорбаґ" />
+    <string id="Settlements.Settlement.name.castle_village_GBC4_4" text="Лаґдуф" />
+    <string id="Settlements.Settlement.name.castle_village_I1_1" text="Нан Мефед" />
+    <string id="Settlements.Settlement.name.castle_village_I1_2" text="Анґґат" />
+    <string id="Settlements.Settlement.name.castle_village_I1_3" text="Сарн-ород" />
+    <string id="Settlements.Settlement.name.castle_village_I2_1" text="Ґаладбост" />
+    <string id="Settlements.Settlement.name.castle_village_I2_2" text="Сорнгірост" />
+    <string id="Settlements.Settlement.name.castle_village_I2_3" text="Бар-носс" />
+    <string id="Settlements.Settlement.name.castle_village_I2_4" text="Анґрот" />
+    <string id="Settlements.Settlement.name.castle_village_K1_1" text="Усек" />
+    <string id="Settlements.Settlement.name.castle_village_K1_2" text="Есме" />
+    <string id="Settlements.Settlement.name.castle_village_K1_3" text="Сураґ-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_K2_1" text="Акісер" />
+    <string id="Settlements.Settlement.name.castle_village_K2_2" text="Камшар" />
+    <string id="Settlements.Settlement.name.castle_village_K2_3" text="Варнох-Дол" />
+    <string id="Settlements.Settlement.name.castle_village_K3_1" text="Гаккун" />
+    <string id="Settlements.Settlement.name.castle_village_K3_2" text="Кіраз" />
+    <string id="Settlements.Settlement.name.castle_village_K3_3" text="Оват-Хур" />
+    <string id="Settlements.Settlement.name.castle_village_K4_1" text="Тепес" />
+    <string id="Settlements.Settlement.name.castle_village_K4_2" text="Курулук" />
+    <string id="Settlements.Settlement.name.castle_village_K4_3" text="Крок-Вашт" />
+    <string id="Settlements.Settlement.name.castle_village_K5_1" text="Хімлі" />
+    <string id="Settlements.Settlement.name.castle_village_K5_2" text="Омроток" />
+    <string id="Settlements.Settlement.name.castle_village_K5_3" text="Матар-Дуз" />
+    <string id="Settlements.Settlement.name.castle_village_K6_1" text="Дінар" />
+    <string id="Settlements.Settlement.name.castle_village_K6_2" text="Карагаллі" />
+    <string id="Settlements.Settlement.name.castle_village_K6_3" text="Хонд-Вол" />
+    <string id="Settlements.Settlement.name.castle_village_K7_1" text="Сіміра" />
+    <string id="Settlements.Settlement.name.castle_village_K7_2" text="Когі Аджік" />
+    <string id="Settlements.Settlement.name.castle_village_K7_3" text="Клаґ-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_L1_1" text="Ґлорінант" />
+    <string id="Settlements.Settlement.name.castle_village_L1_2" text="Маллорлас" />
+    <string id="Settlements.Settlement.name.castle_village_L1_3" text="Анґлгад" />
+    <string id="Settlements.Settlement.name.castle_village_L2_1" text="Німфрот" />
+    <string id="Settlements.Settlement.name.castle_village_L2_2" text="Келеблот" />
+    <string id="Settlements.Settlement.name.castle_village_L2_3" text="Ґланлін" />
+    <string id="Settlements.Settlement.name.castle_village_L3_1" text="Ідралас" />
+    <string id="Settlements.Settlement.name.castle_village_L3_2" text="Лотбар" />
+    <string id="Settlements.Settlement.name.castle_village_L3_3" text="Ласронд" />
+    <string id="Settlements.Settlement.name.castle_village_LN1_1" text="Парт Гарн" />
+    <string id="Settlements.Settlement.name.castle_village_LN1_2" text="Німлас" />
+    <string id="Settlements.Settlement.name.castle_village_LN1_3" text="Ґланаеар" />
+    <string id="Settlements.Settlement.name.castle_village_LN2_1" text="Емин Луїн" />
+    <string id="Settlements.Settlement.name.castle_village_LN2_2" text="Луїнбар" />
+    <string id="Settlements.Settlement.name.castle_village_LN2_3" text="Рам Луїн" />
+    <string id="Settlements.Settlement.name.castle_village_LN3_1" text="Кіріт Форн" />
+    <string id="Settlements.Settlement.name.castle_village_LN3_2" text="Форлас" />
+    <string id="Settlements.Settlement.name.castle_village_LN3_3" text="Фалатлін" />
+    <string id="Settlements.Settlement.name.castle_village_M1_1" text="Аннон Сіріт" />
+    <string id="Settlements.Settlement.name.castle_village_M1_2" text="Келебост" />
+    <string id="Settlements.Settlement.name.castle_village_M2_1" text="Ґлін-едель" />
+    <string id="Settlements.Settlement.name.castle_village_M2_2" text="Тіннулас" />
+    <string id="Settlements.Settlement.name.castle_village_M3_1" text="Пелан Еруї" />
+    <string id="Settlements.Settlement.name.castle_village_M3_2" text="Ейтель Ґлін" />
+    <string id="Settlements.Settlement.name.castle_village_M4_1" text="Ґаладбайн" />
+    <string id="Settlements.Settlement.name.castle_village_M4_2" text="Тавар Белеґ" />
+    <string id="Settlements.Settlement.name.castle_village_M5_1" text="Тавар-ґлосс" />
+    <string id="Settlements.Settlement.name.castle_village_M5_2" text="Пеларіврін" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_1" text="Рад-снар" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_2" text="Трок-ґул" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_3" text="Ґор-мір" />
+    <string id="Settlements.Settlement.name.castle_village_MM1_4" text="Грак-дум" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_1" text="Мок-нах" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_2" text="Зоґ-баш" />
+    <string id="Settlements.Settlement.name.castle_village_MM2_3" text="Брак-ґаш" />
+    <string id="Settlements.Settlement.name.castle_village_MM3_1" text="Ґунд-ґот" />
+    <string id="Settlements.Settlement.name.castle_village_MM4_1" text="Скар-ґош" />
+    <string id="Settlements.Settlement.name.castle_village_MM5_1" text="Дуґлар-род" />
+    <string id="Settlements.Settlement.name.castle_village_MM5_2" text="Мазуґ-бур" />
+    <string id="Settlements.Settlement.name.castle_village_MM6_1" text="Гріш-глоб" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_1" text="Скар-ґаш" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_2" text="Мау-танґ" />
+    <string id="Settlements.Settlement.name.castle_village_MM7_3" text="Душ-салт" />
+    <string id="Settlements.Settlement.name.castle_village_R2_1" text="Гітаеґлін" />
+    <string id="Settlements.Settlement.name.castle_village_R2_2" text="Гіттавар" />
+    <string id="Settlements.Settlement.name.castle_village_R2_3" text="Бруїнмер" />
+    <string id="Settlements.Settlement.name.castle_village_R3_1" text="Торнаетрім" />
+    <string id="Settlements.Settlement.name.castle_village_R3_2" text="Іауфен-тор" />
+    <string id="Settlements.Settlement.name.castle_village_R3_3" text="Рохтір" />
+    <string id="Settlements.Settlement.name.castle_village_R4_1" text="Анґлосс" />
+    <string id="Settlements.Settlement.name.castle_village_R4_2" text="Бруїност" />
+    <string id="Settlements.Settlement.name.castle_village_R4_3" text="Келебхарн" />
+    <string id="Settlements.Settlement.name.castle_village_R5_1" text="Лінфеннас" />
+    <string id="Settlements.Settlement.name.castle_village_R5_2" text="Друнасіл" />
+    <string id="Settlements.Settlement.name.castle_village_R5_3" text="Пелан-феннас" />
+    <string id="Settlements.Settlement.name.castle_village_RH1_1" text="Анґле Фолд" />
+    <string id="Settlements.Settlement.name.castle_village_RH1_2" text="Луг Гучного Потоку" />
+    <string id="Settlements.Settlement.name.castle_village_RH2_1" text="Етендейл" />
+    <string id="Settlements.Settlement.name.castle_village_RH2_2" text="Фел Стейдінг" />
+    <string id="Settlements.Settlement.name.castle_village_RH2_3" text="Вигин Хоарвелу" />
+    <string id="Settlements.Settlement.name.castle_village_RH3_1" text="Хатина Холодного Пагорба" />
+    <string id="Settlements.Settlement.name.castle_village_RH3_2" text="Рімкліф" />
+    <string id="Settlements.Settlement.name.castle_village_RH3_3" text="Ліс Сірого Пагорба" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_1" text="Норах-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_2" text="Норах-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_RU10_3" text="Норах-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_1" text="Улбарат-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_2" text="Улбарат-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_RU11_3" text="Улбарат-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_1" text="Хоя-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_2" text="Хоя-Арґун" />
+    <string id="Settlements.Settlement.name.castle_village_RU12_3" text="Хоя-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_1" text="Мурдун-Кріш" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_2" text="Мурдун-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_RU1_3" text="Мурдун-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_1" text="Тарлат-Кріш" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_2" text="Тарлат-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_RU2_3" text="Арлан-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_1" text="Хосар-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_2" text="Хосар-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_RU3_3" text="Хосар-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_1" text="Саморн-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_2" text="Саморн-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_RU4_3" text="Саморн-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_1" text="Улатар-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_2" text="Улатар-Арґун" />
+    <string id="Settlements.Settlement.name.castle_village_RU5_3" text="Улатар-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_1" text="Роартр-Кріш" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_2" text="Роартар-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_RU6_3" text="Роартар-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_1" text="Торкойн-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_2" text="Торкойн-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_RU7_3" text="Торкойн-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_1" text="Кораш-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_2" text="Кораш-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_RU8_3" text="Кораш-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_1" text="Поштірн" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_2" text="Арґунбар" />
+    <string id="Settlements.Settlement.name.castle_village_RU9_3" text="Лінберд" />
+    <string id="Settlements.Settlement.name.castle_village_S1_1" text="Наутби" />
+    <string id="Settlements.Settlement.name.castle_village_S1_2" text="Гроссдал" />
+    <string id="Settlements.Settlement.name.castle_village_S2_1" text="Лінби" />
+    <string id="Settlements.Settlement.name.castle_village_S2_2" text="Гестби" />
+    <string id="Settlements.Settlement.name.castle_village_S3_1" text="Корнби" />
+    <string id="Settlements.Settlement.name.castle_village_S3_2" text="Стодби" />
+    <string id="Settlements.Settlement.name.castle_village_S4_1" text="Скіннби" />
+    <string id="Settlements.Settlement.name.castle_village_S4_2" text="Наутдал" />
+    <string id="Settlements.Settlement.name.castle_village_S5_1" text="Джарнби" />
+    <string id="Settlements.Settlement.name.castle_village_S5_2" text="Вейдби" />
+    <string id="Settlements.Settlement.name.castle_village_S6_1" text="Науффел" />
+    <string id="Settlements.Settlement.name.castle_village_S6_2" text="Фіскдал" />
+    <string id="Settlements.Settlement.name.castle_village_S7_1" text="Вікби" />
+    <string id="Settlements.Settlement.name.castle_village_S7_2" text="Акрдал" />
+    <string id="Settlements.Settlement.name.castle_village_SRH1_1" text="Паддоксіде" />
+    <string id="Settlements.Settlement.name.castle_village_SRH1_2" text="Вершникфорд" />
+    <string id="Settlements.Settlement.name.castle_village_SRH1_3" text="Довгий Луг" />
+    <string id="Settlements.Settlement.name.castle_village_SRH1_4" text="Лошаткове Поле" />
+    <string id="Settlements.Settlement.name.castle_village_SRH2_1" text="Медфорд" />
+    <string id="Settlements.Settlement.name.castle_village_SRH2_2" text="Високий Пагорб" />
+    <string id="Settlements.Settlement.name.castle_village_SRH2_3" text="Ридефолд" />
+    <string id="Settlements.Settlement.name.castle_village_SRH2_4" text="Золотий Луг" />
+    <string id="Settlements.Settlement.name.castle_village_SRH3_1" text="Північна Пасіка" />
+    <string id="Settlements.Settlement.name.castle_village_SRH3_2" text="Сіра Пасіка" />
+    <string id="Settlements.Settlement.name.castle_village_SRH3_3" text="Соррелфолд" />
+    <string id="Settlements.Settlement.name.castle_village_SRH3_4" text="Кам'яний Луг" />
+    <string id="Settlements.Settlement.name.castle_village_SRH4_1" text="Західний Луг" />
+    <string id="Settlements.Settlement.name.castle_village_SRH4_2" text="Браунфорд" />
+    <string id="Settlements.Settlement.name.castle_village_SRH4_3" text="Горсвік" />
+    <string id="Settlements.Settlement.name.castle_village_U1_1" text="Бедж-Фазан" />
+    <string id="Settlements.Settlement.name.castle_village_U1_2" text="Маґа-Мір" />
+    <string id="Settlements.Settlement.name.castle_village_U1_3" text="Маґа-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_U2_1" text="Азрубар" />
+    <string id="Settlements.Settlement.name.castle_village_U2_2" text="Азар-Мір" />
+    <string id="Settlements.Settlement.name.castle_village_U3_1" text="Болуз-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_U3_2" text="Болуз-Сер" />
+    <string id="Settlements.Settlement.name.castle_village_U4_1" text="Зімрат-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_U4_2" text="Зімрат-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_U4_3" text="Зімрат-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_U5_1" text="Замарз-Буш" />
+    <string id="Settlements.Settlement.name.castle_village_U5_2" text="Замарз-Варґ" />
+    <string id="Settlements.Settlement.name.castle_village_U5_3" text="Замарз-Тун" />
+    <string id="Settlements.Settlement.name.castle_village_U6_1" text="Готаб-Мух" />
+    <string id="Settlements.Settlement.name.castle_village_U6_2" text="Готаб-Хар" />
+    <string id="Settlements.Settlement.name.castle_village_U6_3" text="Готаб-Багр" />
+    <string id="Settlements.Settlement.name.castle_village_U7_1" text="Хотра-Мір" />
+    <string id="Settlements.Settlement.name.castle_village_U7_2" text="Хотра-Лін" />
+    <string id="Settlements.Settlement.name.castle_village_U7_3" text="Хотра-Сер" />
+    <string id="Settlements.Settlement.name.castle_village_U8_1" text="Рахокс-Луб" />
+    <string id="Settlements.Settlement.name.castle_village_U8_2" text="Рахокс-Сір" />
+    <string id="Settlements.Settlement.name.castle_village_U8_3" text="Рахокс-Ванд" />
+    <string id="Settlements.Settlement.name.castle_village_V1_1" text="Меаргтун" />
+    <string id="Settlements.Settlement.name.castle_village_V1_2" text="Сеолфоргамм" />
+    <string id="Settlements.Settlement.name.castle_village_V2_1" text="Корнстед" />
+    <string id="Settlements.Settlement.name.castle_village_V2_2" text="Генґестун" />
+    <string id="Settlements.Settlement.name.castle_village_V3_1" text="Фішам" />
+    <string id="Settlements.Settlement.name.castle_village_V3_2" text="Стодам" />
+    <string id="Settlements.Settlement.name.castle_village_V4_1" text="Горшам" />
+    <string id="Settlements.Settlement.name.castle_village_V4_2" text="Лінгамм" />
+    <string id="Settlements.Settlement.name.castle_village_V4_3" text="Сідвік" />
+    <string id="Settlements.Settlement.name.castle_village_V5_1" text="Флеаксгам" />
+    <string id="Settlements.Settlement.name.castle_village_V5_2" text="Еофелд" />
+    <string id="Settlements.Settlement.name.castle_village_V6_1" text="Калеус" />
+    <string id="Settlements.Settlement.name.castle_village_V6_2" text="Гунтам" />
+    <string id="Settlements.Settlement.name.castle_village_V7_1" text="Фелдам" />
+    <string id="Settlements.Settlement.name.castle_village_V7_2" text="Ґрафтон" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_a" text="Нан Анґрен" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_b" text="Парт Анґрен" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_c" text="Таварлад" />
+    <string id="Settlements.Settlement.name.castle_village_isengard_d" text="Ерін-Мефед" />
+    <string id="Settlements.Settlement.name.hideout_desert_1" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_10" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_11" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_12" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_13" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_14" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_15" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_16" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_17" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_18" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_19" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_2" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_20" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_3" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_30" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_31" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_32" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_33" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_35" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_36" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_37" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_38" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_39" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_4" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_40" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_41" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_42" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_43" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_5" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_6" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_7" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_8" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_desert_9" text="Схованка гарадримських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_erebor_1" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_10" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_2" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_3" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_4" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_5" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_6" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_7" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_8" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_erebor_9" text="Табір Блеклоків" />
+    <string id="Settlements.Settlement.name.hideout_feral_1" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_10" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_11" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_12" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_13" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_14" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_15" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_16" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_17" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_18" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_19" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_2" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_20" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_21" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_22" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_23" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_3" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_4" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_5" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_6" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_7" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_8" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_feral_9" text="Лігво диких орків" />
+    <string id="Settlements.Settlement.name.hideout_forest_1" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_10" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_11" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_12" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_13" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_14" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_15" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_16" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_17" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_18" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_19" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_2" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_3" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_4" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_5" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_6" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_7" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_8" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_forest_9" text="Схованка дунландецьких розбійників" />
+    <string id="Settlements.Settlement.name.hideout_gondor_1" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_10" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_2" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_3" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_4" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_5" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_6" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_7" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_8" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_gondor_9" text="Табір солдатів Ґондору" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_1" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_10" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_2" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_3" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_4" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_5" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_6" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_7" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_8" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mirkwood_9" text="Схованка засідачів Морок-лісу" />
+    <string id="Settlements.Settlement.name.hideout_mountain_1" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_10" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_11" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_12" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_13" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_14" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_15" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_16" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_17" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_18" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_19" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_2" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_20" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_3" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_4" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_5" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_6" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_7" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_8" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_mountain_9" text="Схованка орківських розбійників з Ґундабаду" />
+    <string id="Settlements.Settlement.name.hideout_seaside_1" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_10" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_11" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_12" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_13" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_14" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_15" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_16" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_17" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_18" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_19" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_2" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_20" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_3" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_30" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_31" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_32" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_33" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_34" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_35" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_36" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_37" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_38" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_39" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_4" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_40" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_41" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_42" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_43" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_44" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_45" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_5" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_6" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_7" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_8" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_seaside_9" text="Затока корсарів" />
+    <string id="Settlements.Settlement.name.hideout_steppe_1" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_10" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_11" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_12" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_13" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_14" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_15" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_16" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_17" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_18" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_19" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_2" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_20" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_3" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_4" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_5" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_6" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_7" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_8" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.hideout_steppe_9" text="Схованка рунських розбійників" />
+    <string id="Settlements.Settlement.name.town_A1" text="Корб Таскрал" />
+    <string id="Settlements.Settlement.name.town_A10" text="Ханаґ Ґур" />
+    <string id="Settlements.Settlement.name.town_A11" text="Менеш" />
+    <string id="Settlements.Settlement.name.town_A12" text="Джірет" />
+    <string id="Settlements.Settlement.name.town_A13" text="Наксар Дал" />
+    <string id="Settlements.Settlement.name.town_A14" text="Дамудур" />
+    <string id="Settlements.Settlement.name.town_A2" text="Кес Марзук" />
+    <string id="Settlements.Settlement.name.town_A3" text="Гурум Кана" />
+    <string id="Settlements.Settlement.name.town_A4" text="Хелкара" />
+    <string id="Settlements.Settlement.name.town_A5" text="Парзее" />
+    <string id="Settlements.Settlement.name.town_A6" text="Заджана" />
+    <string id="Settlements.Settlement.name.town_A7" text="Хатак" />
+    <string id="Settlements.Settlement.name.town_A8" text="Сормедан" />
+    <string id="Settlements.Settlement.name.town_A9" text="Харґанпата" />
+    <string id="Settlements.Settlement.name.town_AN1" text="Аннумінас" />
+    <string id="Settlements.Settlement.name.town_AN2" text="Форност Ерайн" />
+    <string id="Settlements.Settlement.name.town_AN3" text="Брее" />
+    <string id="Settlements.Settlement.name.town_AND1" text="Лісове містечко" />
+    <string id="Settlements.Settlement.name.town_AV1" text="Зал Беорна" />
+    <string id="Settlements.Settlement.name.town_AV2" text="Старий брід" />
+    <string id="Settlements.Settlement.name.town_CA1" text="Тарбад" />
+    <string id="Settlements.Settlement.name.town_CA2" text="Карас Ґортад" />
+    <string id="Settlements.Settlement.name.town_CA3" text="Мінас Ейтель" />
+    <string id="Settlements.Settlement.name.town_DG1" text="Дол-Ґулдур" />
+    <string id="Settlements.Settlement.name.town_DO1" text="Червона Вода" />
+    <string id="Settlements.Settlement.name.town_DO2" text="Виноградний Дім" />
+    <string id="Settlements.Settlement.name.town_DO3" text="Сіаґет" />
+    <string id="Settlements.Settlement.name.town_E1" text="Еребор" />
+    <string id="Settlements.Settlement.name.town_E2" text="Джарнфаст" />
+    <string id="Settlements.Settlement.name.town_E3" text="Скаргалд" />
+    <string id="Settlements.Settlement.name.town_E4" text="Азанулібар-дум" />
+    <string id="Settlements.Settlement.name.town_EL1" text="Белеґост" />
+    <string id="Settlements.Settlement.name.town_EL2" text="Ноґрод" />
+    <string id="Settlements.Settlement.name.town_EL3" text="Зали Торіна" />
+    <string id="Settlements.Settlement.name.town_EN1" text="Ґалтрев" />
+    <string id="Settlements.Settlement.name.town_EN2" text="Карреґлин" />
+    <string id="Settlements.Settlement.name.town_EN3" text="Лган Таррен" />
+    <string id="Settlements.Settlement.name.town_ES1" text="Барад Дур" />
+    <string id="Settlements.Settlement.name.town_ES2" text="Мінас-Морґул" />
+    <string id="Settlements.Settlement.name.town_ES3" text="Дуртанґ" />
+    <string id="Settlements.Settlement.name.town_ES4" text="Серегост" />
+    <string id="Settlements.Settlement.name.town_ES5" text="Таурбанд" />
+    <string id="Settlements.Settlement.name.town_ES6" text="Наербанд" />
+    <string id="Settlements.Settlement.name.town_EW1" text="Мінас-Тіріт" />
+    <string id="Settlements.Settlement.name.town_EW10" text="Серелонд" />
+    <string id="Settlements.Settlement.name.town_EW11" text="Метір" />
+    <string id="Settlements.Settlement.name.town_EW2" text="Західний Осґіліат" />
+    <string id="Settlements.Settlement.name.town_EW3" text="Східний Осґіліат" />
+    <string id="Settlements.Settlement.name.town_EW4" text="Пеларґір" />
+    <string id="Settlements.Settlement.name.town_EW5" text="Дол Амрот" />
+    <string id="Settlements.Settlement.name.town_EW6" text="Лонд Кіріон" />
+    <string id="Settlements.Settlement.name.town_EW7" text="Бар Мелуї" />
+    <string id="Settlements.Settlement.name.town_EW8" text="Ост Арндір" />
+    <string id="Settlements.Settlement.name.town_EW9" text="Калембель" />
+    <string id="Settlements.Settlement.name.town_G1" text="Гора Ґундабад" />
+    <string id="Settlements.Settlement.name.town_G2" text="Гора Грам" />
+    <string id="Settlements.Settlement.name.town_G3" text="Карн Дум" />
+    <string id="Settlements.Settlement.name.town_GBC1" text="Блакитна Скеля" />
+    <string id="Settlements.Settlement.name.town_GBC2" text="Луїнкраґ" />
+    <string id="Settlements.Settlement.name.town_GT1" text="Місто Ґоблінів" />
+    <string id="Settlements.Settlement.name.town_K1" text="Стурлурца Ханд" />
+    <string id="Settlements.Settlement.name.town_K2" text="Лурмсакун" />
+    <string id="Settlements.Settlement.name.town_K3" text="Ардувар" />
+    <string id="Settlements.Settlement.name.town_K4" text="Янук Анле" />
+    <string id="Settlements.Settlement.name.town_L1" text="Карас Ґаладон" />
+    <string id="Settlements.Settlement.name.town_LN1" text="Мітлонд" />
+    <string id="Settlements.Settlement.name.town_LN2" text="Гарлонд" />
+    <string id="Settlements.Settlement.name.town_LN3" text="Форлонд" />
+    <string id="Settlements.Settlement.name.town_M1" text="Фелеґот" />
+    <string id="Settlements.Settlement.name.town_M2" text="Карас Лаеролін" />
+    <string id="Settlements.Settlement.name.town_MM1" text="Східна Морія" />
+    <string id="Settlements.Settlement.name.town_MM2" text="Західна Морія" />
+    <string id="Settlements.Settlement.name.town_MM3" text="Нандугіріон" />
+    <string id="Settlements.Settlement.name.town_R1" text="Рівенділ" />
+    <string id="Settlements.Settlement.name.town_RH1" text="Камет Брін" />
+    <string id="Settlements.Settlement.name.town_RU1" text="Містранд" />
+    <string id="Settlements.Settlement.name.town_RU2" text="Лест" />
+    <string id="Settlements.Settlement.name.town_RU3" text="Ворґавулд" />
+    <string id="Settlements.Settlement.name.town_RU4" text="Урушбан" />
+    <string id="Settlements.Settlement.name.town_RU5" text="Сарт" />
+    <string id="Settlements.Settlement.name.town_RU6" text="Келепар" />
+    <string id="Settlements.Settlement.name.town_RU7" text="Хундол" />
+    <string id="Settlements.Settlement.name.town_RU8" text="Іоріґ" />
+    <string id="Settlements.Settlement.name.town_S1" text="Дейл" />
+    <string id="Settlements.Settlement.name.town_S2" text="Страндінг" />
+    <string id="Settlements.Settlement.name.town_S3" text="Елдби" />
+    <string id="Settlements.Settlement.name.town_S4" text="Лю́тбург" />
+    <string id="Settlements.Settlement.name.town_S5" text="Варґфелл" />
+    <string id="Settlements.Settlement.name.town_SRH1" text="Південний Ліс" />
+    <string id="Settlements.Settlement.name.town_SRH2" text="Відуґард" />
+    <string id="Settlements.Settlement.name.town_U1" text="Умбар" />
+    <string id="Settlements.Settlement.name.town_U2" text="Джакс Фанал" />
+    <string id="Settlements.Settlement.name.town_V1" text="Едорас" />
+    <string id="Settlements.Settlement.name.town_V2" text="Глибока Долина Гельма" />
+    <string id="Settlements.Settlement.name.town_V3" text="Альдург" />
+    <string id="Settlements.Settlement.name.town_V4" text="Еаворт" />
+    <string id="Settlements.Settlement.name.town_V5" text="Альденбург" />
+    <string id="Settlements.Settlement.name.town_V6" text="Ланггольд" />
+    <string id="Settlements.Settlement.name.town_V7" text="Ґрімслейді" />
+    <string id="Settlements.Settlement.name.town_isengard" text="Ортанк" />
+    <string id="Settlements.Settlement.name.village_A10_1" text="Ханоґ-Мух" />
+    <string id="Settlements.Settlement.name.village_A10_2" text="Ханоґ-Хар" />
+    <string id="Settlements.Settlement.name.village_A10_3" text="Ханоґ-Тун" />
+    <string id="Settlements.Settlement.name.village_A10_4" text="Ґор-Мух" />
+    <string id="Settlements.Settlement.name.village_A11_1" text="Менош-Багр" />
+    <string id="Settlements.Settlement.name.village_A11_2" text="Менош-Арґун" />
+    <string id="Settlements.Settlement.name.village_A11_3" text="Менош-Хар" />
+    <string id="Settlements.Settlement.name.village_A12_1" text="Джорет-Багр" />
+    <string id="Settlements.Settlement.name.village_A12_2" text="Джорет-Сер" />
+    <string id="Settlements.Settlement.name.village_A12_3" text="Джорет-Луб" />
+    <string id="Settlements.Settlement.name.village_A13_1" text="Наксар-Сір" />
+    <string id="Settlements.Settlement.name.village_A13_2" text="Наксар-Арґун" />
+    <string id="Settlements.Settlement.name.village_A13_3" text="Дол-Ванд" />
+    <string id="Settlements.Settlement.name.village_A14_1" text="Дамуд-Буш" />
+    <string id="Settlements.Settlement.name.village_A14_2" text="Дамуд-Варґ" />
+    <string id="Settlements.Settlement.name.village_A14_3" text="Дамуд-Лін" />
+    <string id="Settlements.Settlement.name.village_A1_1" text="Ташеба" />
+    <string id="Settlements.Settlement.name.village_A1_2" text="Бак" />
+    <string id="Settlements.Settlement.name.village_A1_4" text="Гіблет" />
+    <string id="Settlements.Settlement.name.village_A2_2" text="Абу Хі" />
+    <string id="Settlements.Settlement.name.village_A2_3" text="Гокка" />
+    <string id="Settlements.Settlement.name.village_A3_1" text="Абба" />
+    <string id="Settlements.Settlement.name.village_A3_3" text="Бір Сейф" />
+    <string id="Settlements.Settlement.name.village_A4_1" text="Каблаб" />
+    <string id="Settlements.Settlement.name.village_A4_2" text="Муссум" />
+    <string id="Settlements.Settlement.name.village_A4_4" text="Дока" />
+    <string id="Settlements.Settlement.name.village_A5_1" text="Маглоул" />
+    <string id="Settlements.Settlement.name.village_A5_3" text="Валтас" />
+    <string id="Settlements.Settlement.name.village_A6_1" text="Міджаїт" />
+    <string id="Settlements.Settlement.name.village_A6_2" text="Гамошават" />
+    <string id="Settlements.Settlement.name.village_A6_3" text="Джагасім" />
+    <string id="Settlements.Settlement.name.village_A6_4" text="Наглан" />
+    <string id="Settlements.Settlement.name.village_A7_2" text="Байт Гатіф" />
+    <string id="Settlements.Settlement.name.village_A7_3" text="Мабваз" />
+    <string id="Settlements.Settlement.name.village_A7_4" text="Залм" />
+    <string id="Settlements.Settlement.name.village_A8_1" text="Езбет Нагул" />
+    <string id="Settlements.Settlement.name.village_A8_2" text="Абґан" />
+    <string id="Settlements.Settlement.name.village_A9_1" text="Харґ-Тун" />
+    <string id="Settlements.Settlement.name.village_A9_2" text="Харґ-Мух" />
+    <string id="Settlements.Settlement.name.village_A9_3" text="Харґ-Хар" />
+    <string id="Settlements.Settlement.name.village_A9_4" text="Пота-Багр" />
+    <string id="Settlements.Settlement.name.village_AN1_1" text="Лонд Ненуїал" />
+    <string id="Settlements.Settlement.name.village_AN1_2" text="Парт Уїал" />
+    <string id="Settlements.Settlement.name.village_AN1_3" text="Тол Уїал" />
+    <string id="Settlements.Settlement.name.village_AN1_4" text="Лін Уїал" />
+    <string id="Settlements.Settlement.name.village_AN2_1" text="Норбері" />
+    <string id="Settlements.Settlement.name.village_AN2_2" text="Ґарт Ерайн" />
+    <string id="Settlements.Settlement.name.village_AN2_3" text="Талат Форн" />
+    <string id="Settlements.Settlement.name.village_AN2_4" text="Емин Форн" />
+    <string id="Settlements.Settlement.name.village_AN3_1" text="Стаддле" />
+    <string id="Settlements.Settlement.name.village_AN3_2" text="Архет" />
+    <string id="Settlements.Settlement.name.village_AN3_3" text="Комб" />
+    <string id="Settlements.Settlement.name.village_AN3_4" text="Четвуд" />
+    <string id="Settlements.Settlement.name.village_AND1_1" text="Дубовий Двір" />
+    <string id="Settlements.Settlement.name.village_AND1_2" text="Ліщиновий Гай" />
+    <string id="Settlements.Settlement.name.village_AND1_3" text="Вільхове Поляна" />
+    <string id="Settlements.Settlement.name.village_AND1_4" text="Березовий Куток" />
+    <string id="Settlements.Settlement.name.village_AV1_1" text="Медові Луки" />
+    <string id="Settlements.Settlement.name.village_AV1_2" text="Оксенфолд" />
+    <string id="Settlements.Settlement.name.village_AV1_3" text="Вгітфолд" />
+    <string id="Settlements.Settlement.name.village_AV1_4" text="Ведмежа Варта" />
+    <string id="Settlements.Settlement.name.village_AV2_1" text="Лонгфорд" />
+    <string id="Settlements.Settlement.name.village_AV2_2" text="Млиновий Мис" />
+    <string id="Settlements.Settlement.name.village_AV2_3" text="Вербовий Кущ" />
+    <string id="Settlements.Settlement.name.village_CA1_1" text="Ейтелфорд" />
+    <string id="Settlements.Settlement.name.village_CA1_2" text="Талат Ейтель" />
+    <string id="Settlements.Settlement.name.village_CA1_3" text="Зелена Дорога" />
+    <string id="Settlements.Settlement.name.village_CA1_4" text="Нен Ґален" />
+    <string id="Settlements.Settlement.name.village_CA2_1" text="Ґортад Фолд" />
+    <string id="Settlements.Settlement.name.village_CA2_2" text="Бургове Поле" />
+    <string id="Settlements.Settlement.name.village_CA2_4" text="Низинна Садиба" />
+    <string id="Settlements.Settlement.name.village_CA3_1" text="Сванфлеет" />
+    <string id="Settlements.Settlement.name.village_CA3_2" text="Мед Мінхіріату" />
+    <string id="Settlements.Settlement.name.village_CA3_3" text="Ґватло Ферри" />
+    <string id="Settlements.Settlement.name.village_CA3_4" text="Ерин Ворн" />
+    <string id="Settlements.Settlement.name.village_DG1_1" text="Снаґадуф" />
+    <string id="Settlements.Settlement.name.village_DG1_2" text="Бріжак" />
+    <string id="Settlements.Settlement.name.village_DG1_3" text="Пушлуґ" />
+    <string id="Settlements.Settlement.name.village_DO1_1" text="Червоноводне Пристанище" />
+    <string id="Settlements.Settlement.name.village_DO1_2" text="Сунбанк" />
+    <string id="Settlements.Settlement.name.village_DO1_3" text="Келеровий Потік" />
+    <string id="Settlements.Settlement.name.village_DO1_4" text="Медові Преси" />
+    <string id="Settlements.Settlement.name.village_DO2_1" text="Амберслопе" />
+    <string id="Settlements.Settlement.name.village_DO2_2" text="Виноробний Двір" />
+    <string id="Settlements.Settlement.name.village_DO2_3" text="Очеретяна Пристань" />
+    <string id="Settlements.Settlement.name.village_DO2_4" text="Терракефолд" />
+    <string id="Settlements.Settlement.name.village_DO3_1" text="Соляна Набережна" />
+    <string id="Settlements.Settlement.name.village_DO3_2" text="Медові Солонці" />
+    <string id="Settlements.Settlement.name.village_DO3_3" text="Виноградна Варта" />
+    <string id="Settlements.Settlement.name.village_DO3_4" text="Бочкова Садиба" />
+    <string id="Settlements.Settlement.name.village_E1_1" text="Соляна Долина" />
+    <string id="Settlements.Settlement.name.village_E1_2" text="Озерний Берег" />
+    <string id="Settlements.Settlement.name.village_E1_3" text="Міркольт" />
+    <string id="Settlements.Settlement.name.village_E1_4" text="Кібілбунд" />
+    <string id="Settlements.Settlement.name.village_E2_1" text="Полотняна Твердиня" />
+    <string id="Settlements.Settlement.name.village_E2_2" text="Сідванґ" />
+    <string id="Settlements.Settlement.name.village_E2_3" text="Лерлунд" />
+    <string id="Settlements.Settlement.name.village_E2_4" text="Хальсалт" />
+    <string id="Settlements.Settlement.name.village_E3_1" text="Скорхольт" />
+    <string id="Settlements.Settlement.name.village_E3_2" text="Грімсвальд" />
+    <string id="Settlements.Settlement.name.village_E3_3" text="Варгольм" />
+    <string id="Settlements.Settlement.name.village_E3_4" text="Корндаль" />
+    <string id="Settlements.Settlement.name.village_E4_1" text="Азанрандол" />
+    <string id="Settlements.Settlement.name.village_E4_2" text="Барук-дум" />
+    <string id="Settlements.Settlement.name.village_E4_3" text="Улзарам" />
+    <string id="Settlements.Settlement.name.village_E4_4" text="Кібіл-бізар" />
+    <string id="Settlements.Settlement.name.village_EL1_1" text="Міклебурзька Печера" />
+    <string id="Settlements.Settlement.name.village_EL1_2" text="Лунова Вода" />
+    <string id="Settlements.Settlement.name.village_EL1_3" text="Широководна Садиба" />
+    <string id="Settlements.Settlement.name.village_EL1_4" text="Кам'яні Копальні" />
+    <string id="Settlements.Settlement.name.village_EL2_1" text="Полум'яна Глибина" />
+    <string id="Settlements.Settlement.name.village_EL2_2" text="Мед Порожньої Садиби" />
+    <string id="Settlements.Settlement.name.village_EL2_3" text="Вугільний Потік" />
+    <string id="Settlements.Settlement.name.village_EL3_1" text="Садиба Трор" />
+    <string id="Settlements.Settlement.name.village_EL3_2" text="Залізна Серцевина" />
+    <string id="Settlements.Settlement.name.village_EL3_3" text="Срібний Потік" />
+    <string id="Settlements.Settlement.name.village_EL3_4" text="Кінець Дороги" />
+    <string id="Settlements.Settlement.name.village_EN1_1" text="Квмгаеарн" />
+    <string id="Settlements.Settlement.name.village_EN1_2" text="Долвен" />
+    <string id="Settlements.Settlement.name.village_EN1_3" text="Аберлин" />
+    <string id="Settlements.Settlement.name.village_EN2_1" text="Аберґлас" />
+    <string id="Settlements.Settlement.name.village_EN2_2" text="Нант Аріан" />
+    <string id="Settlements.Settlement.name.village_EN2_3" text="Лган Пенргос" />
+    <string id="Settlements.Settlement.name.village_EN3_1" text="Долґох" />
+    <string id="Settlements.Settlement.name.village_EN3_2" text="Каер Гаеарн" />
+    <string id="Settlements.Settlement.name.village_ES1_1" text="Боржай" />
+    <string id="Settlements.Settlement.name.village_ES1_2" text="Бурз-салт" />
+    <string id="Settlements.Settlement.name.village_ES1_3" text="Снаґадор" />
+    <string id="Settlements.Settlement.name.village_ES1_4" text="Анґбурз" />
+    <string id="Settlements.Settlement.name.village_ES2_1" text="Морґул-гай" />
+    <string id="Settlements.Settlement.name.village_ES2_2" text="Нурн-гот" />
+    <string id="Settlements.Settlement.name.village_ES2_3" text="Сереґ-гад" />
+    <string id="Settlements.Settlement.name.village_ES3_1" text="Рох-бурз" />
+    <string id="Settlements.Settlement.name.village_ES3_2" text="Наергад" />
+    <string id="Settlements.Settlement.name.village_ES4_1" text="Бурзнар" />
+    <string id="Settlements.Settlement.name.village_ES4_2" text="Сереґфайн" />
+    <string id="Settlements.Settlement.name.village_ES4_3" text="Моррох" />
+    <string id="Settlements.Settlement.name.village_ES5_1" text="Ґортнар" />
+    <string id="Settlements.Settlement.name.village_ES5_2" text="Дур-салт" />
+    <string id="Settlements.Settlement.name.village_ES5_3" text="Анґнаур" />
+    <string id="Settlements.Settlement.name.village_ES6_1" text="Ґул-ґлоб" />
+    <string id="Settlements.Settlement.name.village_ES6_2" text="Ґорт-нурн" />
+    <string id="Settlements.Settlement.name.village_ES6_3" text="Наерлуґ" />
+    <string id="Settlements.Settlement.name.village_ES6_4" text="Наеркрімп" />
+    <string id="Settlements.Settlement.name.village_EW10_1" text="Західна Ферма біля Мосту" />
+    <string id="Settlements.Settlement.name.village_EW10_2" text="Келґален Моут" />
+    <string id="Settlements.Settlement.name.village_EW10_3" text="Аерлонд" />
+    <string id="Settlements.Settlement.name.village_EW11_1" text="Парт Маллен" />
+    <string id="Settlements.Settlement.name.village_EW11_2" text="Нан Лаеґ" />
+    <string id="Settlements.Settlement.name.village_EW11_3" text="Емин Каран" />
+    <string id="Settlements.Settlement.name.village_EW1_1" text="Північні Поля Пеленнору" />
+    <string id="Settlements.Settlement.name.village_EW1_2" text="Село Анорієну" />
+    <string id="Settlements.Settlement.name.village_EW1_3" text="Південні Поля Пеленнору" />
+    <string id="Settlements.Settlement.name.village_EW2_2" text="Північний Пеленнор" />
+    <string id="Settlements.Settlement.name.village_EW2_3" text="Село Пеленнору" />
+    <string id="Settlements.Settlement.name.village_EW2_4" text="Південний Пеленнор" />
+    <string id="Settlements.Settlement.name.village_EW3_2" text="Геннет Аннун" />
+    <string id="Settlements.Settlement.name.village_EW3_3" text="Андуїнбретіл" />
+    <string id="Settlements.Settlement.name.village_EW3_4" text="Північне Ітілієно Село" />
+    <string id="Settlements.Settlement.name.village_EW4_1" text="Ост-Енглебед" />
+    <string id="Settlements.Settlement.name.village_EW4_3" text="Тумладен" />
+    <string id="Settlements.Settlement.name.village_EW4_4" text="Лінгір" />
+    <string id="Settlements.Settlement.name.village_EW5_1" text="Мелґобас" />
+    <string id="Settlements.Settlement.name.village_EW5_2" text="Ост Лонтір" />
+    <string id="Settlements.Settlement.name.village_EW5_3" text="Тадрент" />
+    <string id="Settlements.Settlement.name.village_EW6_1" text="Фаласбар" />
+    <string id="Settlements.Settlement.name.village_EW6_3" text="Садрех" />
+    <string id="Settlements.Settlement.name.village_EW6_4" text="Барад Фаен" />
+    <string id="Settlements.Settlement.name.village_EW7_1" text="Ост Норгір" />
+    <string id="Settlements.Settlement.name.village_EW7_2" text="Рітерстад" />
+    <string id="Settlements.Settlement.name.village_EW7_3" text="Берґрав" />
+    <string id="Settlements.Settlement.name.village_EW8_1" text="Іафель" />
+    <string id="Settlements.Settlement.name.village_EW8_2" text="Партланн" />
+    <string id="Settlements.Settlement.name.village_EW8_3" text="Іаулад" />
+    <string id="Settlements.Settlement.name.village_EW9_1" text="Бар Елір" />
+    <string id="Settlements.Settlement.name.village_EW9_2" text="Лотґобель" />
+    <string id="Settlements.Settlement.name.village_EW9_3" text="Дінадаб" />
+    <string id="Settlements.Settlement.name.village_G1_1" text="Ґундбош" />
+    <string id="Settlements.Settlement.name.village_G1_2" text="Ґунд-снар" />
+    <string id="Settlements.Settlement.name.village_G1_3" text="Ґунд-танґ" />
+    <string id="Settlements.Settlement.name.village_G1_4" text="Ґунд-мауз" />
+    <string id="Settlements.Settlement.name.village_G2_1" text="Ґрам-крімп" />
+    <string id="Settlements.Settlement.name.village_G2_2" text="Ґрам-зар" />
+    <string id="Settlements.Settlement.name.village_G2_3" text="Ґрам-мір" />
+    <string id="Settlements.Settlement.name.village_G2_4" text="Ґрам-баш" />
+    <string id="Settlements.Settlement.name.village_G3_1" text="Дум-бош" />
+    <string id="Settlements.Settlement.name.village_G3_2" text="Дум-луґ" />
+    <string id="Settlements.Settlement.name.village_G3_3" text="Дум-ґаш" />
+    <string id="Settlements.Settlement.name.village_G3_4" text="Дум-бурзум" />
+    <string id="Settlements.Settlement.name.village_GBC1_1" text="Крімп-морн" />
+    <string id="Settlements.Settlement.name.village_GBC1_2" text="Нар-мауз" />
+    <string id="Settlements.Settlement.name.village_GBC1_3" text="Вар-трак" />
+    <string id="Settlements.Settlement.name.village_GBC2_1" text="Ґаш-нах" />
+    <string id="Settlements.Settlement.name.village_GBC2_2" text="Мок-бур" />
+    <string id="Settlements.Settlement.name.village_GBC2_3" text="Зоґ-танґ" />
+    <string id="Settlements.Settlement.name.village_GT1_1" text="Уш-зар" />
+    <string id="Settlements.Settlement.name.village_GT1_2" text="Ґак-снар" />
+    <string id="Settlements.Settlement.name.village_GT1_3" text="Баґ-ґул" />
+    <string id="Settlements.Settlement.name.village_GT1_5" text="Снаґ-мір" />
+    <string id="Settlements.Settlement.name.village_GT1_6" text="Луґ-дум" />
+    <string id="Settlements.Settlement.name.village_GT1_7" text="Рад-нах" />
+    <string id="Settlements.Settlement.name.village_K1_1" text="Фіснар" />
+    <string id="Settlements.Settlement.name.village_K1_2" text="Улаан" />
+    <string id="Settlements.Settlement.name.village_K1_3" text="Стурлуш" />
+    <string id="Settlements.Settlement.name.village_K1_4" text="Асаліґ" />
+    <string id="Settlements.Settlement.name.village_K2_1" text="Каракалат" />
+    <string id="Settlements.Settlement.name.village_K2_2" text="Тісміл" />
+    <string id="Settlements.Settlement.name.village_K2_3" text="Лорм-Арґан" />
+    <string id="Settlements.Settlement.name.village_K2_4" text="Сакун-Лой" />
+    <string id="Settlements.Settlement.name.village_K3_1" text="Шапеште" />
+    <string id="Settlements.Settlement.name.village_K3_2" text="Ганехи" />
+    <string id="Settlements.Settlement.name.village_K3_3" text="Мазен" />
+    <string id="Settlements.Settlement.name.village_K3_4" text="Ардамун" />
+    <string id="Settlements.Settlement.name.village_K4_1" text="Анло-Даб" />
+    <string id="Settlements.Settlement.name.village_K4_2" text="Рансам" />
+    <string id="Settlements.Settlement.name.village_K4_3" text="Міванджан" />
+    <string id="Settlements.Settlement.name.village_K4_4" text="Урунджан" />
+    <string id="Settlements.Settlement.name.village_L1_1" text="Тавармір" />
+    <string id="Settlements.Settlement.name.village_L1_2" text="Імлот" />
+    <string id="Settlements.Settlement.name.village_L1_3" text="Сірґалад" />
+    <string id="Settlements.Settlement.name.village_L1_4" text="Іауфен" />
+    <string id="Settlements.Settlement.name.village_L1_5" text="Наерондол" />
+    <string id="Settlements.Settlement.name.village_L1_6" text="Анґлонд" />
+    <string id="Settlements.Settlement.name.village_LN1_1" text="Ерин Лгун" />
+    <string id="Settlements.Settlement.name.village_LN1_2" text="Гарліндон" />
+    <string id="Settlements.Settlement.name.village_LN1_3" text="Нінґлас" />
+    <string id="Settlements.Settlement.name.village_LN1_4" text="Лгунбар" />
+    <string id="Settlements.Settlement.name.village_LN2_1" text="Талат Фалас" />
+    <string id="Settlements.Settlement.name.village_LN2_2" text="Маевлонд" />
+    <string id="Settlements.Settlement.name.village_LN2_3" text="Нен Гарн" />
+    <string id="Settlements.Settlement.name.village_LN2_4" text="Ліналф" />
+    <string id="Settlements.Settlement.name.village_LN3_1" text="Етір Форн" />
+    <string id="Settlements.Settlement.name.village_LN3_2" text="Брітлас" />
+    <string id="Settlements.Settlement.name.village_LN3_3" text="Гітлін" />
+    <string id="Settlements.Settlement.name.village_LN3_4" text="Ґваевлас" />
+    <string id="Settlements.Settlement.name.village_LN3_5" text="Мітлін" />
+    <string id="Settlements.Settlement.name.village_M1_1" text="Метедлот" />
+    <string id="Settlements.Settlement.name.village_M1_2" text="Анґ-феннас" />
+    <string id="Settlements.Settlement.name.village_M1_3" text="Ліннендуїн" />
+    <string id="Settlements.Settlement.name.village_M1_4" text="Мітлас" />
+    <string id="Settlements.Settlement.name.village_M2_1" text="Лаер Лот" />
+    <string id="Settlements.Settlement.name.village_M2_2" text="Ітіллас" />
+    <string id="Settlements.Settlement.name.village_M2_3" text="Дорґлан" />
+    <string id="Settlements.Settlement.name.village_MM1_1" text="Зоґ-род" />
+    <string id="Settlements.Settlement.name.village_MM1_2" text="Брак-бур" />
+    <string id="Settlements.Settlement.name.village_MM1_3" text="Ґунд-ґлоб" />
+    <string id="Settlements.Settlement.name.village_MM2_1" text="Шорд-ґаш" />
+    <string id="Settlements.Settlement.name.village_MM2_2" text="Душ-крімп" />
+    <string id="Settlements.Settlement.name.village_MM3_1" text="Мазуґ-салт" />
+    <string id="Settlements.Settlement.name.village_MM3_2" text="Ґрішморн" />
+    <string id="Settlements.Settlement.name.village_MM3_3" text="Скар-мауз" />
+    <string id="Settlements.Settlement.name.village_R1_1" text="Бруїнаель" />
+    <string id="Settlements.Settlement.name.village_R1_2" text="Імладтавар" />
+    <string id="Settlements.Settlement.name.village_R1_3" text="Імладрохрім" />
+    <string id="Settlements.Settlement.name.village_R1_4" text="Ґландуїнський загін" />
+    <string id="Settlements.Settlement.name.village_RH1_1" text="Брін-Улоговина" />
+    <string id="Settlements.Settlement.name.village_RH1_2" text="Трольшавська Скеля" />
+    <string id="Settlements.Settlement.name.village_RH1_3" text="Останній Міст" />
+    <string id="Settlements.Settlement.name.village_RU1_1" text="Містранд-Кріш" />
+    <string id="Settlements.Settlement.name.village_RU1_2" text="Містранд-Люб" />
+    <string id="Settlements.Settlement.name.village_RU1_3" text="Містранд-Сір" />
+    <string id="Settlements.Settlement.name.village_RU1_4" text="Містранд-Ванд" />
+    <string id="Settlements.Settlement.name.village_RU2_1" text="Лест-Буш" />
+    <string id="Settlements.Settlement.name.village_RU2_2" text="Лест-Варґ" />
+    <string id="Settlements.Settlement.name.village_RU2_3" text="Лест-Тун" />
+    <string id="Settlements.Settlement.name.village_RU2_4" text="Лест-Мух" />
+    <string id="Settlements.Settlement.name.village_RU3_1" text="Ворґав-Хар" />
+    <string id="Settlements.Settlement.name.village_RU3_2" text="Ворґав-Багр" />
+    <string id="Settlements.Settlement.name.village_RU3_3" text="Ворґав-Арґун" />
+    <string id="Settlements.Settlement.name.village_RU3_4" text="Ворґав-Лін" />
+    <string id="Settlements.Settlement.name.village_RU4_1" text="Оруш-Кріш" />
+    <string id="Settlements.Settlement.name.village_RU4_2" text="Оруш-Луб" />
+    <string id="Settlements.Settlement.name.village_RU4_3" text="Оруш-Сір" />
+    <string id="Settlements.Settlement.name.village_RU4_4" text="Оруш-Ванд" />
+    <string id="Settlements.Settlement.name.village_RU5_1" text="Сорт-Буш" />
+    <string id="Settlements.Settlement.name.village_RU5_2" text="Сорт-Варґ" />
+    <string id="Settlements.Settlement.name.village_RU5_3" text="Сорт-Тун" />
+    <string id="Settlements.Settlement.name.village_RU5_4" text="Сорт-Мух" />
+    <string id="Settlements.Settlement.name.village_RU6_1" text="Келеп-Хар" />
+    <string id="Settlements.Settlement.name.village_RU6_2" text="Келеп-Багр" />
+    <string id="Settlements.Settlement.name.village_RU6_3" text="Келеп-Арґун" />
+    <string id="Settlements.Settlement.name.village_RU6_4" text="Келеп-Лін" />
+    <string id="Settlements.Settlement.name.village_RU7_1" text="Хондоль-Кріш" />
+    <string id="Settlements.Settlement.name.village_RU7_2" text="Хондол-Луб" />
+    <string id="Settlements.Settlement.name.village_RU7_3" text="Хондол-Сір" />
+    <string id="Settlements.Settlement.name.village_RU7_4" text="Хондол-Ванд" />
+    <string id="Settlements.Settlement.name.village_RU8_1" text="Іоріґ-Буш" />
+    <string id="Settlements.Settlement.name.village_RU8_2" text="Іоріґ-Варґ" />
+    <string id="Settlements.Settlement.name.village_RU8_3" text="Іоріґ-Тун" />
+    <string id="Settlements.Settlement.name.village_RU8_4" text="Іоріґ-Мух" />
+    <string id="Settlements.Settlement.name.village_S1_1" text="Вейдгольт" />
+    <string id="Settlements.Settlement.name.village_S1_3" text="Фісквік" />
+    <string id="Settlements.Settlement.name.village_S2_1" text="Акрби" />
+    <string id="Settlements.Settlement.name.village_S2_2" text="Ярнфелл" />
+    <string id="Settlements.Settlement.name.village_S3_1" text="Енґби" />
+    <string id="Settlements.Settlement.name.village_S3_2" text="Фіскби" />
+    <string id="Settlements.Settlement.name.village_S4_1" text="Ватнби" />
+    <string id="Settlements.Settlement.name.village_S4_3" text="Джарндал" />
+    <string id="Settlements.Settlement.name.village_S4_4" text="Скоґдал" />
+    <string id="Settlements.Settlement.name.village_S5_1" text="Саудби" />
+    <string id="Settlements.Settlement.name.village_S5_2" text="Федал" />
+    <string id="Settlements.Settlement.name.village_SRH1_1" text="Студфолд" />
+    <string id="Settlements.Settlement.name.village_SRH1_2" text="Ґрінмід" />
+    <string id="Settlements.Settlement.name.village_SRH1_3" text="Вейнфорд" />
+    <string id="Settlements.Settlement.name.village_SRH1_4" text="Берроу-Даун" />
+    <string id="Settlements.Settlement.name.village_SRH2_1" text="Мерегольм" />
+    <string id="Settlements.Settlement.name.village_SRH2_2" text="Відумід" />
+    <string id="Settlements.Settlement.name.village_SRH2_3" text="Гартфорд" />
+    <string id="Settlements.Settlement.name.village_SRH2_4" text="Олдберроу" />
+    <string id="Settlements.Settlement.name.village_SRH2_5" text="Сталліонфолд" />
+    <string id="Settlements.Settlement.name.village_SRH2_6" text="Віндмідлоу" />
+    <string id="Settlements.Settlement.name.village_U1_1" text="Умбар-Буш" />
+    <string id="Settlements.Settlement.name.village_U1_2" text="Умбар-Варґ" />
+    <string id="Settlements.Settlement.name.village_U1_3" text="Умбар-Тун" />
+    <string id="Settlements.Settlement.name.village_U1_4" text="Умбар-Мух" />
+    <string id="Settlements.Settlement.name.village_U2_1" text="Джакс-Хар" />
+    <string id="Settlements.Settlement.name.village_U2_2" text="Джакс-Багр" />
+    <string id="Settlements.Settlement.name.village_U2_3" text="Фанал-Хар" />
+    <string id="Settlements.Settlement.name.village_U2_4" text="Фанал-Лін" />
+    <string id="Settlements.Settlement.name.village_V1_1" text="Еоворт" />
+    <string id="Settlements.Settlement.name.village_V1_2" text="Етірфурд" />
+    <string id="Settlements.Settlement.name.village_V1_3" text="Ламіфорд" />
+    <string id="Settlements.Settlement.name.village_V2_1" text="Веалдам" />
+    <string id="Settlements.Settlement.name.village_V2_2" text="Æкертун" />
+    <string id="Settlements.Settlement.name.village_V3_1" text="Зелбург" />
+    <string id="Settlements.Settlement.name.village_V3_2" text="Свінтун" />
+    <string id="Settlements.Settlement.name.village_V3_3" text="Беревік" />
+    <string id="Settlements.Settlement.name.village_V4_1" text="Елдгольт" />
+    <string id="Settlements.Settlement.name.village_V4_2" text="Свінмур" />
+    <string id="Settlements.Settlement.name.village_V4_3" text="Вулфгамм" />
+    <string id="Settlements.Settlement.name.village_V5_1" text="Орегам" />
+    <string id="Settlements.Settlement.name.village_V5_2" text="Мергам" />
+    <string id="Settlements.Settlement.name.village_V6_1" text="Риґегам" />
+    <string id="Settlements.Settlement.name.village_V6_2" text="Неатам" />
+    <string id="Settlements.Settlement.name.village_V6_3" text="Вікґам" />
+    <string id="Settlements.Settlement.name.village_V7_1" text="Еолеа" />
+    <string id="Settlements.Settlement.name.village_V7_2" text="Вудетун" />
+    <string id="Settlements.Settlement.name.village_V7_3" text="Гвæтланд" />
+    <string id="Settlements.Settlement.name.village_isengard_a" text="Курунлад" />
+    <string id="Settlements.Settlement.name.village_isengard_b" text="Талат Курунір" />
+    <string id="Settlements.Settlement.name.village_isengard_c" text="Атрад Анґрен" />
+    <string id="Settlements.Settlement.name.village_isengard_d" text="Амон Тон" />
+    <string id="Settlements.Settlement.name.village_isengard_e" text="Нан Ґват" />
+    <string id="Settlements.Settlement.name.village_isengard_f" text="Ґрот Морн" />
+    <string id="Settlements.Settlement.text.castle_village_A1_1" text="Тубіліс лежить на затоці Чараса, яку асераї звуть Шаріз. Селяни рибалять тут серед прибережних островів, шукаючи тунця, сардин і акул." />
+    <string id="Settlements.Settlement.text.castle_village_A2_1" text="Сахель лежить на дальніх окраїнах земель асераїв, у низьких горах Джабаль-Ашабі. Цей хребет затримує дощові хмари, що йдуть із моря Бахр аль-Єшм, і його зачіпають мусони з південного сходу. Це дозволяє зрошувати поля проса та пшениці водою з цистерн." />
+    <string id="Settlements.Settlement.text.castle_village_A2_2" text="Асмаїт лежить у закутку гір Джабаль-Ашабі, а на південь від нього тягнеться глибока пустеля. Селяни ловлять паводкові потоки, що збігають з пагорбів під час рідкісних злив, і використовують цю воду, щоб вирощувати фінікові пальми та інші культури." />
+    <string id="Settlements.Settlement.text.castle_village_A3_1" text="Айн Балік скупчився довкола криниці у широкій долині, що розділяє уступ Джарджара та гори Джабаль-Тамар на заході. Довколишні землі хоч і сухі, але навесні дають досить трави, щоб розводити коней." />
+    <string id="Settlements.Settlement.text.castle_village_A3_2" text="Дейр Гава стоїть на продуваному вітрами південному узбережжі моря, яке асераї звуть Бахр аль-Єшм. Він виживає завдяки штольням у сухих довколишніх пагорбах, де добувають срібло. Хоч найкращі жили давно вичерпані століттями розробок, селяни мають кілька ретельно приховуваних способів видобувати дорогоцінний метал із руди." />
+    <string id="Settlements.Settlement.text.castle_village_A4_1" text="Медені розташоване в низинах між морем Бахр-аль-Єшм і ескарпом Джарджара. На узбережжі селяни вирощують фініки в садах, які зрошують криницями та невеликими загатами у ваді, що під час короткого сезону дощів затримують стік із круч." />
+    <string id="Settlements.Settlement.text.castle_village_A4_2" text="Кіднар лежить у заплаві ріки Дамар — у найгустіше заселеній частині земель асераїв, де вона прорізає уступ Джарджара. Тутешні хлібороби вирощують фінікові сади на родючому ґрунті, який приносить щорічна повінь." />
+    <string id="Settlements.Settlement.text.castle_village_A5_1" text="Джамаєх розташований на південних берегах моря, яке асераї називають Бахр аль-Єшм — Нефритовим морем. Клімат тут сприятливий для оливкових дерев, які добре ростуть попри короткий сезон дощів." />
+    <string id="Settlements.Settlement.text.castle_village_A6_1" text="Шибал Зумр стоїть на Нахр аль-Кальсі — річці Вапна. Тут вода чиста, а ґрунт родючий, тож вирощують зерно. Та за невелику відстань на південь земля стає безплідною й лужною, і там виживають лише найвитриваліші культури." />
+    <string id="Settlements.Settlement.text.castle_village_A7_1" text="Укба лежить біля Перасського моря. Селяни збирають дощову воду та стік із пагорбів, щоб поливати свої поля й фінікові сади." />
+    <string id="Settlements.Settlement.text.castle_village_A7_2" text="Бунказ стоїть біля гирла великого ваді, що розділяє уступ Джарджара та пагорби Джабаль-Тамар. Тут селяни копають криниці до ґрунтових вод ваді й використовують їх для зрошення оливкових гаїв." />
+    <string id="Settlements.Settlement.text.castle_village_A8_1" text="Тамнуг стоїть біля великої лагуни, відрізаної від Перасського моря піщаною косою. Селяни вишкрібають глину з мілководдя й продають її місцевим гончарам." />
+    <string id="Settlements.Settlement.text.castle_village_A9_1" text="Село-оаза Барігал стоїть у ваді серед мес уступу Джарджара. Найбільше цей край відомий кіньми, яких випасають на пустельних травах, багатих, хоч і недовговічних навесні." />
+    <string id="Settlements.Settlement.text.castle_village_EN3_1" text="Бринбуарт лежить на пагорбі під Туром Морвою. Дунландці добувають червону глину з берегів струмків та обпалюють її для виготовлення горщиків і черепиці." />
+    <string id="Settlements.Settlement.text.castle_village_EN3_2" text="Маесвен лежить у затишній долині під Туром Морвою. Його гірські поні невеликі, але вправно тримаються на ногах, і клани Дунланду торгують ними аж до Ізену." />
+    <string id="Settlements.Settlement.text.castle_village_EN4_1" text="Бринмавр стоїть на широкому пагорбі над Лганухом. Дунландці випасають чорних корів на його схилах і щоосені женуть їх на ринок." />
+    <string id="Settlements.Settlement.text.castle_village_EN4_2" text="Ваунфавр лежить на широкому болоті поблизу Лгануха. Його отари дають грубу сіру вовну, з якої дунландські ткачі роблять плащі проти гірського дощу." />
+    <string id="Settlements.Settlement.text.castle_village_EN5_1" text="Нантґлас лежить у зеленій долині під замком Метедрас, на південних схилах Імлистих гір. Тут лісоруби вирубують сосну та дуб на межі стародавніх лісів Енедвайту." />
+    <string id="Settlements.Settlement.text.castle_village_EN5_2" text="Бринкох стоїть на пагорбі з червоною землею поблизу Метедрасу, в передгір'ях Імлистих гір. Його чабани тримають худобу близько, бо орки та вовки спускаються з висот у суворі зими." />
+    <string id="Settlements.Settlement.text.castle_village_EN6_1" text="Нантален лежить у вузькій долині поблизу Барнавону, де з гірських порід витікають джерела мінеральної води. Селяни кип'ятять воду в залізних чанах і продають сіль по всій Дунландії." />
+    <string id="Settlements.Settlement.text.castle_village_EN6_2" text="Бринкелин стоїть серед пагорбів, порослих гостролистом, неподалік Барнавону. Дунландці випасають тут худобу ще з часів, коли люди Ґондору прийшли на Ізен." />
+    <string id="Settlements.Settlement.text.castle_village_EN7_1" text="Бринду лежить на темному схилі поблизу Трор'с Коомб, де колись жили вигнанці з народу Дуріна. Їхні чабани й досі торгують шкурами та сиром із перехожими дворфами." />
+    <string id="Settlements.Settlement.text.castle_village_EN7_2" text="Коедмавр стоїть на краю великого лісу поблизу Трор'с Коомб. Його лісоруби продають деревину та вугілля дворфам, які ще мають кузні в горах." />
+    <string id="Settlements.Settlement.text.castle_village_EN8_1" text="Маесґвин лежить серед полів ячменю й вівса неподалік Дуводаїаду. Це одне з небагатьох сіл у Дунландії, де ґрунт досить глибокий для оранки." />
+    <string id="Settlements.Settlement.text.castle_village_EN8_2" text="Ґлингаеарн стоїть у лісистій улоговині поблизу Дуводаїаду. Його шахтарі добувають залізо з гірських схилів, а клани кують із нього списи для війни." />
+    <string id="Settlements.Settlement.text.castle_village_ES1_1" text="Дуртрак лежить у тіні Моранону. Раби вирубують останні дерева в цьому краї та тягнуть деревину до Чорної брами на потреби її кузень і облогових машин." />
+    <string id="Settlements.Settlement.text.castle_village_ES1_2" text="Нурнгай — рабська ферма в захищеній улоговині за Мораноном. Її зерно годує гарнізон Чорної брами." />
+    <string id="Settlements.Settlement.text.castle_village_ES2_1" text="Ґортум лежить на рівнині під Карах Анґреном. Його раби орають попелястий ґрунт, а зерно, що тут виростає, йде оркам Ізенмуте." />
+    <string id="Settlements.Settlement.text.castle_village_ES2_2" text="Анґ-мауз стоїть біля підніжжя Попелястих гір неподалік Карах Анґрену. Його залізні копальні живлять печі, що озброюють війська Мордору." />
+    <string id="Settlements.Settlement.text.castle_village_ES3_1" text="Бурзум лежить у темній долині під Кіріт Унґолом. Його орки тримають свиней у брудних хлівах і годують їх сміттям із вежі." />
+    <string id="Settlements.Settlement.text.castle_village_ES3_2" text="Дур-мауз лежить у вузькій тріщині Гір Тіней неподалік Кіріт Унґола. Раби добувають срібло з чорної породи під батогами наглядачів." />
+    <string id="Settlements.Settlement.text.castle_village_ES4_1" text="Луґнен лежить на гіркому березі Морнаурського моря неподалік Морнауру. Його раби рибалять у темних водах і солять вилов для армій півночі." />
+    <string id="Settlements.Settlement.text.castle_village_ES4_2" text="Нурн-мад лежить на родючих рівнинах Нурну поблизу Морнауру. Його рабські поля — одні з багатьох, що годують війська Темного Володаря." />
+    <string id="Settlements.Settlement.text.castle_village_ES5_1" text="Бурз-ґлоб лежить на березі річки поблизу Барад Нурну. Раби копають сіру глину та обпікають її в цеглу для мурів Мордору." />
+    <string id="Settlements.Settlement.text.castle_village_ES5_2" text="Ґул-салт лежить на солончаках біля Барад Нурна. Раби вичерпують сіль із мілких басейнів, а доглядачі спостерігають з дерев'яних веж." />
+    <string id="Settlements.Settlement.text.castle_village_ES6_1" text="Крімп-бурз стоїть у пагорбах біля Кіріт Нарґіла. Його копальні дають залізо для кузень Мордору, і мало хто з рабів, які його добувають, ще раз бачить небо." />
+    <string id="Settlements.Settlement.text.castle_village_ES6_2" text="Наерґур лежить на кам'янистих схилах біля Кіріт Нарґіла. Його пастухи худоби тримають худих овець, чию вовну прядуть у плащі для орчої раті." />
+    <string id="Settlements.Settlement.text.castle_village_ES7_1" text="Таур-бурз лежить на краю викривленого лісу біля Барад Вата. Раби рубають його темні дерева для кузень і воєнних машин Мордору." />
+    <string id="Settlements.Settlement.text.castle_village_ES7_2" text="Ґул-нурн лежить на рівнинах Нурна біля Барад Вата. Його зерно зберігається в обнесених мурами коморах і відправляється на північ до Ґоргароту." />
+    <string id="Settlements.Settlement.text.castle_village_ES8_1" text="Сереґ-нурн лежить на теплих рівнинах біля Луґлураґа. Раби обробляють його пшеницю від світанку до заходу сонця під пильним оком орчих доглядачів." />
+    <string id="Settlements.Settlement.text.castle_village_ES8_2" text="Наер-мауз лежить у глибокому каньйоні біля Луґлураґа. Його срібло йде в Барад Дур, де купує послуги вождів Східняків і гарадримів." />
+    <string id="Settlements.Settlement.text.castle_village_EW9_2" text="Амрунбар лежить на східному березі острова Толфаласа, нижче Карас Толфаласа. Його пастухи випасають худобу на трав'янистих височинах над морем і відправляють солоне м'ясо до Дол Амроту." />
+    <string id="Settlements.Settlement.text.castle_village_K1_1" text="Усек лежить біля підніжжя Акканських пагорбів на східних берегах озера Танаесіс, яке хузаїти звуть морем Таназ. Селяни, що ще донедавна були кочовиками, розводять овець, знаних довгою тонкою вовною." />
+    <string id="Settlements.Settlement.text.castle_village_K1_2" text="Село Есме та довколишні хутори лежать із суходільного боку Акканських пагорбів на плато Девсег — найкращих пасовищах для отар хузаїтів і їхніх союзників." />
+    <string id="Settlements.Settlement.text.castle_village_K2_1" text="Акісер лежить у південній частині Акканських пагорбів. Земля тут винятково розбита й вивітрена, і на схилах ярів та балок видно жили заліза." />
+    <string id="Settlements.Settlement.text.castle_village_K3_1" text="Село Хаккун стоїть на краю уступу Акканських пагорбів. Люди цих місць здавна видобувають у горах срібло — промисел, який хузаїтські хани охоче підтримували після завоювання цього краю." />
+    <string id="Settlements.Settlement.text.castle_village_K4_1" text="Тепес лежить над притокою Караказу — ріки, що тече з півночі в озеро Таназ, яке Імперія називає Танаесіс. Цей округ спеціалізується на заготівлі деревини: її сплавляють униз рікою та продають озерним містам." />
+    <string id="Settlements.Settlement.text.castle_village_K5_1" text="Хімлі лежить у басейні плато Девсег. Хоч земля тут суха більшу частину року, взимку випадає сніг, а навесні всюди багнюка. З калюж, що лишаються після танення снігу та дощів, можна збирати тонку глину." />
+    <string id="Settlements.Settlement.text.castle_village_K6_1" text="Дінар лежить на далекій півночі хузаїтської конфедерації, вздовж ріки Караказ. Тутешні вівці мають незвично густу вовну: мало дерев чи пагорбів захищає їх від крижаних зимових вітрів, що дмуть униз замерзлою рікою з північно-східного степу." />
+    <string id="Settlements.Settlement.text.castle_village_K6_2" text="Карагаллі лежить на далекій півночі хузаїтської конфедерації, у прикордонні, за яке сперечаються стургійці. Хоч зими тут холодні, весняні трави дають добрі пасовища для місцевих овець, а їхня густа вовна захищає від пронизливих вітрів цього краю." />
+    <string id="Settlements.Settlement.text.castle_village_K7_1" text="Сіміра лежить поблизу східного краю плато Девсег, там, де воно починає спадати до великого трав'яного моря сходу. Селяни розводять тут худобу, виведену так, щоб витримувати і холодні зими, і спекотне літо." />
+    <string id="Settlements.Settlement.text.castle_village_S1_1" text="Нотбі лежить на продуваному вітрами півострові поблизу Вестофта. Його витривала худоба розведена для пасіння серед холодної північної зими." />
+    <string id="Settlements.Settlement.text.castle_village_S1_2" text="Гроссдал лежить у зеленій долині поблизу Вестофта. Люди Дейлу розводять тут міцних коней для своїх вершників і їхніх возів." />
+    <string id="Settlements.Settlement.text.castle_village_S2_1" text="Лінби лежить у вологих долинах біля Ґартноса. Його мешканці вирощують льон та ткають тонке полотно, яке торгують униз по річці Раннінг." />
+    <string id="Settlements.Settlement.text.castle_village_S2_2" text="Гестби лежить серед житніх і ячмінних ланів біля Ґартноса, на краю диких лісів. Його землевласники розводять коней на пасовищах, очищених від лісу." />
+    <string id="Settlements.Settlement.text.castle_village_S3_1" text="Корнби лежить на рівній терасі землі біля Бріджторпа. Земля тут холодна, але пагорби спускаються родючим ґрунтом, і його жито та ячмінь годують міста Дейлу." />
+    <string id="Settlements.Settlement.text.castle_village_S3_2" text="Стодби лежить на високих пасовищах біля Бріджторпа. Його коні пасуться на вершинах над річкою." />
+    <string id="Settlements.Settlement.text.castle_village_S4_1" text="Скіннби лежить у лісистій долині поблизу Там Аелдіра. Його ловці полюють на куниць і бобрів та продають хутро купцям з Есґарота." />
+    <string id="Settlements.Settlement.text.castle_village_S4_2" text="Наутдал лежить на трав'янистих пагорбах між двома невеликими річками поблизу Там Аелдіра. Його мешканці — скотарі, а їхній сир відомий аж до Есґарота." />
+    <string id="Settlements.Settlement.text.castle_village_S5_1" text="Ов — нещодавня колонія на диких землях біля Торндала. Його поселенці прийшли за хутром і залишилися через залізо в скелях." />
+    <string id="Settlements.Settlement.text.castle_village_S5_2" text="Вейдби лежить на краю диких лісів поблизу Торндалу. Це база для мисливців, які вирушають глибоко в ліс за хутром." />
+    <string id="Settlements.Settlement.text.castle_village_S6_1" text="Науффел розташований на високому перевалі біля Тайґбарну. Його чабани охороняють худобу від вовків, що спускаються з Сірих Гір." />
+    <string id="Settlements.Settlement.text.castle_village_S6_2" text="Фіскдал лежить над порогами швидкої річки біля Тайґбарну. Його рибалки кожного ранку спускаються по скелях, щоб ставити свої сіті." />
+    <string id="Settlements.Settlement.text.castle_village_S7_1" text="Вікби розташована на холодній затоці біля Йолдбрина. Її рибалки виловлюють щуку та форель у глибокій воді й в'ялять їх на зиму." />
+    <string id="Settlements.Settlement.text.castle_village_S7_2" text="Акрдал лежить на високому місці біля Йолдбрина. Його селяни вирощують жито та ячмінь короткими північними літами." />
+    <string id="Settlements.Settlement.text.castle_village_V1_1" text="Меаргтун розташований на відкритих луках поблизу Мартона. Її табуни коней вважаються одними з найкращих у Ріддермарку." />
+    <string id="Settlements.Settlement.text.castle_village_V2_1" text="Корнстед стоїть на землях, що дають добрий урожай, поблизу Клівінгу. Його селяни вирощують пшеницю та ячмінь, і значна частина зерна годує вершників короля." />
+    <string id="Settlements.Settlement.text.castle_village_V2_2" text="Генґестун лежить біля згину тихої річки поблизу Клівінґу. Його люди розводять і тренують коней для еоредів Марки." />
+    <string id="Settlements.Settlement.text.castle_village_V3_1" text="Фішам розташований у болотах Болотної Марки, де повільні струмки блукають через комиші до Ентвашу. Його рибалки виловлюють вугрів і щук з очеретів." />
+    <string id="Settlements.Settlement.text.castle_village_V3_2" text="Стодам лежить на сухій землі біля краю Болотної Марки. На його пасовищах пасуться коні, вигнані з боліт." />
+    <string id="Settlements.Settlement.text.castle_village_V4_1" text="Горшам розташований поблизу швидкого струмка, що спускається з Білих Гір біля Старкмуру. Його вершники тренують молодих коней на схилах над селом." />
+    <string id="Settlements.Settlement.text.castle_village_V5_1" text="Флеаксгам лежить у вологих низинах поблизу Гілтболту. Її люди вирощують льон і тчуть полотно, яке цінують жінки Марки." />
+    <string id="Settlements.Settlement.text.castle_village_V5_2" text="Еофелд лежить на захищеному полі поблизу Гілтболту. Її коні витривалі, розведені для того, щоб переносити холодні вітри, що дмуть з гір." />
+    <string id="Settlements.Settlement.text.castle_village_V6_1" text="Калеус лежить на туманній прибережній рівнині на південь від Затоки Варчега. Селяни розмовляють сумішшю вландійської, стургійської та батанійської мов. Вони вирощують льон у місцевих низинах." />
+    <string id="Settlements.Settlement.text.castle_village_V6_2" text="Гунтам лежить серед лісистих пагорбів поблизу Замку Калеус. Її ловці полюють на лисиць і куниць, а хутро продають на ринках Марки." />
+    <string id="Settlements.Settlement.text.castle_village_V7_1" text="Фелдам лежить серед широких полів біля Ґрамбурґу. Його селяни вирощують пшеницю та жито для залів рохіримів." />
+    <string id="Settlements.Settlement.text.castle_village_V7_2" text="Ґрафтон лежить у кам'янистих пагорбах поблизу Ґрамбурга. Його залізні копальні постачають зброярів, які виготовляють списи та шоломи вершників Рогану." />
+    <string id="Settlements.Settlement.text.castle_village_isengard_a" text="Нан Анґрен лежить у долині Ізену поблизу Брами Ортеанку. Його чабани тримають худобу для гарнізону чарівника, і мало хто з них тепер наважується підходити до мурів вночі." />
+    <string id="Settlements.Settlement.text.town_isengard" text="Фортеця Ізенґарду — володіння Сарумана Білого." />
+    <string id="Settlements.Settlement.text.village_A1_1" text="Ташеба лежить на західних окраїнах Бахр-аль-Єшму. Рибалки виходять у захищені води — тихі й лагідні більшу частину року — по тунця та сардин." />
+    <string id="Settlements.Settlement.text.village_A1_2" text="Бак лежить трохи вглиб від моря Бахр аль-Єшм, під великим гранітним виступом Джабаль-Тамару. Морські вітри приносять на ці височини рівно стільки дощу, щоб підтримувати вирощування олив." />
+    <string id="Settlements.Settlement.text.village_A1_3" text="Фанаб стоїть на низькому мисі між затокою, яку асераї звуть затокою Шаріза, та внутрішнім морем Бахр аль-Єшм. Морські вітри приносять рівно стільки дощу, щоб підтримувати вирощування олив." />
+    <string id="Settlements.Settlement.text.village_A1_4" text="Гіблет стоїть біля підніжжя гранітного виступу, відомого як Джабаль-Тамар. Дощову воду, що збирається в тріщинах каменю, відводять до сільських фінікових садів." />
+    <string id="Settlements.Settlement.text.village_A2_1" text="Ламеса стоїть серед відкритих рівнин і ділянок сухого акацієвого лісу на східних берегах Бахр-аль-Єшму. На травах цього округу пасуться одні з найцінніших коней асераїв." />
+    <string id="Settlements.Settlement.text.village_A2_2" text="Абу Хіх лежить уздовж ріки Нахр аль-Кальс на шляху до її безплідних південних верхів'їв. Довколишні землі — давнє озерне дно — вже стають безплідними й лужними, хоча фінікові пальми ще тримаються." />
+    <string id="Settlements.Settlement.text.village_A2_3" text="Гокка стоїть на далекому сході земель асераїв, на ріці Тіаґіс. Тут переважає пустельно-степовий край. Більшість року він безплідний, лише з чагарниками, зате навесні вкривається травою та квітами й дає чудові пасовища для коней." />
+    <string id="Settlements.Settlement.text.village_A3_1" text="Абба стоїть на краю глибокої пустелі, біля підніжжя суходільного боку уступу Джарджара. Стік із пагорбів тут затримується під землею, утворюючи джерела, що живлять оазу. На полях і в садах добре родить пшениця." />
+    <string id="Settlements.Settlement.text.village_A3_2" text="Хунаб лежить в одному з ваді, що прорізаються під вивітреними месами уступу Джарджара. Селяни розводять тут коней, користаючись короткою, але пишною весняною травою, що вкриває схили." />
+    <string id="Settlements.Settlement.text.village_A3_3" text="Бір Сейф розташований довкола групи криниць і водойм на ескарпі Джарджара. Селяни докопуються до неглибокого водоносного шару, щоб видобувати глину для продажу гончарям Нахаси." />
+    <string id="Settlements.Settlement.text.village_A4_1" text="Каблаб стоїть біля широкої затоки на південному узбережжі Перасського моря. Низьке, рівнинне узбережжя добре підходить для облаштування соляних випарників." />
+    <string id="Settlements.Settlement.text.village_A4_2" text="Муссум лежить біля східного узбережжя моря Бахр аль-Єшм, де пустелі асераїв переходять у пустельно-степовий край із розкиданими акаціями та чагарниками. Селяни копають криниці, щоб поливати свої фінікові гаї." />
+    <string id="Settlements.Settlement.text.village_A4_3" text="Кука лежить біля підніжжя гряди невисоких пагорбів на схід від моря Бахр-аль-Єшм, де пустелі асераїв переходять у пустельно-степові простори з поодинокими акаціями та чагарниками. Селяни викопують криниці, щоб зрошувати свої фінікові гаї." />
+    <string id="Settlements.Settlement.text.village_A4_4" text="Дока — рибальське село на морі Бахр-аль-Єшм. Селяни виходять у море на фелюках, щоб ловити окуня, який інколи виростає завдовжки з людський зріст, і водночас пильнують солоноводних крокодилів, що живуть у місцевих затоках і болотах та змагаються з ними за здобич." />
+    <string id="Settlements.Settlement.text.village_A5_3" text="Валтас стоїть біля Бахр аль-Єшм — Нефритового моря — у низинах, добре придатних для вирощування льону." />
+    <string id="Settlements.Settlement.text.village_A6_1" text="Міджаїт лежить біля гирла ріки Дамар, там, де вона впадає до моря Бахр аль-Єшм. Багаті намулові відклади, які лишає ріка, роблять цей край одним із найродючіших у землях асераїв." />
+    <string id="Settlements.Settlement.text.village_A6_2" text="Хамошават лежить на нижній течії річки Дамар, просто перед тим, як вона впадає в море Бахр-аль-Єшм. Багаті мулові відклади, залишені річкою, роблять цей край одним із найродючіших у землях асераїв." />
+    <string id="Settlements.Settlement.text.village_A6_3" text="Джахасім стоїть на південному березі моря, яке асераї звуть Бахр-аль-Єшм. У теплих водах водиться безліч тунця, боніто, сардин та іншої риби." />
+    <string id="Settlements.Settlement.text.village_A6_4" text="Наглан стоїть у заплаві ріки Дамар, там, де вона прорізає уступ Джарджара. Цей ґрунт, щороку оновлюваний намулом повеневої ріки, дає щедрі врожаї пшениці." />
+    <string id="Settlements.Settlement.text.village_A7_1" text="Вадар лежить у кам'янистих ваді на внутрішньому краю ескарпу Джарджара, перед тим як він переходить у безплідні гравійні рівнини та дюни. Хмари з Бахр-аль-Єшму навесні й узимку скидають тут свої останні запаси вологи, лишаючи землі рівно стільки трави, щоб можна було розводити коней." />
+    <string id="Settlements.Settlement.text.village_A7_2" text="Байт Гатіф лежить у заплаві ріки Дамар, там, де вона прорізає уступ Джарджара. Кам'янистий ґрунт цього округу обмежує зрошення, зате коні добре ростуть на весняних травах пагорбів." />
+    <string id="Settlements.Settlement.text.village_A7_3" text="Мабваз височіє над річкою Дамар, яка звивається поміж столових гір ескарпу Джарджара. Селяни вирощують пшеницю та інші культури на мулі заплави." />
+    <string id="Settlements.Settlement.text.village_A7_4" text="Залм стоїть біля Спалених брам, там, де ріка Дамар спускається з пустелі Нагаса й починає свій шлях крізь уступ Джарджара. Намул, який приносить ріка, дає щедрі врожаї пшениці." />
+    <string id="Settlements.Settlement.text.village_A8_1" text="Езбет Нагул стоїть на кам'янистій терасі над водами, які асераї звуть Бахр аль-Єшм — Нефритовим морем. Ґрунтову воду, затриману скелями, дістають криницями й використовують, щоб зрошувати сільські пшеничні поля." />
+    <string id="Settlements.Settlement.text.village_A8_2" text="Абган стоїть біля невеликої лагуни на південних берегах Бахр-аль-Єшму — Нефритового моря. Селяни ловлять тунця, сардин, боніто та акул." />
+    <string id="Settlements.Settlement.text.village_EN1_1" text="Квмгаеарн лежить на вузькій терасі землі між рікою Мірон та горою Аракатос — найвищою вершиною Дріатських гір. Його залізні шахти стародавні, і дуненлінгі кажуть, що їх перші штольні були вирубані дідами-прадідами." />
+    <string id="Settlements.Settlement.text.village_EN1_2" text="Долвен лежить у гарній долині під Ґалтревом. Потоки з пагорбів зрошують його поля ячменю та вівса, які годують ринок у Ґалтреві." />
+    <string id="Settlements.Settlement.text.village_EN1_3" text="Гімос — тихе рибальське село в Діатмійській затоці на далекому заході озера Лаконіс. Селяни виловлюють у глибоких водах затоки щуку." />
+    <string id="Settlements.Settlement.text.village_EN2_1" text="Алосея лежить біля входу до Діафмійської затоки, на далекому західному кінці озера Лаконіс. Люди цього краю живуть заможно завдяки щуці та осетру озера." />
+    <string id="Settlements.Settlement.text.village_EN2_2" text="Єракос стоїть на луках у північних передгір'ях Дріатських гір. Схили довколишніх пагорбів пронизані шахтами. Попри століття розробок, вони досі дають руду, з якої різними хитрими методами можна добувати срібло." />
+    <string id="Settlements.Settlement.text.village_EN2_3" text="Масангара стоїть на берегах Невіса — холодної, повільної річки, що впадає в озеро Лаконіс. Тут розводять велику рогату худобу на колишніх заболочених лісах, які осушили й перетворили на луки." />
+    <string id="Settlements.Settlement.text.village_EN3_1" text="Лган Таррен лежить у червоноземній луці поблизу Долґоху. Його селяни вирощують ячмінь і овес та варять міцне темне пиво, яке п'ють на кожному родовому бенкеті." />
+    <string id="Settlements.Settlement.text.village_ES1_1" text="Боржай лежить у смердючій западині під Барад Дуром. Його раби розводять свиней для столів капітанів Темної Вежі." />
+    <string id="Settlements.Settlement.text.village_ES1_2" text="Бурз-салт лежить на гіркому дні озера в тіні Барад Дуру. Раби видобувають блоки солі для запасів Темної Вежі." />
+    <string id="Settlements.Settlement.text.village_ES1_3" text="Снаґадор лежить на плато Ґоргароту поблизу Барад Дуру. Його раби пасуть витривалих овець на мізерній траві між попелястими полями." />
+    <string id="Settlements.Settlement.text.village_ES1_4" text="Анґбурз стоїть на схилах Попільних Гір біля Барад Дуру. Його залізо відправляють просто до кузень Темної Вежі." />
+    <string id="Settlements.Settlement.text.village_ES2_1" text="Морґул-гай лежить у боковій долині над Мінас-Морґулом. Раби видобувають срібло з жил, що тьмяно світяться вночі, і мало хто з них доживає до старості." />
+    <string id="Settlements.Settlement.text.village_ES2_2" text="Нурн-гот лежить у долині під Мінас-Морґулом. Його бліді поля вирощують зерно для Морґулського війська, і раби, які на них працюють, бояться ночі." />
+    <string id="Settlements.Settlement.text.village_ES2_3" text="Сереґ-гад лежить на східних схилах Гір Тіней біля Мінас-Морґулу. Його поля обробляють раби, захоплені в рейдах на Ітілієн." />
+    <string id="Settlements.Settlement.text.village_ES3_1" text="Рох-бурз лежить на рівнині під Дуртанґом. Його раби розводять чорних коней для вершників Мордору." />
+    <string id="Settlements.Settlement.text.village_ES3_2" text="Наергад лежить біля Дуртанґу, де рівнина здіймається до гір. Його худоба худа, і більшість її м'яса йде на харч оркському гарнізону." />
+    <string id="Settlements.Settlement.text.village_ES4_1" text="Бурзнар лежить на кам'янистому хребті біля Серегосту. Його раби-пастухи женуть свої отари між рідкими пасовищами південного Нурну." />
+    <string id="Settlements.Settlement.text.village_ES4_2" text="Сереґфайн лежить на родючій рівнині біля Серегосту. Його раби збирають пшеницю під охороною, і зерно йде на північ довгими обозами." />
+    <string id="Settlements.Settlement.text.village_ES4_3" text="Моррох лежить на східних степах біля Серегосту. Коні, розведені тут, перевозять гінців і рейдерів Мордору." />
+    <string id="Settlements.Settlement.text.village_ES5_1" text="Ґортнар лежить на сухих рівнинах біля Таурбанду. Його раби-пастухи тримають овець для вовни та м'яса, і вовки забирають більше з отари, ніж можуть порахувати пастухи." />
+    <string id="Settlements.Settlement.text.village_ES5_2" text="Дур-салт лежить біля Таурбанду, де соляні джерела виходять на поверхню. Раби варять розсіл у великих залізних казанах, що горять день і ніч." />
+    <string id="Settlements.Settlement.text.village_ES5_3" text="Анґнаур стоїть у низькому перевалі біля Таурбанду. Вогонь горить вдень і вночі на виходах його залізних копалень." />
+    <string id="Settlements.Settlement.text.village_ES6_1" text="Ґул-ґлоб лежить під сірими урвищами поблизу Наербанду. Його раби добувають глину з берега річки та формують її в цеглини для фортець Ґорт-нурну." />
+    <string id="Settlements.Settlement.text.village_ES6_2" text="Ґорт-нурн лежить вздовж повільної річки поблизу Наербанду. Його поля є одними з найродючіших у Ґорт-нурні, і весь їхній урожай годує армії Темного Володаря." />
+    <string id="Settlements.Settlement.text.village_ES6_3" text="Наерлуґ лежить на вологому лузі поблизу Наербанду. Його раби пасуть худих корів вздовж очеретяних берегів і женуть їх до забійних майданчиків орчої орди." />
+    <string id="Settlements.Settlement.text.village_EW1_1" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW1_2" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW1_3" text="Нідеон лежить на низькій заплавній петлі річки Зеос, у тіні плутонічної гори Еритріс. Виноград для вина росте на лагідних схилах, які підіймаються від річкової долини." />
+    <string id="Settlements.Settlement.text.village_EW2_2" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW2_3" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW2_4" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW3_2" text="Прихований слідчий пост ґондоріанців." />
+    <string id="Settlements.Settlement.text.village_EW3_4" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW4_1" text="Ост Анґлебед слугує як значне місто, так і сторожовою станцією для Амон Анґлебеда — одного з важливих сигнальних маяків Ґондору. Поселення розташоване на землях, що дають добрий урожай, із доступом до однієї з П'яти Річок Лебенніну, що робить його процвітаючим як завдяки сільському господарству, так і своєму стратегічному розташуванню на дорогах, які сполучають Пеларґір з іншими регіонами." />
+    <string id="Settlements.Settlement.text.village_EW4_3" text="Тумладен слугував прихистком для цивільних осіб, що тікали від корсарської окупації Пеларґіру." />
+    <string id="Settlements.Settlement.text.village_EW4_4" text="Лінгір стоїть як значне місто, яке простягається по обидва береги річки Ґілраїн — однієї з П'яти Річок Лебенніну. Хоч формально це місто належить князівству Дор-ен-Ерніл (землям, якими править Князь Долу Амроту), воно підтримує тісні зв'язки з Лебенніном і слугує головним переходом між західними прибережними регіонами та долиною Андуїну." />
+    <string id="Settlements.Settlement.text.village_EW5_1" text="Ґондоріанське рибальське село." />
+    <string id="Settlements.Settlement.text.village_EW5_2" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW5_3" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW6_1" text="Фаласбар — це рибальське селище на узбережжі Анфаласу поблизу Лонд Кіріону. Його човни виходять у море на світанку та повертаються з оселедцем і тріскою для базарів прибережної смуги." />
+    <string id="Settlements.Settlement.text.village_EW6_3" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW6_4" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW7_1" text="Мале укріплене село." />
+    <string id="Settlements.Settlement.text.village_EW7_2" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW7_3" text="Ґондоріанське село." />
+    <string id="Settlements.Settlement.text.village_EW8_1" text="Іафель славиться в усьому Ґондорі як місце розташування одних з найкращих виноградників на всіх Південних землях. Терасовані схили села, що виходять до затоки Бельфалас, отримують користь від морського клімату, виробляючи вина, які вже давно прикрашають столи опікунів Ґондору та тепер самого короля Елессара. Вина Іафелю такі виняткові, що навіть ельфи нібито воліють їх над винами власного виробництва, хоча жоден не визнає відкрито такої переваги. Село складається з маєтків виноробів, пресових будинків, льохів для зберігання, вирубаних у схилах пагорбів, і маленької ринкової площі, де торговці з Дол Амроту та Пеларґіру приїжджають купувати бочки. Багатство від торгівлі вином зробило кам'яні будівлі Іафелю більш вишуканими, ніж типові сільські поселення, з декоративними арками та добре доглянутими стінами." />
+    <string id="Settlements.Settlement.text.village_EW8_2" text="Партланн лежить на широких пасовищах у Піннат Ґелін поблизу Ост Арндір. Його чабани випасають худобу на зелених пагорбах і женуть її до ринку прибережною дорогою." />
+    <string id="Settlements.Settlement.text.village_EW8_3" text="Іаулад лежить на пологих схилах біля Ост Арндір, у Зелених Пагорбах Піннат Ґелін. Його золоті пшеничні поля годують міста західного узбережжя." />
+    <string id="Settlements.Settlement.text.village_EW9_1" text="Бар Елір славиться на весь Ламедон своїми землями, які дають найщедріші врожаї у всьому феоді — це заслуга збіжних річок, що щороку відкладають багаті осади по навколишніх полях. Садиба розкинулася біля місця їхнього злиття, маючи безліч осель, зерносховищ і водяних млинів, котрі використовують сильну течію там, де дві річки зустрічаються. На відміну від орієнтованих на вівчарство поселень північного Ламедону, Бар Елір спеціалізується на інтенсивному землеробстві: пшениці, ячмені, овочах та садах, що постачають Калембель і поповнюють продовольчі запаси Дол Амроту. Річки також дарують щедрий вилов прісноводної риби, особливо цінної в прибережних містах, де рибалки з Бар Еліра торгують своїми уловами. Під час посівної та жнив населення збільшується за рахунок тимчасових робітників із менш родючих земель, створюючи жваву атмосферу, незвичну для зазвичай спокійного села. Місце злиття річок позначене давнім кам'яним мостом — можливо, нуменорського походження — що веде східною дорогою до Пеларґіра. Процвітання, принесене родючими землями, зробило будівлі Бар Еліра більш міцними, ніж типові садиби, з кількома панськими маєтками заможних родин землевласників, які складають васальну клятву володарю Анґбору в Калембелі." />
+    <string id="Settlements.Settlement.text.village_EW9_2" text="Лотґобель стоїть як скромне, але стійке село на головному північному шляху до Ламедону. Воно розташоване там, де подорожні, що спускаються з гірських перевалів, вперше бачать родючі долини внизу. Поселення складається зі міцних кам'яно-дерев'яних будівель, характерних для високогірного ґондоріанського будівництва: дахи круті, щоб скидати гірські дощі, а стіни товсті – проти зимових вітрів з Білих Гір. Під час Війни Персня Лотґобель потерпів від окупації корсарами Умбару, які використовували його стратегічне розташування для загрози дорозі до Калембеля, змусивши багатьох мешканців втекти до фортеці їхнього лорда. Центральна таверна села – значна споруда для такого невеликого поселення – слугує місцем зустрічі як подорожніх, так і місцевих жителів, пропонуючи відпочинок перед останнім підходом до регіональної столиці. Після визволення Арагорном та Армією Мертвих люди Лотґобеля повернулися відбудовувати своє життя, хоча спогад про окупацію живе в обережних поглядах на південні дороги. Навколишні схили підтримують невеликі ферми і пасовища, де пасуться вівці, сприяючи репутації Ламедону як центру виробництва вовни." />
+    <string id="Settlements.Settlement.text.village_EW9_3" text="Дінадаб уособлює тихий, стійкий характер пагорбових жителів Ламедону. Це невелике поселення примостилося серед хвилястих схилів, де вівчарі доглядали свої отари протягом поколінь, живучи життям, яке майже не змінилося з часів заснування Нуменору. Поселення таке мирне, що навіть у часи воєнних лихоліть тут панувала відносна безпека — хоч і не без втрат. Під час Безсонного Дня, коли тінь Саурона впала на Ґондор, Дінадаб втратив одного зі своїх синів, Фуріона, а його відсутність переслідує згуртовану громаду як рана, що ніяк не загоїться. Будівлі Дінадабу розкидані навколо центрального кошари та басейнів для прання вовни, де знамениту ламедонську вовну очищають у холодних чистих водах, які стікають з гір. Тут люди говорять із лінгвістичними особливостями, успадкованими від давніх даенів, що населяли ці долини в сиву давнину, зберігаючи фрагменти культури, яка існувала ще до того, як королі Ґондору поглянули на захід. Поселення слугує спостережним пунктом для північних підступів, з вершниками, готовими передати тривогу в Калембель у разі небезпеки з гірських перевалів." />
+    <string id="Settlements.Settlement.text.village_K1_1" text="Фіснар стоїть на Закхані — притоці річки Караказ. Хоч край засніжений більшу частину року, весняні трави все ж годують чималі отари овець, а їхня густа вовна захищає від лютої зимової холоднечі." />
+    <string id="Settlements.Settlement.text.village_K1_2" text="Улаан лежить у долині ріки Караказ. Тутешні селяни — кочовики, яких нещодавно хани змусили осісти, — навчилися вирощувати льон у цій низинній заболоченій землі." />
+    <string id="Settlements.Settlement.text.village_K1_3" text="Курулук стоїть уздовж Закхану — притоки річки Караказ. Хоч ця долина засніжена більшу частину року, степові поні добре ростуть на весняних травах, а взимку розгрібають сніг у пошуках корму; їхня густа шерсть захищає від крижаних поривів вітру." />
+    <string id="Settlements.Settlement.text.village_K1_4" text="Асаліґ лежить біля підніжжя Барс Даґу — однієї з вершин, що позначають край плато Девсег. Селяни розводять коней на нижчих схилах, пильнуючи снігових барсів, на честь яких названо вершину." />
+    <string id="Settlements.Settlement.text.village_K2_1" text="Каракалат лежить у улоговині на рівних східних окраїнах плато Девсег. Ще донедавна цими землями правили кочовики, і вони й досі славляться як місце розведення коней." />
+    <string id="Settlements.Settlement.text.village_K2_2" text="Тісміл стоїть на ріці Озу, яка відводить води з південного краю плато Девсег. Люди цього краю — вівчарі, які добре живуть під хузаїтським пануванням, адже хани стримують кочових грабіжників." />
+    <string id="Settlements.Settlement.text.village_K2_4" text="Кіраз лежить у долині на південному краю плоскогір'я Девсег. Донедавна тут панували кочовики, і місцеві й досі заробляють переважно вівчарством." />
+    <string id="Settlements.Settlement.text.village_K3_1" text="Шапеште стоїть там, де води ріки Закхан зустрічаються з Караказом. Село живе завдяки видобутку довколишніх покладів солі." />
+    <string id="Settlements.Settlement.text.village_K3_2" text="Ганекхи стоять на північному відрозі Акканських пагорбів. Рудуваті прожилки в ґрунті та камені свідчать про багаті поклади заліза, які й видобувають селяни." />
+    <string id="Settlements.Settlement.text.village_K3_3" text="Рибальське село Мазен стоїть на північному кінці озера Танаесіс, яке хузаїти звуть морем Таназ. Селяни ставлять сіті в довколишній ріці Караказ, ловлячи різну рибу, що мігрує до озера й з нього." />
+    <string id="Settlements.Settlement.text.village_K4_1" text="Омроток стоїть біля підніжжя гір Сулун Даґ, які позначають східний кордон плато Девсег. Селяни ходять у довколишні ліси заготовляти одну з небагатьох на Девсезі порід деревини." />
+    <string id="Settlements.Settlement.text.village_K4_2" text="Рансам лежить на південно-східних рівнинах плато Девсег. Селяни, які ще не так давно жили кочовим життям, спеціалізуються на розведенні коней." />
+    <string id="Settlements.Settlement.text.village_K4_3" text="Міванджан стоїть біля підніжжя гір Сулун Даґ, що позначають східний кордон плато Девсег. Селяни, які ще не так давно жили кочовим життям, розводять овець у передгір'ї." />
+    <string id="Settlements.Settlement.text.village_K4_4" text="Урунджан лежить біля західного краю плато Девсег, біля підніжжя Акканських пагорбів. Тутешні селяни розводять худобу, виведену так, щоб витримувати і спекотне літо, і люті морози взимку." />
+    <string id="Settlements.Settlement.text.village_K5_1" text="Камшар стоїть на берегах озера Танаесіс, яке хузаїти звуть морем Таназ. Рибальство тут бідне, зате селяни збирають глину на озерному березі й продають її гончарам Чайханда та інших міст." />
+    <string id="Settlements.Settlement.text.village_K6_4" text="Кохі-Аджик лежить у вузькій сухій долині біля підніжжя так званої Гори закоханих, від якої й походить його назва. Люди цих земель купують коней у кочовиків на сході й продають їх хузаїтській знаті в містах." />
+    <string id="Settlements.Settlement.text.village_S1_1" text="Вейдгольт лежить на лісистому хребті над містом Дейл. Його мисливці полюють на лисів та куниць на схилах Самотньої Гори." />
+    <string id="Settlements.Settlement.text.village_S1_3" text="Фісквік лежить на повороті Річки, що тече під Дейлом. Рибалки міста продають свій улов на міському ринку." />
+    <string id="Settlements.Settlement.text.village_S2_1" text="Акрби лежать на хребті поблизу Страндінґу. Селяни вирощують пшеницю трохи вглиб від берега, захищені від вітру з моря." />
+    <string id="Settlements.Settlement.text.village_S2_2" text="Ярнфелл лежить на високому кам'яному хребті поблизу Страндінґу. Це сувора земля, заселена лише через залізо, яке люди Дейлу добувають з її пагорбів." />
+    <string id="Settlements.Settlement.text.village_S3_1" text="Енґби лежать на луках, розчищених від лісу поблизу Елдби. Селяни вирощують пшеницю та овес на темній землі, яка дає щедрі врожаї." />
+    <string id="Settlements.Settlement.text.village_S3_2" text="Фіскби лежать на мисі біля Елдби. Рибалки ловлять окуня та ляща в мілководній затоці." />
+    <string id="Settlements.Settlement.text.village_S4_1" text="Ватнби лежить на невеликому підвищенні над водою поблизу Лю́тбурґу. Село живе рибальством, витягуючи з сіток окуня, ляща та лосося." />
+    <string id="Settlements.Settlement.text.village_S4_3" text="Джарндал лежить там, де берег підіймається до пагорбів поблизу Лю́тбурґу. Шахтарі видобувають залізо та продають його ковалям Дейлу й дворфам Еребору." />
+    <string id="Settlements.Settlement.text.village_S4_4" text="Скоґдал лежить у западині пагорбів поблизу Лю́тбурґу. Лісоруби валять дуб та в'яз і сплавляють колоди до Есґароту." />
+    <string id="Settlements.Settlement.text.village_S5_1" text="Саудби — село, де розводять овець на нижніх схилах поблизу Варґфеллу. Їхню вовну тчуть у теплі плащі, які носять люди Дейлу взимку." />
+    <string id="Settlements.Settlement.text.village_S5_2" text="Федал лежить на східних схилах поблизу Варґфеллу, близько до диких земель Рованіону. Пастухи розводять гірську худобу, виведену для стійкості проти крижаних вітрів." />
+    <string id="Settlements.Settlement.text.village_V1_1" text="Еоворт лежить на рівнинах під Едорасом. Тут пасуться власні стада короля, а найкращих коней Марки тренують у його манежах." />
+    <string id="Settlements.Settlement.text.village_V1_2" text="Етірфурд стоїть поблизу батанійського кордону на низькому відрозі просто на захід від місця, де ріка Етір виривається з джерела в урвищах масиву Учаліон. Селяни тут вирощують пшеницю, знаходячи готовий ринок у розташованих неподалік гарнізонах." />
+    <string id="Settlements.Settlement.text.village_V1_3" text="Ламіфорд лежить біля броду під Білими Горами поблизу Едорасу. Шахтарі добувають залізо з передгір'їв для ковалів короля." />
+    <string id="Settlements.Settlement.text.village_V2_1" text="Веалдам стоїть на лісистих схилах Білих Гір поблизу Глибокої Долини Гельма. Лісоруби валять сосну та ялину для людей Західного Краю." />
+    <string id="Settlements.Settlement.text.village_V2_2" text="Æкертун лежить на полях Західного Краю поблизу Глибокої Долини Гельма. Селяни вирощують пшеницю та ячмінь вздовж потоку Діпінґ." />
+    <string id="Settlements.Settlement.text.village_V3_1" text="Зелбург лежить на трав'янистих пагорбах Східної Країни поблизу Альдурга. Тут збираються коні біля солонців, що дали назву селу, а їхніх вершників служать маршалові Східної Марки." />
+    <string id="Settlements.Settlement.text.village_V3_2" text="Свінтун лежить у дубових лісах Східної Країни поблизу Альдурга. Його свинарі женуть своїх хряків до лісу, щоб ті годувалися жолудями." />
+    <string id="Settlements.Settlement.text.village_V3_3" text="Беревік лежить на лагідних пагорбах Східної Країни поблизу Альдурга. Його селяни вирощують ячмінь і пшеницю для залу маршала." />
+    <string id="Settlements.Settlement.text.village_V5_1" text="Орегам лежить на кам'яній терасі поблизу Альденбурга. Її срібні копальні — одні з небагатьох у Марці, а їхнє срібло обробляють для кубків і брошок її лордів." />
+    <string id="Settlements.Settlement.text.village_V5_2" text="Мергам лежить біля тихого озера поблизу Альденбурга. Його рибалки виловлюють щук і окунів зі спокійної води." />
+    <string id="Settlements.Settlement.text.village_V6_1" text="Риґегам лежить у довгій долині поблизу Ланггольда. Його селяни вирощують жито та ячмінь на теплих південних схилах." />
+    <string id="Settlements.Settlement.text.village_V6_2" text="Неатам лежить на зелених пасовищах поблизу Ланггольда. Його худоба гладшає від багатої трави Марки." />
+    <string id="Settlements.Settlement.text.village_V6_3" text="Вікґам лежить біля підніжжя пагорбів поблизу Ланггольда. Їхній кінний завод старий, і його мешканці хваляться тим, що їхні коні носили маршалів Марки." />
+    <string id="Settlements.Settlement.text.village_V7_1" text="Еолеа лежить на трав'янистих луках поблизу Ґрімслейді. Земля — чудовий випас для коней рохіримів." />
+    <string id="Settlements.Settlement.text.village_V7_2" text="Вудетун лежить біля струмка, що стікає з пагорбів поблизу Ґрімслейді. Його лісоруби працюють у розкиданих лісах, які рідкісні та цінні в Марці." />
+    <string id="Settlements.Settlement.text.village_isengard_a" text="Курунлад лежить на рівнині Нан Курунїр під Ортанком. Його худоба колись паслася серед зелених дерев, але ліси вирубували для живлення печей Сарумана." />
+    <string id="WGtzBswe" text="Природна фортеця Лікарон стоїть на відрозі, що виступає з великої Орнійської скелі. В останні роки імперського завоювання місцеве палайське плем'я домовилося з Імперією про мирну федерацію, але невдовзі їхній дім захопив ватажок заколотників Ґетуз. Наступна облога стала лише першою з багатьох, яких Лікарон зазнавав упродовж наступних століть, адже довколишні срібні копальні робили його здобиччю для кожного імперського претендента, що намагався захопити владу під час громадянської війни. Кажуть, що колонія стерв'ятників, яка гніздиться у верхніх частинах Скелі, куштувала плоть кожного народу Кальрадії." />
+    <string id="Xom9DeXZ" text="Балгард, що стоїть на крижаних водах Мазопорської затоки, заснували переселенці з Нордських земель. Легенда каже, що перша хвиля нордів зухвало зажадала данини від довколишніх ваккенських і стургійських племен, і ті, уклавши союз, відтіснили прибульців назад до їхніх кораблів. Але переможці пересварилися через здобич, аж доки кмітливий норд на ім'я Ґундар не висадився й не запропонував по-чесному поділити зброю та обладунки загиблих родичів. Мешканці визнали Ґундара володарем краю, а його нащадки, поріднившись зі стургійцями, нині є великими князями Стургії." />
+    <string id="YNm9vaHw" text="Балтаха́нд, Фортецю Сокири, заснували ілтанлари — гірські родичі хузаїтів. Століття тому їхні беї спустилися на рівнини й збудували тут фортецю, що стереже волоки Ілтана — мережу озер і річок, яка відділяє стургійські землі від володінь хузаїтів. Люті зими захищали їх від імперської руки, та жоден порив вітру не був достатньо пронизливим, щоб спинити вершників хана Урхуна, які 40 років тому примусили це місто підкоритися ханству." />
+    <string id="a0MVffcN" text="{.MI}Задній{.aj} {.MI}провулок{.nn}" />
+    <string id="aOn6pa0D" text="Саргот — поширена назва для пагорбів, мисів, островів та інших зручних для оборони місць у західній Кальрадії. Вона походить від укріпленого табору маса — племені, союзного вландійцям, що приєдналося до їхнього вторгнення. Хоч маса згодом рушили далі, їхня присутність часто була настільки травматичною для краю, що назва зберігалася ще довго після їхнього відходу. Цей Саргот насправді заснували на руїнах імперського міста, яке заселили вландійці, і він витіснив із пам'яті громаду, що жила тут раніше." />
+    <string id="aTMypBiY" text="Варноваполь, що лежить під горами Чертиг на прозорих водах озера Лаконіс, має сумнівну честь бути, мабуть, найчастіше завойовуваним містом у Кальрадії. Спершу це була колонія Імперії, сумнозвісна як місце заслання для сенаторів-дисидентів, аж поки його не захопили норди, зробивши базою для розширення свого впливу на стургійську хутряну торгівлю. Потому його взяло плем'я Алкіт зі східного степу, і якийсь час місто було столицею невеличкого ханату, перш ніж зрештою впасти під удар лютого клану Ормідовінгів." />
+    <string id="bPDqyqkb" text="Макеб стоїть на північному кінці озера Танаесіс — Таназ степовою мовою. Тут він стерегтиме поріг, через який ріка Караказ впадає в озеро. Містом іздавна правили дрібні хани й шахи, які збирали мито з купців, змушених перетягати човни повз пороги. Останнього з цих володарів сам Урхун стратив, коли той відмовився сплачувати данину; після цього правлячий рід хузаїтів забрав місто собі." />
+    <string id="bnl7Va4c" text="Хусн Фульк розташований на південно-східному краю Кальдеї — мережі річок і солонуватих лагун, що з'єднують Імперію із землями асераїв. Фульк, також знаний як Фалкос, був темношкірим ватажком найманців, який прибув із далеких південних земель. Тут він заснував фортецю і згодом перетворив її вигідне розташування на статки, беручи хабарі від Імперії та асераїв, щоб змінювати бік. Двадцять років граючи в цю гру, зрештою він поплив додому на кораблі, завантаженому золотом. Проте багато кланів асераїв гордо виводять свій рід від нього, і «Хитрощі Фулька» — невід'ємна частина репертуару багатьох базарних оповідачів." />
+    <string id="fOUsLdZR" text="Пасовище" />
+    <string id="i2VkRLBg" text="Колишня нордська колонія Варчег стоїть на продуваному вітрами морському урвищі біля основи півострова Кач'яр на землях, що колись належали батанійцям. Ярл, який заснував цю прибережну заставу, сподіваючись торгувати з внутрішніми землями, присягнув у вірності батанійському Верховному королю Дернмахаду, але згодом почав лізти в батанійську політику. Роздратований Дернмахад найняв стургійське військо, щоб розтрощити ненадійного нового васала. Стургійці виконали наказ і розгромили нордів, а тоді зажадали щойно здобуте місто як оплату. Вони назвали його «Варчег» — спотворенням нордського слова «присяжний напарник», — щоб глузувати з обох суперників, чия сварка віддала їм цю здобич." />
+    <string id="iXA5SttU" text="{.NI}Болото{.nn}" />
+    <string id="jXBnf2hQ" text="Разіх, кажуть, був базою, звідки каннікські дослідники вирушали колонізувати береги Перасського моря в століттях до приходу Імперії; носи їхніх кораблів прикрашали переплетені виноградні листки — знак каннікської богині багатства, вина, кохання й війни. Нині каннікську мову витіснили нахасавійські діалекти, а їхню віру майже забуто, та символ живе й досі: кажуть, він захищає тих, хто ризикує всім заради здобичі або слави." />
+    <string id="n9WMUuSp" text="Епікротея, «Всепереможна», дістала назву від дивакуватого довговолосого військового генія Сарапіоса, який розгромив баттанійське військо й закріпив за Імперією землі на захід від озера Лаконіс. Її вежі, що височать над річкою Мірон, часто стають для північняків першим поглядом на вражаючу та грізну силу на півдні." />
+    <string id="nhmBQIC4" text="Окс-Голл — одне з небагатьох міст у Вландійському королівстві, заснованих уже після того, як ці землі відняли в Імперії. Колись ця долина була відлюдним осередком батанійців довкола Ллін Модріса — озера у вулканічній кальдері, яке, казали, було осідком велетня. Ці землі завоював вландійський воєвода Ока, який дав своє ім'я й сусідньому озеру Окспул. Батанійські племена відігнали вглиб країни, і вони забрали свої легенди з собою." />
+    <string id="pbHXtJ82" text="Омор стоїть на східних берегах озера Лаконіс. Задовго до того, як стургійці оформилися в князівство, це було святе місце лісових племен, які вшановували своїх богів і предків у священних дубах довколишніх лісів. Нині це великий торговий осередок для мисливців на хутро й лісовиків, що нишпорять у диких землях Іркари на сході; первісну тишу лісів тут заглушують торги, пили та гуркіт розвантаження кораблів на озері." />
+    <string id="rGXdJybe" text="Місто Порос стоїть біля північних берегів Перраського моря. Теплі хвилясті пагорби цих земель добре придатні для розведення овець і коней. Пастухи мають славу гордих і жорстоких людей, та вельможі клану Леоніпардів, що правлять цими землями, дбають про повагу до їхньої автономії. Тут звичні й крадіжки худоби, й кровні помсти; кажуть, коли Леоніпарди втручаються — а це трапляється лише за обопільною згодою сторін — то всім підкоряються їхні рішення." />
+    <string id="uO4dxCl8" text="Порт Санали — брама, крізь яку зерно з нижньої течії Дамару виходило назовні, щоб годувати голодний світ. Періодичні походи Імперії на південь від Перасського моря зазвичай мали на меті захопити цей стратегічний приз. Хоч легіони давно були змушені відступити, Санала й досі є одним із найкосмополітичніших міст Кальрадії, сповненим купців із багатьох земель, які торгуються за найнижчі гуртові ціни." />
+    <string id="wKMo2CUP" text="Діатма, місто Божественного Указу, була зведена імперським генералом на руїнах дріатського святилища, що височіло над озером Лаконіс. Це був останній бій дріатів — найпівнічнішого з палайських народів, які повстали проти Імперії й були здолані. За легендою, їх відтиснули на мілководдя озера, і вони билися, доки не знемогли, а криваві води не поглинули їх." />
+    <string id="xkkI7ejQ" text="Прикордонне місто Данустика панує над мережею озер і лагун, відомою як Кальсея. Воно давно тримає оборону проти набігів асераїв та різних даршійських шахів і падишахів далі на сході. Не один імперський легіонер, що ніс тут службу, дряпав графіті на мурах, проклинаючи задушливе літо, солонувату воду та комарів, що підіймаються з Кальсеї, але мешканці пишаються роллю прикордонних оборонців і глузують із вояків, які в'януть від спеки довкола них." />
+    <string id="ytBRXqt8" text="Вострум заснував кальрадійський найманець Архакас, один із багатьох норовливих командирів, що відкололися від Імперії під час її розширення. На відміну від інших, які намагалися відтворити республіканську спадщину Імперії, він обрав правити як бог-цар. Його династія трималася поколіннями, аж доки імперські війська не розгромили її й не розтрощили на друзки кожну статую Архакаса та його наступників із нимбами. Навіть нині західні та північні імперські сенатори дорікають родинам цього краю тим, що вони потай монархісти." />
+  </strings>
+</base>

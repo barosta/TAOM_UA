@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="RTSCameraCommandSystem_option_class" text="Система командування" />
+    <string id="RTSCameraCommandSystem_command_system_options" text="Налаштування системи командування" />
+    <string id="RTSCameraCommandSystem_click_to_select_formation" text="Вибір строю середньою кнопкою миші" />
+    <string id="RTSCameraCommandSystem_click_to_select_formation_hint" text="Натисніть {KeyName} по строю, щоб вибрати його напряму. Вибраний стрій буде підсвічено контуром." />
+    <string id="RTSCameraCommandSystem_attack_specific_formation" text="Увімкнути атаку конкретного строю" />
+    <string id="RTSCameraCommandSystem_attack_specific_formation_hint" text="Можна віддати наказ зосередити атаку, натиснувши {KeyName} по ворожому строю." />
+    <string id="RTSCameraCommandSystem_attack_specific_formation_alt_hint" text="(Нова функція) Одночасно натисніть Alt, щоб зберегти попередній наказ руху." />
+    <string id="RTSCameraCommandSystem_disable_native_attack" text="Вимкнути стандартну атаку" />
+    <string id="RTSCameraCommandSystem_disable_native_attack_hint" text="Вимикає стандартну атаку натисканням на піктограму строю, щоб уникнути випадкових наказів атаки." />
+    <string id="RTSCameraCommandSystem_after_enemy_eliminated" text="Після знищення ворожого строю" />
+    <string id="RTSCameraCommandSystem_after_enemy_formation_eliminated_hint" text="Поведінка після знищення атакованого ворожого строю." />
+    <string id="RTSCameraCommandSystem_after_charge_behavior_charge" text="В атаку" />
+    <string id="RTSCameraCommandSystem_after_charge_behavior_hold" text="Тримати позицію" />
+    <string id="RTSCameraCommandSystem_troop_highlight_character_mode" text="Підсвічування воїнів (режим персонажа)" />
+    <string id="RTSCameraCommandSystem_troop_highlight_character_mode_hint" text="Стиль підсвічування воїнів у режимі персонажа." />
+    <string id="RTSCameraCommandSystem_troop_highlight_option_no" text="Немає" />
+    <string id="RTSCameraCommandSystem_troop_highlight_option_outline" text="Контур" />
+    <string id="RTSCameraCommandSystem_troop_highlight_option_ground_marker" text="Позначка на землі" />
+    <string id="RTSCameraCommandSystem_troop_highlight_rts_mode" text="Підсвічування воїнів (режим RTS)" />
+    <string id="RTSCameraCommandSystem_troop_highlight_rts_mode_hint" text="Стиль підсвічування воїнів у режимі RTS." />
+    <string id="RTSCameraCommandSystem_highlight_troops_when_showing_indicators" text="Підсвічувати воїнів під час показу індикаторів" />
+    <string id="RTSCameraCommandSystem_highlight_troops_when_showing_indicators_hint" text="Якщо ввімкнено, воїни підсвічуватимуться під час показу індикаторів строю." />
+    <string id="RTSCameraCommandSystem_movement_target_highlight_character_mode" text="Стиль цілі руху (режим персонажа)" />
+    <string id="RTSCameraCommandSystem_movement_target_highlight_character_mode_hint" text="Стиль цілі руху в режимі персонажа." />
+    <string id="RTSCameraCommandSystem_highlight_style_original" text="Оригінальний" />
+    <string id="RTSCameraCommandSystem_highlight_style_new_model_only" text="Лише нова модель" />
+    <string id="RTSCameraCommandSystem_highlight_style_always_visible" text="Завжди видимий" />
+    <string id="RTSCameraCommandSystem_movement_target_highlight_rts_mode" text="Стиль цілі руху (режим RTS)" />
+    <string id="RTSCameraCommandSystem_movement_target_highlight_rts_mode_hint" text="Стиль цілі руху в режимі RTS." />
+    <string id="RTSCameraCommandSystem_movement_target_fade_out_duration" text="Тривалість згасання цілі руху" />
+    <string id="RTSCameraCommandSystem_movement_target_fade_out_duration_hint" text="Тривалість згасання позначки цілі руху." />
+    <string id="RTSCameraCommandSystem_command_queue_flag_show_mode" text="Коли показувати прапорець наказу" />
+    <string id="RTSCameraCommandSystem_command_queue_flag_show_mode_hint" text="Цілі наказів у черзі команд позначатимуться прапорцями." />
+    <string id="RTSCameraCommandSystem_highlight_mode_never" text="Ніколи" />
+    <string id="RTSCameraCommandSystem_highlight_mode_free_camera_only" text="Лише в режимі вільної камери" />
+    <string id="RTSCameraCommandSystem_highlight_mode_always" text="Завжди" />
+    <string id="RTSCameraCommandSystem_command_queue_arrow_show_mode" text="Коли показувати стрілку наказу" />
+    <string id="RTSCameraCommandSystem_command_queue_arrow_show_mode_hint" text="Цілі наказів у черзі команд з’єднуватимуться стрілками." />
+    <string id="RTSCameraCommandSystem_command_queue_formation_shape_show_mode" text="Коли показувати рамку строю" />
+    <string id="RTSCameraCommandSystem_command_queue_formation_shape_show_mode_hint" text="Рамка строю показуватиметься біля цілі руху." />
+    <string id="RTSCameraCommandSystem_formation_lock_condition" text="Коли фіксувати кілька строїв" />
+    <string id="RTSCameraCommandSystem_formation_lock_condition_hint" text="Відносні позиції та напрямки строїв залишатимуться незмінними." />
+    <string id="RTSCameraCommandSystem_formation_lock_condition_option_never" text="Ніколи" />
+    <string id="RTSCameraCommandSystem_formation_lock_condition_option_when_pressed" text="Коли клавішу натиснуто" />
+    <string id="RTSCameraCommandSystem_formation_lock_condition_option_when_not_pressed" text="Коли клавішу не натиснуто" />
+    <string id="RTSCameraCommandSystem_sync_locked_formation_speed_message" text="Коригування швидкості руху." />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode" text="Режим синхронізації швидкості строїв" />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode_hint" text="Режим синхронізації швидкості строїв під час руху кількох строїв. Вимкнено: не синхронізувати швидкість строїв. Лінійно: синхронізувати швидкість лінійно. Наздоганяння: синхронізувати швидкість так, щоб найповільніший стрій наздогнав інші. Чекати останній: синхронізувати швидкість так, щоб дочекатися прибуття останнього строю." />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode_option_disabled" text="Вимкнено" />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode_option_linear" text="Лінійно" />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode_option_catch_up" text="Наздоганяння" />
+    <string id="RTSCameraCommandSystem_formation_speed_sync_mode_option_wait_for_last_formation" text="Чекати останній стрій (типово)" />
+    <string id="RTSCameraCommandSystem_hollow_square_formation" text="Увімкнути порожнисте каре" />
+    <string id="RTSCameraCommandSystem_hollow_square_formation_hint" text="Чи вмикати порожнисте каре для гравця." />
+    <string id="RTSCameraCommandSystem_square_formation_corner_Fix" text="Виправлення кутів каре" />
+    <string id="RTSCameraCommandSystem_square_formation_corner_Fix_hint" text="Якщо ввімкнено, воїни на кутах каре повертатимуться діагонально щодо строю, забезпечуючи кращий захист і природніший вигляд." />
+    <string id="RTSCameraCommandSystem_circle_formation_preference" text="Перевага кругового строю" />
+    <string id="RTSCameraCommandSystem_circle_formation_preference_hint" text="Надавати перевагу щільному або розосередженому круговому строю." />
+    <string id="RTSCameraCommandSystem_circle_formation_preference_option_tight" text="Щільний круговий стрій" />
+    <string id="RTSCameraCommandSystem_circle_formation_preference_option_loose" text="Розосереджений круговий стрій" />
+    <string id="RTSCamera_order_ui_clickable" text="Клікабельний інтерфейс наказів" />
+    <string id="RTSCamera_order_ui_clickable_hint" text="Зробити картку загону клікабельною. Перезапустіть гру, щоб зміни набули чинності." />
+    <string id="RTSCameraCommandSystem_order_ui_clickable_extension" text="Розширення клікабельного інтерфейсу наказів" />
+    <string id="RTSCameraCommandSystem_order_ui_clickable_extension_hint" text="Дозволяє вибрати ціль команди для наказу розвернутися або вступити в бій: утримуйте {KeyName} під час віддання наказу, а потім клацніть по цілі." />
+    <string id="RTSCameraCommandSystem_face_enemy_by_default" text="Типово повертатися до ворога" />
+    <string id="RTSCameraCommandSystem_face_enemy_by_default_hint" text="Чи мають воїни повернутися до ворога на початку бою." />
+    <string id="RTSCameraCommandSystem_mounted_units_interval_threshold" text="Поріг дистанції між вершниками" />
+    <string id="RTSCameraCommandSystem_mounted_units_interval_threshold_hint" text="Поріг частки вершників у строю, за якої вони триматимуть дистанцію один від одного. Типове значення у ванільній грі — 0.1." />
+    <string id="RTSCameraCommandSystem_advance_order_options" text="Налаштування наказу «Вступити в бій»" />
+    <string id="RTSCameraCommandSystem_fix_advance_order_for_throwing_weapons" text="Виправити наказ «Вступити в бій» для метальної зброї" />
+    <string id="RTSCameraCommandSystem_fix_advance_order_for_throwing_weapons_hint" text="Якщо ввімкнено, воїни з метальною зброєю триматимуть дистанцію до цілі й кидатимуть зброю." />
+    <string id="RTSCameraCommandSystem_apply_advance_order_fix_for_ai" text="Застосовувати виправлення наказу «Вступити в бій» для строїв ШІ" />
+    <string id="RTSCameraCommandSystem_apply_advance_order_fix_for_ai_hint" text="Якщо ввімкнено, строї ШІ також застосовуватимуть виправлення наказу «Вступити в бій» для метальної зброї." />
+    <string id="RTSCameraCommandSystem_thrower_ratio_threshold" text="Поріг частки метальників" />
+    <string id="RTSCameraCommandSystem_thrower_ratio_threshold_hint" text="Мінімальна частка метальників у строю для ввімкнення виправлення наказу «Вступити в бій» для метальної зброї." />
+    <string id="RTSCameraCommandSystem_remaining_ammo_ratio_threshold" text="Поріг частки залишку боєприпасів" />
+    <string id="RTSCameraCommandSystem_remaining_ammo_ratio_threshold_hint" text="Мінімальна частка залишку боєприпасів, за якої стрій триматиме дистанцію." />
+    <string id="RTSCameraCommandSystem_shorten_range_based_on_remaining_ammo" text="Скорочувати дистанцію залежно від залишку боєприпасів" />
+    <string id="RTSCameraCommandSystem_shorten_range_based_on_remaining_ammo_hint" text="Чим менше боєприпасів залишилося, тим меншу дистанцію триматиме стрій." />
+    <string id="RTSCameraCommandSystem_defensive_attack" text="зосереджує атаку на ворогові {TARGET_NAME}" />
+    <string id="RTSCameraCommandSystem_hotkeycategory" text="Гарячі клавіші системи командування" />
+    <string id="RTSCameraCommandSystem_select_formation" text="Вибрати стрій" />
+    <string id="RTSCameraCommandSystem_select_formation_hint" text="Вибрати свій стрій або наказати вибраним строям атакувати ворожий стрій." />
+    <string id="RTSCameraCommandSystem_keep_movement_order" text="Зберегти наказ руху " />
+    <string id="RTSCameraCommandSystem_keep_movement_order_hint" text="Натисніть, щоб атакувати ворожий стрій, зберігши попередній наказ руху." />
+    <string id="RTSCameraCommandSystem_formation_lock_movement" text="Перемкнути фіксацію руху строїв" />
+    <string id="RTSCameraCommandSystem_formation_lock_movement_hint" text="Утримуйте, щоб перемикати поведінку фіксації руху строїв." />
+    <string id="RTSCameraCommandSystem_select_target_for_command" text="Вибрати ціль команди" />
+    <string id="RTSCameraCommandSystem_select_target_for_command_hint" text="Утримуйте під час віддання наказу «Вступити в бій» або наказу розвернутися, щоб вибрати ціль." />
+    <string id="RTSCameraCommandSystem_command_queue" text="Черга команд" />
+    <string id="RTSCameraCommandSystem_command_queue_hint" text="Додати команду до черги. Воїни виконуватимуть команди з черги одну за одною." />
+    <string id="RTSCameraCommandSystem_command_keep_formation_width" text="Зберігати ширину строю" />
+    <string id="RTSCameraCommandSystem_keep_formation_width_hint" text="Утримуйте, щоб зберегти ширину строю під час перетягування; виберіть більше строїв." />
+    <string id="RTSCameraCommandSystem_tactic_level_required" text="Ваш рівень тактики має бути не нижче {level}" />
+    <string id="RTSCameraCommandSystem_order_queue_usage" text="Утримуйте {KeyName} і віддавайте накази, щоб додавати їх до черги. Ваші воїни виконуватимуть їх один за одним." />
+    <string id="RTSCameraCommandSystem_lock_formation_usage" text="Якщо одночасно рухати або повертати кілька строїв, їхні відносні позиції та напрямки буде зафіксовано." />
+    <string id="RTSCameraCommandSystem_lock_formation_width_usage" text="Утримуйте {KeyName} під час перетягування по землі, і відносні позиції та ширина строїв буде зафіксовано." />
+    <string id="RTSCameraCommandSystem_toggle_locking_usage" text="Утримуйте {KeyName}, щоб перемкнути поведінку фіксації." />
+    <string id="RTSCameraCommandSystem_target_only_usage" text="Наприклад, це дозволить вашим лучникам зосередити обстріл, не сходячи з позиції." />
+    <string id="RTSCameraCommandSystem_click_troop_card_usage" text="Можна вибирати строї, натискаючи на картки загонів." />
+    <string id="RTSCameraCommandSystem_add_order_to_queue" text="Наказ додано до черги." />
+    <string id="RTSCameraCommandSystem_execute_order_in_queue" text="Виконується наказ із черги." />
+    <string id="RTSCameraCommandSystem_follow_entity" text="Слідувати" />
+    <string id="RTSCameraCommandSystem_use_entity" text="Почати використовувати" />
+    <string id="RTSCameraCommandSystem_stop_use_entity" text="Припинити використовувати" />
+    <string id="RTSCameraCommandSystem_attack_entity" text="Атакувати" />
+    <string id="RTSCameraCommandSystem_point_defense" text="Оборона" />
+    <string id="RTSCameraCommandSystem_volley_order" text="Залп" />
+    <string id="RTSCameraCommandSystem_auto_volley" text="Автоматичний залп" />
+    <string id="RTSCameraCommandSystem_auto_volley_off" text="Автоматичний залп вимкнено" />
+    <string id="RTSCameraCommandSystem_manual_volley" text="Залп за наказом" />
+    <string id="RTSCameraCommandSystem_manual_volley_off" text="Залп за наказом вимкнено" />
+    <string id="RTSCameraCommandSystem_volley_disabled" text="Залп вимкнено" />
+    <string id="RTSCameraCommandSystem_volley_fire" text="Вогонь залпом" />
+    <string id="RTSCameraCommandSystem_volley_order_options" text="Налаштування наказу залпу" />
+    <string id="RTSCameraCommandSystem_volley_pre_aiming_mode" text="Режим попереднього прицілювання" />
+    <string id="RTSCameraCommandSystem_volley_pre_aiming_mode_hint" text="Якщо попереднє прицілювання ввімкнено, воїни цілитимуться в ціль, не відкриваючи вогонь." />
+    <string id="RTSCameraCommandSystem_volley_pre_aiming_mode_option_in_auto_volley" text="У режимі автоматичного залпу" />
+    <string id="RTSCameraCommandSystem_volley_pre_aiming_mode_option_both_auto_and_manual_volley" text="В автоматичному залпі та залпі за наказом" />
+    <string id="RTSCameraCommandSystem_ready_ratio_in_auto_volley" text="Частка готових до автоматичного залпу" />
+    <string id="RTSCameraCommandSystem_ready_ratio_in_auto_volley_hint" text="Мінімальна частка воїнів, готових стріляти, перед відкриттям вогню в режимі автоматичного залпу." />
+    <string id="RTSCameraCommandSystem_max_aiming_time" text="Максимальний час прицілювання" />
+    <string id="RTSCameraCommandSystem_max_aiming_time_hint" text="Максимальний час, який воїни можуть витрачати на прицілювання в режимі автоматичного залпу. Типово — 1.5 секунди." />
+    <string id="RTSCameraCommandSystem_auto_volley_by_nonthrown_weapon_type" text="Автоматичний залп за типом неметальної зброї" />
+    <string id="RTSCameraCommandSystem_auto_volley_by_nonthrown_weapon_type_hint" text="Якщо ввімкнено, воїни з неметальною зброєю виконуватимуть автоматичний залп за типом зброї." />
+    <string id="RTSCameraCommandSystem_auto_volley_by_thrown_weapon_type" text="Автоматичний залп за типом метальної зброї" />
+    <string id="RTSCameraCommandSystem_auto_volley_by_thrown_weapon_type_hint" text="Якщо ввімкнено, воїни з метальною зброєю виконуватимуть автоматичний залп за типом зброї." />
+  </strings>
+</base>

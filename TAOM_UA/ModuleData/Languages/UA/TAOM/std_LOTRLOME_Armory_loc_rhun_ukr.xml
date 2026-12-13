@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_easterling02_v1_boots_name" text="[Рун] Чоботи лучника руна I" />
+    <string id="aom_easterling02_v1_cape_name" text="[Рун] Наплічники лучника II" />
+    <string id="aom_easterling02_v1_gloves_name" text="[Рун] Рукавиці лучника I" />
+    <string id="aom_easterling02_v1_helmet_name" text="[Рун] Шолом лучника I" />
+    <string id="aom_easterling02_v1_helmet_v2_name" text="[Рун] Шолом лучника II" />
+    <string id="aom_easterling02_v1_torso_name" text="[Рун] Панцир лучника I" />
+    <string id="aom_easterling_boots_name" text="[Рун] Чоботи I" />
+    <string id="aom_easterling_cape_name" text="[Рун] Плащ V" />
+    <string id="aom_easterling_glove_name" text="[Рун] Рукавиці I" />
+    <string id="aom_easterling_head_name" text="[Рун] Шолом V" />
+    <string id="aom_easterling_helmet_v10_name" text="[Рун] Шолом V10" />
+    <string id="aom_easterling_helmet_v11_name" text="[Рун] Шолом V11" />
+    <string id="aom_easterling_helmet_v12_name" text="[Рун] Шолом V12" />
+    <string id="aom_easterling_helmet_v1_name" text="[Рун] Шолом V1" />
+    <string id="aom_easterling_helmet_v2_name" text="[Рун] Шолом V2" />
+    <string id="aom_easterling_helmet_v3_name" text="[Рун] Шолом V3" />
+    <string id="aom_easterling_helmet_v4_name" text="[Рун] Шолом V4" />
+    <string id="aom_easterling_helmet_v5_name" text="[Рун] Шолом V5" />
+    <string id="aom_easterling_helmet_v6_name" text="[Рун] Шолом V6" />
+    <string id="aom_easterling_helmet_v7_name" text="[Рун] Шолом V7" />
+    <string id="aom_easterling_helmet_v8_name" text="[Рун] Шолом V8" />
+    <string id="aom_easterling_helmet_v9_name" text="[Рун] Шолом V9" />
+    <string id="aom_easterling_torso_name" text="Броня V воїна з Руну" />
+    <string id="aom_easterlingwarriors01_boots_name" text="Черевики II воїна з Руну" />
+    <string id="aom_easterlingwarriors01_cape_name" text="Плащ I воїна з Руну" />
+    <string id="aom_easterlingwarriors01_gloves_name" text="Рукавиці II воїна з Руну" />
+    <string id="aom_easterlingwarriors01_helmet_name" text="Шолом III воїна з Руну" />
+    <string id="aom_easterlingwarriors01_torso_name" text="Броня III воїна з Руну" />
+    <string id="aom_easterlingwarriors02_cape_name" text="Плащ III воїна з Руну" />
+    <string id="aom_easterlingwarriors02_helmet_name" text="Шолом IV воїна з Руну" />
+    <string id="aom_easterlingwarriors02_torso_name" text="Броня IV воїна з Руну" />
+    <string id="aom_easterlingwarriors03_cape_name" text="Плащ IV воїна з Руну" />
+    <string id="aom_easterlingwarriors03_helmet_name" text="Шолом II воїна з Руну" />
+    <string id="aom_easterlingwarriors03_torso_name" text="Броня II воїна з Руну" />
+    <string id="aom_easterlingwarriors04_cape_name" text="Плащ II воїна з Руну" />
+    <string id="aom_easterlingwarriors04_helmet_name" text="Шолом I воїна з Руну" />
+    <string id="aom_easterlingwarriors04_torso_name" text="Броня I воїна з Руну" />
+  </strings>
+</base>

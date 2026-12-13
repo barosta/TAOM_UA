@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_easterling_spear_name" text="[Рун] Спис руна" />
+    <string id="aom_easterling_sword_name" text="[Рун] Меч руна" />
+    <string id="aom_gond_spear2_name" text="Спис I" />
+    <string id="aom_numenorean_sword_2h_a_name" text="Дворучна шабля I (Нуменор)" />
+    <string id="aom_numenorean_sword_2h_b_name" text="Дворучна шабля II (Нуменор)" />
+    <string id="aom_numenorean_sword_2h_c_name" text="Дворучна шабля III (Нуменор)" />
+    <string id="aom_numenorean_sword_2h_d_name" text="Дворучний меч Нуменору IV" />
+    <string id="aom_numenorean_sword_2h_e_name" text="Дворучний меч Нуменору V" />
+    <string id="aom_numenorean_sword_2h_f_name" text="Дворучний меч Нуменору VI" />
+    <string id="aom_numenorean_sword_2h_h_name" text="Дворучний меч Нуменору VII" />
+    <string id="aom_numenorean_sword_2h_i_name" text="Дворучний меч Нуменору VIII" />
+    <string id="aom_numenorean_sword_2h_j_name" text="Дворучний меч Нуменору IX" />
+    <string id="aom_numenorean_sword_2h_k_name" text="Дворучний меч Нуменору X" />
+    <string id="aom_numenorean_sword_2h_l_name" text="Дворучний меч Нуменору XI" />
+    <string id="aom_numenorean_sword_2h_m_name" text="Дворучний меч Нуменору XII" />
+    <string id="aom_numenorean_sword_2h_n_name" text="Нуменорський дворучний меч XIII" />
+    <string id="aom_numenorean_sword_2h_o_name" text="Дворучний меч Нуменору XIV" />
+    <string id="aom_numenorean_sword_2h_p_name" text="Дворучний меч Нуменору XV" />
+    <string id="aom_numenorean_sword_2h_q_name" text="Дворучний меч Нуменору XVI" />
+    <string id="aom_numenorean_sword_2h_r_name" text="Дворучний меч Нуменору XVII" />
+    <string id="aom_numenorean_sword_2h_s_name" text="Дворучний меч Нуменору XVIII" />
+    <string id="aom_numenorean_sword_2h_t_name" text="Дворучний меч Нуменору XIX" />
+    <string id="aom_numenorean_sword_2h_u_name" text="Дворучний меч Нуменору XX" />
+    <string id="aom_numenorean_sword_2h_v_name" text="Дворучний меч Нуменору XXI" />
+    <string id="aom_numenorean_sword_2h_w_name" text="Дворучний меч Нуменору XXII" />
+    <string id="aom_numenorean_sword_2h_x_name" text="Дворучний меч Нуменору XXIII" />
+    <string id="aom_numenorean_sword_2h_y_name" text="Дворучний меч Нуменору XXIV" />
+    <string id="aom_numenorean_sword_2h_z_name" text="Дворучний меч Нуменору XXV" />
+    <string id="aom_rhun_1h_sword_a_name" text="Меч I з Руну" />
+    <string id="aom_rhun_1h_sword_a_t1_name" text="Меч XVII з Руну" />
+    <string id="aom_rhun_1h_sword_a_t2_name" text="Меч XIII з Руну" />
+    <string id="aom_rhun_1h_sword_a_t3_name" text="Меч IX з Руну" />
+    <string id="aom_rhun_1h_sword_a_t4_name" text="Меч V з Руну" />
+    <string id="aom_rhun_1h_sword_b_name" text="Меч II з Руну" />
+    <string id="aom_rhun_1h_sword_b_t1_name" text="Меч XVIII з Руну" />
+    <string id="aom_rhun_1h_sword_b_t2_name" text="Меч XV з Руну" />
+    <string id="aom_rhun_1h_sword_b_t3_name" text="Меч X з Руну" />
+    <string id="aom_rhun_1h_sword_b_t4_name" text="Меч VI з Руну" />
+    <string id="aom_rhun_1h_sword_c_name" text="Меч III з Руну" />
+    <string id="aom_rhun_1h_sword_c_t1_name" text="Меч XIX з Руну" />
+    <string id="aom_rhun_1h_sword_c_t2_name" text="Меч XIV з Руну" />
+    <string id="aom_rhun_1h_sword_c_t3_name" text="Меч XI з Руну" />
+    <string id="aom_rhun_1h_sword_c_t4_name" text="Меч VII з Руну" />
+    <string id="aom_rhun_1h_sword_d_name" text="Меч IV з Руну" />
+    <string id="aom_rhun_1h_sword_d_t1_name" text="Меч XX з Руну" />
+    <string id="aom_rhun_1h_sword_d_t2_name" text="Меч XVI з Руну" />
+    <string id="aom_rhun_1h_sword_d_t3_name" text="Меч XII з Руну" />
+    <string id="aom_rhun_1h_sword_d_t4_name" text="Меч VIII з Руну" />
+    <string id="aom_wm_gondor_gondorknight_speara_name" text="Спис прапороносця [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_1h_sword_a_name" text="Одноручний меч Ламедон І [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_2h_sword_a_name" text="Дворучний меч Ламедон І [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_2h_sword_b_name" text="Дворучний меч Ламедон ІІ [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_2h_sword_c_name" text="Дворучний меч Ламедон ІІІ [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_2h_sword_d_name" text="Дворучний меч Ламедон IV [Ґондор]" />
+    <string id="aom_wm_gondor_lamedon_2h_sword_e_name" text="Дворучний меч Ламедон V [Ґондор]" />
+    <string id="aom_wm_gondor_lossarnach_1h_axe_a_name" text="Одноручна сокира Лоссарнаха І [Ґондор]" />
+    <string id="aom_wm_gondor_lossarnach_1h_axe_b_name" text="Одноручна сокира Лоссарнаха ІІ [Ґондор]" />
+    <string id="aom_wm_gondor_lossarnach_2h_axe_a_name" text="Дворучна сокира Лоссарнаха І [Ґондор]" />
+    <string id="aom_wm_gondor_lossarnach_2h_axe_b_name" text="Дворучна сокира Лоссарнаха ІІ [Ґондор]" />
+    <string id="aom_wm_gondor_pg_speara_name" text="Спис прапороносця - Пінат Гелін [Ґондор]" />
+    <string id="aom_wm_gondor_spear_a_name" text="Спис III [Ґондор]" />
+    <string id="aom_wm_gondor_spear_b_name" text="Спис IV [Ґондор]" />
+    <string id="aom_wm_gondor_spear_name" text="Ґондорська списа II" />
+    <string id="aom_wm_gondor_swanknight_speara_name" text="Ґондорська бойова списа - Бельфалас" />
+    <string id="aom_wm_gondor_swanknight_spearb_name" text="Ґондорська бойова списа - Бельфалас" />
+    <string id="aom_wm_gondor_sword_a01_name" text="Ґондорський одноручний меч I" />
+    <string id="aom_wm_gondor_sword_a02_name" text="Ґондорський одноручний меч II" />
+    <string id="aom_wm_gondor_sword_a03_name" text="Ґондорський одноручний меч III" />
+    <string id="aom_wm_gondor_sword_a04_name" text="Ґондорський одноручний меч IV" />
+    <string id="aom_wm_gondor_sword_a05_name" text="Ґондорський одноручний меч V" />
+    <string id="aom_wm_gondor_sword_a06_name" text="Ґондорський одноручний меч VI" />
+    <string id="aom_wm_gondor_sword_a07_name" text="Ґондорський одноручний меч VII" />
+    <string id="aom_wm_gondor_sword_a08_name" text="Ґондорський одноручний меч VIII" />
+    <string id="aom_wm_gondor_sword_a09_name" text="Ґондорський одноручний меч IX" />
+    <string id="aom_wm_gondor_sword_a10_name" text="[Ґондор] Одноручний меч X" />
+    <string id="aom_wm_mirkwood_bow_a03_name" text="[Морок-ліс] Довгий лук - Початковий" />
+    <string id="aom_wm_rohan_spear_c_name" text="Спис III [Рохан]" />
+    <string id="aom_wm_rohan_spear_d_name" text="Спис IV [Рохан]" />
+    <string id="aom_wm_rohan_spear_f_name" text="Спис F [Рохан]" />
+    <string id="aom_wm_swan_knight_sworda_name" text="[Ґондор] Меч лицаря-лебедя I" />
+    <string id="aom_wm_swan_knight_swordb_name" text="[Ґондор] Меч лицаря-лебедя II" />
+  </strings>
+</base>

@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0yCa27tK" text="Утримуйте {LEAVE_AREA_KEY}, щоб покинути поточну місцевість."/>
+    <string id="1xtmifKD" text="Зібрана данина"/>
+    <string id="2wiUtuu5" text="Виконано замовлень на кування"/>
+    <string id="3Dhbg955" text="Загальний приріст злочинності"/>
+    <string id="3GDgVYim" text="Ворожі клани, що перейшли на інший бік"/>
+    <string id="3o6FDRsq" text="Захоплені міста"/>
+    <string id="4IZnbvlD" text="{.MA}Бодейн{.n}"/>
+    <string id="4v3Lb6BU" text="Набір складності"/>
+    <string id="57QbB8cu" text="Денарів, отриманих із податків"/>
+    <string id="584IPqj2" text="Найдорожча виготовлена зброя (назва / вартість)"/>
+    <string id="5gLojbx4" text="Виграно турнірів"/>
+    <string id="6o10SHat" text="Легко (+5% шанс успіху)"/>
+    <string id="6SRPa65F" text="Дуже легко (+10% шанс успіху)"/>
+    <string id="776J8Fng" text="{.MA}Балдімос{.n}"/>
+    <string id="7ZhNilg8" text="Легко (+5% швидкості)"/>
+    <string id="7ZOp7cg5" text="Захоплені замки"/>
+    <string id="8byRf9zO" text="Загальне"/>
+    <string id="8eYtra7T" text="Визначає складність гри"/>
+    <string id="9a6ZBSGw" text="Найбільша армія, зібрана гравцем"/>
+    <string id="9l5RgXiU" text="Виберіть, чи показувати круглі сповіщення мапи праворуч на мапі кампанії."/>
+    <string id="9WimyleE" text="Битви"/>
+    <string id="aaEgGfCX" text="Жоден Напарник не має вбивств"/>
+    <string id="APt3biyJ" text="Днів у полоні"/>
+    <string id="AQfVclN8" text="Приз"/>
+    <string id="aWeYcDKm" text="Відкрити меню читів"/>
+    <string id="ax9PEsfp" text="Складність переконання"/>
+    <string id="b1h7b7oj" text="{BATTLES_WON}/{BATTLES_LOST}/{ALL_BATTLES}"/>
+    <string id="B8qJSb66" text="Взято в полон воїнів"/>
+    <string id="bfiDLULr" text="Зменшено на 50%"/>
+    <string id="bLwIgxXa" text="Складність вербування"/>
+    <string id="BNynfsuy" text="Знищено ворожих кланів"/>
+    <string id="BqImNuSm" text="Визначає, чи можете ви та/або інші герої загинути в бою."/>
+    <string id="BskZLZRb" text="Виберіть, чи можуть герої старіти та мати нащадків."/>
+    <string id="btC3Y3hb" text="Цей параметр не можна буде змінити пізніше."/>
+    <string id="CCFwzq24" text="Найбільша битва, виграна як командир"/>
+    <string id="cKOZjVU0" text="Нічого не виготовлено"/>
+    <string id="cLHMjwb5" text="Воїнів убито або виведено з ладу загоном"/>
+    <string id="cpWFA3dl" text="Вимкнути загибель героя-гравця в бою"/>
+    <string id="CQZJLWfw" text="Ви можете скинути свої перки в майстра турнірів... за відповідну ціну."/>
+    <string id="czU1QREp" text="Напарник, що розв’язав найбільше проблем"/>
+    <string id="d4O49oLs" text="Битви (В/П/УСІ)"/>
+    <string id="D9GkBqyW" text="Ви можете покинути тренувальне поле, утримуючи {LEAVE_KEY}{newline}Повернутися можна будь-коли з мапи кампанії."/>
+    <string id="debaZA1j" text="Цей параметр можна змінити лише під час створення персонажа."/>
+    <string id="DEH8AvZt" text="Визначає складність ігроладу потай і маскування."/>
+    <string id="DELVwiEM" text="{.FA}Тіра{.n}"/>
+    <string id="DFMhzFGV" text="Запас кількох коней в інвентарі може відчутно пришвидшити ваш загін, адже вони збільшують вантажопідйомність, а піхотинці їхатимуть на запасних конях. В’ючні коні та мули, втім, корисні лише для перевезення вантажу."/>
+    <string id="DV7u7B6A" text="Взято в полон героїв"/>
+    <string id="ehdBvNmN" text="Вимкнути загибель усіх героїв у бою"/>
+    <string id="EhELIf65" text="{.MA}Теруїн{.n}"/>
+    <string id="fbaQp3ox" text="Увімкнути автоматичний розподіл перків для членів вашого клану."/>
+    <string id="fDQuQ8Ph" text="Полонених завербовано"/>
+    <string id="FiRWs5vF" text="У режимі «Залізна воля» вам доступний лише один файл збереження, і гра автоматично зберігається, коли ви виходите з гри."/>
+    <string id="FlhW2QWY" text="Патрулювати місцевість"/>
+    <string id="freebooterdifficulty" text="Грабіжник"/>
+    <string id="GbSZ3ZXh" text="Денарів, зароблених на караванах"/>
+    <string id="GCqWwDWg" text="{.MA}Баладір{.n}"/>
+    <string id="ggMFUCVT" text="Героїв убито в битвах"/>
+    <string id="GkTR3n2o" text="Ви пішли на спочинок."/>
+    <string id="gRVHCPak" text="Скинути всі навчальні підказки"/>
+    <string id="H9X6MFgL" text="Найвище місце в турнірній таблиці лідерів"/>
+    <string id="HHaRDiuO" text="Воїнів убито або виведено з ладу особисто"/>
+    <string id="hLijkSTy" text="Меню читів також можна увімкнути, утримуючи &quot;Left Bumper + Right Trigger + D-Pad Down&quot; на мапі."/>
+    <string id="HVrobtL5" text="Назва нового королівства:{newline} - Не може містити цифри.{newline} - Не може бути довшою за {MAX_LETTER_COUNT} символів.{newline} - Не може бути коротшою за {MIN_LETTER_COUNT} символів."/>
+    <string id="HWNEo6pa" text="Ви ще не зустрічали цього персонажа."/>
+    <string id="irBV6UE4" text="{MINUTE} {?IS_PLURAL}хв.{?}хвилина{\?}"/>
+    <string id="IWD56KMc" text="Швидкість руху на мапі"/>
+    <string id="izbANsTI" text="Визначає складність бойового ШІ"/>
+    <string id="JbFRrjqM" text="Коли ви перебуваєте на сцені міста або села, утримування {MISSION_INDICATORS_KEY} показує позначки важливих людей і цікавих місць."/>
+    <string id="jKn9B0bh" text="Ви підкорили Кальрадію!"/>
+    <string id="JMhKt2W1" text="Складно"/>
+    <string id="JR6UgiT1" text="Легко (-50% шкоди)"/>
+    <string id="k4CF68S6" text="Утримуємося"/>
+    <string id="k71J6bVH" text="Перемоги"/>
+    <string id="khb5YDgN" text="Виберіть передналаштування складності."/>
+    <string id="Kqkf6HBN" text="Жоден Напарник не розв’язав проблем"/>
+    <string id="lCHii7V0" text="Визначає шанс успіху переконання."/>
+    <string id="lF6dauOB" text="Визначає ймовірність загибелі членів вашого клану в бою."/>
+    <string id="lfDzgLTa" text="{PROFESSION} у {LOCATION}{.l}"/>
+    <string id="lJ28AH1a" text="Цей параметр можна змінити лише ввімкнувши або вимкнувши мод «Швидкий режим» у лаунчері під час початку нової гри."/>
+    <string id="LQAb6X5j" text="Визначає кількість воїнів, доступних у впливових осіб."/>
+    <string id="ltfL5OSA" text="Визначає шкоду, якої зазнають ваші воїни."/>
+    <string id="m0907jTh" text="Коли ви переглядаєте підказку, можна натиснути {EXTEND_KEY}, щоб побачити розширену версію підказки."/>
+    <string id="M7HGkj18" text="Народжено дітей"/>
+    <string id="m7RFdwFt" text="Загалом отримано денарів"/>
+    <string id="mD89ih8N" text="Змінити назву клану"/>
+    <string id="MMv0U5Yr" text="Володар стяга"/>
+    <string id="mY4hNpbk" text="Шанс загибелі героїв у бою"/>
+    <string id="N6fz1efb" text="Пропускає навчання на початку гри."/>
+    <string id="nJefkQ3Z" text="Фінанси"/>
+    <string id="npLZ741I" text="Вимкнути загибель членів клану в бою"/>
+    <string id="NQfjuHcs" text="Отримано впливу"/>
+    <string id="o81neN4A" text="Увімкнути народження та старіння"/>
+    <string id="ob84Szvh" text="Дуже легко (-75% шкоди)"/>
+    <string id="Oea9a5nY" text="Шкода союзним воїнам"/>
+    <string id="OKjjmsPq" text="Цей параметр залежить від увімкнення &quot;{OPTION}&quot;."/>
+    <string id="OPPcXXSJ" text="Увімкнути смерть у бою для всіх героїв"/>
+    <string id="opUBnFym" text="{.MA}Терте{.n}"/>
+    <string id="OXVO6LUN" text="Денарів, зароблених у майстернях"/>
+    <string id="pyvRcBws" text="Ми приймаємо рішення більшості"/>
+    <string id="QBbSD4fG" text="Відкрити {KEY}"/>
+    <string id="qc9Llr3x" text="Герой"/>
+    <string id="QEjoqEe0" text="Час гри в кампанії (час кампанії)"/>
+    <string id="QZHSvGrD" text="{.MA}Балдрім{.n}"/>
+    <string id="QzmJL5I7" text="Легко (+1 воїн)"/>
+    <string id="ReNnVfEn" text="Змінити назву королівства"/>
+    <string id="rweyNfS3" text="Очищено схованок"/>
+    <string id="Rx13jX4M" text="Напарник із найбільшою кількістю вбивств"/>
+    <string id="RZFAxCMp" text="Дуже легко (+10% швидкості)"/>
+    <string id="S2NCdsTo" text="Швидкий режим увімкнено"/>
+    <string id="Sfd3aqia" text="{.MA}Бандан{.n}"/>
+    <string id="SFGwg8op" text="Кількість відкритих частин"/>
+    <string id="sp8Kred0" text="Щоб виконати цю дію, учасник має бути в загоні гравця."/>
+    <string id="SrkDqNdb" text="Увімкнути навчальні спливні підказки"/>
+    <string id="SrP38hbU" text="Кількість найнятих Напарників"/>
+    <string id="sYVFg9ai" text="Складність бойового ШІ"/>
+    <string id="t47EzcbW" text="Увімкнути навчання"/>
+    <string id="TAgQrIxj" text="Зброї виготовлено"/>
+    <string id="taU38mMa" text="Час гри в кампанії (реальний час)"/>
+    <string id="Tv35SPaB" text="Денарів, зароблених на викупах"/>
+    <string id="Tz0aWGfB" text="Покликати воїнів {KEY}"/>
+    <string id="TZ9ugd1p" text="Автоматично розподіляти перки членів клану"/>
+    <string id="uBajEuVL" text="У вікнах гри ви можете відкрити статтю енциклопедії про предмет, натиснувши {ENCYCLOPEDIA_SHORTCUT}. Це працює для портретів воїнів, значків міст і більшості інших елементів."/>
+    <string id="UcgNVM0P" text="Дуже легко (+2 воїни)"/>
+    <string id="UfQotsfo" text="Місце №"/>
+    <string id="uG2Alcat" text="Складність гри"/>
+    <string id="V4PXAgJB" text="Прискорений ігролад."/>
+    <string id="veterandifficulty" text="Ветеран"/>
+    <string id="vNLVkLT5" text="Режим «Залізна воля»"/>
+    <string id="VRSsxx1g" text="Розв’язано проблем"/>
+    <string id="VtEF7wle" text="Шанс загибелі членів клану в бою"/>
+    <string id="WBkmgu69" text="Воїнів набрано в містах і селах"/>
+    <string id="Wgu9EK8b" text="Складність скритності й маскування"/>
+    <string id="wZrW5FEB" text="Визначає швидкість руху вашого загону під час подорожі."/>
+    <string id="XsIq2RFs" text="{.MA}Балдім{.n}"/>
+    <string id="Y0GDVFiN" text="Пограбовано сіл"/>
+    <string id="YhwN5u7f" text="Вашого клану більше не існує!"/>
+    <string id="yKJ9c8IV" text="Увімкнути круглі сповіщення мапи праворуч"/>
+    <string id="yLa9ftit" text="Встановлює інтервал між автозбереженнями."/>
+    <string id="YuNsJ7bD" text="Кування"/>
+    <string id="yvdQ9MD6" text="{.FA}Терея{.n}"/>
+    <string id="Z33uQl2f" text="{.FA}Тар’я{.n}"/>
+    <string id="ZWiFWA2W" text="Пропустити навчання основної сюжетної лінії"/>
+  </strings>
+</base>

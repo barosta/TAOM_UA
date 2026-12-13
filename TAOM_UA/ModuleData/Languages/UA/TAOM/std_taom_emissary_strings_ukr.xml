@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_emissary_back" text="Назад" />
+    <string id="taom_emissary_bought" text="Найняв {QTY} {TROOP} за {COST} {RESOURCE}." />
+    <string id="taom_emissary_buy" text="Я хочу купити елітні підрозділи." />
+    <string id="taom_emissary_cant_afford" text="Недостатньо {RESOURCE} — потрібно {COST}." />
+    <string id="taom_emissary_confirm" text="Найняти" />
+    <string id="taom_emissary_coop_guest" text="Посланець має справу лише з господарем цієї кампанії." />
+    <string id="taom_emissary_denars" text="денари" />
+    <string id="taom_emissary_failed" text="Посланець не зміг завершити угоду." />
+    <string id="taom_emissary_greet" text="Ви шукаєте найкращих воїнів, яких може запропонувати наш народ? Назвіть їх, і вони будуть ваші — за відповідну ціну." />
+    <string id="taom_emissary_leave" text="Не сьогодні." />
+    <string id="taom_emissary_list_desc" text="Баланс: {AMOUNT} {RESOURCE}" />
+    <string id="taom_emissary_list_title" text="Елітні підрозділи" />
+    <string id="taom_emissary_menu" text="Поговоріть з послом фракції" />
+    <string id="taom_emissary_no_offers" text="У посланця зараз немає елітних підрозділів для пропонування." />
+    <string id="taom_emissary_no_resource" text="Тут немає торгівлі з послом у цьому поселенні." />
+    <string id="taom_emissary_no_trade" text="Для цієї фракції тут немає елітної торгівлі." />
+    <string id="taom_emissary_offer_afford" text="Ви можете дозволити собі до {MAX}." />
+    <string id="taom_emissary_offer_cant" text="Недостатньо {RESOURCE}." />
+    <string id="taom_emissary_offer_line" text="{NAME} — {COST} {RESOURCE}" />
+    <string id="taom_emissary_offer_room" text="У вашій партії є місце для {MAX} воїнів." />
+    <string id="taom_emissary_party_full" text="У вашій партії немає місця для цих військ." />
+    <string id="taom_emissary_qty_desc" text="Кожен коштує {COST} {RESOURCE}. У вас є {BALANCE}." />
+    <string id="taom_emissary_qty_line" text="{QTY} (×{COST} = {TOTAL} {RESOURCE})" />
+    <string id="taom_emissary_qty_title" text="Скільки {TROOP}?" />
+    <string id="taom_emissary_select" text="Вибрати" />
+  </strings>
+</base>

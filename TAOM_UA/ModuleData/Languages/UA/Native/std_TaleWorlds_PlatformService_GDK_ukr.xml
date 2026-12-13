@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="HB9emF7u" text="Вхід користувача не вдався через перевищення часу очікування"/>
+    <string id="ph6rtI5J" text="Не вдалося ініціалізувати платформу Xbox: {FAILREASON}"/>
+    <string id="Qb30URMY" text="Вхід користувача не вдався: {FAILREASON}"/>
+    <string id="yWJcwCHf" text="Не вдалося отримати Title ID Xbox"/>
+  </strings>
+</base>

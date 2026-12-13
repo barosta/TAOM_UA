@@ -1,0 +1,379 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="07OrsbVH" text="{.MI}Міцний{.aj} {.MI}болт{.nn}"/>
+    <string id="0h7l0uK3" text="{.MI}Відмінний{.aj} {.MI}степовий{.aj} {.MI}лук{.nn}"/>
+    <string id="0LoGEHxz" text="{.MI}Кольчужний{.aj} {.MI}каптур{.nn} пустельника"/>
+    <string id="0PSC0Vkf" text="{.MI}Шолом{.nn} з окулярним захистом поверх шкіряного каптура"/>
+    <string id="0Pxq8UqX" text="{.MI}Плащ{.nn} горців"/>
+    <string id="0rzKQbWy" text="{.FI}Степова{.aj} {.FI}напівпопона{.nn}"/>
+    <string id="1A57qBlx" text="{.MI}Баттанійський{.aj} {.MI}довгий{.aj} {.MI}спис{.nn}"/>
+    <string id="1aotLA6v" text="{.FI}Піка{.nn} горців"/>
+    <string id="1iS91QJH" text="{.MI}Баттанійський{.aj} {.MI}дворучний{.aj} {.MI}меч{.nn}"/>
+    <string id="1jX7yxSW" text="{.FI}Кольчужна{.aj} {.FI}сорочка{.nn} хускарла"/>
+    <string id="1LHNLYqc" text="{.MI}Важкий{.aj} {.MI}скімітар{.nn}"/>
+    <string id="1pjTjmHR" text="{.FI}Тестова{.aj} {.FI}древкова{.aj} {.FI}зброя{.nn} MP"/>
+    <string id="1tABvwsL" text="{.MI}Довгий{.aj} {.MI}парамеріон{.nn}"/>
+    <string id="1X2X0Qe4" text="{.MA}Берберійський{.aj} {.MA}кінь{.nn}"/>
+    <string id="1yvsiaZ6" text="{.FI}Баттанійська{.aj} {.FI}важка{.aj} {.FI}булава{.nn}"/>
+    <string id="1yzNGUJH" text="{.FI}Імперська{.aj} {.FI}сокира{.nn}"/>
+    <string id="2BlJHSeu" text="{.FI}Імперська{.aj} {.FI}шкіряна{.aj} {.FI}броня{.nn}"/>
+    <string id="2FwUtU6h" text="{.FI}Стургійська{.aj} {.FI}метальна{.aj} {.FI}сокира{.nn}"/>
+    <string id="2iaLi16f" text="{.MI}Шолом{.nn} горців зі шкури"/>
+    <string id="2KHcAWiq" text="{.FI}Куфія{.nn} з тканинною пов’язкою"/>
+    <string id="2PN7ddKx" text="{.MI}Великий{.aj} {.MI}спис{.nn}"/>
+    <string id="2Q0m5CG0" text="{.FI}Пустельна{.aj} {.FI}полотняна{.aj} {.FI}збруя{.nn}"/>
+    <string id="2u4RneKh" text="{.FI}Підперезана{.aj} {.FI}туніка{.nn} північника"/>
+    <string id="2w09rN4S" text="{.FI}Важка{.aj} {.FI}бронзова{.aj} {.FI}ламелярна{.aj} {.FI}броня{.nn} поверх кольчуги"/>
+    <string id="2xvB6XQP" text="{.MA}Степовий{.aj} {.MA}витривалий{.aj} {.MA}кінь{.nn}"/>
+    <string id="3aPKkyd2" text="{.MI}Вландійський{.aj} {.MI}короткий{.aj} {.MI}меч{.nn}"/>
+    <string id="3c3uqW3d" text="{.MI}Баттанійський{.aj} {.MI}короткий{.aj} {.MI}меч{.nn}"/>
+    <string id="3qF14kaR" text="{.FI}Імперська{.aj} {.FI}накидка{.nn} з наплічником"/>
+    <string id="3WdXljdt" text="{.MA}Витривалий{.aj} {.MA}Нахасан{.nn}"/>
+    <string id="3Wzhxkn1" text="{.MI}Горщик{.nn}"/>
+    <string id="3XSuOAYT" text="{.MI}Довгий{.aj} {.MI}тисовий{.aj} {.MI}лук{.nn}"/>
+    <string id="42KNket2" text="{.MI}Чоботи{.nnp} горців"/>
+    <string id="4a99jSHC" text="{.MI}Степові{.ajp} {.MI}шкіряні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="4aFPp5hj" text="{.MI}Легкий{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="4iqTIpAs" text="{.MI}Шолом{.nn} вельможі з хутром"/>
+    <string id="4OT8Re4a" text="{.FI}Проста{.aj} {.FI}збруя{.nn} пустельника"/>
+    <string id="4Q4JVfuT" text="{.FI}Ведмежа{.aj} {.FI}шкура{.nn}"/>
+    <string id="4xUR2kAj" text="{.FI}Важка{.aj} {.FI}імперська{.aj} {.FI}булава{.nn}"/>
+    <string id="5bEHZ2z1" text="{.MI}Імперський{.aj} {.MI}шолом{.nn} з окулярним захистом"/>
+    <string id="5DVBFbLV" text="{.MI}Великий{.aj} {.MI}меч{.nn} вельможі"/>
+    <string id="5YGP047h" text="{.MI}Парамеріон{.nn}"/>
+    <string id="607BAdXw" text="{.MI}Західний{.aj} {.MI}довгий{.aj} {.MI}спис{.nn}"/>
+    <string id="6eO6QDoE" text="{.FI}Стургійська{.aj} {.FI}важка{.aj} {.FI}ланця{.nn}"/>
+    <string id="73U5RElj" text="{.FI}Хутряна{.aj} {.FI}шапка{.nn}"/>
+    <string id="7566s7pt" text="{.FI}Кольчуга{.nn} піхотинця поверх вичиненої шкіри"/>
+    <string id="7jemQg2V" text="{.FI}Важка{.aj} {.FI}стріла{.nn} з зазубринами"/>
+    <string id="7R8r1WvR" text="{.FI}Дворучна{.aj} {.FI}сокира{.nn} для тестування MP"/>
+    <string id="7rhZlXdO" text="{.MI}Довгий{.aj} {.MI}мисливський{.aj} {.MI}лук{.nn}"/>
+    <string id="7zIWNagP" text="{.MI}Важкий{.aj} {.MI}ільд{.nn}"/>
+    <string id="84gnexLb" text="{.MA}Пустельний{.aj} {.MA}кінь{.nn}"/>
+    <string id="8bH8n3Aq" text="{.MI}Легкий{.aj} {.MI}високий{.aj} {.MI}трикутний{.aj} {.MI}щит{.nn}"/>
+    <string id="8DnJls9z" text="{.MI}Степові{.ajp} {.MI}шкіряні{.ajp} {.MI}наручі{.nnp}"/>
+    <string id="8dvj7xik" text="{.MI}Стургійський{.aj} {.MI}меч{.nn}"/>
+    <string id="8frVbv2b" text="{.MI}Північні{.ajp} {.MI}ламелярні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="8nuXQ9F9" text="{.FI}Хутряна{.aj} {.FI}куртка{.nn}"/>
+    <string id="8oKVhtth" text="{.FI}Бригандина{.nn} на застібках"/>
+    <string id="8qwg1gr3" text="{.MI}Старий{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="8Sy6nZPs" text="{.MA}Степовий{.aj} {.MA}бойовий{.aj} {.MA}кінь{.nn}"/>
+    <string id="9aVMFixc" text="{.MI}Стургійський{.aj} {.MI}довгий{.aj} {.MI}ланець{.nn}"/>
+    <string id="9GCPcCss" text="{.MI}Швидкий{.aj} {.MI}мисливський{.aj} {.MI}лук{.nn}"/>
+    <string id="9NW9y1ll" text="{.FI}Тестова{.aj} {.FI}булава{.nn} MP"/>
+    <string id="9rXUVscR" text="{.MA}Туарег"/>
+    <string id="9XhksMzN" text="{.MI}Західний{.aj} {.MI}спис{.nn}"/>
+    <string id="a3vHlztg" text="{.FI}Пластинчасті{.ajp} {.FI}рукавиці{.nnp} з накладками"/>
+    <string id="a4hyzv3f" text="{.MA}Тарпан"/>
+    <string id="abGJeb3q" text="{.MI}Стургійський{.aj} {.MI}ламелярний{.aj} {.MI}обладунок{.nn}"/>
+    <string id="acufJvyn" text="{.MI}Довгий{.aj} {.MI}менавліон{.nn}"/>
+    <string id="aDEjwU8L" text="{.FI}Сокира{.nn} дроворуба"/>
+    <string id="aDeVl2EL" text="{.MI}Стургійський{.aj} {.MI}дротик{.nn}"/>
+    <string id="aGvBKCG8" text="{.FI}Вовча{.aj} {.FI}голова{.nn}"/>
+    <string id="aGxtOTB8" text="{.FI}Сокира{.nn} горців"/>
+    <string id="AHel76R6" text="{.FI}Хузаїтська{.aj} {.FI}важка{.aj} {.FI}булава{.nn}"/>
+    <string id="aHQCG5Tn" text="{.FI}Ланцюгова{.aj} {.FI}попона{.nn}"/>
+    <string id="AIu3kKvz" text="{.MA}Верховий{.aj} {.MA}кінь{.nn}"/>
+    <string id="ajifXc8I" text="{.FI}Плюмбата"/>
+    <string id="AJjEnCGN" text="{.FI}Луската{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="aKIqpIf0" text="{.MI}Швидкий{.aj} {.MI}короткий{.aj} {.MI}степовий{.aj} {.MI}лук{.nn}"/>
+    <string id="aMB36bbl" text="{.MI}Стургійський{.aj} {.MI}довгий{.aj} {.MI}спис{.nn} пішого воїна"/>
+    <string id="AO5LPmQf" text="{.MI}Важкий{.aj} {.MI}контос{.nn}"/>
+    <string id="aR1Tl119" text="{.MI}Чоботи{.nnp} румака"/>
+    <string id="arabgbEK" text="{.MI}Баттанійський{.aj} {.MI}меч{.nn} вершника"/>
+    <string id="aT7w4Npp" text="{.FI}Баттанійська{.aj} {.FI}шипована{.aj} {.FI}булава{.nn}"/>
+    <string id="AWlrtbep" text="{.MI}Північний{.aj} {.MI}гарпун{.nn} рибалки"/>
+    <string id="b0pyML1S" text="{.MI}Стургійський{.aj} {.MI}спис{.nn}"/>
+    <string id="b5dkMbBp" text="{.MI}Стургійський{.aj} {.MI}короткий{.aj} {.MI}спис{.nn}"/>
+    <string id="bAidg8fV" text="{.FI}Оздоблена{.aj} {.FI}кольчужна{.aj} {.FI}сорочка{.nn} хускарла"/>
+    <string id="bAXuK5eG" text="{.MI}Асерайський{.aj} {.MI}ламелярний{.aj} {.MI}обладунок{.nn}"/>
+    <string id="bcnknjPD" text="{.FI}Баттанійська{.aj} {.FI}булава{.nn}"/>
+    <string id="BDGbu59Q" text="{.MA}Жакуланський{.aj} {.MA}кінь{.nn}"/>
+    <string id="bdgTtBDq" text="{.FI}Дворучна{.aj} {.FI}залізна{.aj} {.FI}булава{.nn}"/>
+    <string id="bkg0kWHH" text="{.FI}Хузаїтська{.aj} {.FI}дубина{.nn} пішого воїна"/>
+    <string id="BLeQnEKZ" text="{.MI}Шкіряні{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="BlTREYCY" text="{.MI}Посилений{.aj} {.MI}шолом{.nn} лорда"/>
+    <string id="bOPllY2F" text="{.MI}Стургійський{.aj} {.MI}меч{.nn} вершника"/>
+    <string id="brmba4ca" text="{.MI}Легкий{.aj} {.MI}дротик{.nn}"/>
+    <string id="Bruzcqbm" text="{.FI}Важка{.aj} {.FI}глефа{.nn}"/>
+    <string id="BwOZwFxm" text="{.FI}Асерайська{.aj} {.FI}піка{.nn}"/>
+    <string id="bYmKOh4p" text="{.MI}Тестовий{.aj} {.MI}спис{.nn}"/>
+    <string id="bYxnCJjq" text="{.MI}Гамбесон{.nn} піхотинця"/>
+    <string id="bZ0aUz2b" text="{.FI}Асерайська{.aj} {.FI}важка{.aj} {.FI}булава{.nn}"/>
+    <string id="bzCoIgk7" text="{.FI}Військова{.aj} {.FI}алебарда{.nn}"/>
+    <string id="bzrVXGAl" text="{.MI}Бронзовий{.aj} {.MI}каркасний{.aj} {.MI}шолом{.nn} з пір’ям поверх шкіри"/>
+    <string id="bZSQpada" text="{.FI}Імперська{.aj} {.FI}важка{.aj} {.FI}сокира{.nn}"/>
+    <string id="C077yplu" text="{.MI}Хузаїтський{.aj} {.MI}прикрашений{.aj} {.MI}щит{.nn}"/>
+    <string id="c1a5Pt8j" text="{.MI}Бронзовий{.aj} {.MI}шолом{.nn} з наносником поверх кольчуги"/>
+    <string id="c6dK068V" text="{.MI}Хузаїтський{.aj} {.MI}довгий{.aj} {.MI}ланець{.nn}"/>
+    <string id="cCaHNMwf" text="{.FI}Ножні{.ajp} {.FI}обмотки{.nnp} горців"/>
+    <string id="CEk1LX84" text="{.MI}Стургійський{.aj} {.MI}довгий{.aj} {.MI}спис{.nn}"/>
+    <string id="cEUqPott" text="{.MI}Асерайський{.aj} {.MI}довгий{.aj} {.MI}спис{.nn}"/>
+    <string id="CgG2aRyh" text="{.FI}Луската{.aj} {.FI}напівпопона{.nn}"/>
+    <string id="CJCatm7j" text="{.MI}Легший{.aj} {.MI}дубовий{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="cjHygHb0" text="{.FI}Шипована{.aj} {.FI}капеліна{.nn} поверх підбивки"/>
+    <string id="courserhorse" text="{.MA}Румак"/>
+    <string id="cQMDVJnE" text="{.FI}Імперська{.aj} {.FI}бойова{.aj} {.FI}сокира{.nn}"/>
+    <string id="Csfcw8G7" text="{.FI}Брудна{.aj} {.FI}шкіра{.nn}"/>
+    <string id="CtzzoSBc" text="{.FI}Коротка{.aj} {.FI}сколдернська{.aj} {.FI}дворучна{.aj} {.FI}сокира{.nn}"/>
+    <string id="CuZ2eWxn" text="{.MI}Баттанійський{.aj} {.MI}півтораручний{.aj} {.MI}меч{.nn}"/>
+    <string id="cVYVpeBS" text="{.MI}Шолом{.nn} грабіжника поверх кольчуги"/>
+    <string id="Cw5N7rK6" text="{.MA}Бойовий{.aj} {.MA}румак{.nn}"/>
+    <string id="cwC8Jp99" text="{.MI}Хутряні{.ajp} {.MI}наплічники{.nnp} горців"/>
+    <string id="CXnhFf1t" text="{.MI}Підсилені{.ajp} {.MI}шкіряні{.ajp} {.MI}наручі{.nnp}"/>
+    <string id="CyJiWngO" text="{.MI}Бронзові{.ajp} {.MI}лускаті{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="dK4f8ArH" text="{.FI}Імперська{.aj} {.FI}древкова{.aj} {.FI}зброя{.nn}"/>
+    <string id="DnhVJl4d" text="{.FI}Довга{.aj} {.FI}пустельна{.aj} {.FI}роба{.nn}"/>
+    <string id="dS4zm0UT" text="{.FI}Шкіряна{.aj} {.FI}броня{.nn} із заклепками поверх акетона"/>
+    <string id="DScCbmoS" text="{.MI}Наручі{.nnp} баттанійських вельмож"/>
+    <string id="DxRrAuRo" text="{.MI}Баттанійський{.aj} {.MI}спис{.nn}"/>
+    <string id="DyXDcO36" text="{.FI}Асерайська{.aj} {.FI}прикрашена{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="e0SDWwmU" text="{.MI}Міцний{.aj} {.MI}степовий{.aj} {.MI}обладунок{.nn}"/>
+    <string id="Eb106Xg8" text="{.MI}Стургійський{.aj} {.MI}короткий{.aj} {.MI}меч{.nn}"/>
+    <string id="eDMDUUfw" text="{.FI}Асерайська{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="eEMgc7yU" text="{.MI}Баттанійський{.aj} {.MI}підсилений{.aj} {.MI}великий{.aj} {.MI}щит{.nn}"/>
+    <string id="Ejx5lXjk" text="{.MA}Стургійський{.aj} {.MA}скаковий{.aj} {.MA}кінь{.nn}"/>
+    <string id="EOz0edW4" text="{.MI}Степовий{.aj} {.MI}шолом{.nn}"/>
+    <string id="EPehLvzV" text="{.MI}Імперський{.aj} {.MI}дротик{.nn}"/>
+    <string id="EpkGO9qE" text="{.NI}Металеві{.ajp} {.NI}вила{.nnp}"/>
+    <string id="eQBDt5Wk" text="{.NI}Фелльський{.aj} {.NI}поні{.nn}"/>
+    <string id="eso5zk60" text="{.MI}Асерайський{.aj} {.MI}шолом{.nn} лорда"/>
+    <string id="eTKxlDl1" text="{.MI}Чоботи{.nnp} воєводи горців"/>
+    <string id="FexNLsO5" text="{.MI}Імперські{.ajp} {.MI}дротики{.nnp}"/>
+    <string id="FHakBPXw" text="{.MI}Гауберк{.nn}"/>
+    <string id="FmN4ryxu" text="{.MI}Великий{.aj} {.MI}меч{.nn}"/>
+    <string id="FyXM8Iob" text="{.MI}Тканинні{.ajp} {.MI}підплечники{.nnp} пустельника"/>
+    <string id="Gbfot0SN" text="{.FI}Асерайська{.aj} {.FI}булава{.nn} вершника"/>
+    <string id="GEHTam8H" text="{.MI}Баттанійський{.aj} {.MI}щит{.nn} розвідника"/>
+    <string id="GFKPrrb8" text="{.MI}Асерайський{.aj} {.MI}шолом{.nn} вельмож"/>
+    <string id="gfvG04SP" text="{.MI}Шкіряний{.ajp} {.MI}наплічники{.nnp} пустельника"/>
+    <string id="gKhpLiyg" text="{.MI}Кольчужно-пластинчастий{.aj} {.MI}кінський{.aj} {.MI}обладунок{.nn}"/>
+    <string id="Goloz0Vm" text="{.MA}Гуснфрі"/>
+    <string id="gTptIfxY" text="{.FI}Шапка{.nn} пустельника"/>
+    <string id="GTWUtUFj" text="{.FI}Ланцюговий{.aj} {.FI}кінський{.aj} {.FI}збруя{.nn}"/>
+    <string id="gXbmGrGL" text="{.MI}Прикрашений{.ajp} {.MI}імперський{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="gXu0brD7" text="{.FI}Вландійський{.aj} {.FI}сокира{.nn}"/>
+    <string id="H41qKfaL" text="{.MI}Шолом{.nn} вельмож горців з пером"/>
+    <string id="h5IlkYck" text="{.FI}Важкий{.aj} {.FI}куртка{.nn}"/>
+    <string id="h5kfaD4v" text="{.MA}Строєвий{.aj} {.MA}кінь{.nn}"/>
+    <string id="hCBCLp0e" text="{.MI}Напівкольчужно-пластинчастий{.aj} {.MI}кінський{.aj} {.MI}обладунок{.nn}"/>
+    <string id="HEsETRqw" text="{.MI}Підсилений{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="hF11nBki" text="{.MI}Вландійський{.aj} {.MI}меч{.nn} вершника"/>
+    <string id="HFIsOSHl" text="{.FI}Дворучний{.aj} {.FI}сокира{.nn} грабіжника"/>
+    <string id="hj563EZr" text="{.MI}Клепаний{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="HKPCngu0" text="{.FI}Сокира{.nn} вершника-грабіжника"/>
+    <string id="Hm7D4Z6v" text="{.MI}Північницький{.aj} {.MI}кільчастий{.aj} {.MI}кінський{.aj} {.MI}обладунок{.nn}"/>
+    <string id="hTRaPvRa" text="{.MI}Шкіряний{.ajp} {.MI}чоботи{.nnp} горців"/>
+    <string id="Hy4uQ7d5" text="{.FI}Вландійський{.aj} {.FI}булава{.nn} вершника"/>
+    <string id="I1faIdpc" text="{.MA}Забіяка"/>
+    <string id="I1ZBVhON" text="{.MI}Степовий{.ajp} {.MI}клепаний{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="I2yl5DWj" text="{.FI}Важкий{.aj} {.FI}хузаїтський{.aj} {.FI}стріла{.nn}"/>
+    <string id="I8zNQS7i" text="{.FI}Сколдернський{.aj} {.FI}дворучний{.aj} {.FI}сокира{.nn}"/>
+    <string id="Ia7K4egV" text="{.MI}Розкішний{.aj} {.MI}шолом{.nn}"/>
+    <string id="iauvbwL3" text="{.MI}Лук{.nn} вартового"/>
+    <string id="IbrLksih" text="{.FI}Східний{.aj} {.FI}легкий{.aj} {.FI}сокира{.nn}"/>
+    <string id="igAT9Eqb" text="{.MA}Степовий{.aj} {.MA}строєвий{.aj} {.MA}кінь{.nn}"/>
+    <string id="IH9GsYzv" text="{.MI}Мішкуватий{.ajp} {.MI}штани{.nnp}"/>
+    <string id="ihN5JZ9h" text="{.MI}Шолом{.nn} з наносником поверх шкіри"/>
+    <string id="IKhu13vZ" text="{.MI}Легкий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="ilLE877K" text="{.NI}Степовий{.aj} {.NI}хутряний{.aj} {.NI}сідло{.nn}"/>
+    <string id="iNJr5HOM" text="{.FI}Гострий{.aj} {.FI}піка{.nn}"/>
+    <string id="inquCxkd" text="{.NI}Асерайський{.aj} {.NI}коп'я{.nn}"/>
+    <string id="inr9Mt1i" text="{.MI}Хузаїтський{.aj} {.MI}ланець{.nn}"/>
+    <string id="INWSxn7C" text="{.MI}Бронзовий{.ajp} {.MI}ламелярний{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="inYBaDwu" text="{.MI}Залізний{.aj} {.MI}каркасний{.aj} {.MI}шолом{.nn} з пір'ям поверх кольчуги"/>
+    <string id="IOt4KTHs" text="{.MA}Верховий{.aj} {.MA}кінь{.nn} внутрішніх земель"/>
+    <string id="iPfZpGHK" text="{.MI}Важкий{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="IPp2QGwE" text="{.MI}Серп{.nn} для сіна"/>
+    <string id="Is7j0Ir8" text="{.MI}Баттанійський{.aj} {.MI}дворучний{.aj} {.MI}меч{.nn} вельмож"/>
+    <string id="isuBaIqQ" text="{.MI}Краплеподібний{.aj} {.MI}щит{.nn} із залізною оковкою"/>
+    <string id="it3sDnGw" text="{.MI}Стургійський{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="ITKKkoXI" text="{.FI}Важкий{.aj} {.FI}сокира{.nn} грабіжника"/>
+    <string id="IuD9SaQM" text="{.FI}Сукня{.nn} з мішковини"/>
+    <string id="IWv37ncp" text="{.FI}Північницький{.aj} {.FI}легкий{.aj} {.FI}збруя{.nn}"/>
+    <string id="J4fgemze" text="{.MI}Стургійський{.aj} {.MI}ланець{.nn}"/>
+    <string id="ja2rER65" text="{.MI}Тестовий{.aj} {.MI}ланець{.nn}"/>
+    <string id="jEHLd5gm" text="{.MI}Кілідж"/>
+    <string id="JfPqJbK6" text="{.MA}Швидкий{.aj} {.MA}строєвий{.aj} {.MA}кінь{.nn}"/>
+    <string id="jhgVsWKr" text="{.MA}Т'яльський{.aj} {.MA}кінь{.nn}"/>
+    <string id="jjHpXY4d" text="{.MI}Хутряний{.aj} {.MI}каптур{.nn}"/>
+    <string id="JkLoAelJ" text="{.MI}Кольчужні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="jm9CnURw" text="{.FI}Важка{.aj} {.FI}бронебійна{.aj} {.FI}стріла{.nn}"/>
+    <string id="joroqAbR" text="{.FI}Флісса"/>
+    <string id="Jt0Mcn4D" text="{.FI}Броня{.nn} дикуна"/>
+    <string id="JW1mE68R" text="{.NI}Багатошарове{.aj} {.NI}вбрання{.nn} пустельника"/>
+    <string id="jy1VQ7Yg" text="{.FI}Хузаїтська{.aj} {.FI}булава{.nn} вершника"/>
+    <string id="KD4pxN2C" text="{.MI}Асерайський{.aj} {.MI}меч{.nn} вельмож"/>
+    <string id="KIxX6dH2" text="{.NI}Грубе{.aj} {.NI}хутро{.nn} поверх кольчуги"/>
+    <string id="kOV5t7Yx" text="{.MA}Данустикський{.aj} {.MA}кінь{.nn}"/>
+    <string id="KpyTaAwL" text="{.MI}Пластинчастий{.aj} {.MI}шолом{.nn} вельмож горців"/>
+    <string id="L0aYVd65" text="{.MI}Напівкафтан{.nn} простолюдина"/>
+    <string id="l2j9CAQn" text="{.MI}Півтораручний{.aj} {.MI}меч{.nn}"/>
+    <string id="l2pEOHk6" text="{.FI}Асерайська{.aj} {.FI}сокира{.nn}"/>
+    <string id="Ldqb9oAF" text="{.MI}Наплічники{.nnp} воєводи горців"/>
+    <string id="LI3rc6S2" text="{.FI}Асерайська{.aj} {.FI}метальна{.aj} {.FI}сокира{.nn}"/>
+    <string id="lPeLZge5" text="{.MI}Підсилені{.ajp} {.MI}мішкуваті{.ajp} {.MI}штани{.nnp}"/>
+    <string id="lspv3mUE" text="{.FI}Клепана{.aj} {.FI}степова{.aj} {.FI}броня{.nn}"/>
+    <string id="Lt8nT1hb" text="{.MI}Ламелярні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="LwxELoZL" text="{.FI}Напівлуската{.aj} {.FI}кінська{.aj} {.FI}збруя{.nn} горців"/>
+    <string id="lxDZyKbU" text="{.MI}Асерайський{.aj} {.MI}важкий{.aj} {.MI}ланець{.nn}"/>
+    <string id="LyaWykYa" text="{.MI}Шолом{.nn} вельмож з шийним захистом"/>
+    <string id="Mbf8qAxs" text="{.FI}Довга{.aj} {.FI}дворучна{.aj} {.FI}сокира{.nn}"/>
+    <string id="mDHMOUdx" text="{.MI}Плетений{.aj} {.MI}щит{.nn} піхотинця"/>
+    <string id="mFM5jUuF" text="{.NI}Хузаїтське{.aj} {.NI}довге{.aj} {.NI}коп'я{.nn} піхотинця"/>
+    <string id="MS1gaKXk" text="{.FI}Баттанійська{.aj} {.FI}метальна{.aj} {.FI}сокира{.nn}"/>
+    <string id="ms4AKynl" text="{.MI}Латні{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="mStaaxFF" text="{.MI}Кольчужні{.ajp} {.MI}наплічники{.nnp} пустельника"/>
+    <string id="MUdwS6jH" text="{.MA}Міцніший{.aj} {.MA}Т'яльський{.aj} {.MA}кінь{.nn}"/>
+    <string id="mVAaWp5U" text="{.MA}Імперський{.aj} {.MA}строєвий{.aj} {.MA}кінь{.nn}"/>
+    <string id="mXQsNAmZ" text="{.FI}Бронебійна{.aj} {.FI}стріла{.nn}"/>
+    <string id="n21mBbbR" text="{.FI}Алебарда"/>
+    <string id="nbjUGjaZ" text="{.MI}Стургійський{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="newiAaR9" text="{.MI}Прикрашений{.aj} {.MI}шолом{.nn} з окулярним захистом"/>
+    <string id="nhoDWrVf" text="{.MI}Дворучний{.aj} {.MI}меч{.nn} для тестування MP"/>
+    <string id="Nk7bQUWJ" text="{.MI}Асерайський{.aj} {.MI}дворучний{.aj} {.MI}меч{.nn}"/>
+    <string id="NKZ0P4aU" text="{.MI}Вландійський{.aj} {.MI}довгий{.aj} {.MI}ланець{.nn}"/>
+    <string id="nmLZEjYg" text="{.FI}Дворучна{.aj} {.FI}булава{.nn} для тестування MP"/>
+    <string id="Np2OoVNd" text="{.FI}Стургійська{.aj} {.FI}легка{.aj} {.FI}булава{.nn}"/>
+    <string id="nPSYRs2Q" text="{.FI}Тестова{.aj} {.FI}піка{.nn}"/>
+    <string id="NSo8tGhT" text="{.MI}Баттанійський{.aj} {.MI}ланець{.nn}"/>
+    <string id="nTjEUF9z" text="{.MI}Грубий{.aj} {.MI}великий{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="NTPmtaaN" text="{.FI}Червона{.aj} {.FI}куртка{.nn} поверх кольчуги"/>
+    <string id="O4agNHhn" text="{.MA}Спритний{.aj} {.MA}берберійський{.aj} {.MA}кінь{.nn}"/>
+    <string id="OdsXaOjG" text="{.FI}Хузаїтська{.aj} {.FI}стріла{.nn}"/>
+    <string id="OEbGMbG2" text="{.FI}Луската{.aj} {.FI}кінська{.aj} {.FI}збруя{.nn} горців"/>
+    <string id="oeE1E3FJ" text="{.MI}Вландійський{.aj} {.MI}півтораручний{.aj} {.MI}меч{.nn}"/>
+    <string id="OeKwbpM7" text="{.MA}Степовий{.aj} {.MA}верховий{.aj} {.MA}кінь{.nn}"/>
+    <string id="OGqTKRVm" text="{.MI}Бамбуковий{.aj} {.MI}ланець{.nn}"/>
+    <string id="OL1oJ9j5" text="{.MI}Дейл-поні"/>
+    <string id="OnpIGPEG" text="{.MI}Баттанійський{.aj} {.MI}великий{.aj} {.MI}бронзовий{.aj} {.MI}щит{.nn}"/>
+    <string id="oppGd4nH" text="{.MI}Хузаїтський{.aj} {.MI}круглий{.aj} {.MI}щит{.nn}"/>
+    <string id="OuD7PfvY" text="{.MI}Імперський{.aj} {.MI}рекурвний{.aj} {.MI}лук{.nn}"/>
+    <string id="Oyeu738O" text="{.MI}Шолом{.nn} лорда північника"/>
+    <string id="p2gPB04v" text="{.MI}Степовий{.aj} {.MI}шкіряний{.aj} {.MI}наплічник{.nn}"/>
+    <string id="PF7sPCYq" text="{.MI}Дротики{.nnp}"/>
+    <string id="PPpvY6BZ" text="{.MI}Хузаїтський{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="pTtFr5Iw" text="{.MI}Вландійський{.aj} {.MI}військовий{.aj} {.MI}серп{.nn}"/>
+    <string id="PxVFJaEM" text="{.MI}Латний{.aj} {.MI}шолом{.nn} з короною"/>
+    <string id="pyupZxJK" text="{.MI}Контос"/>
+    <string id="PZPphq6H" text="{.MA}Степовий{.aj} {.MA}бойовий{.aj} {.MA}кінь{.nn}"/>
+    <string id="Q2F2uqRE" text="{.FI}Вландійська{.aj} {.FI}накидка{.nn} з наплічником"/>
+    <string id="QcCC59DA" text="{.MI}Клепані{.ajp} {.MI}смугасті{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="QCOWP3E9" text="{.MI}Степовий{.aj} {.MI}шолом{.nn} грабіжника"/>
+    <string id="qEcDWNci" text="{.FI}Стріла{.nn} з зазубринами"/>
+    <string id="qFV7uqVW" text="{.MI}Короткий{.aj} {.MI}спис{.nn}"/>
+    <string id="qT6jIu3v" text="{.FI}Хутряна{.aj} {.FI}спідниця{.nn} з тунікою"/>
+    <string id="QtuZSbG9" text="{.MI}Каркасний{.aj} {.MI}шолом{.nn} з пір’ям поверх койфа"/>
+    <string id="QUGDr6Te" text="{.MI}Скімітар{.nn}"/>
+    <string id="QVGL3eB0" text="{.MI}Відкритий{.aj} {.MI}пустельний{.aj} {.MI}шолом{.nn}"/>
+    <string id="radJHwRW" text="{.MI}Важкий{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="RGwcnlmQ" text="{.FI}Дворучна{.aj} {.FI}сокира{.nn} дроворуба"/>
+    <string id="RIswqnuJ" text="{.MI}Шолом{.nn} з окулярним захистом"/>
+    <string id="RJ8CcdJn" text="{.MI}Степовий{.aj} {.MI}короткий{.aj} {.MI}лук{.nn}"/>
+    <string id="rLFdje27" text="{.MI}Хузаїтський{.aj} {.MI}короткий{.aj} {.MI}спис{.nn}"/>
+    <string id="RmUJJelp" text="{.MI}Гауберк{.nn} гускарлів"/>
+    <string id="rq5FMLVI" text="{.MI}Кочовий{.aj} {.MI}короткий{.aj} {.MI}лук{.nn}"/>
+    <string id="RTIzskq1" text="{.MI}Шолом{.nn} ополченця поверх закритої кольчуги"/>
+    <string id="RtlqkbZ9" text="{.FI}Сокира{.nn} для тестування MP"/>
+    <string id="RVkS0Mt3" text="{.MI}Баттанійський{.aj} {.MI}меч{.nn} вельможі"/>
+    <string id="rysPCUOp" text="{.MI}Шолом{.nn} північника"/>
+    <string id="rzhIJ8Yh" text="{.MI}Каптур{.nn} паломника"/>
+    <string id="s03kaATW" text="{.MI}Хузаїтський{.aj} {.MI}спис{.nn}"/>
+    <string id="SGa04hNj" text="{.MI}Вландійський{.aj} {.MI}важкий{.aj} {.MI}ланець{.nn}"/>
+    <string id="SIdCIRfG" text="{.MI}Латунні{.ajp} {.MI}лускаті{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="spcj3XIw" text="{.FI}Обмотана{.aj} {.FI}куфія{.nn}"/>
+    <string id="SRZzySbP" text="{.MI}Лісові{.ajp} {.MI}чоботи{.nnp} горців"/>
+    <string id="SUKemgo6" text="{.MI}Баттанійський{.aj} {.MI}спис{.nn} вершника"/>
+    <string id="SZmyhMO2" text="{.MI}Баттанійський{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="sZsOeSQ4" text="{.MI}Менавліон{.nn} вершника"/>
+    <string id="t1HEYuSD" text="{.FI}Обв’язана{.aj} {.FI}адарга{.nn}"/>
+    <string id="TB6NGI82" text="{.MI}Племінний{.aj} {.MI}хузаїтський{.aj} {.MI}щит{.nn}"/>
+    <string id="tEimkEsU" text="{.MI}Нордський{.aj} {.MI}короткий{.aj} {.MI}лук{.nn}"/>
+    <string id="TfDFlmpb" text="{.MI}Огидний{.aj} {.MI}хутряний{.aj} {.MI}обладунок{.nn}"/>
+    <string id="TGpFbISX" text="{.MI}Шкіряний{.aj} {.MI}шолом{.nn} з клепками"/>
+    <string id="tiSffNik" text="{.MI}Залізний{.aj} {.MI}каркасний{.aj} {.MI}шолом{.nn} з пір’ям поверх шкіри"/>
+    <string id="Tj1Zb47Q" text="{.MI}Степові{.ajp} {.MI}шкіряні{.ajp} {.MI}чоботи{.nnp}"/>
+    <string id="TjoKgbV6" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} з окулярним захистом"/>
+    <string id="tKODIU0F" text="{.MI}Шкіряні{.ajp} {.MI}ламелярні{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="TmJubG8W" text="{.MI}Баттанійський{.aj} {.MI}плащ{.nn} з наплічним ременем"/>
+    <string id="TV02bZ4t" text="{.MI}Зношений{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn} вершника"/>
+    <string id="TziEtAIK" text="{.FI}Вландійська{.aj} {.FI}кольчуга{.nn}"/>
+    <string id="u2QRZy2x" text="{.MI}Меч{.nn} для тестування MP"/>
+    <string id="UCvfcokJ" text="{.FI}Лопата"/>
+    <string id="uF4IqQIK" text="{.FI}Каскара"/>
+    <string id="UG8aeEQH" text="{.MA}Імперський{.aj} {.MA}бойовий{.aj} {.MA}кінь{.nn}"/>
+    <string id="UHcXARc6" text="{.MI}Ільд"/>
+    <string id="UHItyOQY" text="{.FI}Степова{.aj} {.FI}клепана{.aj} {.FI}шкіряна{.aj} {.FI}броня{.nn}"/>
+    <string id="ujB7Eq9S" text="{.FI}Асерайська{.aj} {.FI}булава{.nn}"/>
+    <string id="UkR3F9lV" text="{.MI}Вландійський{.aj} {.MI}меч{.nn} вельмож"/>
+    <string id="Ur3Q4U5x" text="{.FI}Щільна{.aj} {.FI}тартанова{.aj} {.FI}накидка{.nn}"/>
+    <string id="uvmmBd41" text="{.MI}Обв’язаний{.aj} {.MI}круглий{.aj} {.MI}щит{.nn} пустельника"/>
+    <string id="uwkGsgxJ" text="{.NI}Хузаїтське{.aj} {.NI}метальне{.aj} {.NI}коп'я{.nn}"/>
+    <string id="UxTD6XGA" text="{.MI}Обмотаний{.aj} {.MI}шарф{.nn}"/>
+    <string id="uxVG86DF" text="{.NI}Хузаїтське{.aj} {.NI}довге{.aj} {.NI}коп'я{.nn}"/>
+    <string id="v1CIJWs1" text="{.MI}Дротик{.nn} горців"/>
+    <string id="v23z53yg" text="{.MI}Шолом{.nn} з наносником"/>
+    <string id="v3lIxLvX" text="{.MI}Пілуми"/>
+    <string id="vAQJvloo" text="{.FI}Довга{.aj} {.FI}спата{.nn}"/>
+    <string id="Vdi0vZV7" text="{.FI}Накидка{.nn} горців"/>
+    <string id="veB9S1OI" text="{.MI}Спритний{.aj} {.MI}Дейл-поні{.nn}"/>
+    <string id="VEufDIXI" text="{.MI}Західний{.aj} {.MI}ланець{.nn}"/>
+    <string id="vh1x8VWw" text="{.FI}Імперська{.aj} {.FI}булава{.nn}"/>
+    <string id="VIVfoHRj" text="{.NI}Метальне{.aj} {.NI}коп'я{.nn} з ясеня"/>
+    <string id="vmJLhccb" text="{.MI}Прикрашений{.aj} {.MI}шолом{.nn}"/>
+    <string id="VTMc9pMS" text="{.MI}Баттанійський{.aj} {.MI}довгий{.aj} {.MI}меч{.nn}"/>
+    <string id="vw9qbiER" text="{.FI}Степова{.aj} {.FI}збруя{.nn}"/>
+    <string id="vwVFF1XJ" text="{.MI}Хутряні{.ajp} {.MI}чоботи{.nnp} горців"/>
+    <string id="WbjNNE8Z" text="{.FI}Підсилена{.aj} {.FI}кольчуга{.nn} фіана горців"/>
+    <string id="wD3Yuvfc" text="{.MI}Степовий{.aj} {.MI}простібаний{.aj} {.MI}шкіряний{.aj} {.MI}обладунок{.nn}"/>
+    <string id="wg8wXRLp" text="{.NI}Баттанійське{.aj} {.NI}довге{.aj} {.NI}коп'я{.nn} піхотинця"/>
+    <string id="WiPJqTXv" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} пустельника"/>
+    <string id="Wo5RbJia" text="{.MI}Лісовий{.aj} {.MI}плащ{.nn} горців"/>
+    <string id="WOzcBg62" text="{.MI}Підсилений{.aj} {.MI}північний{.aj} {.MI}гарпун{.nn} рибалки"/>
+    <string id="wrM9Km0n" text="{.FI}Кінська{.aj} {.FI}збруя{.nn} горців"/>
+    <string id="WsUvpBwM" text="{.MI}Швидкий{.aj} {.MI}короткий{.aj} {.MI}лук{.nn}"/>
+    <string id="wwAFqJE3" text="{.MI}Рицарський{.aj} {.MI}меч{.nn}"/>
+    <string id="WXjQNIJW" text="Вільно {.MI}обмотаний{.aj} {.MI}шолом{.nn} пустельника"/>
+    <string id="WyxIVvhe" text="{.MI}Асерайський{.aj} {.MI}овальний{.aj} {.MI}щит{.nn}"/>
+    <string id="xb2tMFSz" text="{.MI}Короткий{.aj} {.MI}лук{.nn}"/>
+    <string id="XcWJyWlF" text="{.FI}Вландійська{.aj} {.FI}булава{.nn}"/>
+    <string id="XiI81DUa" text="{.MI}Довгий{.aj} {.MI}лук{.nn} племінного воїна"/>
+    <string id="xl5MgK49" text="{.MI}Шолом{.nn} стургійського важкого вершника"/>
+    <string id="xn5CfwON" text="{.MI}Воїнські{.ajp} {.MI}наплічники{.nnp} з підбивкою"/>
+    <string id="XOC81pVz" text="{.MI}Закритий{.aj} {.MI}шолом{.nn} пустельника поверх кольчуги"/>
+    <string id="xS7m37o7" text="{.MI}Гостроверхий{.aj} {.MI}сервельєр{.nn} поверх кольчуги"/>
+    <string id="xW2NPgay" text="{.MI}Східний{.aj} {.MI}серп{.nn}"/>
+    <string id="xYC1bkr7" text="{.MI}Стургійський{.aj} {.MI}краплеподібний{.aj} {.MI}щит{.nn}"/>
+    <string id="XzoyPCvS" text="{.FI}Хузаїтська{.aj} {.FI}піка{.nn}"/>
+    <string id="y3RNBGtv" text="{.FI}Булава{.nn} імперської кавалерії"/>
+    <string id="Y7wtGUKA" text="{.MI}Стургійський{.aj} {.MI}важкий{.aj} {.MI}дротик{.nn}"/>
+    <string id="y9uMjAKT" text="{.MI}Підсилені{.ajp} {.MI}замшеві{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="y9uZrJv2" text="{.MI}Стургійський{.aj} {.MI}шолом{.nn} воєводи"/>
+    <string id="YAYhozbN" text="{.MA}Степовий{.aj} {.MA}кінь{.nn}"/>
+    <string id="YEUFtX4G" text="{.MI}Вовчі{.ajp} {.MI}наплічники{.nnp}"/>
+    <string id="yf3zokFF" text="{.NI}Західне{.aj} {.NI}коп'я{.nn} вершника"/>
+    <string id="YHWqNIYu" text="{.MI}Баттанійський{.aj} {.MI}дротик{.nn}"/>
+    <string id="ykCJ3hDB" text="{.MI}Клепаний{.aj} {.MI}комір{.nn}"/>
+    <string id="Yms2FQ7g" text="{.FI}Ланцюгова{.aj} {.FI}напівпопона{.nn}"/>
+    <string id="yPeC0Vgs" text="{.MA}Нахазан"/>
+    <string id="yQqsd0bh" text="{.MI}Імперський{.aj} {.MI}болт{.nn}"/>
+    <string id="ys3kQM0R" text="{.MI}Імперський{.aj} {.MI}ламелярний{.aj} {.MI}обладунок{.nn}"/>
+    <string id="YUWhHQmz" text="{.MI}Залізний{.aj} {.MI}каркасний{.aj} {.MI}шолом{.nn} з пір'ям"/>
+    <string id="YxglkaXU" text="{.MI}Білий{.aj} {.MI}табард{.nn} поверх кольчужного гауберка"/>
+    <string id="z8d2uyY1" text="{.MI}Сегментований{.aj} {.MI}сервельєр{.nn} поверх шнурованого койфа"/>
+    <string id="Z9RlnXrD" text="{.FI}Хутряна{.aj} {.FI}спідниця{.nn}"/>
+    <string id="ZFde57gC" text="{.NI}Грубе{.aj} {.NI}сідло{.nn} горців"/>
+    <string id="ZJweh5Oh" text="{.FI}Півтораручна{.aj} {.FI}сокира{.nn}"/>
+    <string id="zKJtr0MV" text="{.MA}Макебський{.aj} {.MA}кінь{.nn}"/>
+    <string id="zmEnxUpL" text="{.FI}Імперська{.aj} {.FI}луската{.aj} {.FI}попона{.nn}"/>
+    <string id="zNoDVcHg" text="{.MA}Рисак"/>
+    <string id="Zo7jJbQj" text="{.MI}Шолом{.nn} пустельника поверх кольчуги"/>
+    <string id="ZOa7p47T" text="{.MI}Чоботи{.nnp} з накладками та фігурним верхом"/>
+    <string id="ztgczd7L" text="{.NI}Хузаїтське{.aj} {.NI}коп'я{.nn} вершника"/>
+    <string id="ZzzUQjna" text="{.FI}Сокира{.nn} вельмож"/>
+  </strings>
+</base>

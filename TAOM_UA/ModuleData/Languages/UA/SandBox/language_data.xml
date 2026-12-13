@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData id="Українська">
+  <LanguageFile xml_path="UA/SandBox/std_action_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_bandits_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_caravans_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_comment_on_action_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_comment_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_common_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_companion_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_concept_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_heroes_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_location_complex_templates_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_lords_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_module_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_SandBox_GauntletUI_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_SandBox_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_SandBox_View_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_SandBox_ViewModelCollection_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_settlements_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_spclans_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_spkingdoms_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_spprojects_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_spspecialcharacters_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_spworkshops_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_TaleWorlds_CampaignSystem_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_TaleWorlds_CampaignSystem_ViewModelCollection_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_trait_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_voice_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_wanderer_strings_xml_ukr.xml" />
+  <LanguageFile xml_path="UA/SandBox/std_world_lore_strings_xml_ukr.xml" />
+</LanguageData>

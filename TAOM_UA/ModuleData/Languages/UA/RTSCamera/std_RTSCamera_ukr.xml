@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="RTSCamera_option_class" text="RTS Camera" />
+
+    <string id="RTSCamera_command_battle" text="(RTS Camera) Командувати боєм." />
+    <string id="RTSCamera_cannot_control_agent_in_command_mode" text="У режимі лише командування не можна керувати бійцями." />
+    <string id="RTSCamera_command_mode_tool_tip" text="Ви поранені. Ви можете командувати своїми військами, але не можете безпосередньо брати участь у бою." />
+
+    <string id="RTSCamera_switch_camera_hint" text="Натисніть {KeyName} у бою, щоб перемкнути вільну камеру" />
+
+    <string id="RTSCamera_switch_free_camera_hint" text="Перемикання між вільною камерою та камерою гравця." />
+    <string id="RTSCamera_use_free_camera_by_default_hint" text="Перемикатися на вільну камеру під час входу в бій." />
+    <string id="RTSCamera_raised_height_hint" text="Висота підняття камери після перемикання на вільну камеру." />
+    <string id="RTSCamera_limit_camera_distance_hint" text="Обмежувати дистанцію камери залежно від навичок тактики й розвідки." />
+    <string id="RTSCamera_toggle_pause_hint" text="Призупинити або продовжити гру." />
+    <string id="RTSCamera_slow_motion_hint" text="Чи вмикати режим уповільнення часу для зміни швидкості часу." />
+    <string id="RTSCamera_slow_motion_factor_hint" text="Коефіцієнт швидкості часу." />
+    <string id="RTSCamera_player_controller_in_free_camera_hint" text="Режим керування персонажем гравця у вільній камері. Якщо вибрано «Немає», персонажем гравця не керуватимуть. Якщо вибрано «ШІ», персонажем керуватиме ШІ. Якщо вибрано «Гравець», ви й далі зможете безпосередньо керувати своїм персонажем." />
+    <string id="RTSCamera_player_formation_hint" text="Призначити гравця до вибраної формації." />
+    <string id="RTSCamera_watch_another_hero_hint" text="Спостерігати за вибраним героєм." />
+    <string id="RTSCamera_select_character_hint" text="Виберіть персонажа мишею; після цього можна сфокусувати на ньому камеру або керувати ним." />
+    <string id="RTSCamera_prefer_unit_in_same_formation_hint" text="Під час пошуку цілі для керування надавати перевагу бійцям з тієї самої формації, що й гравець." />
+    <string id="RTSCamera_control_troops_in_player_party_only_hint" text="Під час пошуку цілі для керування брати до уваги лише бійців із загону гравця." />
+    <string id="RTSCamera_ignore_retreating_troops_hint" text="Під час пошуку цілі для керування не брати до уваги бійців, що відступають." />
+    <string id="RTSCamera_constant_speed_hint" text="Швидкість руху камери не залежатиме від висоти." />
+    <string id="RTSCamera_camera_height_follows_terrain_hint" text="Висота камери відповідатиме висоті рельєфу, крім випадків, коли камера всередині або над об’єктом сцени (муром, будинком, каменем тощо)." />
+    <string id="RTSCamera_ignore_terrain_hint" text="Якщо ввімкнено, камера не блокуватиметься рельєфом і будівлями." />
+    <string id="RTSCamera_ignore_boundaries_hint" text="Якщо ввімкнено, камера не обмежуватиметься межами." />
+    <string id="RTSCamera_display_message_hint" text="Чи показувати повідомлення цього мода." />
+    <string id="RTSCamera_toggle_ui_hint" text="Увімкнути або вимкнути HUD гри для запису відео." />
+    <string id="RTSCamera_disable_death_hint" text="Усі бійці будуть невразливими для запису відео." />
+    <string id="RTSCamera_switch_team_hint" text="Змінити команду гравця для запису відео." />
+
+    <string id="RTSCamera_createdefaultconfig" text="Створити типові налаштування" />
+    <string id="RTSCamera_foundoldconfig" text="Знайдено старий файл налаштувань:" />
+    <string id="RTSCamera_deleteoldconfig" text="Видаліть старий файл налаштувань." />
+    <string id="RTSCamera_renameoldconfig" text="Перейменування старого файлу налаштувань на нову назву..." />
+
+    <string id="RTSCamera_controltroop" text="Керування: {ControlledTroopName}." />
+    <string id="RTSCamera_notrooptocontrol" text="Немає союзного бійця для керування." />
+    <string id="RTSCamera_deathdisabled" text="Невразливість усіх увімкнено." />
+    <string id="RTSCamera_deathenabled" text="Невразливість усіх вимкнено." />
+
+    <string id="RTSCamera_savedconfig" text="Налаштування збережено." />
+    <string id="RTSCamera_saveconfigfailed" text="Не вдалося зберегти налаштування." />
+    <string id="RTSCamera_exceptioncaught" text="Виявлено виняток:" />
+    <string id="RTSCamera_loadedconfig" text="Налаштування завантажено." />
+    <string id="RTSCamera_loadconfigfailed" text="Не вдалося завантажити налаштування." />
+
+    <string id="RTSCamera_camera_options" text="Параметри камери" />
+    <string id="RTSCamera_default_to_free_camera" text="Типово вільна камера" />
+    <string id="RTSCamera_default_to_free_camera_hint" text="Коли типово використовувати вільну камеру." />
+    <string id="RTSCamera_default_to_free_camera_option_never" text="Ніколи" />
+    <string id="RTSCamera_default_to_free_camera_option_deployment_stage" text="Етап розгортання" />
+    <string id="RTSCamera_controller_default_to_free_camera_option_always" text="Завжди" />
+    <string id="RTSCamera_switchfreecamera" text="Перемкнути вільну камеру" />
+    <string id="RTSCamera_raisedheightafterswitchingtofreecamera" text="Висота підняття камери" />
+    <string id="RTSCamera_limit_camera_distance" text="Обмежити дистанцію камери" />
+    <string id="RTSCamera_camera_distance_limit" text="Ліміт дистанції камери" />
+    <string id="RTSCamera_constantspeed" text="Стала швидкість камери" />
+    <string id="RTSCamera_camera_height_follows_terrain" text="Висота камери за рельєфом" />
+    <string id="RTSCamera_ignore_terrain" text="Ігнорувати рельєф" />
+    <string id="RTSCamera_ignore_boundaries" text="Ігнорувати межі" />
+    <string id="RTSCamera_follow_facing_direction" text="Стежити за напрямком погляду" />
+    <string id="RTSCamera_follow_facing_direction_hint" text="Чи повертати камеру за напрямком погляду персонажа під час повернення камери." />
+    <string id="RTSCamera_follow_facing_direction_option_never" text="Ніколи" />
+    <string id="RTSCamera_follow_facing_direction_option_control_new_unit_only" text="Лише під час керування новим бійцем (рекомендовано)" />
+    <string id="RTSCamera_follow_facing_direction_option_always" text="Завжди" />
+
+    <string id="RTSCamera_control_options" text="Параметри керування" />
+    <string id="RTSCamera_player_controller_in_free_camera" text="Керування гравцем у вільній камері" />
+    <string id="RTSCamera_controller_type_none" text="Немає" />
+    <string id="RTSCamera_controller_type_AI" text="ШІ (рекомендовано)" />
+    <string id="RTSCamera_controller_type_player" text="Гравець" />
+    <string id="RTSCamera_playerformation" text="Формація гравця" />
+    <string id="RTSCamera_player_formation_unset" text="Не задано" />
+    <string id="RTSCamera_assign_player_formation" text="Призначення формації гравця" />
+    <string id="RTSCamera_assign_player_formation_hint" text="До якої формації додавати гравця на етапі розгортання." />
+    <string id="RTSCamera_assign_player_formation_default_or_general_formation" text="Типова або загальна формація" />
+    <string id="RTSCamera_assign_player_formation_default" text="Завжди типова формація" />
+    <string id="RTSCamera_assign_player_formation_overwrite" text="Формація з параметра вище" />
+    <string id="RTSCamera_watchanotherhero" text="Спостерігати за іншим героєм" />
+    <string id="RTSCamera_select_character" text="Вибрати персонажа" />
+    <string id="RTSCamera_control_ally_after_death_timing" text="Коли керувати союзником після смерті" />
+    <string id="RTSCamera_control_ally_after_death_timing_hint" text="Коли автоматично брати під керування одного з ваших союзників після вашої смерті." />
+    <string id="RTSCamera_control_ally_after_death_timing_option_never" text="Ніколи" />
+    <string id="RTSCamera_control_ally_after_death_timing_option_free_camera" text="Вільна камера" />
+    <string id="RTSCamera_control_ally_after_death_timing_option_always" text="Завжди (рекомендовано)" />
+    <string id="RTSCamera_control_ally_after_death_timing_prompt" text="Хочете ввімкнути «Керування бійцем після смерті»?" />
+    <string id="RTSCamera_prefer_unit_in_same_formation" text="Надавати перевагу бійцям з тієї самої формації" />
+    <string id="RTSCamera_controltroopsinplayerpartyonly" text="Керувати лише бійцями із загону гравця" />
+    <string id="RTSCamera_limited_to_player_party_only" text="Увімкнено керування лише бійцями із загону гравця. Для керування братимуться до уваги лише бійці із загону гравця." />
+    <string id="RTSCamera_controlheroonly" text="Керувати лише героями" />
+    <string id="RTSCamera_controlheroonlyhint" text="Під час пошуку цілі для керування брати до уваги лише героїв." />
+    <string id="RTSCamera_limitedtoheroonly" text="Увімкнено керування лише героями. Для керування братимуться до уваги лише герої." />
+    <string id="RTSCamera_ignoreretreatingtroops" text="Ігнорувати бійців, що відступають" />
+
+    <string id="RTSCamera_miscellaneous_options" text="Інші параметри" />
+    <string id="RTSCamera_togglepause" text="Перемкнути паузу" />
+    <string id="RTSCamera_slowmotionmode" text="Режим уповільнення часу" />
+    <string id="RTSCamera_slowmotionfactor" text="Коефіцієнт уповільнення часу" />
+    <string id="RTSCamera_slowmotiononrtsview" text="Уповільнення часу у вільній камері" />
+    <string id="RTSCamera_slowmotiononrtsviewhint" text="Автоматично вмикати режим уповільнення часу у вільній камері" />
+
+    <string id="RTSCamera_naval_options" text="Параметри War Sails" />
+    <string id="RTSCamera_player_ship_controller_in_free_camera" text="Керування кораблем гравця у вільній камері" />
+    <string id="RTSCamera_player_ship_controller_in_free_camera_hint" text="Режим керування кораблем гравця у вільній камері. Якщо вибрано «Немає», кораблем гравця не керуватимуть. Якщо вибрано «ШІ», кораблем керуватиме ШІ. Якщо вибрано «Гравець», ви й далі зможете безпосередньо керувати своїм кораблем." />
+
+    <string id="RTSCamera_steering_mode_when_player_stops_piloting" text="Режим керування, коли гравець припиняє стернувати" />
+    <string id="RTSCamera_steering_mode_when_player_stops_piloting_hint" text="Як керуватиметься корабель, коли гравець припиняє ним стернувати. Якщо вибрано «Немає», корабель залишиться без керування. Якщо вибрано «Солдат», кораблем керуватиме солдат і виконуватиме ваші накази. Якщо вибрано «Делегувати командування», кораблем керуватиме солдат і виконуватиме корабельні накази від ШІ." />
+    <string id="RTSCamera_steering_mode_none" text="Немає (типово)" />
+    <string id="RTSCamera_steering_mode_soldier" text="Солдат" />
+    <string id="RTSCamera_steering_mode_delegate_command" text="Делегувати командування" />
+
+    <string id="RTSCamera_ship_need_to_be_connected" text="Щоб захопити корабель, він має бути з’єднаний із вашими кораблями." />
+
+    <string id="RTSCamera_unbalancedoptionsdescription" text="Параметри читів" />
+    <string id="RTSCamera_disabledeath" text="Невразливість усіх" />
+    <string id="RTSCamera_enable_all_invulnerable_hotkey" text="Увімкнути гарячу клавішу невразливості всіх" />
+    <string id="RTSCamera_switchteam" text="Змінити команду" />
+    <string id="RTSCamera_enable_switch_team_hotkey" text="Увімкнути гарячу клавішу зміни команди" />
+
+    <string id="RTSCamera_missionpaused" text="Місію призупинено." />
+    <string id="RTSCamera_missioncontinue" text="Місію продовжено." />
+
+    <string id="RTSCamera_slowmotionenabled" text="Режим уповільнення часу ввімкнено." />
+    <string id="RTSCamera_normalmodeenabled" text="Звичайний режим увімкнено." />
+
+    <string id="RTSCamera_fastforwardenabled" text="Режим прискорення ввімкнено." />
+    <string id="RTSCamera_fastforwarddisabled" text="Режим прискорення вимкнено." />
+
+    <string id="RTSCamera_playeragentdead" text="Персонаж гравця поранений." />
+    <string id="RTSCamera_switchtoplayer" text="Перемкнутися на персонажа гравця." />
+    <string id="RTSCamera_switchtofreecamera" text="Перемкнутися на вільну камеру." />
+
+    <string id="RTSCamera_displaymodmessage" text="Показувати повідомлення мода" />
+    <string id="RTSCamera_toggleui" text="Перемкнути HUD" />
+    <string id="RTSCamera_switchcameraonordering" text="Перемикати камеру під час наказів" />
+    <string id="RTSCamera_switchcameraonorderinghint" text="Автоматично перемикатися на вільну камеру під час віддання наказів і повертатися назад після завершення." />
+    <string id="RTSCamera_orderonswitchingcamera" text="Накази під час перемикання камери" />
+    <string id="RTSCamera_orderonswitchingcamerahint" text="Автоматично відкривати інтерфейс наказів під час перемикання на вільну камеру й закривати його під час повернення назад." />
+    <string id="RTSCamera_keep_order_ui_open_in_free_camera" text="Тримати інтерфейс наказів відкритим у вільній камері" />
+    <string id="RTSCamera_keep_order_ui_open_in_free_camera_hint" text="Тримати інтерфейс наказів відкритим у вільній камері" />
+    <string id="RTSCamera_show_hotkey_hint" text="Показувати підказку гарячої клавіші" />
+    <string id="RTSCamera_show_hotkey_hint_hint" text="Показувати підказку гарячої клавіші в режимі вільної камери." />
+    <string id="RTSCamera_fast_forward_hideout" text="Прискорення у схованці" />
+    <string id="RTSCamera_fast_forward_hideout_hint" text="Автоматично вмикати прискорення у схованці й давати ШІ керувати гравцем." />
+    <string id="RTSCamera_fast_forward_hideout_option_never" text="Ніколи" />
+    <string id="RTSCamera_fast_forward_hideout_option_until_boss_fight" text="До бою з ватажком" />
+    <string id="RTSCamera_fast_forward_hideout_option_always" text="Завжди" />
+    <string id="RTSCamera_fast_forward_hideout_prompt" text="Хочете ввімкнути прискорення у схованці?" />
+
+    <string id="RTSCamera_ai_control_ship_on" text="Керування кораблем солдатом увімкнено" />
+    <string id="RTSCamera_player_control_ship_off" text="Керування кораблем солдатом вимкнено" />
+    <string id="RTSCamera_soldiers_start_controlling_ship" text="Солдат починає стернувати вашим кораблем." />
+    <string id="RTSCamera_soldiers_stop_controlling_ship" text="Солдат припиняє стернувати вашим кораблем." />
+
+    <string id="RTSCamera_hotkeycategory" text="Гарячі клавіші RTS Camera" />
+    <string id="RTSCamera_pausekey" text="Пауза" />
+    <string id="RTSCamera_slowmotionkey" text="Уповільнення часу" />
+    <string id="RTSCamera_fastforwardkey" text="Прискорення" />
+    <string id="RTSCamera_freecamerakey" text="Вільна камера" />
+    <string id="RTSCamera_disabledeathkey" text="Невразливість усіх" />
+    <string id="RTSCamera_controltroopkey" text="Фокус камери / керування бійцем" />
+    <string id="RTSCamera_camera_move_forward" text="Рух камери вперед" />
+    <string id="RTSCamera_camera_move_backward" text="Рух камери назад" />
+    <string id="RTSCamera_camera_move_left" text="Рух камери ліворуч" />
+    <string id="RTSCamera_camera_move_right" text="Рух камери праворуч" />
+    <string id="RTSCamera_camera_move_up" text="Рух камери вгору" />
+    <string id="RTSCamera_camera_move_down" text="Рух камери вниз" />
+    <string id="RTSCamera_camera_increase_camera_limit" text="Збільшити ліміт дистанції камери" />
+    <string id="RTSCamera_camera_decrease_camera_limit" text="Зменшити ліміт дистанції камери" />
+    <string id="RTSCamera_camera_increase_camera_speed" text="Збільшити швидкість камери" />
+    <string id="RTSCamera_camera_decrease_camera_speed" text="Зменшити швидкість камери" />
+    <string id="RTSCamera_camera_reset_camera_speed" text="Скинути швидкість камери" />
+    <string id="RTSCamera_camera_move_by_mouse" text="Рухати камеру мишею." />
+
+    <string id="RTSCamera_slowmotionkey_description" text="Увімкнути режим уповільнення часу. Натисніть ще раз, щоб повернутися." />
+    <string id="RTSCamera_fastforwardkey_description" text="Перемкнути прискорення" />
+    <string id="RTSCamera_disable_death_description" text="Усі бійці не гинутимуть для запису відео. Має бути ввімкнений режим читів, а гарячу клавішу треба ввімкнути в меню." />
+    <string id="RTSCamera_controltroopkey_description" text="Сфокусувати камеру на персонажі або вибраній формації. Керувати персонажем у фокусі." />
+    <string id="RTSCamera_switchteam_description" text="Змінити команду гравця для запису відео. Має бути ввімкнений режим читів, а гарячу клавішу треба ввімкнути в меню." />
+    <string id="RTSCamera_camera_move_forward_description" text="Рухати камеру вперед" />
+    <string id="RTSCamera_camera_move_backward_description" text="Рухати камеру назад" />
+    <string id="RTSCamera_camera_move_left_description" text="Рухати камеру ліворуч" />
+    <string id="RTSCamera_camera_move_right_description" text="Рухати камеру праворуч" />
+    <string id="RTSCamera_camera_move_up_description" text="Рухати камеру вгору" />
+    <string id="RTSCamera_camera_move_down_description" text="Рухати камеру вниз" />
+    <string id="RTSCamera_camera_increase_camera_limit_description" text="Збільшити ліміт дистанції камери" />
+    <string id="RTSCamera_camera_decrease_camera_limit_description" text="Зменшити ліміт дистанції камери" />
+    <string id="RTSCamera_camera_increase_camera_speed_description" text="Збільшити швидкість камери" />
+    <string id="RTSCamera_camera_decrease_camera_speed_description" text="Зменшити швидкість камери" />
+    <string id="RTSCamera_camera_reset_camera_speed_description" text="Скинути швидкість камери" />
+    <string id="RTSCamera_camera_move_by_mouse_description" text="Утримуйте, щоб рухати камеру мишею." />
+
+    <string id="RTSCamera_enemywipedout" text="Ворога знищено." />
+    <string id="RTSCamera_switchtoenemyteam" text="Перемкнено на ворожу команду." />
+
+    <string id="RTSCamera_select_character_view_hint" text="Виберіть персонажа лівим клацанням. Потім натисніть {KeyName}, щоб прив’язати камеру до нього, і натисніть ще раз, щоб керувати ним." />
+    <string id="RTSCamera_control_troop_hint" text="Ви можете натиснути {KeyName}, щоб керувати одним із ваших союзників." />
+    <string id="RTSCamera_control_current_agent_hint" text="Натисніть {KeyName}, щоб керувати персонажем" />
+    <string id="RTSCamera_focus_on_formation_hint" text="Натисніть {KeyName}, щоб сфокусувати камеру на вибраній формації." />
+
+    <string id="RTSCamera_tactics_skill_effect_description" text="Ліміт RTS Camera від тактики: +{a0} м" />
+    <string id="RTSCamera_scouting_skill_effect_description" text="Ліміт RTS Camera від розвідки: +{a0}%" />
+
+    <string id="RTSCamera_base_distance" text="Базова дистанція" />
+    <string id="RTSCamera_out_of_campaign" text="Поза кампанією" />
+    <string id="RTSCamera_no_main_hero" text="Головного героя не існує" />
+
+    <string id="RTSCamera_cheat_mode_required" text="Увімкніть режим читів, щоб вимкнути цей параметр." />
+  
+    <string id="RTSCamera_focus_on_formation_usage" text="(Нова функція) Коли інтерфейс командування відкритий у режимі вільної камери, ви можете натиснути {KeyName}, щоб прив’язати камеру до вибраної формації." />
+    <string id="RTSCamera_control_troop_usage" text="Після загибелі вашого персонажа в бою можна натиснути {KeyName}, щоб стежити за одним із ваших солдатів, і натиснути {KeyName} ще раз, щоб керувати ним і продовжити бій." />
+
+    <string id="RTSCamera_open_menu_hotkey_hint" text="відкрити меню" />
+    <string id="RTSCamera_switch_camera_hotkey_hint" text="перемкнути вільну камеру" />
+    <string id="RTSCamera_control_troop_hotkey_hint" text="прив’язати до персонажа/формації; керувати персонажем" />
+    <string id="RTSCamera_select_character_hotkey_hint" text="режим вибору персонажа" />
+    <string id="RTSCamera_move_camera_hotkey_hint" text="рух камери" />
+  </strings>
+</base>

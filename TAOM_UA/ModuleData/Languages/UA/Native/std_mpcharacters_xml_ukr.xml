@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="8qg72H8Z" text="{.MA}Племінний воїн{.n}"/>
+    <string id="afhXdjBU" text="{.MA}Кочовик{.n}"/>
+    <string id="brigandmptroop" text="{.MA}Розбійник{.n}"/>
+    <string id="CAYZDsAj" text="{.MA}Легіонер{.n}"/>
+    <string id="coursercavalryman" text="{.MA}Кінний грабіжник{.n}"/>
+    <string id="Dq1sCO1y" text="{.MA}Арбалетник{.n}"/>
+    <string id="eFWJjaBC" text="Мережевий персонаж"/>
+    <string id="eIk6jaOG" text="Піхота зі списами"/>
+    <string id="eM1qFKNs" text="{.MA}Влучний стрілець{.n}"/>
+    <string id="eU0uANvZ" text="{.MA}Кінний лучник{.n}"/>
+    <string id="fS5BIf3J" text="{.MA}Присяжник{.n}"/>
+    <string id="ft6QaIms" text="{.MA}Катафракт{.n}"/>
+    <string id="g9VIbA9s" text="{.MA}Сержант{.n}"/>
+    <string id="gLlheMwd" text="Селянське ополчення"/>
+    <string id="gytrdYMU" text="{.MA}Мамлюк{.n}"/>
+    <string id="HCzbW0hE" text="{.MA}Клановий воїн{.n}"/>
+    <string id="huntertroop" text="{.MA}Мисливець{.n}"/>
+    <string id="ieiqOaZp" text="{.MA}Лучник{.n}"/>
+    <string id="j5I7tYSd" text="{.MA}Фіанн{.n}"/>
+    <string id="lar4lfKR" text="Гвардія хана"/>
+    <string id="LLKreyq7" text="{.MA}Лісовик{.n}"/>
+    <string id="My0a4Miq" text="{.MA}Вулґ'єр{.n}"/>
+    <string id="naBbiK9v" text="{.FI}Чернь{.n}"/>
+    <string id="NJRUb0C1" text="Палатинська гвардія"/>
+    <string id="recruitTroopType" text="{.MA}Новобранець{.n}"/>
+    <string id="steppebowtroop" text="Степовий лук"/>
+    <string id="TNQaD5p2" text="Ополчення лучників"/>
+    <string id="veterantroop" text="{.MA}Ветеран{.n}"/>
+    <string id="XeXJAB6a" text="Піхота з менавліонами"/>
+    <string id="yDiWi6SO" text="{.MA}Дикун{.n}"/>
+  </strings>
+</base>

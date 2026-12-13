@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_ab_headman_1" text="Старійшина села Абанісса" />
+    <string id="aom_ab_headman_2" text="Старійшина клану Абанісса" />
+    <string id="aom_ab_headman_3" text="Старий з села Абанісса" />
+    <string id="aom_ab_notable_0" text="Посередник династії Гараду" />
+    <string id="aom_ab_notable_0b" text="Торговець слоновою кісткою з Абанісси" />
+    <string id="aom_ab_notable_1" text="Володар каравану з Абанісси" />
+    <string id="aom_ab_notable_10" text="Тіньовий володар з Абанісси" />
+    <string id="aom_ab_notable_11" text="Ватажок війська Гараду" />
+    <string id="aom_ab_notable_12" text="Бос району Абанісса" />
+    <string id="aom_ab_notable_13" text="Контрабандистський король Гараду" />
+    <string id="aom_ab_notable_1b" text="Торговець спеціями з Гараду" />
+    <string id="aom_ab_notable_2" text="Торговець золотом з Абанісси" />
+    <string id="aom_ab_notable_21" text="Володар маєтку в Абаніссі" />
+    <string id="aom_ab_notable_22" text="Господар плантації з Абанісси" />
+    <string id="aom_ab_notable_2b" text="Двірський купець-управитель" />
+    <string id="aom_ab_notable_3" text="Брокер-різьбяр коштовного каміння з Абанісси" />
+    <string id="aom_ab_notable_3b" text="Торговець шовком Гараду" />
+    <string id="aom_ab_notable_4" text="Наглядач ринку в Абаніссі" />
+    <string id="aom_ab_notable_4b" text="Хитрий фактор з Абанісси" />
+    <string id="aom_ab_notable_5" text="Великий жрець Абанісси" />
+    <string id="aom_ab_notable_6" text="Охоронець храму Абанісси" />
+    <string id="aom_ab_notable_7" text="Майстер ритуалів Гараду" />
+    <string id="aom_ab_notable_8" text="Вправний майстер Абанісси" />
+    <string id="aom_ab_notable_9" text="Зброяр Гараду" />
+    <string id="aom_ab_notable_gl1" text="Примусовий виконавець дому Абанісси" />
+    <string id="aom_ab_notable_gl4" text="Патріарх банди Абанісси" />
+    <string id="aom_abanissa_lord_1" text="Сміливий вождь Абанісси" />
+    <string id="aom_abanissa_lord_2" text="Обережний вождь Абанісси" />
+  </strings>
+</base>

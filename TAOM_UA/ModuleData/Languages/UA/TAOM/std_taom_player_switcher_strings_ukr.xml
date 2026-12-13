@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_ps_clan_leader_repaired" text="Ви тепер очолюєте {CLAN}. Королівські голосування та рішення клану знову визнають вас." />
+    <string id="taom_ps_failed" text="Ви не змогли замінити {HERO}. Продовжуємо як ваш персонаж." />
+    <string id="taom_ps_group_clans" text="Керівники кланів" />
+    <string id="taom_ps_group_kingdom" text="Королівський дім" />
+    <string id="taom_ps_group_wanderers" text="Мандрівники" />
+    <string id="taom_ps_join_body" text="Ваш клан самотній. {KINGDOM} прийме вашу клятву та ваш прапор. Приєднаєтеся до них зараз?" />
+    <string id="taom_ps_join_no" text="Залишатися незалежним" />
+    <string id="taom_ps_join_title" text="Присягнути королю?" />
+    <string id="taom_ps_join_yes" text="Принести клятву" />
+    <string id="taom_ps_none" text="Жоден" />
+    <string id="taom_ps_partial" text="Ви тепер {HERO}, але частина передачі не завершилася. Перегляньте журнал." />
+    <string id="taom_ps_switched" text="Тепер ви граєте за {HERO}." />
+    <string id="taom_ps_unavailable" text="Перемикач гравців не запустився і відключений для цього сеансу." />
+  </strings>
+</base>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_mirkwood_lord_1" text="Сміливий ельфійський лорд Морок-лісу" />
+    <string id="aom_mirkwood_lord_2" text="Обережний ельфійський лорд Морок-лісу" />
+    <string id="aom_mk_arena" text="Борець на арені" />
+    <string id="aom_mk_armed_trader" text="Збройний торговець Морок-лісу" />
+    <string id="aom_mk_armorer" text="Зброяр" />
+    <string id="aom_mk_barber" text="Цирульник" />
+    <string id="aom_mk_beggar" text="Жебрак" />
+    <string id="aom_mk_blacksmith" text="Коваль" />
+    <string id="aom_mk_caravan_guard" text="Вартовий каравану Морок-лісу" />
+    <string id="aom_mk_caravan_master" text="Господар каравану Морок-лісу" />
+    <string id="aom_mk_dancer" text="Танцюрист" />
+    <string id="aom_mk_female_beggar" text="Жебрак" />
+    <string id="aom_mk_gamehost" text="Господар гри" />
+    <string id="aom_mk_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_mk_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_mk_guard" text="Вартовий" />
+    <string id="aom_mk_headman_1" text="Бунтівний лісовий староста" />
+    <string id="aom_mk_headman_2" text="Консервативний сильванський староста" />
+    <string id="aom_mk_headman_3" text="Хитрий лісовий староста" />
+    <string id="aom_mk_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_mk_merchant" text="Торговець" />
+    <string id="aom_mk_musician" text="Музикант" />
+    <string id="aom_mk_notable_0" text="Обережний лісовий купець" />
+    <string id="aom_mk_notable_0b" text="Сільванський виноторговець" />
+    <string id="aom_mk_notable_1" text="Суворий лісовий торговець" />
+    <string id="aom_mk_notable_10" text="Зловтішний лісовий розбійник" />
+    <string id="aom_mk_notable_11" text="Грізний лісовий пристав" />
+    <string id="aom_mk_notable_12" text="Хитрий лісовий контрабандист" />
+    <string id="aom_mk_notable_13" text="Підступний лісовий інтриган" />
+    <string id="aom_mk_notable_1b" text="Відсторонений сільванський купець" />
+    <string id="aom_mk_notable_2" text="Лісовий торговець травами" />
+    <string id="aom_mk_notable_21" text="Суворий лісовий землевласник" />
+    <string id="aom_mk_notable_22" text="Привітний сільванський старійшина" />
+    <string id="aom_mk_notable_2b" text="Мудрий сільванський купець" />
+    <string id="aom_mk_notable_3" text="Саморобний лісовий купець" />
+    <string id="aom_mk_notable_3b" text="Веселий лісовий торговець" />
+    <string id="aom_mk_notable_4" text="Кмітливий лісовий купець" />
+    <string id="aom_mk_notable_4b" text="Підступний сільванський купець" />
+    <string id="aom_mk_notable_5" text="Ревнивий лісовий знавець історії" />
+    <string id="aom_mk_notable_6" text="Суворий сільванський старійшина" />
+    <string id="aom_mk_notable_7" text="Лісовий хранитель традицій" />
+    <string id="aom_mk_notable_8" text="Буркотливий лісовий майстер" />
+    <string id="aom_mk_notable_9" text="Обдарований лісовий ремісник" />
+    <string id="aom_mk_notable_gl1" text="Захисний лісовий ватажок" />
+    <string id="aom_mk_notable_gl4" text="Безжальний сільванський вигнанець" />
+    <string id="aom_mk_practice_1" text="Боєць для тренування" />
+    <string id="aom_mk_practice_2" text="Боєць для тренування" />
+    <string id="aom_mk_practice_3" text="Боєць для тренування" />
+    <string id="aom_mk_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_mk_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_mk_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_mk_shop_worker" text="Працівник крамниці" />
+    <string id="aom_mk_tavern_wench" text="Тавернянка" />
+    <string id="aom_mk_tavernkeeper" text="Господар таверни" />
+    <string id="aom_mk_townsman" text="Міщанин" />
+    <string id="aom_mk_townsman_child" text="Міщанин" />
+    <string id="aom_mk_townsman_infant" text="Міщанин" />
+    <string id="aom_mk_townsman_teen" text="Міщанин" />
+    <string id="aom_mk_townswoman" text="Міщанка" />
+    <string id="aom_mk_townswoman_child" text="Міщанка" />
+    <string id="aom_mk_townswoman_infant" text="Міщанка" />
+    <string id="aom_mk_townswoman_teen" text="Міщанка" />
+    <string id="aom_mk_vet_caravan_guard" text="Ветерани Морок-лісу, охоронці каравану" />
+    <string id="aom_mk_village_woman" text="Селючка" />
+    <string id="aom_mk_village_woman_child" text="Дитина села" />
+    <string id="aom_mk_village_woman_teen" text="Підліток із села" />
+    <string id="aom_mk_villager" text="Селянин" />
+    <string id="aom_mk_villager_child" text="Дитина села" />
+    <string id="aom_mk_villager_teen" text="Підліток із села" />
+    <string id="aom_mk_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

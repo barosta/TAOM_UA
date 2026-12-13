@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_cts_rohan_boots1_name" text="Черевики I Рохану" />
+    <string id="aom_cts_rohan_boots3_name" text="Черевики III Рохану" />
+    <string id="aom_cts_rohan_boots4_name" text="Черевики IV Рохану" />
+    <string id="aom_cts_rohan_captain_boots1_name" text="Черевики капітана II Рохану" />
+    <string id="aom_cts_rohan_captain_boots_name" text="Черевики капітана I Рохану" />
+    <string id="aom_cts_rohan_royal_guard_boots_name" text="Черевики королівської гвардії I Рохану" />
+    <string id="aom_dunland_caerdh_boots_heavy_a_name" text="Важкі Поножі Арф-люта I (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_heavy_b_name" text="Важкі Поножі Арф-люта II (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_heavy_c_name" text="Важкі Поножі Арф-люта III (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_heavy_d_name" text="Важкі Поножі Арф-люта IV (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_light_a_name" text="Шкіряні Чоботи Арф-люта I (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_light_b_name" text="Шкіряні Чоботи Арф-люта II (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_medium_a_name" text="Шкіряні Чоботи Арф-люта III (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_medium_b_name" text="Шкіряні Чоботи Арф-люта IV (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_medium_c_name" text="Шкіряні Чоботи Арф-люта V (Дунланд)" />
+    <string id="aom_dunland_caerdh_boots_medium_d_name" text="Шкіряні Чоботи Арф-люта VI (Дунланд)" />
+    <string id="aom_dunland_wulf_boots_heavy_a_name" text="Важкі вовчі штани I" />
+    <string id="aom_dunland_wulf_boots_heavy_b_name" text="Важкі вовчі штани II" />
+    <string id="aom_dunland_wulf_boots_heavy_c_name" text="Важкі вовчі штани III" />
+    <string id="aom_dunland_wulf_boots_heavy_d_name" text="Важкі вовчі штани IV" />
+    <string id="aom_dunland_wulf_boots_heavy_e_name" text="Важкі вовчі штани V" />
+    <string id="aom_dunland_wulf_boots_heavy_f_name" text="Важкі вовчі штани VI" />
+    <string id="aom_dunland_wulf_boots_light_a_name" text="Шкіряні вовчі чоботи I" />
+    <string id="aom_dunland_wulf_boots_light_b_name" text="Шкіряні вовчі чоботи II" />
+    <string id="aom_dunland_wulf_boots_light_c_name" text="Шкіряні вовчі чоботи III" />
+    <string id="aom_dunland_wulf_boots_medium_a_name" text="Середні вовчі чоботи I" />
+    <string id="aom_dunland_wulf_boots_medium_b_name" text="Середні вовчі чоботи II" />
+    <string id="aom_dunland_wulf_boots_medium_c_name" text="Середні вовчі чоботи III" />
+    <string id="aom_dunland_wulf_boots_medium_d_name" text="Середні вовчі чоботи IV" />
+    <string id="aom_dunland_wulf_boots_medium_e_name" text="Середні вовчі чоботи V" />
+    <string id="aom_dunland_wulf_boots_medium_f_name" text="Середні вовчі чоботи VI" />
+    <string id="aom_erkenbrand_boots_name" text="Чоботи Еркенбранда I [Рохан]" />
+    <string id="aom_gf_boots_name" text="Черевики Золотої Квіткової Лицарки Нолдору" />
+    <string id="aom_glorfindel_boots_name" text="Черевики Ґлорфіндела Нолдору" />
+    <string id="aom_ithilien_boots_heavy_name" text="Важкі шкіряні чоботи Ітілієну [Ґондор]" />
+    <string id="aom_ithilien_boots_name" text="Шкіряні чоботи Ітілієну [Ґондор]" />
+    <string id="aom_khamul_boots_name" text="Наголінники Хамула [Мордор]" />
+    <string id="aom_legolas_boots_name" text="[Морок-ліс] Пластинчасті чоботи Леголаса" />
+    <string id="aom_mirkwood_boots_name" text="Чоботи палацової варти [Морок-ліс]" />
+    <string id="aom_mkwd_inf3_greaves_bronze_name" text="[Морок-ліс] Поножі III" />
+    <string id="aom_mkwd_inf3_greaves_name" text="[Морок-ліс] Поножі I" />
+    <string id="aom_mkwd_inf3_greaves_silver_name" text="[Морок-ліс] Поножі II" />
+    <string id="aom_nazgul_boots_name" text="Наголінники назгула (Мордор)" />
+    <string id="aom_rivendell_boots_greaves1_name" text="[Нолдор] Золоті поножі I" />
+    <string id="aom_rivendell_boots_greaves1_silver_name" text="[Нолдор] Срібні поножі I" />
+    <string id="aom_rivendell_boots_greaves1_silvergold_name" text="[Нолдор] Золото-срібні поножі I" />
+    <string id="aom_rivendell_boots_greaves2_name" text="[Нолдор] Золоті поножі II" />
+    <string id="aom_rivendell_boots_greaves2_silver_name" text="[Нолдор] Срібні поножі II" />
+    <string id="aom_rivendell_boots_greaves2_silvergold_name" text="[Нолдор] Золото-срібні поножі II" />
+    <string id="aom_rivendell_boots_greaves3_name" text="[Нолдор] Золоті поножі III" />
+    <string id="aom_rivendell_boots_greaves3_silver_name" text="Наголінники срібні III (Нолдор)" />
+    <string id="aom_rivendell_boots_greaves3_silvergold_name" text="Наголінники срібно-золоті III (Нолдор)" />
+    <string id="aom_rivendell_boots_greaves4_name" text="Наголінники золоті IV (Нолдор)" />
+    <string id="aom_rivendell_boots_greaves4_silver_name" text="Наголінники срібні IV (Нолдор)" />
+    <string id="aom_rivendell_boots_greaves4_silvergold_name" text="Наголінники срібно-золоті IV (Нолдор)" />
+    <string id="aom_rivendell_boots_leather1_name" text="Черевики зі шкіри I (Нолдор)" />
+    <string id="aom_rivendell_boots_leather2_name" text="Черевики зі шкіри II (Нолдор)" />
+    <string id="aom_rivendell_boots_name" text="Чоботи (Нолдор)" />
+    <string id="aom_roh_nbl_bts_name" text="Чоботи шляхетного роду [Рохан]" />
+    <string id="aom_roh_sol_bts_name" text="Чоботи V [Рохан]" />
+    <string id="aom_sauron_greaves_name" text="Наголінники Саурона" />
+    <string id="aom_sk_ar_art_boots_a_name" text="Чоботи зі шкіри Арнору" />
+    <string id="aom_sk_ar_art_grvs_inf_heavy_a_name" text="Важкі поножі піхотинця Арнору" />
+    <string id="aom_sk_ar_art_grvs_inf_light_a_name" text="Легкі поножі піхотинця Арнору" />
+    <string id="aom_sk_ar_art_grvs_inf_med_a_name" text="Поножі піхотинця Арнору" />
+    <string id="aom_sk_ar_art_grvs_noble_elite_a_name" text="Елітні поножі шляхтича Арнору" />
+    <string id="aom_sk_ar_art_grvs_noble_heavy_a_name" text="Важкі поножі шляхтича Арнору" />
+    <string id="aom_sk_ar_art_grvs_noble_light_a_name" text="Легкі поножі шляхтича Арнору" />
+    <string id="aom_sk_ar_art_grvs_noble_med_a_name" text="Поножі шляхтича Арнору" />
+    <string id="aom_sk_dale_boots_archer_a01_name" text="Черевики лучника Дейлу A01" />
+    <string id="aom_sk_dale_boots_archer_a02_name" text="Черевики лучника Дейлу A02" />
+    <string id="aom_sk_dale_boots_archer_a03_name" text="Черевики лучника Дейлу A03" />
+    <string id="aom_sk_dale_boots_archer_a04_name" text="Черевики лучника Дейлу A04" />
+    <string id="aom_sk_dale_boots_archer_b01_name" text="Важкі черевики важкого лучника Дейлу B01" />
+    <string id="aom_sk_dale_boots_archer_b02_name" text="Важкі черевики важкого лучника Дейлу B02" />
+    <string id="aom_sk_dale_boots_archer_b03_name" text="Елітні черевики елітного лучника Дейлу B03" />
+    <string id="aom_sk_dale_boots_archer_b04_name" text="Елітні черевики елітного лучника Дейлу B04" />
+    <string id="aom_sk_dale_boots_chivlary_a01_name" text="Черевики лицаря Дейлу A01" />
+    <string id="aom_sk_dale_boots_chivlary_a02_name" text="Черевики лицаря Дейлу A02" />
+    <string id="aom_sk_dale_boots_chivlary_a03_name" text="Черевики лицаря Дейлу A03" />
+    <string id="aom_sk_dale_boots_chivlary_a04_name" text="Черевики лицаря Дейлу A04" />
+    <string id="aom_sk_dale_boots_chivlary_b01_name" text="Чоботи важкого лицаря Дейлу B01" />
+    <string id="aom_sk_dale_boots_chivlary_b02_name" text="Чоботи важкого лицаря Дейлу B02" />
+    <string id="aom_sk_dale_boots_chivlary_b03_name" text="Елітні чоботи лицаря Дейлу B03" />
+    <string id="aom_sk_dale_boots_chivlary_b04_name" text="Елітні чоботи лицаря Дейлу B04" />
+    <string id="aom_sk_dale_boots_infrantry_a01_name" text="Чоботи піхотинця Дейлу A01" />
+    <string id="aom_sk_dale_boots_infrantry_a02_name" text="Чоботи піхотинця Дейлу A02" />
+    <string id="aom_sk_dale_boots_infrantry_a03_name" text="Чоботи піхотинця Дейлу A03" />
+    <string id="aom_sk_dale_boots_infrantry_a04_name" text="Чоботи піхотинця Дейлу A04" />
+    <string id="aom_sk_dale_boots_infrantry_b01_name" text="Важкі чоботи піхотинця Дейлу B01" />
+    <string id="aom_sk_dale_boots_infrantry_b02_name" text="Важкі чоботи піхотинця Дейлу B02" />
+    <string id="aom_sk_dale_boots_infrantry_b03_name" text="Елітні чоботи піхотинця Дейлу B03" />
+    <string id="aom_sk_dale_boots_infrantry_b04_name" text="Елітні чоботи піхотинця Дейлу B04" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_a01_name" text="Черевики моряка з Озерного міста A01" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_a02_name" text="Черевики моряка з Озерного міста A02" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_a03_name" text="Черевики моряка з Озерного міста A03" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_a04_name" text="Черевики моряка з Озерного міста A04" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_b01_name" text="Важкі черевики моряка з Озерного міста B01" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_b02_name" text="Важкі черевики моряка з Озерного міста B02" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_b03_name" text="Елітні черевики моряка з Озерного міста B03" />
+    <string id="aom_sk_dale_lake_town_boots_mariner_b04_name" text="Елітні черевики моряка з Озерного міста B04" />
+    <string id="aom_sk_dg_khml_grvs_heavy_a_name" text="Важкі шипасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_heavy_b_name" text="Важкі шипасті поножі Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_grvs_hplate_heavy_a_name" text="Напівпластинчасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_hplate_light_a_name" text="Пластинчасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_light_a_name" text="Шипасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_light_b_name" text="Шипасті поножі Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_grvs_plate_elite_a_name" text="Елітні пластинчасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_plate_heavy_a_name" text="Важкі пластинчасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_plate_light_a_name" text="Пластинчасті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_plate_med_a_name" text="Пластинчасті поножі Хамула II з Руну" />
+    <string id="aom_sk_dg_khml_grvs_scale_heavy_a_name" text="Важкі лускаті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_khml_grvs_scale_light_a_name" text="Лускаті поножі Хамула з Руну" />
+    <string id="aom_sk_dg_uruk_boots_elite_a_name" text="Чоботи елітного орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_boots_elite_b_name" text="Чоботи елітного орка з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_boots_elite_c_name" text="Чоботи елітного орка з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_boots_elite_d_name" text="Чоботи елітного орка з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_boots_elite_e_name" text="Чоботи елітного орка з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_boots_elite_f_name" text="Чоботи елітного орка з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_boots_heavy_a_name" text="Важкі чоботи орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_boots_heavy_b_name" text="Важкі чоботи орка з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_boots_heavy_c_name" text="Важкі чоботи орка з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_boots_heavy_d_name" text="Важкі чоботи орка з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_boots_heavy_e_name" text="Важкі чоботи орка з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_boots_heavy_f_name" text="Важкі чоботи орка з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_boots_light_a_name" text="Легкі чоботи орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_boots_lord_a_name" text="Чоботи лорда орків з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_boots_lord_b_name" text="Чоботи лорда орків з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_boots_lord_c_name" text="Чоботи лорда орків з Дол-Ґулдуру III" />
+    <string id="aom_sk_dg_uruk_boots_lord_d_name" text="Чоботи лорда орків з Дол-Ґулдуру IV" />
+    <string id="aom_sk_dg_uruk_boots_lord_e_name" text="Чоботи лорда орків з Дол-Ґулдуру V" />
+    <string id="aom_sk_dg_uruk_boots_lord_f_name" text="Чоботи лорда орків з Дол-Ґулдуру VI" />
+    <string id="aom_sk_dg_uruk_boots_med_a_name" text="Середні чоботи орка з Дол-Ґулдуру I" />
+    <string id="aom_sk_dg_uruk_boots_med_b_name" text="Середні чоботи орка з Дол-Ґулдуру II" />
+    <string id="aom_sk_dg_uruk_boots_med_c_name" text="Середні чоботи орка з Дол-Ґулдуру III" />
+    <string id="aom_sk_dwarf_dain_boots_elite_a_name" text="Чоботи еліти Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_boots_elite_b_name" text="Чоботи еліти Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_boots_heavy_a_name" text="Важкі чоботи Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_boots_heavy_b_name" text="Важкі чоботи Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_boots_light_a_name" text="Легкі чоботи Даїна Еребору A" />
+    <string id="aom_sk_dwarf_dain_boots_light_b_name" text="Легкі чоботи Даїна Еребору B" />
+    <string id="aom_sk_dwarf_dain_boots_med_b_name" text="Середні чоботи Даїна Еребору B" />
+    <string id="aom_sk_dwarf_erebor_boots_light_a_name" text="Черевики зі шкіри I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_light_b_name" text="Черевики зі шкіри II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_a_name" text="Середні черевики зі шкіри I (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_b_name" text="Середні черевики зі шкіри II (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_c_name" text="Середні черевики зі шкіри III (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_d_name" text="Середні черевики зі шкіри IV (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_e_name" text="Середні черевики зі шкіри V (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_boots_med_f_name" text="Середні черевики зі шкіри VI (Еребор)" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_a_name" text="Еребор. Елітні поножі I" />
+    <string id="aom_sk_dwarf_erebor_greaves_elite_b_name" text="Еребор. Елітні поножі II" />
+    <string id="aom_sk_dwarf_erebor_greaves_heavy_a_name" text="Еребор. Важкі поножі I" />
+    <string id="aom_sk_dwarf_erebor_greaves_heavy_b_name" text="Еребор. Важкі поножі II" />
+    <string id="aom_sk_dwarf_erebor_greaves_heavy_c_name" text="Еребор. Важкі поножі III" />
+    <string id="aom_sk_dwarf_erebor_greaves_heavy_d_name" text="Еребор. Важкі поножі IV" />
+    <string id="aom_sk_dwarf_iron_boots_elite_a1_name" text="Елітні чоботи A1 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_a2_name" text="Елітні чоботи A2 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_a3_name" text="Елітні чоботи A3 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_b1_name" text="Елітні чоботи B1 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_b2_name" text="Елітні чоботи B2 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_b3_name" text="Елітні чоботи B3 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_c1_name" text="Елітні чоботи C1 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_elite_c2_name" text="Елітні чоботи C2 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_a1_name" text="Важкі чоботи A1 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_a2_name" text="Важкі чоботи A2 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_a3_name" text="Важкі чоботи A3 (з Залізних Пагорбів)" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_b1_name" text="Важкі чоботи Залізних Пагорбів B1" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_b2_name" text="Важкі чоботи Залізних Пагорбів B2" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_b3_name" text="Важкі чоботи Залізних Пагорбів B3" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_c1_name" text="Важкі чоботи Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_boots_heavy_c2_name" text="Важкі чоботи Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_boots_light_a_name" text="Легкі чоботи Залізних Пагорбів A" />
+    <string id="aom_sk_dwarf_iron_boots_lord_c1_name" text="Чоботи лорда Залізних Пагорбів C1" />
+    <string id="aom_sk_dwarf_iron_boots_lord_c2_name" text="Чоботи лорда Залізних Пагорбів C2" />
+    <string id="aom_sk_dwarf_iron_boots_med_a1_name" text="Середні чоботи Залізних Пагорбів A1" />
+    <string id="aom_sk_dwarf_iron_boots_med_b1_name" text="Середні чоботи Залізних Пагорбів B1" />
+    <string id="aom_sk_dwarf_iron_boots_med_c1_name" text="Середні чоботи Залізних Пагорбів C1" />
+    <string id="aom_sk_gb_uruk_boots_elite_a_name" text="Черевики елітного орка з [Ґундабад] I" />
+    <string id="aom_sk_gb_uruk_boots_elite_b_name" text="Черевики елітного орка з [Ґундабад] II" />
+    <string id="aom_sk_gb_uruk_boots_elite_c_name" text="Черевики елітного орка з [Ґундабад] III" />
+    <string id="aom_sk_gb_uruk_boots_heavy_a_name" text="Важкі черевики орка з [Ґундабад] I" />
+    <string id="aom_sk_gb_uruk_boots_heavy_b_name" text="Важкі черевики орка з [Ґундабад] II" />
+    <string id="aom_sk_gb_uruk_boots_heavy_c_name" text="Важкі черевики орка з [Ґундабад] III" />
+    <string id="aom_sk_gb_uruk_boots_heavy_d_name" text="Чоботи важкого урука Ґундабаду IV" />
+    <string id="aom_sk_gb_uruk_boots_heavy_e_name" text="Чоботи важкого урука Ґундабаду V" />
+    <string id="aom_sk_gb_uruk_boots_heavy_f_name" text="Чоботи важкого урука Ґундабаду VI" />
+    <string id="aom_sk_gb_uruk_boots_light_a_name" text="Легкі чоботи урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_boots_light_b_name" text="Легкі чоботи урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_boots_med_a_name" text="Середні чоботи урука Ґундабаду I" />
+    <string id="aom_sk_gb_uruk_boots_med_b_name" text="Середні чоботи урука Ґундабаду II" />
+    <string id="aom_sk_gb_uruk_boots_med_c_name" text="Середні чоботи урука Ґундабаду III" />
+    <string id="aom_sk_gd_ano_boots_a_name" text="Чоботи Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_inf_heavy_a_name" text="Важкі поножі піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_inf_light_a_name" text="Легкі поножі піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_inf_med_a_name" text="Поножі піхотинця Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_noble_elite_a_name" text="Елітні важкі поножі шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_noble_heavy_a_name" text="Важкі поножі шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_noble_light_a_name" text="Легкі поножі шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_ano_grvs_noble_med_a_name" text="Поножі шляхетного воїна Анорієну (Ґондор)" />
+    <string id="aom_sk_gd_bel_boots_a_name" text="Чоботи Бельфаласу" />
+    <string id="aom_sk_gd_dol_grvs_elite_a_name" text="Елітні поножі Дол Амрот" />
+    <string id="aom_sk_gd_dol_grvs_heavy_a_name" text="Важкі поножі Дол Амрот" />
+    <string id="aom_sk_gd_dol_grvs_light_a_name" text="Легкі поножі Дол Амрот" />
+    <string id="aom_sk_gd_dol_grvs_med_a_name" text="Поножі Дол Амрот" />
+    <string id="aom_sk_gd_lin_grvs_heavy_a_name" text="Важкі поножі Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_grvs_light_a_name" text="Легкі поножі Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_lin_grvs_med_a_name" text="Поножі Лінхіра (Ґондор)" />
+    <string id="aom_sk_gd_sere_grvs_elite_a_name" text="Елітні поножі Серелонду" />
+    <string id="aom_sk_gd_sere_grvs_heavy_a_name" text="Важкі поножі Серелонду" />
+    <string id="aom_sk_gd_sere_grvs_lord_a_name" text="Поножі лорда Серелонду" />
+    <string id="aom_sk_gd_sere_grvs_med_a_name" text="Легкі поножі Серелонду" />
+    <string id="aom_sk_hr_st_grvs_heavy_a_name" text="Важкі поножі А" />
+    <string id="aom_sk_hr_st_grvs_heavy_b_name" text="Важкі поножі Б" />
+    <string id="aom_sk_hr_st_grvs_light_a_name" text="Легкі поножі А" />
+    <string id="aom_sk_hr_st_grvs_light_b_name" text="Легкі поножі Б" />
+    <string id="aom_sk_hr_st_grvs_med_a_name" text="Середні поножі А" />
+    <string id="aom_sk_hr_st_grvs_med_b_name" text="Середні поножі Б" />
+    <string id="aom_sk_ll_gl_grvs_heavy_a_name" text="Важкі поножі ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_gl_grvs_med_a_name" text="Поножі ґаладхрімів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_grvs_heavy_a_name" text="Важкі поножі маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_ml_grvs_med_a_name" text="Поножі маллорнів з Лотлорієну" />
+    <string id="aom_sk_ll_mw_grvs_heavy_a_name" text="Важкі поножі вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_mw_grvs_med_a_name" text="Поножі вартових кордону з Лотлорієну" />
+    <string id="aom_sk_ll_rg_boots_light_a_name" text="Чоботи Лорієнські" />
+    <string id="aom_sk_ll_rg_grvs_med_a_name" text="Поножі Лорієнські" />
+    <string id="aom_sk_md_mor_grvs_heavy_a_name" text="Важкі поножі Мордорів I" />
+    <string id="aom_sk_md_mor_grvs_heavy_b_name" text="Важкі поножі Мордорів II" />
+    <string id="aom_sk_md_mor_grvs_heavy_c_name" text="Важкі поножі Мордорів III" />
+    <string id="aom_sk_md_mor_grvs_light_a_name" text="Легкі поножі Мордорів I" />
+    <string id="aom_sk_md_mor_grvs_light_b_name" text="Легкі поножі Мордорів II" />
+    <string id="aom_sk_md_mor_grvs_light_c_name" text="Легкі поножі Мордорів III" />
+    <string id="aom_sk_md_mor_grvs_med_a_name" text="Середні поножі Мордорів I" />
+    <string id="aom_sk_md_mor_grvs_med_b_name" text="Середні поножі Мордорів II" />
+    <string id="aom_sk_md_mor_grvs_med_c_name" text="Середні поножі Мордорів III" />
+    <string id="aom_sk_md_orc_boots_a_name" text="Черевики орка з Мордору" />
+    <string id="aom_sk_md_orc_boots_heavy_a_name" text="Важкі черевики мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_boots_heavy_b_name" text="Важкі черевики мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_boots_light_a_name" text="Легкі черевики мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_boots_light_b_name" text="Легкі черевики мордорського орка, частина II" />
+    <string id="aom_sk_md_orc_boots_med_a_name" text="Черевики мордорського орка, частина I" />
+    <string id="aom_sk_md_orc_boots_med_b_name" text="Черевики мордорського орка, частина II" />
+    <string id="aom_sk_northern_boots_a_name" text="Шкіряні чоботи [Північні землі]" />
+    <string id="aom_sk_northern_boots_medium_a_name" text="Чоботи [Північні землі]" />
+    <string id="aom_sk_rh_drag_grvs_heavy_a_name" text="Важкі гостроконечні поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_heavy_b_name" text="Важкі гостроконечні поножі II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_hplate_heavy_a_name" text="Напівпластинчасті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_hplate_light_a_name" text="Поножі з Руну, напівпластинчаті «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_light_a_name" text="Гостроконечні поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_light_b_name" text="Гостроконечні поножі II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_plate_elite_a_name" text="Елітні пластинчасті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_plate_heavy_a_name" text="Важкі пластинчасті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_plate_light_a_name" text="Пластинчасті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_plate_med_a_name" text="Пластинчасті поножі II з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_scale_heavy_a_name" text="Важкі лускаті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_drag_grvs_scale_light_a_name" text="Лускаті поножі з Руну «Гнів Дракона»" />
+    <string id="aom_sk_rh_loke_boots_a_name" text="Шляхетні чоботи Локе-Рім" />
+    <string id="aom_sk_rh_loke_grvs_heavy_a_name" text="Важкі лускові поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_heavy_b_name" text="Важкі лускові поножі Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_hplate_heavy_a_name" text="Важкі напівпластинчасті поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_hplate_light_a_name" text="Напівпластинчасті поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_light_a_name" text="Шипові поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_light_b_name" text="Шипові поножі Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_plate_elite_a_name" text="Елітні пластинчасті поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_plate_heavy_a_name" text="Важкі пластинчасті поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_plate_light_a_name" text="Пластинчасті поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_plate_med_a_name" text="Пластинчасті поножі Локе-Ріму II [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_scale_heavy_a_name" text="Важкі лускові поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_rh_loke_grvs_scale_light_a_name" text="Лускові поножі Локе-Ріму [Рун]" />
+    <string id="aom_sk_sg_st_grvs_heavy_a_name" text="[Шаґана] Важкі поножі A" />
+    <string id="aom_sk_sg_st_grvs_heavy_b_name" text="[Шаґана] Важкі поножі B" />
+    <string id="aom_sk_sg_st_grvs_light_a_name" text="[Шаґана] Легкі поножі A" />
+    <string id="aom_sk_sg_st_grvs_light_b_name" text="[Шаґана] Легкі поножі B" />
+    <string id="aom_sk_sg_st_grvs_med_a_name" text="[Шаґана] Середні поножі A" />
+    <string id="aom_sk_sg_st_grvs_med_b_name" text="[Шаґана] Середні поножі B" />
+    <string id="aom_sk_uruk_hai_greaves_heavy_a1_name" text="Важкі поножі Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_greaves_heavy_a2_name" text="Важкі поножі Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_greaves_heavy_a3_name" text="Важкі поножі Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_greaves_heavy_ar2_name" text="Важкі поножі Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_greaves_heavy_ar3_name" text="Важкі поножі Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_greaves_medium_a1_name" text="Середні поножі Ізенґарду I" />
+    <string id="aom_sk_uruk_hai_greaves_medium_a2_name" text="Середні поножі Ізенґарду II" />
+    <string id="aom_sk_uruk_hai_greaves_medium_a3_name" text="Середні поножі Ізенґарду III" />
+    <string id="aom_sk_uruk_hai_greaves_medium_b1_name" text="Середні поножі Ізенґарду IV" />
+    <string id="aom_sk_uruk_hai_greaves_medium_b2_name" text="Середні поножі Ізенґарду V" />
+    <string id="aom_sk_uruk_hai_greaves_medium_b3_name" text="Середні поножі Ізенґарду VI" />
+    <string id="aom_sk_uruk_hai_shoes_a1_name" text="Легкі черевики I" />
+    <string id="aom_sk_uruk_mordor_boots_a_name" text="Черевики зі шкіри I Мордору" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_a_name" text="Важкі поножі Мордору I" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_b_name" text="Важкі поножі Мордору II" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_c_name" text="Важкі поножі Мордору III" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_d_name" text="Важкі поножі Мордору IV" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_e_name" text="Важкі поножі Мордору V" />
+    <string id="aom_sk_uruk_mordor_greaves_heavy_f_name" text="Важкі поножі Мордору VI" />
+    <string id="aom_sk_uruk_mordor_greaves_medium_a_name" text="Середні поножі Мордору I" />
+    <string id="aom_sk_uruk_mordor_greaves_medium_b_name" text="Середні поножі Мордору II" />
+    <string id="aom_sk_uruk_mordor_greaves_medium_c_name" text="Середні поножі Мордору III" />
+    <string id="aom_sm_md_num_grvs_elite_a_name" text="Елітні Набедреники Чорного Нуменорця (Мордор)" />
+    <string id="aom_sm_md_num_grvs_heavy_a_name" text="Важкі Набедреники Чорного Нуменорця (Мордор)" />
+    <string id="aom_sm_md_num_grvs_light_a_name" text="Легкі Набедреники Чорного Нуменорця (Мордор)" />
+    <string id="aom_sm_md_num_grvs_med_a_name" text="Набедреники Чорного Нуменорця (Мордор)" />
+    <string id="aom_theoden_boots_name" text="[Рохан] Чоботи Теодена I" />
+    <string id="aom_theodred_boots_name" text="[Рохан] Чоботи Теодреда" />
+    <string id="aom_thranduil_boots_name" text="[Морок-ліс] Пластинчасті чоботи Трандуїла" />
+    <string id="aom_urukscout_boots_name" text="Урук-хайські Розвідувальні Чоботи" />
+    <string id="aom_whiterun_boots_name" text="Королівські Вартові Чоботи II" />
+    <string id="aom_witch_king_boots_name" text="Поножі Короля-Чаклуна" />
+  </strings>
+</base>

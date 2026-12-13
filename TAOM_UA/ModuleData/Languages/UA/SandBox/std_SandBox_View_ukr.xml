@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0tJ1oarX" text="Продовжити кампанію"/>
+    <string id="171fTtIN" text="Пісочниця"/>
+    <string id="5Saniypu" text="Продовжити"/>
+    <string id="60LTq0tQ" text="Не вдається знайти файл останнього збереження."/>
+    <string id="6mN03uTP" text="Збережені ігри"/>
+    <string id="A7349NHy" text="Ключове рішення королівства"/>
+    <string id="aWMZQKXZ" text="Збережи гру принаймні один раз, щоб продовжити"/>
+    <string id="bFzZwwjT" text="Оглянути"/>
+    <string id="gbm8MssI" text="Інше збереження з такою самою назвою вже існує. Перезаписати?"/>
+    <string id="j09m7S2E" text="Досягнення вимкнено в режимі «Пісочниця»!"/>
+    <string id="oKTBTIu2" text="Не вдалося перенести збереження"/>
+    <string id="qP8YxzsH" text="Досягнуто максимальної кількості збережень. Видали кілька збережень перед перенесенням."/>
+    <string id="XcVVE1mp" text="Збережених ігор не знайдено."/>
+  </strings>
+</base>

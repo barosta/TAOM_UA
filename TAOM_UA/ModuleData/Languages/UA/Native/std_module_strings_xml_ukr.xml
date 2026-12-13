@@ -1,0 +1,1807 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="01oUah9e" text="Востаннє бачили в морі поблизу {SETTLEMENT}{.g} як бранця загону {PARTY_LEADER}{.g}."/>
+    <string id="02E0oSJm" text="ФОЛ! Ваш суперник бився поза межами ристалища. {?OPPONENT_GENDER}Він{?}Вона{\?} дискваліфікован{?OPPONENT_GENDER}ий{?}а{\?}!"/>
+    <string id="04GuLxE1" text="Ви не можете змінити ватажка власного загону або розпустити його"/>
+    <string id="07b4Wy0h" text="Оберіть кінноту"/>
+    <string id="082FNWAD" text="Риси"/>
+    <string id="09ooh9I3" text="Пішаки рухаються до домашньої клітинки суперника. Діставшись останньої клітинки, вони підуть назад до своєї домашньої клітинки. Ворожих пішаків можна захоплювати дорогою."/>
+    <string id="0amC7X1h" text="Оголошення війни"/>
+    <string id="0DiBS84d" text="Милосердний"/>
+    <string id="0g7MZCAK" text="Дохід майстерні"/>
+    <string id="0gbaYbbE" text="{.MA}полонені{.nnp}"/>
+    <string id="0GZ19XHb" text="Упряж"/>
+    <string id="0hCHIcVk" text="Сутичка верхи"/>
+    <string id="0IjUokET" text="Скільки? Скільки грошей? Швидше.[ib:hip][rf:convo_angry]"/>
+    <string id="0j9JnMNB" text="{ITEM_NAME} отримано."/>
+    <string id="0JyRvjSF" text="Наш план — вишикувати оборонну лінію."/>
+    <string id="0LgxcCbL" text="Наказ {NUMBER}"/>
+    <string id="0mDkVTWn" text="Герої"/>
+    <string id="0qCbsOif" text="Пістоль"/>
+    <string id="0RkO7oHP" text="капітан"/>
+    <string id="0rsySqR6" text="У {DAY_OF_YEAR} {YEAR} року ви почули про змову, що діє в тіні й намагається об'єднати ворогів Імперії в союз."/>
+    <string id="0T3bP5r6" text="{DAY} {?PLURAL_DAYS}днів{?}день{\?}"/>
+    <string id="0V4jIIju" text="Прямуємо до {SETTLEMENT_NAME}{.g}, щоб розпочати облогу."/>
+    <string id="0zNzaDGq" text="Клинок"/>
+    <string id="0zz1iDMY" text="вождь"/>
+    <string id="11aiaODt" text="Обладунок для ніг"/>
+    <string id="13q8IRfZ" text="моя сестра {REFERING_HERO.LINK}"/>
+    <string id="1AcoIQVl" text="Ви прибули до {SETTLEMENT}{.g}, щоб пограбувати його. Дехто з мешканців зібрався, аби чинити вам опір. Пограбування цього села спричинить війну з {KINGDOM}{.i}."/>
+    <string id="1asbVsat" text="Захоплення відбувається тоді, коли ви оточуєте ворожого пішака з обох боків своїми пішаками.{newline}Пішаків також можна захоплювати, притискаючи їх до центральної клітинки. Це працює для обох гравців."/>
+    <string id="1BSSOa8a" text="Надміцний обладунок"/>
+    <string id="1cd6u0qn" text="Відчиніть брами й зробіть вилазку!"/>
+    <string id="1dLZLQsY" text="Пожертвувати воїнам{newline}Ви не зможете скасувати цю дію."/>
+    <string id="1E6hFc0r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}стримують{?}стримує{\?} ворога, що намагається обійти нас з тилу."/>
+    <string id="1HPITLca" text="Перевищено ліміт кількості полонених"/>
+    <string id="1ICTi9xQ" text="Обложені роблять вилазку, щоб атакувати облоговий табір {BESIEGER_LEADER.NAME}{.g}"/>
+    <string id="1JOeifrz" text="Скритність"/>
+    <string id="1KcIeYe2" text="Щоб поговорити з персонажем, потрібно перебувати в тому самому місці"/>
+    <string id="1klXxZFS" text="Я — пані {TOWNS}."/>
+    <string id="1Llb4gGw" text="Завершення"/>
+    <string id="1m8zRjs8" text="У {DAY_OF_YEAR} {YEAR} року {CLAN_NAME} приєднався до {KINGDOM_FORMALNAME}{.g}."/>
+    <string id="1MStGeRa" text="Переможених суперників: {BEATEN_OPPONENT_COUNT}"/>
+    <string id="1o1TyPib" text="Додатковий ліміт напарників"/>
+    <string id="1PwQxaOu" text="Схоже, вже триває підготовка до турніру"/>
+    <string id="1pxLpZ4r" text="Обчислення:"/>
+    <string id="1wkANMRC" text="Наш план — спробувати втримати цей вузький прохід."/>
+    <string id="1XE7yeaP" text="Після того як цей полонений набере {CONFORMITY_AMOUNT} покори, ще один полонений буде доступний для вербування."/>
+    <string id="1XVvU23F" text="Неможливо використати текст із буфера обміну як ключ властивостей тіла!"/>
+    <string id="1z0rLrhs" text="батько"/>
+    <string id="1Zq8mzzJ" text="Ну що ж. Подивімося, яка муха влетіла до нашої павутини.[rf:convo_mocking_revenge]"/>
+    <string id="21t7Ev03" text="Ви не можете виконати цю дію, перебуваючи в полоні."/>
+    <string id="22FUKSQb" text="Наберіть {REQUIRED_XP_FOR_NEXT_LEVEL} досвіду для цього вміння, користуючись ним, щоб підвищити його рівень"/>
+    <string id="22tbyEYI" text="Ви отримали {COUNT} {ITEM} від {PARTY_NAME}{.g}."/>
+    <string id="24L5DoQt" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}обороняють{?}обороняє{\?} ключові позиції."/>
+    <string id="25MeMNbP" text="Праворуч"/>
+    <string id="26Zlbbla" text="- Шкодить вашій славі{newline}- Починає кровну ворожнечу{newline}- Сильно погіршує стосунки з {CLAN_NAME}{.i}{newline}- Помірно погіршує стосунки із союзниками {CLAN_NAME}{.g}"/>
+    <string id="29bsCzkn" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}відходять{?}відходить{\?} у безпечне місце."/>
+    <string id="2a33tk2f" text="Щоденний проєкт"/>
+    <string id="2Af5HRJU" text="Сільські впливовці"/>
+    <string id="2AhTA1ba" text="Наші воїни відходять до замку."/>
+    <string id="2aXJEgag" text="Сила: {ARMY_STRENGTH}"/>
+    <string id="2CfPklXG" text="Назва армії"/>
+    <string id="2CgZVkDj" text="архонт"/>
+    <string id="2ER5aj0R" text="Камені для пращі"/>
+    <string id="2EzfAklA" text="Ви дали {HERO.NAME} {COUNT} {ITEM}."/>
+    <string id="2gpFPuZZ" text="Жорстокий"/>
+    <string id="2Ja8KYVg" text="Наступальний"/>
+    <string id="2JnLh6F0" text="Підступний"/>
+    <string id="2Jr3zWQz" text="Коні та кінська упряж"/>
+    <string id="2Mic7nhz" text="Ніхто у вашому загоні не має достатнього рівня уміння {SKILL}, щоб виконати замовлення."/>
+    <string id="2noOKM5N" text="Торгово пов’язане поселення"/>
+    <string id="2qjkY4yu" text="Торгова угода"/>
+    <string id="2RFda5ph" text="{GOLD_AMOUNT}{GOLD_ICON} отримано як нагороду."/>
+    <string id="2RIyK1bp" text="Зброя"/>
+    <string id="2Sal30D2" text="+{BONUS_AMOUNT} до впливу власника"/>
+    <string id="2u3dRUlE" text="{SETTLEMENT_NAME} (податок)"/>
+    <string id="2UCptBFi" text="стургійці"/>
+    <string id="2W2l9Kym" text="Бонус перка «Найвищий ватажок»"/>
+    <string id="2X1rBrdC" text="{DAY_VALUE}д {HOUR_VALUE}год"/>
+    <string id="300TAI7u" text="Продати все"/>
+    <string id="32v8ryKV" text="+{BONUS_AMOUNT} до кількості баліст на початку облоги"/>
+    <string id="33ghdWWi" text="Інші політики"/>
+    <string id="33hHRM8r" text="Хід суперника"/>
+    <string id="36hbMBhb" text="У {DAY_OF_YEAR} {YEAR} року {FORMAL_NAME} було знищено. Так і не судилося {?PLAYER_WANTS_RESTORE}відновити{?}знищити{\?} Імперію, як ви сподівалися."/>
+    <string id="3cTKRX1M" text="Ніколи раніше не бачене"/>
+    <string id="3Ds5ARHL" text="Купець"/>
+    <string id="3E0ZXV7j" text="Результат рішення"/>
+    <string id="3EGllWkd" text="північноімперський"/>
+    <string id="3fAm8FaM" text="Хай так... Як каже мій батько, подорож не варта такої назви, якщо ти нікого не вб'єш."/>
+    <string id="3FUaZk5A" text="Моя пані"/>
+    <string id="3gkb0YCn" text="Відступайте зараз або беріть під командування свої війська!"/>
+    <string id="3IGjY8RG" text="Сутичка без обмежень"/>
+    <string id="3IpiWM7H" text="Розбійник"/>
+    <string id="3JE8EGH1" text="Зараз неможливо стратити героя"/>
+    <string id="3jSl2v41" text="+{BONUS_AMOUNT} бонусу досвіду воїнам гарнізону щодня"/>
+    <string id="3KD1KqHp" text="Облогова вежа (рівень 2)"/>
+    <string id="3l8HsbHK" text="Хе. Ви зробили мудрий вибір. Повертайтеся сюди ще, і ми знову поторгуємо.[ib:closed][rf:convo_bemused]"/>
+    <string id="3lZchBXQ" text="{ISSUE_NAME}: Ваші війська не змогли владнати справу."/>
+    <string id="3o6FDRsq" text="Захоплено міст"/>
+    <string id="3Oit0vGb" text="Якщо ви продовжите, загін залишиться без ватажка на {TRAVEL_DURATION}, доки подорожуватимуть члени вашого клану. Він не зможе приєднатися до жодної армії, доки не прибуде його новий ватажок.{?DOES_LEADER_NEED_GOLD}{newline}{newline}Це також коштуватиме вам {PARTY_COST}{GOLD_ICON}.{newline}{newline}{\?}Ви певні?"/>
+    <string id="3p7zHOgX" text="{.MI}предмети{.nnp}"/>
+    <string id="3qFPyJtB" text="Очікуємо в {SETTLEMENT_NAME}{.l}."/>
+    <string id="3sWa2Hmt" text="мій син {REFERING_HERO.LINK}"/>
+    <string id="3tJq5QyQ" text="{HEALTHY_NUM}+{WOUNDED_NUM}п"/>
+    <string id="3TXGG01D" text="Ви добре вибрали, {?PLAYER.GENDER}пані{?}пане{\?}. Мої хлопці вміють тримати слово й відробляти свою платню.[ib:convo_approving]"/>
+    <string id="3uR8wLko" text="наш сюзерен {REFERING_HERO.LINK}"/>
+    <string id="3vT6TQmF" text="{PLAYER.LINK}, ви у {SIDE_STRING} {CLASS_NAME}."/>
+    <string id="3W3b0IBR" text="{.MA}воїни{.nnp}"/>
+    <string id="3wS4uOvU" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}ведуть{?}веде{\?} сутичку з тилу."/>
+    <string id="3xeuA9VP" text="+{TROOP_AMOUNT} {?ISPLURAL}воїнів{?}воїн{\?} до поселення"/>
+    <string id="3xIv2cP9" text="Зайняти висоту"/>
+    <string id="3XsOeE2v" text="Ви {?PAY_OR_GET}отримаєте{?}сплатите{\?} {TRADE_AMOUNT}{GOLD_ICON}"/>
+    <string id="3ZRTekjS" text="Рукавиця"/>
+    <string id="4AQmS4iA" text="+{BONUS_AMOUNT} до місткості гарнізону"/>
+    <string id="4bq2mUf1" text="Може створити королівство"/>
+    <string id="4BQaqqzg" text="Безпека:"/>
+    <string id="4H1nDlBO" text="Тижнева платня"/>
+    <string id="4Hdcxk0a" text="Агресивний"/>
+    <string id="4jLW7hag" text="Відпустити з армії"/>
+    <string id="4jqjk2BM" text="Щоденна платня"/>
+    <string id="4kKxsVzZ" text="Ваш провулок {.%}{ALLEY_NAME}{.%} у {TOWN}{.l} захоплено."/>
+    <string id="4KXvyxrK" text="Підлегле поселення"/>
+    <string id="4l3BLxBC" text="Стріляти з облогової вежі"/>
+    <string id="4M8h8ufy" text="Не можна використовувати двома руками"/>
+    <string id="4ml9Bx6i" text="Перк мережевої гри"/>
+    <string id="4mMXsVGb" text="Ведучий гри в таверні"/>
+    <string id="4nv6LzDp" text="Мушкет"/>
+    <string id="4okzoXIw" text="Напарник"/>
+    <string id="4ol7MhA5" text="Вас затисли вороги, але ваші люди не в змозі битися."/>
+    <string id="4qaunexe" text="Збільшити частоту відвідувань караванами."/>
+    <string id="4QAwbFcQ" text="Схованка неподалік"/>
+    <string id="4RIMHAHW" text="Ваші люди хапають кількох хлопців поблизу як небажаних новобранців, але дехто з решти береться за зброю. Якщо ви наполягатимете, буде бій."/>
+    <string id="4rRsmX8i" text="Добре. Інколи краще стригти вівцю, ніж її з'їсти."/>
+    <string id="4tdVrFtU" text="тридцять перший"/>
+    <string id="4U6x48yQ" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}очолюють{?}очолює{\?} бій."/>
+    <string id="4WD0kJSR" text="Арр... Краще не жартуй з нами."/>
+    <string id="4wYguFLZ" text="Вирішення проблеми"/>
+    <string id="4Y5T7wp1" text="Неможливо вигнати членів родини з клану."/>
+    <string id="4ytmLxOy" text="Вагітна"/>
+    <string id="59hbrhfY" text="Поточний досвід воїнів"/>
+    <string id="59PSpyu8" text="Підлегле поселення: {SETTLEMENT_LINK}"/>
+    <string id="5a4cY5az" text="Ви не можете виконати цю дію під час облоги."/>
+    <string id="5aElrlUt" text="Виплати найманцям"/>
+    <string id="5bqmaciE" text="{ARMY_MEMBER} має бути в армії"/>
+    <string id="5cGXHF1a" text="Сьогодні"/>
+    <string id="5CYdyMzj" text="Залишилося"/>
+    <string id="5DBDy2si" text="Ви загнали ворогів у пастку."/>
+    <string id="5eH0lCEO" text="Вимкнути поточний крок навчання"/>
+    <string id="5IOct2ob" text="Вимога наказу"/>
+    <string id="5jVYwNCQ" text="Невиплачена платня"/>
+    <string id="5k4dxUEJ" text="Воїни"/>
+    <string id="5kS1qjZL" text="Для цього поселення вже є невирішене рішення."/>
+    <string id="5lDYh7wJ" text="Ви збудували перешкоду для суперника, але у вас залишилося менше пішаків. Ви програли!"/>
+    <string id="5lT70YJY" text="У {DAY_OF_YEAR} {YEAR} року ви почули чутки про таємний пакт, який укладають між собою ворогуючі імперські фракції, щоб об'єднати сили проти ворогів імперії."/>
+    <string id="5pGjYBFn" text="Отримано данину"/>
+    <string id="5QN7SFNW" text="III"/>
+    <string id="5S1zPgTm" text="імперський"/>
+    <string id="5SQaiYXi" text="ФОЛ! Не можна бити коня суперника. Вас дискваліфіковано!"/>
+    <string id="5T7nyzda" text="Радий це чути. Вбивати — спрагла справа й для нас."/>
+    <string id="5U70lB7k" text="Натисніть {KEY}, щоб приховати"/>
+    <string id="5UpDD9eS" text="десятий"/>
+    <string id="5WJbtDqp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}ведуть{?}веде{\?} сутичку позаду союзників."/>
+    <string id="5WWbQRQ5" text="Гравець перемагає, якщо його суперник більше не може робити стрибки (захоплення)."/>
+    <string id="5X9Sq4T4" text="{NUM} лордів"/>
+    <string id="5XFDdsHf" text="Зректися керівництва"/>
+    <string id="5ZPp8btH" text="Пропозицію обміну прийнято!"/>
+    <string id="640qFpJ8" text="{DAY} {?PLURAL_DAYS}днів{?}день{\?} та {HOUR} {?PLURAL_HOURS}годин{?}година{\?}"/>
+    <string id="65QqsaKe" text="Ви не на тому боці!"/>
+    <string id="6b1RXicd" text="Покращений таран"/>
+    <string id="6bex2HUl" text="Хоча здається, що більшість людей якось дає раду, багато хто сердиться, і ви чуєте, як перехожі бурмочуть, що їхнє терпіння вичерпується. Ви відчуваєте, що щось назріває."/>
+    <string id="6DZx6jTA" text="Полонені, доступні для вербування"/>
+    <string id="6e82kCVB" text="Древкова зброя з низьким хватом"/>
+    <string id="6G5RFyr1" text="Підтримка короля"/>
+    <string id="6GmsZ7AG" text="Ви дали {PARTY_NAME} {COUNT} {ITEM}."/>
+    <string id="6GSXsdeX" text="Швидкість"/>
+    <string id="6gvDrbe7" text="Витрати на вербування"/>
+    <string id="6Jx6qbZn" text="Обороняти{?IS_GENERAL_SIDE}{?} {SIDE_STRING}{\?} ділянку мурів"/>
+    <string id="6kqK0kUn" text="Немає потреби сидіти в обороні. Патрулюйте місцевість."/>
+    <string id="6OZycZbc" text="У клані немає доступних героїв, щоб очолити новий загін."/>
+    <string id="6pNrNj93" text="Стіна"/>
+    <string id="6RDRxvaC" text="Колові удари можуть вибивати вершників із сідла"/>
+    <string id="6S5JjlP2" text="Укриття"/>
+    <string id="6SFktFH3" text="Середній обладунок"/>
+    <string id="6UUymZhL" text="Імперія"/>
+    <string id="6UVm8RYL" text="Тепер {PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} на волі."/>
+    <string id="6Xl9F8Oa" text="Крамниці в місті"/>
+    <string id="6XYG7bux" text="Ви витратите {AMOUNT}{INFLUENCE_ICON}"/>
+    <string id="6zOIgE8t" text="Найманці не можуть пропонувати торгові угоди."/>
+    <string id="72Rasm5f" text="У нас нічого немає — ні срібла, ні краму."/>
+    <string id="7663BDwd" text="Гарнізони ({CURRENT})"/>
+    <string id="77aNVVE0" text="Бонус до слави"/>
+    <string id="77SdNt8C" text="Ваш суперник збудував перешкоду проти вас, і у вас залишилося менше пішаків. Ви програли!"/>
+    <string id="78tadO8u" text="Заблокування збереже {TRANSFERABLE} у вашому інвентарі, коли ви скористаєтеся перенесенням усіх предметів"/>
+    <string id="79cOhac4" text="Гаразд. Поки що. Щасливої дороги — і сподіваюся, ми ще побачимося.[ib:closed][rf:convo_bemused]"/>
+    <string id="7a3aryUB" text="Тварина"/>
+    <string id="7acrOvmJ" text="Дальнобійна зброя I"/>
+    <string id="7AOOQ5iB" text="Попри труднощі, ви майже не чуєте нарікань, і люди, схоже, довіряють своїм правителям провести їх крізь лихо."/>
+    <string id="7aYV4L9z" text="+{NUMBER}"/>
+    <string id="7b60SOvI" text="У {DAY_OF_YEAR} {YEAR} року {KING_NAME} короновано як {TITLE_NAME}."/>
+    <string id="7chepLLh" text="Знищити облогові знаряддя{?IS_GENERAL_SIDE}{?} з {SIDE_STRING} боку{\?}"/>
+    <string id="7cMUohRm" text="Командуйте симульованими боями. Перемагайте в боях із низькими шансами. Втікайте зі сутичок, якщо треба — жертвуючи воїнами."/>
+    <string id="7cnb2iEb" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}ведуть{?}веде{\?} сутичку."/>
+    <string id="7EnFh9e5" text="Місце: {LOCATION}"/>
+    <string id="7EVjgrFW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}ведуть{?}веде{\?} поодинокі сутички."/>
+    <string id="7fjOwwVH" text="Авжеж, дам вам пораду. Я говорив із кількома торговцями — кажуть, що щойно купили {.%}{ITEM_NAME}{.%} у {SETTLEMENT}{.l} за {BUY_COST}{GOLD_ICON}, а продали в {DESTINATION}{.l} за {SELL_COST}{GOLD_ICON}."/>
+    <string id="7h6cXdW7" text="Інженер"/>
+    <string id="7hj7Kaoz" text="Загальний дохід"/>
+    <string id="7j4fQHg7" text="Лісовий бій{newline}{newline}• Піхота отримує невеликий бонус.{newline}• Лучники зазнають середнього штрафу.{newline}• Кіннота зазнає великого штрафу.{newline}• Кінні лучники зазнають суворого штрафу."/>
+    <string id="7JpAR59k" text="Для перевезення товарів"/>
+    <string id="7llkDelg" text="Рішення королівства"/>
+    <string id="7mRN2br0" text="Командування строєм передано {HERO_NAME}."/>
+    <string id="7MSuWxaY" text="{CHILD.NAME} {?CHILD.GENDER}досягла{?}досяг{\?} віку {CHILD.AGE}, і {?CHILD.GENDER}їй{?}йому{\?} потрібні ваші настанови."/>
+    <string id="7MWaMaez" text="Ось що в нас є: {ITEM_LIST}. Забирайте, тільки лишіть нас живими."/>
+    <string id="7oJ9gIeT" text="У торговця недостатньо грошей."/>
+    <string id="7pAZatbz" text="{?RULER.GENDER}Імператриця{?}Імператор{\?} {RULER.NAME}"/>
+    <string id="7sUhWG0E" text="Шкода від колючого удару:"/>
+    <string id="7sZMMYbe" text="Мала фракція"/>
+    <string id="7t1daAel" text="Погане рішення, друже.[ib:aggressive][if:convo_very_stern]"/>
+    <string id="7UNcl2xi" text="Неможливо завербувати полоненого"/>
+    <string id="7uzvI8e8" text="Витрати бюджету королівства"/>
+    <string id="7vdgxtwo" text="IV"/>
+    <string id="7vrdpDFK" text="&lt;b&gt;Мангонель&lt;/b&gt;{NEWLINE}Кидає каміння на відстань за допомогою торсіонних мотузок.{NEWLINE}Однаково ефективний проти мурів, ворожих облогових машин та їхніх обслуг."/>
+    <string id="7W79uw0y" text="Скинути до типового"/>
+    <string id="7Wcnipag" text="чотирнадцятий"/>
+    <string id="7WFFCVMa" text="Особливе"/>
+    <string id="7xFRFV0P" text="Сформувати оборонне кільце."/>
+    <string id="7Ywub9bC" text="Оборонці й досі утримують донжон."/>
+    <string id="7zaMwF08" text="Поки ви грабували {SETTLEMENT}, {PARTY} прибув, щоб допомогти селу. Ви вирішили..."/>
+    <string id="7zUWqY3O" text="Ліворуч"/>
+    <string id="80hwCw7B" text="-{BONUS_AMOUNT_PERCENT}% до кількості ополчення під час повстання"/>
+    <string id="83Yt9rbK" text="Проломлено"/>
+    <string id="87qtKk4K" text="Раунд варти"/>
+    <string id="87vr9BHq" text="Очолює провулок у {SETTLEMENT_NAME}{.l}"/>
+    <string id="88kOYf0b" text="Воїни"/>
+    <string id="893hzVCQ" text="&lt;b&gt;Вогняний мангонель&lt;/b&gt;{NEWLINE}Кидає глеки, наповнені грецьким вогнем, поєднуючи й без того смертоносну силу мангонелів з вогнем."/>
+    <string id="8apwrVjc" text="Додатковий загін клану"/>
+    <string id="8B7V0qdT" text="Ви програли бій!"/>
+    <string id="8bSHlWBL" text="Наразі в цьому місті немає турніру."/>
+    <string id="8c8NDpAd" text="{HERO.NAME} здобу{?HERO.GENDER}ла{?}в{\?} рису {TRAIT_NAME}."/>
+    <string id="8cY08v3s" text="Село має середній достаток. І люди, і тварини виглядають ситими. Селяни клопітливо виконують сезонні роботи."/>
+    <string id="8fLMcFFG" text="У {DAY_OF_YEAR} {YEAR} року ви розгорнули драконівський прапор і проголосили свою місію {?PLAYER_WANTS_RESTORE}відновити{?}подолати{\?} Імперію."/>
+    <string id="8geYNpC9" text="Шкода метального {THRUST_DAMAGE_TYPE}:"/>
+    <string id="8Gh3Waa3" text="дружина"/>
+    <string id="8iLzK3Y4" text="Дохід від караванів і загонів"/>
+    <string id="8iONwXCz" text="двадцять другий"/>
+    <string id="8J7ABQhb" text="Вельможний кінь"/>
+    <string id="8Jb61k7G" text="(+{GAIN_AMOUNT} згуртованості)"/>
+    <string id="8kVhiTmu" text="Наступний щабель:"/>
+    <string id="8l8xEu64" text="Купити й спорядити"/>
+    <string id="8LhfzIQE" text="п"/>
+    <string id="8mBT44QK" text="Вельможа з {FACTION_INFORMAL_NAME}{.g}"/>
+    <string id="8oaVYIlk" text="Ви перебуваєте за межами {SETTLEMENT_NAME}. Ви не можете увійти, бо замок належить ворогові."/>
+    <string id="8Rkxc5jE" text="Немає їжі"/>
+    <string id="8rzcgCO5" text="Сортувати за"/>
+    <string id="8ucLajpU" text="Одноручна сокира"/>
+    <string id="8UFjXbbW" text="Обійти у фланг{?IS_GENERAL_SIDE}{?} з {SIDE_STRING} боку{\?}"/>
+    <string id="8ZZgNNaY" text="{USE_KEY}"/>
+    <string id="923438xA" text="Гарно, {PLAYER.LINK}, гарно. Ви примудрилися здолати щонайменше {OPPONENT_COUNT} суперників. Публіка вас обожнювала за вашу відвагу. І, звісно ж, ви заробили призові {PRIZE}{GOLD_ICON}."/>
+    <string id="929Lxhde" text="Ви втратите {INFLUENCE_COST} впливу, якщо покинете армію."/>
+    <string id="92M0Pb5T" text="Розвідник"/>
+    <string id="984Ink0j" text="Стріла"/>
+    <string id="9B5kxWb8" text="Інший загін перевищив ліміт воїнів.{newline}Вони тимчасово збережуть свої війська, але згодом швидко покинуть загін.{newline}Ви певні?"/>
+    <string id="9Bm06EEJ" text="Ви чуєте багато похвали мудрості правителів, які досягли цього добробуту."/>
+    <string id="9C0J0ZkT" text="Вести вогонь з-за укриття піхоти."/>
+    <string id="9dcQ2VZv" text="Наш план — сформувати оборонне кільце навколо наших стрільців."/>
+    <string id="9ECleB7I" text="Здолайте суперника в пішому двобої заради перемоги!"/>
+    <string id="9EgIraI1" text="Активні політики"/>
+    <string id="9esIWdDC" text="Схоже, доведеться зробити з вас приклад. Не думайте благати про милість.[ib:aggressive][if:convo_bared_teeth]"/>
+    <string id="9FhdRKWu" text="Метальний ніж"/>
+    <string id="9gNjg4P0" text="Це не збереже вашу гру й поверне вас до головного меню. Ви певні, що хочете вийти?"/>
+    <string id="9HoyvtfR" text="Утримуйте [{KEY_NAME}], щоб передати x5"/>
+    <string id="9iycVtyV" text="Швидкість навчання: x {COUNT}"/>
+    <string id="9Lhd2zVW" text="У {DAY_OF_YEAR} {YEAR} року ви знайшли третю частину Драконівського прапора. Ви готові розгорнути його знову."/>
+    <string id="9NjDfz5Z" text="({LEFT} / {RIGHT})"/>
+    <string id="9PLNQrWw" text="Ви майже не чуєте нарікань, і люди, схоже, довіряють владі."/>
+    <string id="9pwIt4aa" text="{.MI}Віск{@Plural}{.MI}Ящики воску{\@}{.n}"/>
+    <string id="9yffPYUl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}кидаються{?}кидається{\?} в атаку."/>
+    <string id="9zpZRkYz" text="Прискорення проєкту додає +{BOOST} до будівництва й коштує {COST} денарів / день."/>
+    <string id="A0sT86A3" text="Війну не вибрано"/>
+    <string id="a0TiMLJ4" text="Головне меню"/>
+    <string id="a0YMy8E5" text="Для поліпшення потрібно: {REQUIRED_ITEM}."/>
+    <string id="a10WGnBr" text="ФОЛ! Не можна битися поза межами ристалища. Вас дискваліфіковано!"/>
+    <string id="a15eUf3B" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}б'ються{?}б'ється{\?} з ворогом усередині мурів."/>
+    <string id="A2OUHE2S" text="+{BONUS_AMOUNT} до кількості катапульт на початку облоги"/>
+    <string id="a3hmB91k" text="Будуйте й обслуговуйте облогові машини. Успішно застосовуйте їх в облозі — у наступі чи обороні."/>
+    <string id="A3T5z4Mv" text="Оборонний"/>
+    <string id="a3uKkLez" text="{LORD.LINK} перебуває в полі неподалік {SETTLEMENT_NAME}"/>
+    <string id="a47CpGXN" text="Рівні сили"/>
+    <string id="a5j1v7tM" text="Ми чули, що сталося з тими, хто відмовився приєднатися до вашої справи. Ми не хочемо скінчити так само й не маємо чим із вами битися. Відтепер носитимемо ваші кольори, доки вам це до вподоби."/>
+    <string id="a6D6Ga2F" text="Досяжність зброї:"/>
+    <string id="a6FfHHVg" text="Ефекти споруд"/>
+    <string id="A6rK2YLJ" text="{?BONUS_AMOUNT == 1}Легкий патрульний загін{?}{?BONUS_AMOUNT == 2}Помірний патрульний загін{?}Сильний патрульний загін{\?}{\?}"/>
+    <string id="A7dcz7Yr" text="Зброя ближнього бою II"/>
+    <string id="a8zwLVKj" text="Сила"/>
+    <string id="aa5tNRb9" text="Імовірність критичного успіху"/>
+    <string id="AagJ9cSL" text="Я не знаю, де {?ASKED_LORD.GENDER}вона{?}він{\?}."/>
+    <string id="aaQtzfjL" text="Гарна робота, {?PLAYER.GENDER}пані{?}пане{\?}. Нехай гроші й вино течуть до нас рікою — і в Кальрадії не знайдеться ворога, якого вам слід боятися.[ib:convo_approving]"/>
+    <string id="aayrvLOX" text="Рушайте. Щасливої дороги."/>
+    <string id="aBgnQ1MO" text="Призначити намісника"/>
+    <string id="aBssWwIu" text="Якщо ви продовжите, {GOVERNOR.NAME} стане новим намісником у {SETTLEMENT_NAME}{.l}. Ви певні?"/>
+    <string id="abV5bff6" text="Ви захопили пішака."/>
+    <string id="acbkKbT0" text="Нам слід зробити щось інакше."/>
+    <string id="aCkzVUCR" text="Очки здоров'я:"/>
+    <string id="aCP5ZBbp" text="Стосунки:"/>
+    <string id="ADJQa8am" text="Найманці не можуть підтримувати інші клани."/>
+    <string id="adtqbbGU" text="Відстань до ватажка армії"/>
+    <string id="aebVkHyA" text="Здатися?"/>
+    <string id="aECQrlkM" text="Знищіть ворожі облогові машини!"/>
+    <string id="aepux62p" text="Ви не можете приєднати поселення, доки не завершено рішення щодо власника."/>
+    <string id="AewK9qME" text="Дохід поселення"/>
+    <string id="af4G3RYV" text=" (бій)"/>
+    <string id="agIbuP9a" text="Ха! Який же синець ви собі нажили. Але не хвилюйтеся — кожного час від часу добряче відлупцюють. Головне — підвестися, обтруситися й далі битися. Так роблять чемпіони."/>
+    <string id="agkgu85j" text="Ви прибули до {SETTLEMENT}{.g}, щоб обложити його."/>
+    <string id="aGNfjmsz" text="&lt;b&gt;Драбина&lt;/b&gt;"/>
+    <string id="aGSMGMfn" text="Милосердя:"/>
+    <string id="agYpWI9u" text="Імовірність успіху"/>
+    <string id="aH4KnzBu" text="Обережний"/>
+    <string id="AhcKMabs" text="Пограбовані села"/>
+    <string id="aHKwty74" text="Скасувати дію"/>
+    <string id="aHu7bgbx" text="У {DAY_OF_YEAR} {YEAR} року {HERO_NAME} досяг повноліття."/>
+    <string id="AI2Spvw0" text="Кирка"/>
+    <string id="aiX4b5kS" text="Завершені завдання"/>
+    <string id="AIYWSAyK" text="Отримуйте прибуток з торгівлі. Керуйте караванами."/>
+    <string id="aJAMnniz" text="{LEFT} &amp; {RIGHT}"/>
+    <string id="aJoNj6JX" text="Бийтеся дворучною короткою зброєю."/>
+    <string id="aJXhsjmT" text="Вітаю, мандрівнику. Якщо не хочеш, щоб твої кістки лишилися в піску на поталу шакалам, віддай нам те, чого ми хочемо."/>
+    <string id="ajZTZoXQ" text="Дворучна булава"/>
+    <string id="AkgIYqHT" text="султана"/>
+    <string id="AkUpgiBl" text="Щабель {TIER_LEVEL}"/>
+    <string id="alEG3BOa" text="Ваші стосунки з {CLAN_LEADER}{.i} збільшено на {MAGNITUDE} до {VALUE}."/>
+    <string id="AMhvD9om" text="Командувач армії"/>
+    <string id="anrHk7ea" text="{PARTY} очолює атаку на ворога. Ви приєднаєтеся до {?ARMY_COMMANDER_GENDER}неї{?}нього{\?} зі своїми воїнами."/>
+    <string id="aNSAaHk9" text="Багх-Чал — це гра «Вівці» (білі) проти «Вовків» (чорні).{newline}У вовків є чотири пішаки, що починають у чотирьох кутах дошки. Щоходу на дошку ставиться одна вівця, а один вовк робить хід або захоплення — доки всі вівці не будуть виставлені на дошку.{newline}Після того як усі вівці розставлені, вони також можуть рухатися дошкою."/>
+    <string id="anSH3M5W" text="{NUM1} x {NUM2}"/>
+    <string id="aOvxxLZ8" text="Різноманіття їжі"/>
+    <string id="Aph8CcKO" text="Вільні очки атрибутів: ви можете використати їх, щоб підвищити атрибути. Ви отримуватимете один вільний атрибут за кожні {ATTRIBUTE_EVERY_LEVEL} рівнів."/>
+    <string id="aqCj9dhC" text="Немає потреби сидіти в обороні. Облягайте їхні поселення!"/>
+    <string id="AqHr4nRR" text="четвертий"/>
+    <string id="aR4e8B2A" text="II"/>
+    <string id="archers" text="Лучники"/>
+    <string id="arfabNbu" text="У {DAY_OF_YEAR} {YEAR} року {NAME} загинув у бою."/>
+    <string id="arHXmqqc" text="жебрак"/>
+    <string id="ARQY0vAz" text="Не можна керувати армією під час сутички"/>
+    <string id="arWaVMpe" text="Треба вдарити щосили й знищити їхні облогові машини."/>
+    <string id="aS3xHcD4" text="Син"/>
+    <string id="asHzEWnG" text="Тоді ми забарвимо пісок твоєю кров'ю."/>
+    <string id="AT5aTROe" text="сьомий"/>
+    <string id="AtFv5RMW" text="Виплати данини"/>
+    <string id="ATsEQh7m" text="{SEASON} {?SEASON_IS_PLURAL}сезонів{?}сезон{\?}"/>
+    <string id="AtulqwTG" text="Змінити ватажка загону"/>
+    <string id="AUDv8sEt" text="Активна проблема"/>
+    <string id="aUNYlvbN" text="Ви прибули до {SETTLEMENT}{.g}, щоб пограбувати його. Дехто з мешканців зібрався, аби чинити вам опір."/>
+    <string id="AUOio5Tu" text="Щоденні значення за замовчуванням"/>
+    <string id="AVQUGwTg" text="Місто має середній достаток."/>
+    <string id="AvUWvm8b" text="Востаннє бачили в армії {ARMY_LEADER}{.g} {?IS_IN_SETTLEMENT}у{?}поблизу{\?} {SETTLEMENT}{.g}."/>
+    <string id="aVxmM2h1" text="Захоплено замків"/>
+    <string id="AWW0T6xR" text="Пішак може рухатися по вертикалі або горизонталі, по одній клітинці за хід.{newline}Пішака не можна повернути на клітинку, з якої він прийшов попереднього ходу.{newline}Якщо гравець не може зробити хід, він може прибрати одного пішака суперника й усе одно зробити хід."/>
+    <string id="aY2SKxqG" text="Пограбуйте їхні села!"/>
+    <string id="b0Mv6mZy" text="Відбийте позицію в замку!"/>
+    <string id="b0yJ9JsW" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}штурмують{?}штурмує{\?} мури."/>
+    <string id="b1c0Sh4A" text="двадцять перший"/>
+    <string id="B1j4F6i7" text="{?DAY_IS_PLURAL}Дні{?}День{\?}"/>
+    <string id="b1Ra7gHa" text="Дальнобійна зброя II"/>
+    <string id="b1vtY2yU" text="Очікувано"/>
+    <string id="b5DWVsOZ" text="У бою було вбито {HERO.NAME}."/>
+    <string id="B5J6DbpG" text="Залишилося днів з їжею: {REMAINING_DAYS}{newline}{newline}Усього їжі: {TOTAL_FOOD_AMOUNT}{newline}Щоденне споживання: {DAILY_FOOD_CONSUMPTION}"/>
+    <string id="b5t34yLX" text="Кінська упряж"/>
+    <string id="b6biU4f1" text="Створити новий загін"/>
+    <string id="b778BvfW" text="Цей предмет на {PERCENTAGE}% дорожчий за середнє"/>
+    <string id="b7aDfCR9" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}обороняють{?}обороняє{\?}."/>
+    <string id="b7bWCXbk" text="Біжи собі, овечко. І стережися інших вовчих зграй."/>
+    <string id="b7U3Gvuu" text="Дехто з розлючених селян каже, що нещодавно вже задовольнив ваші вимоги. Схоже, якщо ви продовжите, вам доведеться битися."/>
+    <string id="baFazbmR" text="Залізна руда{@Plural}партії залізної руди{\@}"/>
+    <string id="baHmYsx3" text="Дворучна зброя"/>
+    <string id="bAHNQGAw" text="Нашим союзникам потрібна допомога. Зніміть облогу!"/>
+    <string id="baIUUw1c" text="Витратіть власний вплив, щоб збільшити вплив вибраного клану"/>
+    <string id="bARwyXXZ" text="Воїни для підвищення"/>
+    <string id="Basxo8Hv" text="+{BONUS_AMOUNT_PERCENT}% зменшення платні гарнізону"/>
+    <string id="bB4602W2" text="Колюча {THRUST_DAMAGE_TYPE} шкода:"/>
+    <string id="bBXGPgwe" text="моя донька {REFERING_HERO.LINK}"/>
+    <string id="BbYFboh2" text="{RULER.NAME} {?RULER.GENDER}Бегум{?}Бег{\?}"/>
+    <string id="bcmlu1ml" text="{?ASKED_LORD.GENDER}Вона{?}Він{\?} — {?ASKED_LORD.GENDER}полонена{?}полонений{\?} {PRISON_PARTY_LEADER.LINK}."/>
+    <string id="bcR8D3x2" text="{A0} Витрати"/>
+    <string id="BD8Mi02a" text="{ASKED_LORD.LINK} зараз у бігах."/>
+    <string id="BdFaNDom" text="Цей герой уже очолює провулок."/>
+    <string id="bdFJgWp3" text="Прапор оборонців"/>
+    <string id="Bdg4kSqC" text=" ({NUMBER_OF_MEN})"/>
+    <string id="bdJtVxQp" text="Ви {?PAY_OR_GET}здобудете{?}втратите{\?} {TRADE_AMOUNT}{INFLUENCE_ICON}"/>
+    <string id="bdQBpUba" text="Як же ви ласкаві — не відпускаєте нас додому з порожніми руками."/>
+    <string id="bdvTPbLB" text="Для удару з розгону"/>
+    <string id="BE1scex6" text="Щоденний прибуток майстерні"/>
+    <string id="bF38BIoe" text="Кількість у стосі:"/>
+    <string id="bFpLKvcS" text="хан"/>
+    <string id="BFSWJKHI" text="Запропонувати вигнати цей клан з королівства (Підтримка: {SUPPORT}%)"/>
+    <string id="BftxIurV" text="Потрібно ухвалити рішення «{DECISION_NAME}»."/>
+    <string id="bg6x6Hbv" text="Шолом"/>
+    <string id="Bg83jhCR" text="Місто явно переживає тяжкі часи. Люди виглядають недогодованими, а будівлі погано доглянуті."/>
+    <string id="bg8co4he" text="Забити{newline}Ви не зможете скасувати цю дію."/>
+    <string id="bh2v8n4K" text="Одяг{@Plural}тюки одягу{\@}"/>
+    <string id="bh9U2fsZ" text="Зять"/>
+    <string id="BhGlPxqx" text="Ви можете розпускати лише рухомі загони"/>
+    <string id="BhiOmgst" text="Під облогою"/>
+    <string id="bigbrother" text="Брат"/>
+    <string id="bigsister" text="Сестра"/>
+    <string id="BixmxJPX" text="Ваші васали охочіше вдаватимуться до наступальних дій проти цього ворога — зокрема грабунків і облог."/>
+    <string id="bJ5SzaXp" text="Поранені"/>
+    <string id="bjxBjKH2" text="моя пані"/>
+    <string id="BkB9aOhw" text="Зараз неможливо відкрити вікно прапора!"/>
+    <string id="BKFcRo7f" text="Онук"/>
+    <string id="BKIIzzUq" text="Востаннє бачили в морі поблизу {SETTLEMENT}{.g}."/>
+    <string id="Bl7UdJup" text="Племінник"/>
+    <string id="bLWyjOdS" text="Обладунок для тіла:"/>
+    <string id="Bm4yZBWb" text="Ви у в'язниці в {SETTLEMENT_NAME}{.l}."/>
+    <string id="bMjtFIba" text="Ви прибули якраз вчасно, {PLAYER.LINK}. Прийміть мою найщирішу подяку!"/>
+    <string id="BMQ5SHOH" text="Кінське спорядження I"/>
+    <string id="bmzBTQO5" text="Сільський бій на узбережжі{newline}{newline}• Лучники отримують невеликий бонус під час оборони."/>
+    <string id="bN8gqxtB" text="Завершити бій"/>
+    <string id="BNAHlS9P" text="Ви певні? Ви не зможете скасувати цю дію."/>
+    <string id="bNf3bCtB" text="Союз"/>
+    <string id="bNoCJyi9" text="Шляхетний"/>
+    <string id="bnzfTYbM" text="Утримуйте [{KEY_NAME}], щоб викинути x5"/>
+    <string id="bO5kjF3G" text="Честь:"/>
+    <string id="BObPGFCw" text="Взяти й спорядити"/>
+    <string id="bPCAdgLs" text="Оберіть стрій, який очолите"/>
+    <string id="BpQDdm8P" text="Досвід {CURRENTAMOUNT}/{TARGETAMOUNT}"/>
+    <string id="BPVFAl7J" text="Наш план — атакувати з усією силою, діючи навколо нашої піхоти."/>
+    <string id="BPVmRxrA" text="Укласти союз із {FACTION}{.i}"/>
+    <string id="bPXvukDs" text="Рух і захоплення"/>
+    <string id="bPzyoTEF" text="Ти пошкодуєш про цю відповідь.[ib:aggressive][if:convo_insulted]"/>
+    <string id="BQDrheU6" text="{.FI}Тканина{@Plural}{.FI}Тюки тканини{\@}{.n}"/>
+    <string id="bricqeqC" text="Утримуйте [{KEY_NAME}], щоб передати все"/>
+    <string id="brQ42NE5" text="Як навчитися"/>
+    <string id="BsdOl4He" text="ФОЛ! Ваш суперник вдарив вашого коня. {?OPPONENT_GENDER}Він{?}Вона{\?} дискваліфікован{?OPPONENT_GENDER}ий{?}а{\?}!"/>
+    <string id="BSmAtdWF" text="Зніміть облогу!"/>
+    <string id="bTAkmho7" text="Потрібний досвід для підвищення: {XP_AMOUNT}"/>
+    <string id="Btglp7Ij" text="Ви не можете вигнати власний клан."/>
+    <string id="btil6Rdb" text="Що це в нас тут? Схоже, гірські духи відповіли на наші молитви й дарували нам успіх на полюванні."/>
+    <string id="BtnJh0j4" text="У стані війни"/>
+    <string id="buQvCDbP" text="Прямуємо до {SETTLEMENT_NAME}{.g}, щоб обороняти."/>
+    <string id="BVaXBAr9" text="Кинути кості"/>
+    <string id="bWcpv1ou" text="Поселення не вибрано"/>
+    <string id="bWVG2s2h" text="Ви можете пересунути до центральної клітинки лише того пішака, поруч із яким стоїть ворожий пішак.{newline}Кожного пішака можна вільно пересунути на одну клітинку вздовж зовнішнього краю.{newline}Пішак на центральній клітинці може рухатися до будь-якої доступної клітинки."/>
+    <string id="bWz3rWWq" text="Мудра мала мухо. Скільки?"/>
+    <string id="bWzRXUbp" text="Відкликати члена клану"/>
+    <string id="BX8RG4Dj" text="Відповісти"/>
+    <string id="BxeU4zMb" text="Уже існує інший клан із такою назвою."/>
+    <string id="bXS5KHk8" text="Ви перемогли в двобої. Ваша армія підбадьорилася, побачивши вашу міць. Ваш загін отримує бойовий дух."/>
+    <string id="BY5RMAoj" text="Ви отримали {AMOUNT} {DAMAGE_TYPE} шкоди від {ATTACKER_NAME}{.g} ({LOST_HP_PERCENTAGE}% ОЗ)."/>
+    <string id="bYW2y7C8" text="Ви витратите {AMOUNT}{INFLUENCE_ICON}, щоб скасувати це рішення"/>
+    <string id="bZJs2AQX" text="Ось наші гроші: {MONEY}{GOLD_ICON}. А ось наш крам: {ITEM_LIST}. Просто забирайте й залиште нас живими, {?PLAYER.GENDER}пані{?}пане{\?}."/>
+    <string id="bzrOHiS8" text="Люди відкрито проклинають владу, ніби їм уже нічого втрачати."/>
+    <string id="C0llOApK" text="Армія {HERO}{.g}"/>
+    <string id="c1Ag8YJS" text="Баттанійці досі пам'ятають давні часи, коли ліси простягалися північною Кальрадією, а Імперія та її міста ще не посягнули на їхню святиню. Ці люті воїни залишаються вірними своїм традиційним звичаям. Ідучи в бій, вони розмальовують обличчя, а навіть їхня знать воліє битися пішки, з великою сокирою та дворучним мечем, смертельно ефективно."/>
+    <string id="c1g7MC9D" text="Бонус щабля клану"/>
+    <string id="c3cdHImi" text="Захоплюйте пішаків суперника, оточивши їх з обох боків. Якщо пішак стає між двома ворожими пішаками, його не захоплюють.{newline}На перших двох зображеннях білі пішаки захоплюються чорними. На останніх двох захоплень немає."/>
+    <string id="c4Pmtkle" text="Коні&amp;Сідла"/>
+    <string id="c6Ei8Fqh" text="Васал {FACTION_INFORMAL_NAME}"/>
+    <string id="C6n2tZlQ" text="мій союзник {REFERING_HERO.LINK}"/>
+    <string id="c7bVbjD7" text="Як забажаєте. Відтепер ми б'ємося за вас."/>
+    <string id="C9EDof32" text="Армію не вибрано"/>
+    <string id="caadBNhn" text="Облогова вежа (рівень 3)"/>
+    <string id="caaxvMcY" text="Родич"/>
+    <string id="CaeFx54J" text="Отримано впливу: + {INFLUENCE} {INFLUENCE_ICON}"/>
+    <string id="caFEBWSY" text="Суперник узяв гору. Ви програли."/>
+    <string id="cAgI2lPn" text="Намісник у {SETTLEMENT_NAME}{.l}"/>
+    <string id="calculatinglevel3trait" text="Обчислення"/>
+    <string id="caPP57v9" text="Перемістити в резерв"/>
+    <string id="CaW72yB3" text="Загальна вартість"/>
+    <string id="cBNSgpZN" text="Ви здобудете &lt;a style=&quot;IncreaseStyle&quot; &gt;&lt;b&gt;{AMOUNT}&lt;/b&gt;&lt;/a&gt; стосунків із {CLAN_NAME}{.i}"/>
+    <string id="cBY2MxY0" text="принцеса"/>
+    <string id="CcAG3D8Q" text="Не призначено"/>
+    <string id="ccUEYdrU" text="Приєднатися до армії"/>
+    <string id="cDjq52h2" text="Сержант"/>
+    <string id="centerformation" text="Центр"/>
+    <string id="CgAGsR1P" text="двадцять дев'ятий"/>
+    <string id="chieftainfemale" text="вождь"/>
+    <string id="ChmM5tjf" text="Гра завершилася внічию!"/>
+    <string id="cJmI2poS" text="Інформація"/>
+    <string id="cjZqTaHm" text="У вас недостатньо впливу."/>
+    <string id="CKGavOyA" text="Бийтеся списом або подібною древковою зброєю — одноручною чи дворучною."/>
+    <string id="cKKYSB0z" text="Ви втратили {AMOUNT}{GOLD_ICON}."/>
+    <string id="ckPhG1KV" text="Підлеглі села"/>
+    <string id="CkwERBcS" text="Вести сутичку позаду строю союзників."/>
+    <string id="cmn6qNoX" text="Застрільники"/>
+    <string id="cMrROb6w" text="Доступне завдання"/>
+    <string id="cNaiQyva" text="шістнадцятий"/>
+    <string id="coastalPatrolPartyName" text="Прибережний патруль {SETTLEMENT}"/>
+    <string id="CObuCGjA" text="Шлюбна пропозиція від {CLAN_NAME}{.g}"/>
+    <string id="CODsu5Ok" text="Нова кампанія"/>
+    <string id="COhJ2HsU" text="Буде автоматично вирішено за {HOUR} год."/>
+    <string id="CoHPb7DL" text="Наш план — розтрощити їх нашою кіннотою й добити решту наступною атакою."/>
+    <string id="CP7ebY11" text="Рубальні удари можуть вибивати вершників із сідла"/>
+    <string id="cpaUPZ4c" text="За прохід цією землею треба платити мито нам, тож якщо не заперечуєш, ми просто заберемо своє з твого гаманця..."/>
+    <string id="cqI6P8fr" text="Стріляти з мурів замку"/>
+    <string id="cQWCp9F1" text="Щоденна платня загону"/>
+    <string id="cr9fxFyS" text="Бонус проти щита"/>
+    <string id="cRMgjRMP" text="Добре, добре. Я значно більше люблю чесну угоду, ніж потім порпатися в твоїх нутрощах, щоб перевірити, що ти там сховав.[ib:hip][rf:convo_bemused]"/>
+    <string id="CRR7cYhJ" text="Будується"/>
+    <string id="cRwZI5o2" text="Нещодавні події"/>
+    <string id="cSuNR48H" text="Витрати майстерні"/>
+    <string id="CthDdsb6" text="Переможець"/>
+    <string id="cThSwxbP" text="Неможливо стратити полонених, які не є героями"/>
+    <string id="CVymZs3m" text="Бойовий кінь"/>
+    <string id="cXnQaNfe" text="Не впливає на ухвалення рішень."/>
+    <string id="CXUXk5ai" text="імперці"/>
+    <string id="cyPGadJ6" text="Авторозгортання"/>
+    <string id="CyTa1Z5d" text="{TEXT} [{HOTKEY}]"/>
+    <string id="CzIslwx5" text="Розглянути скасування цієї політики"/>
+    <string id="CZqZGAVB" text="Пропозицію обміну відхилено!"/>
+    <string id="D09ujLro" text="Востаннє бачили як бранця загону {PARTY_LEADER}{.g} {?IS_IN_SETTLEMENT}у{?}поблизу{\?} {SETTLEMENT}{.g}."/>
+    <string id="D2KdSGGJ" text="Ви перебуваєте за межами {SETTLEMENT_NAME}. Вас не пускають усередину. Зазвичай, коли ви наближаєтеся до ворожого міста, дороги порожні. Та цього разу ви проходите повз кількох зівак і навіть час від часу чуєте вигуки схвалення. Ви підозрюєте, що небагато з мешканців віддані {FACTION_INFORMAL_NAME}{.d}, а Ополчення навряд чи візьметься за зброю, обороняючи місто."/>
+    <string id="d4n8AuUh" text="Ваші воїни тікають. Ви програли бій."/>
+    <string id="d4OPyxom" text="Перевищено місткість складу."/>
+    <string id="D5QlXOV0" text="Імовірність критичної та повної невдачі переконання"/>
+    <string id="d68pZq4j" text="Потрібний рівень уміння"/>
+    <string id="D7KllIPI" text="Проблеми"/>
+    <string id="D7ooUTqV" text="Вас збито з ніг!"/>
+    <string id="D8Wjbw9K" text="Мене захопили, але згодом мені вдалося втекти"/>
+    <string id="D9WJXQ9Z" text="Відхилити"/>
+    <string id="da5WMfiJ" text="Внести пропозицію передати це поселення іншому (Підтримка: {SUPPORT}%)"/>
+    <string id="dAfjqYKa" text="Золото, здобуте торгівлею"/>
+    <string id="DaMQ9c3T" text="Сільський бій{newline}{newline}• Піхота отримує невеликий бонус.{newline}• Лучники отримують невеликий бонус під час оборони.{newline}• Кіннота зазнає середнього штрафу під час оборони."/>
+    <string id="DaX6bsaD" text="На {CLAN_PARTY_NAME} напав {ENEMY_PARTY_NAME} поблизу {SETTLEMENT_NAME}{.g}"/>
+    <string id="dbdliaP3" text="моя дружина {REFERING_HERO.LINK}"/>
+    <string id="dbRtrxYq" text="Після бою {PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} було звільнено."/>
+    <string id="DBU4VaIl" text="Фракція розбійників"/>
+    <string id="dc24lBcV" text="Зброя ближнього бою IV"/>
+    <string id="DCjEnXT8" text="Утримуйте [{KEY_NAME}], щоб завербувати x5"/>
+    <string id="dcV0iOYB" text="Зберіть свої війська й готуйтеся до бою!"/>
+    <string id="dd7Owiys" text="Укласти мир із {FACTION}{.i}"/>
+    <string id="DdXZHifm" text="Підвищення {ATTRIBUTE_NAME} полегшує навчання пов'язаних умінь, а також підвищує їхній ліміт навчання."/>
+    <string id="debCJDAZ" text="Ви не можете виконати цю дію під час сутички"/>
+    <string id="depxBZNO" text="Бонус рівня уміння «Лідерство»"/>
+    <string id="dfwCjiRx" text="Торговий податок із {A0}{.g}"/>
+    <string id="dgaf7Jpb" text="Налаштування"/>
+    <string id="DGbSsANY" text="{HERO.NAME} не стало від старості."/>
+    <string id="dGDYBpzz" text="західноімперський"/>
+    <string id="DGOgsMfx" text="{PRISONER.NAME} було звільнено після того, як сплатили {?PRISONER.GENDER}її{?}його{\?} викуп."/>
+    <string id="di4MlBRx" text="{NUMBER_OF} {ITEM}"/>
+    <string id="DItheHi7" text="Залишатися позаду в резерві"/>
+    <string id="DIuI1moW" text="Ватажок банди"/>
+    <string id="dJbaRaAD" text="Днів до вичерпання їжі"/>
+    <string id="DJgeYv9X" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}рухаються{?}рухається{\?} в резерві."/>
+    <string id="DjoYTx2w" text="Найманці не можуть збирати армії"/>
+    <string id="DkaNhxpg" text="Ви певні, що хочете зректися керівництва?{?WILL_DESTROY}{newline}Немає інших кланів, що могли б перебрати керівництво. Ваше королівство буде знищено.{?}{\?}"/>
+    <string id="dKcvwi6V" text="Ну й ну, подивіться-но! Краще починай витрушувати срібло, друже, інакше я з хлопцями тебе поламаю."/>
+    <string id="dKXdN4BL" text="Ви очолюєте армію"/>
+    <string id="dl6Dsu82" text="Утримуйте [{KEY_NAME}], щоб викинути все"/>
+    <string id="DM6luo3c" text="Продовжити"/>
+    <string id="dMKyWmJ6" text="Вас затисли вороги."/>
+    <string id="dO5tqXT8" text="Колишній партнер"/>
+    <string id="DOaIBObZ" text="(Щоденні значення за замовчуванням стають активними, коли немає проєктів, що будуються)"/>
+    <string id="DOKG38dF" text="Навчання увімкнено"/>
+    <string id="DPbv2cOo" text="Повторне розгортання"/>
+    <string id="dpPMuLa4" text="Неможливо виконати жодного замовлення."/>
+    <string id="DqJG7bvh" text="Перевищено місткість"/>
+    <string id="dQRdP9eQ" text="Сутичка"/>
+    <string id="DRaJ7hoz" text="Переможець —"/>
+    <string id="Dtcv8XNu" text="&lt;b&gt;Облогова вежа&lt;/b&gt;{NEWLINE}Використовується, щоб піднятися на мури. Краще, ніж просто драбини"/>
+    <string id="DTRwTvT4" text="Кінні лучники, у сутичку!"/>
+    <string id="DTt1aeSj" text="{?IS_POSITIVE}+{?}-{\?}{ITEM_AMOUNT} {ITEM_TYPE}"/>
+    <string id="DTWem4V1" text="ця партія"/>
+    <string id="DuFg1avZ" text="Наступний рівень за: {NEXT_SKILL_POINTS}"/>
+    <string id="Duoo5R2P" text="Майстер арени"/>
+    <string id="dxtuFW8b" text="Ви там дали добрий бій. Дуже вдалі прийоми. Так, кілька помилок було, але ви безперечно подаєте надії. І ви заробили призові {PRIZE}{GOLD_ICON} за те, що збили з ніг {OPPONENT_COUNT} суперників."/>
+    <string id="DyarV8i7" text="Для цієї політики вже запропоновано рішення."/>
+    <string id="dyLYsWPf" text="Бонус перка «Упевнена присутність»"/>
+    <string id="dyY3hkH1" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}кидаються{?}кидається{\?} в атаку на {?IS_PLURAL}різні ворожі строї{?}ворожий стрій{\?}."/>
+    <string id="Dzntsudy" text="Ви завдали {AMOUNT} {DAMAGE_TYPE} шкоди {VICTIM_NAME} ({LOST_HP_PERCENTAGE}% ОЗ)."/>
+    <string id="E05lmb5n" text="Ваші стосунки з {HERO_NAME}{.i} &lt;a style=&quot;DecreaseStyle&quot; &gt;&lt;b&gt;зменшаться&lt;/b&gt;&lt;/a&gt;"/>
+    <string id="E0lb2Z2r" text="У {DAY_OF_YEAR} {YEAR} року змова проти Імперії досягла успіху й об'єднала її ворогів, адже армії {FACTION_NAMES} виступили в поле разом."/>
+    <string id="e1tZ4kEY" text="Усе майно"/>
+    <string id="E3BsEDav" text="Фінансова допомога загонам"/>
+    <string id="e4OPfBqt" text="Утриматися"/>
+    <string id="eAGeVRjI" text="Ви отримали {GOLD_AMOUNT}{GOLD_ICON}."/>
+    <string id="EAicirVE" text="Безстрашний"/>
+    <string id="eaIQXj6O" text="Вільні очки атрибутів: {NUMBER}"/>
+    <string id="ealIwlQH" text="Обороняємо {SETTLEMENT_NAME}"/>
+    <string id="eavr4x8n" text="Будівництво:"/>
+    <string id="EbB9y2zZ" text="Оголосити війну"/>
+    <string id="eDVvDS1i" text="Селяни"/>
+    <string id="eEmbb1MR" text="Виробництво"/>
+    <string id="eHBvuPk6" text="двадцять шостий"/>
+    <string id="EHkzaZBi" text="Турнір у {SETTLEMENT_NAME}{.l}"/>
+    <string id="Ej0QNsY9" text="п'ятнадцятий"/>
+    <string id="eJgaemO5" text="Виграш зі ставок: {BET} {GOLD_ICON}"/>
+    <string id="ejhFyhyx" text="&lt;b&gt;Облогова вежа&lt;/b&gt;&lt;br&gt;{NEWLINE}Доставляє нападників на рівень мурів і вирівнює шанси проти оборонців."/>
+    <string id="ekQP9052" text="Степовий бій{newline}{newline}• Кіннота отримує великий бонус.{newline}• Кінні лучники отримують великий бонус."/>
+    <string id="EL7lZLXN" text="Може збити з ніг"/>
+    <string id="elhSbQfW" text="мій родич {REFERING_HERO.LINK}"/>
+    <string id="EMCISbYJ" text="Бойове вбрання"/>
+    <string id="empiremembers" text="Імперія"/>
+    <string id="eMsA4Vk0" text="Цей загін збільшиться. Поточна цільова чисельність — {TARGET_SIZE}"/>
+    <string id="EMVLtu5L" text="{HERO.LINK} здобу{?HERO.GENDER}ла{?}в{\?} {?PLURAL}{GAINED_POINTS} очок умінь{?}очко уміння{\?} у {SKILL_NAME} і тепер має {UPDATED_SKILL_LEVEL}."/>
+    <string id="EMwe9lLZ" text="Загальний досвід: {CURRENT_SKILL_POINTS}"/>
+    <string id="enhza8zr" text="Фракція"/>
+    <string id="eNQgzubm" text="Битися пішки. Рухатися картою пішки."/>
+    <string id="ENzvOHsA" text="{ASKED_LORD.LINK} у полі, і наразі {?ASKED_LORD.GENDER}вона{?}він{\?} має бути неподалік {SETTLEMENT_NAME}."/>
+    <string id="EOhmOITp" text="Відстежувати пов'язані об'єкти завдання"/>
+    <string id="EPGDe5fG" text="Захоплювати можуть лише вовки — перестрибуючи через вівцю на доступну клітинку позаду неї. Захоплення також відбувається за лініями на дошці."/>
+    <string id="eRqURgZY" text="баттанійці"/>
+    <string id="es0Y3Bxc" text="Приєднатися"/>
+    <string id="esxNxipn" text="Загони з низьким бойовим духом"/>
+    <string id="eTyaQ1sG" text="Продовжити кампанію"/>
+    <string id="eu25AFfI" text="Зараз неможливо відкрити інвентар!"/>
+    <string id="EuEJ08Dg" text="Кількість здорових воїнів-оборонців"/>
+    <string id="eufhFrnC" text="Селяни з {VILLAGE_NAME}{.g}"/>
+    <string id="EuGCNdHG" text="Покинути королівство"/>
+    <string id="EUmwEtap" text="Гарно билися, {PLAYER.LINK}. Ви здолали {OPPONENT_COUNT} суперників. Звісно, за такий виступ ви заслуговуєте на нагороду: {PRIZE}{GOLD_ICON}. Гарно, еге ж?"/>
+    <string id="eURzhtb0" text="Збираємося біля {PARTY_NAME}{.g}."/>
+    <string id="EUzxzL9s" text="Обладунок для голови:"/>
+    <string id="EV0av1mc" text="Бонус рівня ватажка"/>
+    <string id="evuR5kwf" text="Кажуть, що {ITEM_NAME} тут продається дешевше, ніж в інших містах. Якщо купити тут і відвезти до {TOWN_NAME}{.g}, де ціна вища, то ви, ймовірно, заробите приблизно {PRICE_DIFF}{GOLD_ICON} прибутку з кожного предмета."/>
+    <string id="EvvMNX3A" text="Гравець, що починає, обирає одного з чотирьох пішаків, якого потрібно прибрати з дошки.{newline}Потім інший гравець обирає одного зі своїх суміжних пішаків, якого також потрібно прибрати. Якщо пішак гравця, що починає, був у центрі, інший гравець мусить прибрати одного з двох пішаків у центрі.{newline}{newline}Гра починається."/>
+    <string id="EWa1R7bv" text="Вороги"/>
+    <string id="EWq48MmD" text="{LEFT}: {RIGHT}"/>
+    <string id="EWRoIdbA" text="Розбійники"/>
+    <string id="exhusbandbrotherinlaw" text="Колишній дівер"/>
+    <string id="exhusbandfatherinlaw" text="Колишній свекор"/>
+    <string id="exhusbandmotherinlaw" text="Колишня свекруха"/>
+    <string id="exhusbandsisterinlaw" text="Колишня зовиця"/>
+    <string id="exitGameOption" text="Вийти"/>
+    <string id="exwifebrotherinlaw" text="Колишній шурин"/>
+    <string id="exwifefatherinlaw" text="Колишній тесть"/>
+    <string id="exwifemotherinlaw" text="Колишня теща"/>
+    <string id="exwifesisterinlaw" text="Колишня своячка"/>
+    <string id="ey5OcaGI" text="Не можна використовувати зі щитами"/>
+    <string id="eyMU7X0e" text="Ви — лорд і голосуєте. Зрештою правитель проголосує та вирішить результат."/>
+    <string id="EZLs7hLL" text="Ти! Стій! Віддай нам своє срібло. Ми не граємося.[if:convo_angry]"/>
+    <string id="EzrK2tnA" text="Не можна керувати армією під час бою"/>
+    <string id="F3U9AtmF" text="дев'ятий"/>
+    <string id="F3UEOdTT" text="+{BONUS_AMOUNT_PERCENT}% збільшення виробництва підлеглих сіл"/>
+    <string id="F4RMyaR5" text="Ви зустріли {PARTY}{.a}."/>
+    <string id="F5UPr9jh" text="Забрати все"/>
+    <string id="F6GhrriD" text="Створити королівство"/>
+    <string id="f6gSyvnC" text="Стріляйте у ворогів з лука та стріл. Виконуйте складні постріли з великої відстані."/>
+    <string id="f6pjlKdz" text="Учора"/>
+    <string id="f7t4saJu" text="Вартість"/>
+    <string id="f7vOVQb7" text="Літо"/>
+    <string id="F8g1TzoX" text="Ви перебуваєте за межами {SETTLEMENT_NAME}. Ви бачите, як над брамою замку майорить прапор {LORD.LINK}."/>
+    <string id="Fa16r8MN" text="Стратити полоненого"/>
+    <string id="Fa2nKXxI" text="Намісник"/>
+    <string id="fAEvWw8z" text="Оборонці відступили й готуються до останнього спротиву всередині донжона."/>
+    <string id="fApjg2ae" text="асераї"/>
+    <string id="faYiCHXK" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}входять{?}входить{\?} у дальність пострілу."/>
+    <string id="FbcC2loc" text="Вас збито з ніг без тями, і вашому супернику присуджено перемогу!"/>
+    <string id="FC64p6ED" text="Кількість здорових воїнів-нападників"/>
+    <string id="fd35ahzV" text="&lt;b&gt;Вогняна баліста&lt;/b&gt;{NEWLINE}Стріляє болтами з накінечниками, змоченими в смолі.{NEWLINE}Завдаватиме вогняної шкоди ворожим облоговим машинам і дерев'яним спорудам, а також смертельно небезпечна для воїнів."/>
+    <string id="FdTd3yIx" text="Зміни, які ви зробили, неможливо застосувати. Хочете скинути їх і змінити екран?"/>
+    <string id="FEFBObjR" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} потрапив у полон до {CAPTURER_LORD.LINK}{.g}."/>
+    <string id="fEJQcb4U" text="Зсув лояльності"/>
+    <string id="fEqd7jXj" text="{EFFECT_NAME}: +{NUM}"/>
+    <string id="fEu5S6Bd" text="Відстань"/>
+    <string id="fEXuXAl1" text="Бойовий дух армії: {ARMY_MORALE}{newline}{ARMY_MORALE_ITEMS}"/>
+    <string id="FfVdGZsj" text="+{BONUS_AMOUNT} бонус до виробництва їжі"/>
+    <string id="Fg9qCGUu" text="{.MI}Виноград{@Plural}{.MI}Мішки винограду{\@}{.n}"/>
+    <string id="FjRiPhEI" text="Розбитий загін"/>
+    <string id="FK45N68f" text="{KINGDOM}: дохід від торгівлі"/>
+    <string id="FLa5OuyK" text="Мандрівник"/>
+    <string id="FLrzc1uk" text="Ех, боюся, тоді доведеться перерізати тобі горло — з принципу, звісно. За проникнення."/>
+    <string id="fMh5KZfk" text="Немає потреби нам тут залишатися. Ходімо!"/>
+    <string id="FmIIQEQD" text="{HERO.NAME} не стало."/>
+    <string id="fMmlUHyz" text="Шкода від рубального удару:"/>
+    <string id="forgeverb" text="Кувати"/>
+    <string id="FpI5JMZq" text="Операції скинуто"/>
+    <string id="fQ2RLaOa" text="Клан не володіє жодними володіннями"/>
+    <string id="fQAGU9GW" text="Щедрість:"/>
+    <string id="FqwHAxuM" text="Дворучна древкова зброя"/>
+    <string id="FRepQsmO" text="Турнір буде кінним поєдинком."/>
+    <string id="frt7AmX0" text="Гарнізон {MAJOR_PARTY_LEADER}"/>
+    <string id="fRu5Y4OT" text="Мене поранили й покинули помирати"/>
+    <string id="FRuzuVyO" text="Клан не вибрано"/>
+    <string id="FS78CuPs" text="Уміння, пов'язані з атрибутом ({ATTRIBUTE_NAME}):"/>
+    <string id="FSl1LFP6" text="{CLAN} здобув {AMOUNT_TO_ADD} слави. Нова слава: {NEW_RENOWN}."/>
+    <string id="fTyJB9wd" text="двадцять четвертий"/>
+    <string id="fUNa6FAo" text="Під час бою утримання {MISSION_INDICATORS_KEY} показує мітки на ворожих і союзних строях."/>
+    <string id="FuxkL78G" text="{YEAR} {?YEAR_IS_PLURAL}років{?}рік{\?}"/>
+    <string id="FuYivUV1" text="У {DAY_OF_YEAR} {YEAR} року ви присягнули на вірність {RULER.NAME}, сподіваючись, що {?RULER.GENDER}вона{?}він{\?} очолить боротьбу, щоб {?PLAYER_WANTS_RESTORE}відновити{?}подолати{\?} Імперію."/>
+    <string id="fV2FfLWq" text="+{BONUS_AMOUNT} бонусу до будівництва щодня"/>
+    <string id="FVEvjlis" text="Перевищено ліміт чисельності загону"/>
+    <string id="fveVnpbZ" text="родич"/>
+    <string id="FvO5B2bJ" text="Тепер {PRISONER_LORD.LINK} на волі."/>
+    <string id="FwlZRESM" text="+{BONUS_AMOUNT} бонусу до ополчення"/>
+    <string id="fWwYUOVs" text="Ми приймемо вашу пожертву."/>
+    <string id="FxoVjLvl" text="Щити&amp;Дальнобійна зброя"/>
+    <string id="FxPzcyLN" text="{SUPPORTERNAME} підтримує {CANDIDATENAME}"/>
+    <string id="FZBqNCvd" text="ніхто"/>
+    <string id="g0gDsalr" text="Імпульсивний"/>
+    <string id="g1KLcfxT" text="Село процвітає. Повні мішки зерна, здорові тварини й навантажені вози свідчать про щедрі врожаї."/>
+    <string id="G4XXubLg" text="еміра"/>
+    <string id="G5yvspkZ" text="Не можна відступити, двобій триває!"/>
+    <string id="g6J4Oe6z" text="Назва клану має містити від {MIN} до {MAX} символів."/>
+    <string id="g7zo28KR" text="Ви зустріли {PARTY}{.a}. Вони не мають шансів проти вашої переважаючої сили, тож здаються."/>
+    <string id="G81m8VRd" text="Ви перевищили межу вантажопідйомності.{newline}Ви сильно сповільнитеся.{newline}Ви певні?"/>
+    <string id="g8nrakuu" text="Зброя ближнього бою I"/>
+    <string id="G95mB3b3" text="Зараз неможливо відкрити вікно персонажа!"/>
+    <string id="gA5fByM2" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}намагаються{?}намагається{\?} відбити {#IS_LEFT}{#}правий мур{#}мури з кількох боків{\#}{?IS_MIDDLE}середній мур{?}{\?}{?IS_RIGHT}лівий мур{?}{\?}."/>
+    <string id="gamefinance" text="Фінанси"/>
+    <string id="gAX49b7b" text="Ви збудували перешкоду для суперника, але у вас залишилося стільки ж пішаків. Гра завершилася внічию!"/>
+    <string id="GAzaM1RC" text="Можна забити на м'ясо та шкуру"/>
+    <string id="GbbGlcMZ" text="Пішаки можуть рухатися на будь-яку клітинку вертикально або горизонтально, але ніколи не можуть перестрибувати через інших пішаків.{newline}Пішаки не можуть ставати на центральну клітинку або переступати через неї. Коли король покидає цю клітинку, він також більше не може перетинати її."/>
+    <string id="gCaT2BTu" text="{PRISONER.NAME} звільнено з полону після мирного договору."/>
+    <string id="gdi8TAMM" text="Ваші люди починають грабувати, але дедалі більше селян береться за зброю. Схоже, вони набираються відваги, щоб ударити."/>
+    <string id="gdraqMso" text="Ви перебуваєте за межами {SETTLEMENT_NAME}. Вас не пускають усередину."/>
+    <string id="gdUE1h39" text="Розглянути підписання торгової угоди (Підтримка: {SUPPORT}%)"/>
+    <string id="GDugjWao" text="Ось {MONEY}{GOLD_ICON}. Просто забирайте й відпустіть нас."/>
+    <string id="gE7QFy6y" text="{PRISONER.NAME} {?PRISONER.GENDER}втекла{?}втік{\?} з {?PRISONER.GENDER}її{?}його{\?} місця ув'язнення."/>
+    <string id="geJQxzgB" text="Завдання провалено: {QUEST_TITLE}"/>
+    <string id="genericcharacterfirstname" text="{CHARACTER_FIRSTNAME}"/>
+    <string id="genericcharactername" text="{CHARACTER_NAME}"/>
+    <string id="genericclanname" text="{CLAN_NAME}"/>
+    <string id="generickingdomname" text="{KINGDOM_NAME}"/>
+    <string id="generickingdomshortname" text="{KINGDOM_SHORT_NAME}"/>
+    <string id="gflnRhhe" text="({PRIMARY_ROLE}/{SECONDARY_ROLE})"/>
+    <string id="GfpRqcWN" text="Обрати лучників"/>
+    <string id="GfR7NY0n" text="Облоговий бій{newline}{newline}• Лучники отримують великий бонус під час оборони.{newline}• Кіннота зазнає середнього штрафу під час оборони.{newline}• Кінні лучники отримують великий бонус під час оборони."/>
+    <string id="ggMmjk31" text="Недійсно"/>
+    <string id="ggpRTQQl" text="Ватажок загону"/>
+    <string id="ggrqoGnE" text="Витратити {AMOUNT}"/>
+    <string id="ggzCiYkk" text="Для поліпшення потрібно {VALUE}{GOLD_ICON}."/>
+    <string id="GHdrCWpF" text="Натисніть {CONSOLE_KEY_NAME}, щоб закрити"/>
+    <string id="giftverb" text="Подарувати"/>
+    <string id="gj2HD7M3" text="У вас іще є шанс перемогти. Хочете здатися?"/>
+    <string id="Gj4R9uso" text="Не визначено"/>
+    <string id="gjwlxZpg" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} загинув у полоні в {CAPTURER_FACTION}{.l}."/>
+    <string id="gKbGZObs" text="загальний запас"/>
+    <string id="GKO2ogal" text="Корупція"/>
+    <string id="GNGTllPc" text="Ви не можете виконати цю дію під час грабунку села"/>
+    <string id="GNkrUdwb" text="Ваша допомога була дуже доречною, чужинцю. Мене звати {CONVERSATION_CHARACTER.LINK}. Чи можу я дізнатися, як звуть вас?"/>
+    <string id="GnWy8WAW" text="Лояльність:"/>
+    <string id="gNzXoCrq" text="Іди собі, мала мухо."/>
+    <string id="goJ91547" text="Вороже підкріплення прибуло!"/>
+    <string id="goodSupportDecision" text="Добра підтримка"/>
+    <string id="GopVkA1q" text="Поза законом"/>
+    <string id="gOSpzTrt" text="Стій! Це пограбування.[if:convo_aggressive]"/>
+    <string id="gPAkLi7l" text="({STR})"/>
+    <string id="GPW3ku2Y" text="{?RULER.GENDER}Принцеса{?}Принц{\?} {RULER.NAME}"/>
+    <string id="gQCEJvmf" text="донька"/>
+    <string id="GralaKWi" text="У {DAY_OF_YEAR} {YEAR} року у {FATHER_NAME}{.g} та {MOTHER_NAME}{.g} народилася дитина."/>
+    <string id="Gre2v55i" text="Сила: {POWER}"/>
+    <string id="GRX8NjWI" text="Розмір"/>
+    <string id="gSVaitFE" text="Грабунок {SETTLEMENT_NAME}"/>
+    <string id="gT5zJaD7" text="Ворог збив мене з ніг без тями"/>
+    <string id="gTlW1qOB" text="Цей предмет на {PERCENTAGE}% дешевший за середню ціну"/>
+    <string id="GtY5rdK9" text="Виплати за заклик до війни"/>
+    <string id="GUBcQZ3J" text="Поточна покірність полоненого"/>
+    <string id="gwKPbSVE" text="{TRAIT}{newline}{TRAIT_DESCRIPTION}"/>
+    <string id="gXQ7WncX" text="Витрати гарнізону та загону"/>
+    <string id="gxsoJMb8" text="нульовий"/>
+    <string id="gY8kkujq" text="Бій завершено! Натисніть клавішу Tab, щоб вийти..."/>
+    <string id="gYATKZJp" text="{NUMBER}%"/>
+    <string id="GYhHacVk" text="Ви здобули 1 очко за влучання!"/>
+    <string id="GZKY51fB" text="Ви не можете приєднуватися до армій протягом дії безпечного проходу."/>
+    <string id="gZmQvtxm" text="Дах тарана"/>
+    <string id="h03DZtbc" text="Важкий кінь"/>
+    <string id="H0o13D7a" text="Крамниці"/>
+    <string id="H4rAiNlf" text="Ви поставили {BET_AMOUNT} на себе й виграли бій. Ось ваша нагорода {REWARD_AMOUNT}{GOLD_ICON}."/>
+    <string id="H5AJpaIi" text="Інший загін перевищив межу вантажопідйомності.{newline}Він сильно сповільниться.{newline}Ви певні?"/>
+    <string id="h6AJXR2e" text="Ви певні, що хочете відступити загоном?"/>
+    <string id="h8Bcd7NE" text="Вибори правителя {FACTION}{.g}"/>
+    <string id="hAgZBZP8" text="Здатися"/>
+    <string id="haRRjDmy" text="Для поліпшень ви використаєте {TRADE_AMOUNT} {?IS_PLURAL}коней{?}коня{\?}."/>
+    <string id="hbeUbpEA" text="Ви певні, що хочете скасувати?"/>
+    <string id="hbwor8e8" text="Відповісти на заклик до війни"/>
+    <string id="HcAV8x7p" text="Член загону"/>
+    <string id="HCZ5XSEL" text="{?IS_POSITIVE}+{?}-{\?} {NUMBER}"/>
+    <string id="HD2wzAxz" text="Стургійці — нащадки чужоземних племен північної Кальрадії. Коли Імперія розширилася в їхні холодні ліси, там одразу знайшовся ринок для розкішного хутра лісових звірів, яких вони споконвіку полювали та ловили пастками. Вожді стургійців стали князями, змагаючись за першість за підтримки найманців-нордів, що переселилися до їхніх земель. Вони вправні мисливці й мандрівники, подорожують далеко в пошуках нагод і для торгівлі, і для грабунку."/>
+    <string id="hDktLs4a" text="Ви вчинили мудро й шанобливо. Можете йти."/>
+    <string id="HdTVkcII" text="Поліпшуйте стосунки з людьми. Спілкуйтеся зі знаттю. Укладайте обміни."/>
+    <string id="hdyQFP2Z" text="Вас убив випадковий {MOUNT_NAME}!"/>
+    <string id="hE4XvvXv" text="Сортувати за:"/>
+    <string id="HEQ2zEei" text="Скасувати"/>
+    <string id="HEUDyfbG" text="{HERO.NAME} приєднається до {CLAN_NAME}{.g}"/>
+    <string id="hEWuE0Ch" text="Ви — командувач. Під час бою ви зможете віддавати накази всім строям."/>
+    <string id="hfSW9FTN" text="Дальнобійна зброя V"/>
+    <string id="hJypvWMR" text="Переробити"/>
+    <string id="HKrCB1Pa" text="Пробиває блок"/>
+    <string id="HkZ4E94O" text="Хузаїтська конфедерація степових племен колись вела кочове життя, але нещодавно осіла на східному прикордонні Імперії й поволі переходить до землеробського устрою з постійними міськими осередками. Попри це вони зберігають чимало рис кочового життя, зокрема свою пристрасть до коней. Вони — майстри кінної стрільби: влучають і одразу ж мчать геть, лишаючись поза досяжністю."/>
+    <string id="hL3JIQbd" text="Ведіть цей стрій у бій."/>
+    <string id="Hlusn1gG" text="Назва клану містить недопустимі символи."/>
+    <string id="HmbvM9Na" text="Хочете пропустити поточний матч?"/>
+    <string id="HMgrtLYa" text="Ваш чемпіон програв двобій. Армія пригнічена цією поразкою. Ваш загін втрачає бойовий дух."/>
+    <string id="hMIjbLjt" text="пані"/>
+    <string id="hmlUJaDa" text="Радий зустрічі, {PLAYER.LINK}. Мене звати {CONVERSATION_CHARACTER.LINK}, і я перед вами у вічному боргу. Якщо я колись зможу чимось допомогти — просто скажіть..."/>
+    <string id="HNBAw1uO" text="{PARTY} здобув {AMOUNT_TO_ADD} слави. Нова слава клану {CLAN}{.g}: {NEW_RENOWN}."/>
+    <string id="HNqy4Ctc" text="Не можна вигнати Напарника, який розв'язує проблему."/>
+    <string id="hoebgN2u" text="Якщо ви продовжите, вибрані члени клану вирушать у дорогу й будуть недоступні, доки не прибудуть до {SETTLEMENT_NAME}{.g}. Ви певні?"/>
+    <string id="homesettlement" text="Дім"/>
+    <string id="hourabbr" text="год"/>
+    <string id="HP9wMk1T" text="Зараз неможливо відкрити екран загону!"/>
+    <string id="HQgSPtK6" text="Ви певні, що хочете вийти з мережевої гри?"/>
+    <string id="hqIIEur1" text="Ви зустріли {ARMY}."/>
+    <string id="hroWCoqV" text="Підтримка ухвалення"/>
+    <string id="hSsS5xAa" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}чекають{?}чекає{\?}, доки прибудуть інші облогові машини."/>
+    <string id="husbandbrotherinlaw" text="дівер"/>
+    <string id="husbandfatherinlaw" text="свекор"/>
+    <string id="husbandmotherinlaw" text="свекруха"/>
+    <string id="husbandsisterinlaw" text="зовиця"/>
+    <string id="hVmamTJX" text="Здобувайте бойовий дух загону завдяки різноманіттю їжі (Квартирмейстер). Підвищуйте добробут поселення й будуйте проєкти (Намісник)."/>
+    <string id="Hvw3uSNN" text="{PRISONER.NAME} було звільнено після того, як у бою розбили {?PRISONER.GENDER}її{?}його{\?} поневолювачів."/>
+    <string id="Hx47TGrA" text="Складно"/>
+    <string id="HYVQKIhh" text="Армія оборонців"/>
+    <string id="HZ8ws4qX" text="Служба найманця"/>
+    <string id="hzflo2kJ" text="Знову ви рятуєте нам шкури, {PLAYER.LINK}! Справді, ви — найкращий із друзів."/>
+    <string id="i0H8WLRx" text="Ви не можете вигнати правлячий клан."/>
+    <string id="I2YhWaIt" text="Товари"/>
+    <string id="i30TCtj2" text="ПАУЗА"/>
+    <string id="I3Vfk5mz" text="двадцятий"/>
+    <string id="I42QtISB" text="Не можна вигнати головного героя з клану."/>
+    <string id="I4BbOX46" text="Ви в армії {ARMY_LEADER}{.g}."/>
+    <string id="i4g81l3E" text="Стосунки: {NUM}"/>
+    <string id="i5ROjI8K" text="У {DAY_OF_YEAR} {YEAR} року ви знайшли артефакт, про який згадував Тактеос."/>
+    <string id="I8xMpWxO" text="Відважний"/>
+    <string id="IbGNaL0H" text="{HERO.LINK} — рівень: {LEVEL}"/>
+    <string id="IbkODMHV" text="Помічайте сліди й схованки. Пересувайтеся складною місцевістю. (Розвідник)"/>
+    <string id="iBtZMoPG" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} тепер у полоні в {CAPTOR_FACTION}{.l}."/>
+    <string id="ibVjcb3a" text="{PRISONER_LORD.LINK} тепер у полоні в {CAPTURER_LORD.LINK}{.g}."/>
+    <string id="iBZc9RbE" text="Зачекаймо на всіх."/>
+    <string id="IcgVKFxZ" text="Правитель"/>
+    <string id="iCirZbD8" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}стріляють{?}стріляє{\?} з мурів замку."/>
+    <string id="icmyseoo" text="Мій пан"/>
+    <string id="IcQ2doLo" text="x{QUANTITY}"/>
+    <string id="ID8wnSIi" text="Цю дію не дозволено на поточному етапі сюжету."/>
+    <string id="IdYj8OJg" text="Навершя"/>
+    <string id="If65Vm9h" text="Освіта дитини"/>
+    <string id="IF7zS5ia" text="Ви перевищили ліміт полонених.{newline}Ви тимчасово збережете полонених, але згодом вони швидко втечуть із вашого загону. Ви також сповільнитеся.{newline}Ви певні?"/>
+    <string id="iffbWGBa" text="Тітка"/>
+    <string id="iFg5N7r3" text="Одноручна зброя"/>
+    <string id="ihVHfUFT" text="Стрій"/>
+    <string id="iIBqTcKx" text="Удари можуть збивати суперників з ніг"/>
+    <string id="iisvVbDI" text="Купити все"/>
+    <string id="IiyN5krb" text="{TRAIT_NAME} ({TRAIT} {TRAIT_VALUE}){newline}{TRAIT_DESCRIPTION}"/>
+    <string id="ikgIt1df" text="+{BONUS_AMOUNT_PERCENT}% до податкового доходу з осель підлеглих сіл щодня"/>
+    <string id="iKUXVaFf" text="Вартість у впливі: {reg0}"/>
+    <string id="iKzyJHiD" text="Вибачте, зараз я не знаю жодних добрих торгових підказок."/>
+    <string id="iLEhyGI8" text="Кальрадійська імперія занепадає. Ще до підозрілої смерті імператора Аренікоса колись єдину державу роздирали політичні суперництва. Нині ці фракції ведуть відкриту війну. Та кальрадійці тримаються. Їхнє системне вивчення оборонної стратегії, за якої міста з гарнізонами стримують загарбників, доки рухомі польові армії не прийдуть на допомогу, допомагає тримати сусідів на відстані."/>
+    <string id="ilhkpKfp" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}ведуть{?}веде{\?} сутичку верхи."/>
+    <string id="ImJ4hdke" text="Запропонувати нову політику"/>
+    <string id="iNDKwJYJ" text="Вартість досвіду для підвищення воїна"/>
+    <string id="iNriAkLl" text="Використовується для збільшення швидкості"/>
+    <string id="ioKVFDcQ" text="{?AND} {?}та {\?}{SENTENCE_3}"/>
+    <string id="ioKwRFcj" text="Розглянути укладення миру (Підтримка: {SUPPORT}%)"/>
+    <string id="IoLK7Lec" text="Базовий розмір"/>
+    <string id="iORENG5d" text="Найманці не можуть пропонувати політики."/>
+    <string id="IOtAJCVw" text="Усього впливу: {TOTAL_INFLUENCE}"/>
+    <string id="IPjqLEdQ" text="{DAY} дн. тому"/>
+    <string id="IQ4bSdf5" text="Своячка"/>
+    <string id="iQao7Ct6" text="Загони, що голодують"/>
+    <string id="iRo4meJR" text="Зараз неможливо відкрити енциклопедію!"/>
+    <string id="Is3O8NXW" text=" ({NUMBER_OF_MEN}+{NUMBER_OF_WOUNDED_MEN}w)"/>
+    <string id="ISJ8Tt8a" text="{COUNT} {.%}{?(COUNT &gt; 1)}{PLURAL(ITEM)}{?}{ITEM}{\?}{.%}"/>
+    <string id="ISz5bLEO" text="дванадцятий"/>
+    <string id="IT5vdmak" text="{PRISONER_LORD.LINK} {?PRISONER_LORD.GENDER}втекла{?}втік{\?} з полону."/>
+    <string id="itLpRUtF" text="У клану немає вільних слотів загонів."/>
+    <string id="ITTGMEUJ" text="{.MI}Фініки{@Plural}{.MI}Мішки фініків{\@}{.n}"/>
+    <string id="itvLr7dL" text="Підібрати"/>
+    <string id="iUTXqFmm" text=" та навколишні {?VILLAGE_COUNT}села{?}село{\?} {VILLAGE_NAMES}"/>
+    <string id="IUxlDj4s" text="Випадково все"/>
+    <string id="iVEZrZzs" text="Їхати в авангарді"/>
+    <string id="IvrBQHRp" text="Зброя ближнього бою"/>
+    <string id="IwpFM2CJ" text="Турнір буде кінними перегонами."/>
+    <string id="iyDOTnCS" text="Дайте їм те, чого вони хотіли!"/>
+    <string id="iyob7aH3" text="Тримайте позицію"/>
+    <string id="IZ2dzrbS" text="Матроська піхота"/>
+    <string id="IzDYSckc" text="Каравани ({CURRENT})"/>
+    <string id="izKWEAbY" text="Клан не має жодних додаткових доходів"/>
+    <string id="j160Sacs" text="Коли ці воїни наберуть {XP_AMOUNT} досвіду, ще один воїн буде доступний для підвищення"/>
+    <string id="j2OaZPQz" text="Ваші воїни здобудуть {XP_AMOUNT} досвіду за пожертву зброї та/або обладунку — залежно від ваших перків. Максимум — {XP_DONATION_LIMIT} досвіду."/>
+    <string id="J3ACAwbt" text="Ваш суперник збудував перешкоду проти вас, але у вас залишилося більше пішаків. Ви виграли гру!"/>
+    <string id="J3L0MuEU" text="Бій програно. Натисніть {leave_key}, щоб переглянути результати."/>
+    <string id="j46AltVv" text="двадцять восьмий"/>
+    <string id="j4IdJPkE" text="Не можна перезаряджати верхи"/>
+    <string id="J5961cx8" text="Ви сильно сповільнитеся. Будьте обережні."/>
+    <string id="J7DnK8Kv" text="Сьогодні не твій щасливий день, друже. Може, віддаси своє срібло? Дуже не хотілося б комусь перерізати горло.[if:convo_mocking_revenge]"/>
+    <string id="JAFIo7cM" text=":"/>
+    <string id="jAISxqxR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}обороняють{?}обороняє{\?} облогову машину."/>
+    <string id="JbN0RwM2" text="Ви втратили {INFLUENCE} впливу за те, що покинули оборонну облогу свого королівства."/>
+    <string id="jbQ3LYBl" text="імператор"/>
+    <string id="jCbYaCcg" text="Радий зустрічі, {PLAYER.LINK}. Я — {CONVERSATION_CHARACTER.LINK}. Дякую за допомогу й сподіваюся, ми ще зустрінемося."/>
+    <string id="jd4ULLGr" text="Активні завдання"/>
+    <string id="JdNTRtpJ" text="Підтримуйте високий бойовий дух у своєму загоні. Збирайте й очолюйте армії. Підвищуйте своїх воїнів."/>
+    <string id="Jelvod71" text="Захоплення"/>
+    <string id="jfbrvp9f" text="Річковий бій{newline}{newline}• Легкі кораблі отримують великий бонус.{newline}• Важкі кораблі зазнають великого штрафу.{newline}"/>
+    <string id="jfIbp2Hg" text="Далі:"/>
+    <string id="jFL2rgkP" text="Ви залишаєте позаду воїнів та/або полонених! Ви певні?"/>
+    <string id="JflqTj4T" text="Різне"/>
+    <string id="JG2bgZMM" text="Вести сутичку попереду союзного {AI_SIDE} {CLASS}"/>
+    <string id="jGFEbaex" text="Кидок кісток"/>
+    <string id="JGk5MJkN" text="Вільні очки"/>
+    <string id="Jh7sayJB" text="Імовірність невдачі"/>
+    <string id="JHBEwYGT" text="Куплено міщанином"/>
+    <string id="jhosdZaX" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}обороняють{?}обороняє{\?} ключові позиції замку."/>
+    <string id="jiKRLWD4" text="Показати в енциклопедії"/>
+    <string id="jIZcOvMT" text="У {DAY_OF_YEAR} {YEAR} року {NAME} було страчено."/>
+    <string id="JkpSoFQ8" text="Завдані втрати"/>
+    <string id="JKQjXH9M" text="двадцять сьомий"/>
+    <string id="jL7XgaP3" text="Платня основного загону"/>
+    <string id="jM9KGCIa" text="{?RULER.GENDER}Еміра{?}Емір{\?} {RULER.NAME}"/>
+    <string id="JnoB0RZ4" text="Стратити {?DYING_HERO.GENDER}її{?}його{\?}"/>
+    <string id="jnTQbSsH" text="Ви бачите, як люди збираються в селі, щоб чинити вам опір. Що ви хочете зробити?"/>
+    <string id="joICaqvo" text="Не призначено"/>
+    <string id="Jp6Wa29v" text="Бонус наступного щабля"/>
+    <string id="JP7LTAsa" text="Добре! Добре! А тепер геть! Іди звідси![ib:aggressive][if:convo_angry]"/>
+    <string id="jPwa1oOm" text="{.FI}Срібна руда{@Plural}{.FI}Мішки срібної руди{\@}{.n}"/>
+    <string id="JQarnWiz" text="У вас недостатньо матеріалів для цього."/>
+    <string id="jQGcUobB" text="Цивільний"/>
+    <string id="JQOUUVct" text="Пауза"/>
+    <string id="JSokBXER" text="Важка піхота"/>
+    <string id="jSXE0Gbj" text="Тутешніх селян мало, і вони налякані — швидко розбігаються та тікають від вас. Село у вашій владі."/>
+    <string id="jtN3ayKE" text="Основне виробництво"/>
+    <string id="JTyC3Xra" text="Скупий"/>
+    <string id="Ju9ZiFT2" text="Зброя ближнього бою V"/>
+    <string id="jvexRWHX" text="{PRISONER_LORD.LINK} потрапив у полон до {CAPTURER_LORD.LINK}{.g} з {CAPTURER_FACTION_LINK}{.g}."/>
+    <string id="Jw4oiIM4" text="У {DAY_OF_YEAR} {YEAR} року {KING_NAME} було помазано на {?IS_KING_MALE}імператора{?}імператрицю{\?} Кальрадії"/>
+    <string id="jxatfzXh" text="У {DAY_OF_YEAR} {YEAR} року {NAME} помер природною смертю."/>
+    <string id="K0mlQblA" text="Щоденне споживання їжі армією"/>
+    <string id="K0XVOalL" text="Поточна ставка"/>
+    <string id="k2AeDE6w" text="Підтримка короля"/>
+    <string id="K2G3XJwZ" text="Запальний"/>
+    <string id="k6tT1vIg" text="Кінний поєдинок завершено, і сьогодні ваш суперник узяв гору..."/>
+    <string id="k7ig2JvK" text="барон"/>
+    <string id="k8ocninL" text="Стій — спокійно. Велике вічне небо дало ці землі нам. Ніхто не пройде тут без нашого дозволу."/>
+    <string id="k8PxNh7x" text="Щит V"/>
+    <string id="k8QpbFnj" text="Плащ"/>
+    <string id="k9OYeP9y" text="Клацніть, щоб закрити"/>
+    <string id="ka7vAxgo" text="Атакувати ворожий {AI_SIDE} {CLASS}"/>
+    <string id="KafFddmO" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}захищають{?}захищає{\?} полководця."/>
+    <string id="KawqKhwh" text="Важкий обладунок"/>
+    <string id="KC5AZohd" text="Вітаю, мандрівнику. Ласкаво просимо до нашого лісу. Нам доведеться стягнути невеличке мито.[rf:convo_mocking_revenge]"/>
+    <string id="KcQiDE6b" text="Можна продати в {SETTLEMENT_NAME}{.l} за: {SELL_PRICE}"/>
+    <string id="kd5mMCJJ" text="+{BONUS_AMOUNT} бонусу до безпеки щодня"/>
+    <string id="kdV0tx9K" text="Вітаю, мандрівнику. Сподіваюся, ти {?PLAYER.GENDER}принесла{?}приніс{\?} гаманець. Розумієш, ми — те, що можна назвати розбійниками, і, боюся, не можемо пустити тебе без дрібки монет.[if:convo_mocking_revenge]"/>
+    <string id="kDV7wCtI" text="Завершиться за: {PREPARATION_TIME}"/>
+    <string id="KE9rdUhD" text="- {HERO_NAME}"/>
+    <string id="kftE5nvv" text="Кінський обладунок"/>
+    <string id="KGH8rjOP" text="Прямуємо до {SETTLEMENT_NAME}{.g}, щоб пограбувати."/>
+    <string id="KGHlXL8H" text="Гаразд — ми очистимо цю землю твоєю кров'ю."/>
+    <string id="KGjFnVsR" text="Концепти"/>
+    <string id="kgqCVvIb" text="мій брат {REFERING_HERO.LINK}"/>
+    <string id="kHC5EjDJ" text="Бонус міста"/>
+    <string id="kHC5EjEJ" text="Бонус малої фракції"/>
+    <string id="Khr5yETv" text="Асераї — мешканці пустелі Нагаса, суміш кочових бедуїнів і осілих фермерів оаз. Вони славляться верховою їздою та знаннями багатьох земель, особливо медицини, здобутими завдяки розташуванню на одних із найприбутковіших торгових шляхів континенту. Кожен клан палко пишається своїм родоводом і часто заздрить іншим, але коли їх об'єднує харизматичний ватажок, вони стають потужною силою на півдні."/>
+    <string id="ki2dWlxO" text="Найманці не можуть пропонувати союзи."/>
+    <string id="KiVCv1Bx" text="Облягаємо {SETTLEMENT_NAME}"/>
+    <string id="KJDqOGEU" text="Наш план — відступити строєм, щоб битися іншого дня."/>
+    <string id="KkaVpLXd" text="Розглянути ухвалення цієї політики"/>
+    <string id="KkwLUO3o" text="шостий"/>
+    <string id="klZnvb15" text="Персонаж"/>
+    <string id="kM1Y8XT0" text="Ви не розчаруєтеся, {?PLAYER.GENDER}пані{?}пане{\?}. Кращих воїнів у всій Кальрадії вам не знайти.[ib:convo_approving]"/>
+    <string id="kMAD20Ny" text="Ви перебуваєте за межами {SETTLEMENT_NAME}. Ви не можете увійти, бо замок належить ворогові. Зазвичай, коли ви наближаєтеся до ворожого міста, дороги порожні. Та цього разу ви проходите повз кількох зівак і навіть час від часу чуєте вигуки схвалення. Ви підозрюєте, що небагато з мешканців віддані {FACTION_INFORMAL_NAME}{.d}, а Ополчення навряд чи візьметься за зброю, обороняючи замок."/>
+    <string id="KOwCdwEU" text="мати"/>
+    <string id="KQQaoouG" text="(Завершено)"/>
+    <string id="kRKYHQ6V" text="Коли стос стає точно на свою домашню клітинку, усі пішаки гравця, що контролює стос, повертаються в руку цього гравця й можуть бути використані знову. Пішаки іншого гравця вилучаються з гри."/>
+    <string id="krmvzGaV" text="Як грати"/>
+    <string id="kROTif9h" text="Доходи за заклик до війни"/>
+    <string id="kRraos2Z" text="Ти наробив клопоту на моїй території... Мені це не до вподоби."/>
+    <string id="krtuDr9P" text="Нова пісочниця"/>
+    <string id="KSaxvbs9" text="Показати на мапі"/>
+    <string id="ksDGaGIi" text="дев'ятнадцятий"/>
+    <string id="ktFeXrXl" text="Ви не можете зробити жодного ходу. Пропускаємо хід."/>
+    <string id="KTGG9EgL" text="Щасливої дороги! Не дай себе пограбувати нікому, крім нас!"/>
+    <string id="KTUcgvMZ" text="Ви перевищите ліміт воїнів. Це може негативно вплинути на бойовий дух загону."/>
+    <string id="kUBvVY89" text="Бій на річковій переправі{newline}{newline}• Піхота отримує невеликий бонус.{newline}• Лучники отримують малий бонус під час оборони.{newline}• Кіннота зазнає невеликого штрафу під час оборони."/>
+    <string id="kuKad3dj" text="{MISSION_MODE}"/>
+    <string id="kuLjsNgz" text="Сільський достойник"/>
+    <string id="KuParOzQ" text="Утримуйте [{KEY_NAME}], щоб завербувати всіх"/>
+    <string id="kVuucX4o" text="тринадцятий"/>
+    <string id="kvykuTJS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}атакують{?}атакує{\?} облогові машини."/>
+    <string id="Kw7awUCK" text="Збалансований"/>
+    <string id="KWXEMsHC" text="{LORD.LINK} у {SETTLEMENT_NAME}{.l}"/>
+    <string id="kX8svveF" text="Ціна цього предмета близька до середньої"/>
+    <string id="kx8ZfaST" text="Гаразд. То як високо ти цінуєш своє життя?[ib:hip][if:convo_bared_teeth]"/>
+    <string id="kXno6ZuU" text="Бій завершено..."/>
+    <string id="kyiibFu2" text="Ви виграли бій!"/>
+    <string id="kZ7gLqMz" text="Якщо ввімкнено автовербування, гарнізон вербуватиме воїнів у достойників у міському центрі та навколишніх селах. Витрати сплачує власник поселення."/>
+    <string id="KZAQHSa2" text="Та добробут, вочевидь, не приносить користі всім однаково. Люди здаються розгніваними, без кінця скаржаться на нових переселенців із сіл, зростання цін і тих, хто наживається більше за інших."/>
+    <string id="L1Q4AysI" text="Прибуток"/>
+    <string id="L3EE8bmx" text="Ніхто у вашому загоні не має достатнього рівня уміння {SKILL}, щоб виконати це замовлення. (Потрібно ще {AMOUNT})"/>
+    <string id="l4pRw7pO" text="Озброєний караван {OWNER.NAME}"/>
+    <string id="l4uTnJct" text="Потрібно вибрати результат і визначити, наскільки ви хочете його підтримати."/>
+    <string id="l57Dk2DQ" text="Перевищено ліміт темниці ({TROOP_NUMBER} полонених)"/>
+    <string id="l6a3grfK" text="ваш загін"/>
+    <string id="L7qKijnE" text="{ITEM_NAME}, виграний {COMPANION.NAME}, додано до вашого інвентарю."/>
+    <string id="L7teSXvq" text="Щоб керувати армією, ви маєте бути її командувачем"/>
+    <string id="l9Vve3bD" text="Осінь"/>
+    <string id="lAgfGeXJ" text="Фракція королівства"/>
+    <string id="LApMSsnb" text="Очки фокусу"/>
+    <string id="laV5aNhK" text="Унікальний"/>
+    <string id="LAvXPBbs" text="Обороняйте наші облогові машини!"/>
+    <string id="lb13ceVM" text="{?RULER.GENDER}Верховна королева{?}Верховний король{\?} {RULER.NAME}"/>
+    <string id="Lb1te6Ov" text="+{BONUS_AMOUNT_PERCENT}% збільшення доходу від мита"/>
+    <string id="lbdSaDpI" text="Залишилося часу"/>
+    <string id="LBy6YDMV" text="Перегрупуватися"/>
+    <string id="Lc1vIEnM" text="Вовки й вівці рухаються однаково — ковзаючи вздовж ліній на дошці, на одну клітинку за хід."/>
+    <string id="lcbzU94j" text="Торговельна угода з {FACTION}{.i}"/>
+    <string id="LdLYZX3R" text="+{BONUS_AMOUNT_PERCENT}% бонус до податків щодня"/>
+    <string id="LEC8NhCV" text="Політики"/>
+    <string id="lfMgaBiJ" text="Зроби так, щоб нам було вигідно лишити тебе живим."/>
+    <string id="Lg3zeoYi" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}прикривають{?}прикриває{\?} {#IS_LEFT}{#}лівий{#}кілька{\#}{?IS_MIDDLE}середній{?}{\?}{?IS_RIGHT}правий{?}{\?} фланг{#IS_LEFT}{#}{#}и{\#}."/>
+    <string id="lh1yhgXw" text="Кінське спорядження V"/>
+    <string id="lihYjOSc" text="шт."/>
+    <string id="littlebrother" text="Брат"/>
+    <string id="littlesister" text="Сестра"/>
+    <string id="lj8XH6O7" text="Зараз неможливо відкрити вікно королівства!"/>
+    <string id="ljcHO6PW" text="Зсув безпеки"/>
+    <string id="LjUhEJxz" text="Караван {OWNER.NAME}"/>
+    <string id="LJwKdMdw" text="Зачекайте, доки суперник займе позицію"/>
+    <string id="lKIHqkAV" text="сімнадцятий"/>
+    <string id="LL6GkIfg" text="Якщо ти зможеш здолати {OPPONENT_COUNT_1} суперників, перш ніж упадеш, то заробиш {PRIZE_1}{GOLD_ICON}. {PRIZE_2}{GOLD_ICON} — за те, що повалиш щонайменше {OPPONENT_COUNT_2} суперників, {PRIZE_3}{GOLD_ICON} — якщо здолаєш {OPPONENT_COUNT_3} суперників, і {PRIZE_4}{GOLD_ICON} — якщо протримаєшся досить довго, щоб здолати {OPPONENT_COUNT_4} суперників. Якщо зумієш лишитися останнім бійцем на ногах, отримаєш головний приз боїв — {PRIZE_5}{GOLD_ICON}. Як тобі, еге ж?[if:convo_nonchalant]"/>
+    <string id="Ll90uaxu" text="Успішні облоги"/>
+    <string id="lNADu8JO" text="Ролі"/>
+    <string id="lnKAqDVM" text="Обороняти ключову позицію"/>
+    <string id="lowSupportDecision" text="Слабка підтримка"/>
+    <string id="LpAiJGeV" text="{HERO_NAME} не може виконати жодного з доступних замовлень."/>
+    <string id="lpbDPuuW" text="{?RULER.GENDER}Імператриця{?}Імператор{\?} {RULER.NAME}"/>
+    <string id="LpVaZbRS" text="Вже існує інше королівство з такою назвою."/>
+    <string id="lqm9PfF1" text="{?RULER.GENDER}Княгиня{?}Князь{\?} {RULER.NAME}"/>
+    <string id="lqMQ6GXj" text="Надлишок їжі"/>
+    <string id="lQQPKo02" text="Переміститися, щоб прикривати нас від ворогів, які обходять нас з тилу"/>
+    <string id="lRAaUTjs" text="Викинути"/>
+    <string id="lrAnY7Fb" text="Старі завдання"/>
+    <string id="LSsFOEQy" text="Менше ніж день"/>
+    <string id="lTTWrL1Q" text="Час виконання завдання минув: {QUEST_TITLE}"/>
+    <string id="lvc1Xgf8" text="Прислужниця таверни"/>
+    <string id="lxLTCX5j" text="Заняття:"/>
+    <string id="LymKjMLk" text="Ваші люди щойно приєдналися до вашого загону"/>
+    <string id="lZ1IDnpP" text="Віддати все"/>
+    <string id="LZhRP3PM" text="Чекати на інші облогові машини"/>
+    <string id="Lzmtqif5" text="Чисельність армії"/>
+    <string id="lznqF0oO" text="Розпуск"/>
+    <string id="M2b5mtAE" text="Напарник"/>
+    <string id="m2YKBbdI" text="Вітаю, маленька заблукала вівце. Ми — вовки гір, і нам потрібна хвилинка твого часу...[rf:convo_mocking_revenge]"/>
+    <string id="m6A7RLby" text="Хитрий"/>
+    <string id="M6cWtObI" text="Цю зброю можуть скувати такі герої:"/>
+    <string id="M6tfHhq7" text="Ви проголосували, і правитель визначив результат."/>
+    <string id="M9p0vPad" text="Я знаю твоє ім'я... {COMMENT_STRING_MAIN}"/>
+    <string id="m9vD3VlN" text="Цей загін НЕ збільшуватиметься і НЕ зменшуватиметься. Він намагатиметься зберігати поточну чисельність."/>
+    <string id="Ma0PyWAC" text="Грабунок, напади на загони та облоги мають більшу вагу в рішеннях. Загін переслідуватиме ворогів далі."/>
+    <string id="ma49Ya6b" text="тридцятий"/>
+    <string id="MacceKIX" text="{RELATION_TEXT} {BASE_HERO.NAME}"/>
+    <string id="mAEaO8jM" text="{PRISONER.NAME} звільнено."/>
+    <string id="MaExlLD7" text="Цю дію не дозволено під час плавання"/>
+    <string id="MaIgPHXK" text="{PRISONER_LORD.LINK} звільнено після бою."/>
+    <string id="MAkZQKp0" text="Бонус / штраф до вміння"/>
+    <string id="maptimeplay" text="Пуск"/>
+    <string id="mbS0DkUo" text="Грабувати"/>
+    <string id="Mc8ojOGn" text="Оселі"/>
+    <string id="MciIqod6" text="{.MI}Упорний{.aj} {.MI}спис{.nn}"/>
+    <string id="mDbaNQay" text="Виїжджай уперед і спробуй вразити суперника!"/>
+    <string id="mds0myr4" text="{HERO.NAME} {?HERO.GENDER}втратила{?}втратив{\?} рису {TRAIT_NAME}."/>
+    <string id="MeQmoYb4" text="У вас недостатньо добрі стосунки, щоб отримати цього воїна.{newline}У вас {REL1}. Потрібно {REL2}."/>
+    <string id="MFLAvq4Z" text="У цьому місці є розбійники. Хочете напасти на них?"/>
+    <string id="MfnYoLdc" text="Витрати"/>
+    <string id="mG4oq1vb" text="Бій у відкритому морі{newline}{newline}• Важкі кораблі отримують великий бонус.{newline}• Легкі кораблі зазнають великого штрафу.{newline}"/>
+    <string id="MGv4Uabd" text="Ви поставили {BET_AMOUNT} на себе, але зазнали поразки."/>
+    <string id="MgwKd3jd" text="Мито {A0}"/>
+    <string id="mGWrSJLE" text="Не можна розпустити армію під час події на мапі."/>
+    <string id="mhAr3dfG" text="Завдання активовано: {QUEST_TITLE}"/>
+    <string id="MHJCuM3N" text="Стій! Твої чужинські ноги на цій святій землі ображають наших предків. То що ми з цим робитимемо?[rf:convo_mocking_revenge]"/>
+    <string id="mieKgbp8" text="Пострілів на день"/>
+    <string id="minuteabbr" text="хв"/>
+    <string id="mJB7knQo" text="Відступити"/>
+    <string id="mJE0o9Zi" text="Гарнізони"/>
+    <string id="mJkJWccN" text="Якщо ви продовжите, то усунете {GOVERNOR.NAME} з посади намісника {SETTLEMENT_NAME}{.g}. Ви певні?"/>
+    <string id="Ml5PFDph" text="У {DAY_OF_YEAR} {YEAR} року {NAME} було страчено."/>
+    <string id="MLmHSSg0" text="Важка кіннота"/>
+    <string id="MmNF7sW7" text="Рухати пішаків можна лише захоплюючи пішаків суперника.{newline}Захоплення відбувається перестрибуванням по вертикалі або горизонталі через 1 чи більше ворожих пішаків."/>
+    <string id="Mms9bbhY" text="{DAY_NUM} {?DAY_NUM==1}день{?}дн.{\?}"/>
+    <string id="mNr84Xm1" text="Зараз неможливо відкрити вікно клану!"/>
+    <string id="mPaQzgS0" text="Радий бачити вас тут, {PLAYER.LINK}."/>
+    <string id="MpDMaBE9" text="Нас кинеш виклик? Ми питимемо з твого черепа!"/>
+    <string id="mPtUKcI3" text="Ворог організовується. Незабаром варто розглянути тактичний відступ."/>
+    <string id="MPZ40lEk" text="Назвати новонародженого"/>
+    <string id="MqsWixDp" text="Відступ!"/>
+    <string id="mSPDO0Fe" text="Ви в пастці ворогів. Ви не в стані битися. Ваш єдиний вихід — здатися."/>
+    <string id="MT4b8H9h" text="Невідомо"/>
+    <string id="MTtrk28a" text="Розглянути створення союзу (Підтримка: {SUPPORT}%)"/>
+    <string id="mTTWkewD" text="Дати"/>
+    <string id="MUCmJaXQ" text="Правитель {FACTION_INFORMAL_NAME}"/>
+    <string id="MUStU7ab" text="брат"/>
+    <string id="MW8rlyfL" text="Метальна"/>
+    <string id="MWatMKoP" text="У {DAY_OF_YEAR} {YEAR} року було викрито таємний пакт між імперськими фракціями: армії колишніх суперників виступили разом."/>
+    <string id="MWByKPst" text="Полководці"/>
+    <string id="mwegfVKr" text="Мислитель"/>
+    <string id="MWGATOoz" text="Турнір буде груповою сутичкою."/>
+    <string id="MwgcfGsr" text="Пішак, що потрапляє на клітинку, де вже стоїть ворожий пішак, захоплює його. Захоплений пішак стає стосом під пішаком, що вдерся.{newline}Стос пішаків також можна знову захопити, якщо верхній пішак належить супернику.{newline}Щойно пішак здійснить захоплення, наступного ходу він рушить назад до своєї домашньої клітинки."/>
+    <string id="MxG4217V" text="Селянин"/>
+    <string id="mxuirhkW" text="Ви знищили всі ворожі облогові машини! Час відступати до замку."/>
+    <string id="mXxVf2rb" text="Книга"/>
+    <string id="Myb3WrB9" text="Ролі й ефекти очільника загону"/>
+    <string id="Mz8nYf6M" text="Невідомо."/>
+    <string id="mZR7eYHa" text="Щит I"/>
+    <string id="MZxaIvnD" text="Утримуйте [{KEY_NAME}], щоб підвищити x5"/>
+    <string id="MzxFIyAQ" text="Показувати смуги порівняння королівств"/>
+    <string id="N0MCVBXb" text="Та ну"/>
+    <string id="n3e3g6Rq" text="Ставка"/>
+    <string id="N6O2GtTK" text="Очищення"/>
+    <string id="n6Q6vv5t" text="Ви пограбували {GOLD} золота."/>
+    <string id="N7w6zi0F" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}відступають{?}відступає{\?}."/>
+    <string id="N7yWipWU" text="Бій на річковій переправі{newline}{newline}• Піхота отримує невеликий бонус.{newline}• Кіннота зазнає середнього штрафу під час атаки.{newline}• Кінні лучники зазнають невеликого штрафу під час атаки."/>
+    <string id="N84HlDaV" text="{NUMBER_OF} {ITEM} ({AMOUNT}{GOLD_ICON})"/>
+    <string id="N89Qpc5N" text="Шкодить вашій славі"/>
+    <string id="n9qR84YI" text="{PRISONER.NAME} {?PRISONER.GENDER}втекла{?}втік{\?} з {SETTLEMENT}{.g}."/>
+    <string id="NaAA5kjG" text="Розглянути укладення миру, отримуючи {TRIBUTE_AMOUNT} данини щодня протягом {TRIBUTE_DURATION} днів. (Підтримка: {SUPPORT}%)"/>
+    <string id="nAaT19CC" text="{?RULER.GENDER}Архонтеса{?}Архонт{\?} {RULER.NAME}"/>
+    <string id="NaNMRPv4" text="Асераї"/>
+    <string id="NaorUInI" text="Недоукомплектовані загони"/>
+    <string id="NarcUcZA" text="Назва фракції містить недопустимі символи."/>
+    <string id="nbBgbwM2" text="У черзі: {NUMBER}"/>
+    <string id="NbgeKwVr" text="Майстерні"/>
+    <string id="NBv29XpJ" text="Не можна розпустити армію, перебуваючи в ній."/>
+    <string id="nbw71MCj" text="Будівництво {BUILDING_NAME} в {SETTLEMENT_NAME}{.l} завершено."/>
+    <string id="nCDhsh8s" text="Пропозиція союзу"/>
+    <string id="nDNOn5o2" text="Спорядження"/>
+    <string id="ndXuPWYV" text="{NUM1}x{NUM2}"/>
+    <string id="Nfm5lLWv" text="{CHILD.NAME} потребує вашої негайної уваги!"/>
+    <string id="nfQhamAF" text="Швидкість замаху:"/>
+    <string id="NgHSyQem" text="В армії"/>
+    <string id="nHGm1wYg" text="Бій завершено. Натисніть {leave_key}, щоб переглянути результати"/>
+    <string id="nHkQbLDc" text="Не можна використовувати з верховими тваринами"/>
+    <string id="nHSVy0ns" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}заходять{?}заходить{\?} у фланг {#IS_LEFT}{#}зліва{#}з кількох боків{\#}{?IS_MIDDLE} з центру{?}{\?}{?IS_RIGHT} справа{?}{\?}."/>
+    <string id="NiyNgXMe" text="Цей загін уже розпускається"/>
+    <string id="njnMk5P1" text="Відкликати політику"/>
+    <string id="nk0bADtq" text="Ви відхилили виклик на поєдинок. Ваша армія впала духом від цього прояву боягузтва. Ваш загін втрачає бойовий дух."/>
+    <string id="NkbszXv6" text="Поселення бунтує."/>
+    <string id="NKYem1X0" text="Цей загін у складі армії {ARMY_LEADER}{.g}."/>
+    <string id="nkzKgspT" text="Керувати гарнізоном"/>
+    <string id="NLmaID0O" text="{HERO.NAME} було страчено {KILLER.NAME}."/>
+    <string id="nMcvafHY" text="У дії"/>
+    <string id="nNDdo3I9" text="Одноручний меч"/>
+    <string id="nnr8sANN" text="{PARTY_LIST_TAG}({COUNT} + {WEAK_COUNT}w)"/>
+    <string id="NnZ5w9zm" text="{NUM1} ({NUM2})"/>
+    <string id="nojcK4ia" text="{?RULER.GENDER}Велика княгиня{?}Великий князь{\?} {RULER.NAME}"/>
+    <string id="nOn3szpl" text="Наберіть загалом {SKILL_LEVEL_FOR_LEVEL_UP} досвіду, щоб підвищити рівень цього персонажа."/>
+    <string id="NPJRmNAY" text="Не можна викувати."/>
+    <string id="NQbqtEqP" text="Вартість: {COUNT}"/>
+    <string id="NqSLYe6b" text="Слава:"/>
+    <string id="NqtTPVzn" text="Атрибути"/>
+    <string id="NqXwUNNQ" text="{?BONUS_AMOUNT == 1}Виробництво легких кораблів{?}{?BONUS_AMOUNT == 2}Виробництво середніх кораблів{?}Виробництво важких кораблів{\?}{\?} і поліпшення {BONUS_AMOUNT}-го рівня"/>
+    <string id="NRbNsJ9C" text="Це скасує ваші зміни! Ви певні?"/>
+    <string id="NRpwZGxI" text="Воїн"/>
+    <string id="NsuadmZX" text="Сільський бій на узбережжі{newline}{newline}• Кіннота й кінні лучники зазнають великого штрафу під час атаки."/>
+    <string id="NvJru5Tz" text="Лише для чоловіків"/>
+    <string id="nVKEUvaC" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}користуються{?}користується{\?} машикуляціями."/>
+    <string id="NvqbkaFD" text="Поки {PARTY} грабували {SETTLEMENT}, ви прийшли на допомогу селу. Ви вирішили..."/>
+    <string id="nvswKHTZ" text="Ви сплатили {GOLD_AMOUNT}{GOLD_ICON}."/>
+    <string id="nWbp3o3H" text="Весна"/>
+    <string id="nwqUFaU8" text="Зима"/>
+    <string id="nxQaab9d" text="{SHOPNAME} ({SHOPTYPE})"/>
+    <string id="ny32aoLJ" text="Кінське спорядження II"/>
+    <string id="nyGRpJT3" text="Черга"/>
+    <string id="NYHinaEh" text="Під час бою неможливо відкрити інвентар!"/>
+    <string id="NZUELfbp" text="Не можна керувати армією під час облоги"/>
+    <string id="o0OQ5omY" text="Наш план — залишатися в обороні."/>
+    <string id="O10KTShQ" text="Руків'я"/>
+    <string id="o1LEfpWD" text="Племінниця"/>
+    <string id="o1MtbgEi" text="Невирішене питання"/>
+    <string id="o2ce7bhY" text="Це мудре рішення."/>
+    <string id="O37b0e8r" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} звільнено через оголошення миру."/>
+    <string id="O69Vhqxk" text="То скільки ти нам даси?[rf:convo_angry]"/>
+    <string id="o7I8qayN" text="Ха! Немає нічого кращого за добрий стусан у живіт, щоб відчути, що ти живий, еге ж? Схоже, тобі вдалося повалити {OPPONENT_COUNT} суперників. Непогано. Але призових за це не буде. А тепер, будь я на твоєму місці, повернувся б туди й показав усім, на що здатний..."/>
+    <string id="O9xpd5bn" text="баронеса"/>
+    <string id="oAg4dtbB" text="двадцять п'ятий"/>
+    <string id="ObTSCxra" text="Васал"/>
+    <string id="OBXNbvkK" text="Коли ви намагаєтеся змусити селян віддати вам товари, частина мешканців збирається чинити вам опір. Бій із ними спричинить війну з {KINGDOM}{.i}."/>
+    <string id="Oc85b0Bx" text="Від достойників"/>
+    <string id="OCGaTxac" text="Приз турніру"/>
+    <string id="OdFPHvtE" text="Повстанці атакують це поселення. Хочете втрутитися?"/>
+    <string id="OEax2Y9c" text="Грабуйте каравани. Вербуйте й очолюйте розбійницькі загони. Проникайте у ворожі міста. Давайте хабарі. Тікайте з полону. Грабуйте села. Оббирайте загони селян. Досліджуйте місця битв."/>
+    <string id="oGflu1jV" text="Скористатися машикуляцією"/>
+    <string id="OGjq7rpg" text="Ми веземо наші товари на ринок у {TOWN}{.l}."/>
+    <string id="OgRtdJhu" text="Сільський бій{newline}{newline}• Піхота отримує невеликий бонус.{newline}• Лучники зазнають середнього штрафу під час атаки.{newline}• Кінні лучники зазнають середнього штрафу під час атаки."/>
+    <string id="ogtgc69b" text="Вам даровано право носити прапор. Ваш прапор означатиме ваш статус і принесе вам честь. Який прапор ви хочете обрати?"/>
+    <string id="OGxk0EXC" text="Турнір завершено. {TOURNAMENT_FINAL_PARTICIPANT_A} перемагає, здолавши {TOURNAMENT_FINAL_PARTICIPANT_B} у фінальному раунді."/>
+    <string id="Ohdrbpiw" text="Вландієць"/>
+    <string id="OhLXo0gb" text="Злочинний намісник"/>
+    <string id="OIBpCGYv" text="Цей загін зменшуватиметься. Його поточна цільова чисельність — {TARGET_SIZE}"/>
+    <string id="OiCCv0EL" text="Село переживає тяжкі часи. Сільськогосподарські знаряддя іржаві й поламані. Чагарники та бур'яни відвойовують найдальші поля."/>
+    <string id="oiFt5bEV" text="Бонус будівлі"/>
+    <string id="oiSW6MyB" text="Нагрудний обладунок"/>
+    <string id="OJmC1Ckc" text="Залишилося суперників: {REMAINING_OPPONENT_COUNT}"/>
+    <string id="oKct1ecg" text="Донька"/>
+    <string id="OLKGQGHU" text="Я — володар {TOWNS}."/>
+    <string id="OLyjbawD" text="[Більше]"/>
+    <string id="OLZqZZF3" text="Якщо ви продовжите, {GOVERNOR.NAME} вирушить на {TRAVEL_DURATION}, щоб стати новим намісником {SETTLEMENT_NAME}{.g}. Під час подорожі {GOVERNOR.NAME} буде недоступний, і ви не зможете змінити намісника {SETTLEMENT_NAME}{.g}, доки {GOVERNOR.NAME} не прибуде. Ви певні?"/>
+    <string id="ONGv27TH" text="А тепер геть з очей, ти облізлий плазуючий псе!"/>
+    <string id="OnttNMRn" text="Щит IV"/>
+    <string id="Ooqyo9RB" text="Пропустити раунд"/>
+    <string id="OPhlqUVl" text="Говорити"/>
+    <string id="OpSGWdrk" text="Гангстер"/>
+    <string id="OqCodBZJ" text="Стій, псе! Показуй, що в тебе є!"/>
+    <string id="Or9YduTA" text="сестра"/>
+    <string id="oRaa1yls" text="Витратне"/>
+    <string id="OSZUvWbG" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}готові{?}готовий{\?}."/>
+    <string id="oTGDxKW7" text="Оголосити війну проти {FACTION}{.g}"/>
+    <string id="OtP3heba" text="Ви перемогли суперника й виграли гру!"/>
+    <string id="ou9asw1a" text="Шкода замахом ({SWING_DAMAGE_TYPE}):"/>
+    <string id="OviaJ1tA" text="Інше"/>
+    <string id="oVSS2Lp5" text="Кінське спорядження III"/>
+    <string id="OWCoBElc" text="Вас узято в полон загоном {PARTY_NAME}."/>
+    <string id="owg6SqHF" text="емір"/>
+    <string id="owTlJjJc" text="Шваґро"/>
+    <string id="OxiaKT0G" text="Стургієць"/>
+    <string id="oYUAuLO7" text="Ви присягнулися не нападати."/>
+    <string id="OzazmGBi" text="хузаїти"/>
+    <string id="ozYRUrum" text="Допомагайте пораненим воїнам одужувати в поселеннях. Відновлюйте воїнів із місць битв."/>
+    <string id="P1VmnfsB" text="Будівля {BUILDING_NAME} в {SETTLEMENT_NAME}{.l} підвищила рівень."/>
+    <string id="P2CRzfV7" text="Крамниці в поселенні"/>
+    <string id="p2WBSIa7" text="Згуртованість:"/>
+    <string id="P3SJla9F" text="Пограбовані села"/>
+    <string id="p4PIzGTP" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}утримують{?}утримує{\?} висоту."/>
+    <string id="p5Rad7i2" text="Військовий загін"/>
+    <string id="p8amfQyz" text="Найманці не можуть виганяти клани."/>
+    <string id="P8BxiiKd" text="Попри злидні, ви чуєте мало нарікань, наче люди надто пригнічені, щоб чекати якихось змін."/>
+    <string id="P8Z3zQyy" text="Безпечно"/>
+    <string id="p9vAIDL1" text="Підступний удар"/>
+    <string id="PAa618xe" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}виходять{?}виходить{\?} у вилазку."/>
+    <string id="pAOtyE9u" text="Бій на дюнах{newline}{newline}• Кіннота отримує великий бонус.{newline}• Кінні лучники отримують великий бонус."/>
+    <string id="patrolPartyName" text="{SETTLEMENT} Патруль"/>
+    <string id="pb4KfhxC" text="Ваші капітани наказують тактично відступати!"/>
+    <string id="pB5anEQq" text="Перейти на стартову позицію"/>
+    <string id="pbdrFqb3" text="Примусово розпустити цю армію"/>
+    <string id="Pc0zpaGa" text="Еге, а що це в нас тут? У цих краях за прохід стягують мито, мандрівнику — монетою або кров'ю.[if:convo_bared_teeth]"/>
+    <string id="PdXqoa2W" text="Подорож до {SETTLEMENT_NAME}{.g}."/>
+    <string id="PE4nuMc7" text="Ця сторінка пояснює ігрові поняття в Bannerlord"/>
+    <string id="pebUiIkT" text="Вбрання для скритності"/>
+    <string id="PEKxMxal" text="Тепер ви можете втекти."/>
+    <string id="pEm60xEX" text="Ваш суперник захоплює пішака."/>
+    <string id="PFbLgd1I" text="Здатися"/>
+    <string id="pgd7Dp78" text="Житла"/>
+    <string id="pGEIBlLR" text="Запровадити"/>
+    <string id="PGl6fYqY" text="Обрати кінних лучників"/>
+    <string id="PGXitpMN" text="{SETTLEMENT_NAME} - ({COMMON_AREA_NAME})"/>
+    <string id="PH7pkve4" text="{ISSUE_NAME}: Ваші воїни розв’язують цю проблему."/>
+    <string id="PhF8wNaG" text="Не можна використовувати верхи"/>
+    <string id="PhoKHbhd" text="Бій виграно. Натисніть {leave_key}, щоб переглянути результати"/>
+    <string id="Pia30xtc" text="{?ASKED_LORD.GENDER}Вона{?}Він{\?} зараз у {TOWN_NAME}{.l}."/>
+    <string id="pin2L6tH" text="Перевищено ліміт платні"/>
+    <string id="PitdvCJI" text="Змінити намісника"/>
+    <string id="pJBz7hhl" text="Збирайте людей — маємо ще одну справу!"/>
+    <string id="PJEuE208" text="Ополчення:"/>
+    <string id="pLZeP6L6" text="Штурмувати мури{?IS_GENERAL_SIDE}{?} з {SIDE_STRING} боку{\?}"/>
+    <string id="pm0yiOmv" text="Зароблено: {DENAR_AMOUNT}{GOLD_ICON}"/>
+    <string id="pMb8Pe12" text="Невістка"/>
+    <string id="PMnSk81U" text="То ти, маленька вівце, вирішила битися? Ну що ж, покажи роги."/>
+    <string id="PN4Edq9W" text="Зброя ближнього бою III"/>
+    <string id="pn9KNMxb" text="Ви в пастці ворогів, але ваші люди не в стані битися. Ваш єдиний вихід — здатися."/>
+    <string id="policypropose" text="Запропонувати"/>
+    <string id="PpPbWYPB" text="Може стати найманцем"/>
+    <string id="pPRYdrk7" text="Керування армією"/>
+    <string id="PpwmZ4ZN" text="Сторона захисників"/>
+    <string id="pq48aN8d" text="Бойовий дух: {reg1}"/>
+    <string id="pQ9Sxily" text="Вітаю, чемпіоне! Твій бій запам'ятається надовго! Як останній, хто лишився на ногах, ти, звісно ж, здобуваєш головний приз: {PRIZE}{GOLD_ICON}."/>
+    <string id="PqfS5lgq" text="Броня ({ARMOR_AMOUNT}) поглинула {ABSORBED_AMOUNT} шкоди."/>
+    <string id="PqOXjfef" text="{PRISONER_LORD.LINK} звільнено через оголошення миру."/>
+    <string id="prs0jRAy" text="усього"/>
+    <string id="psjAVdkH" text="Скинути піктограму"/>
+    <string id="pSjnd6PX" text="Ви програли поєдинок. Ваша армія впала духом через вашу поразку. Ваш загін втрачає бойовий дух."/>
+    <string id="pSWt8NXH" text="Пограбування {SETTLEMENT_NAME} ({RAIDING_PROCESS}%)"/>
+    <string id="pSz4xSqO" text="Рівень уміння {SKILL_NAME} героя має бути {MIN_SKILL_AMOUNT} або вище."/>
+    <string id="pT9TZehy" text="Табір"/>
+    <string id="puwXJDa9" text="Процвітання:"/>
+    <string id="pvdKMIL7" text="Перетягнути"/>
+    <string id="PVidxUQ8" text="Запаси їжі"/>
+    <string id="PvrRFwHM" text="Ви {?PAY_OR_GET}здобудете{?}втратите{\?} {TRADE_AMOUNT}{MORALE_ICON}"/>
+    <string id="PVUeymMR" text="Триває"/>
+    <string id="pwFp1A5W" text="Садистський"/>
+    <string id="PxUrlIvL" text="Відповісти на заклик {CALLING_KINGDOM}{.g} оголосити війну проти {KINGDOM_TO_CALL_TO_WAR_AGAINST}{.g}"/>
+    <string id="PYaUEZzn" text="Розглянути оголошення війни (Підтримка: {SUPPORT}%)"/>
+    <string id="PylbJEe5" text="Воїни №"/>
+    <string id="Q0qrw7F5" text="Додати фокус"/>
+    <string id="Q2alNolf" text="моя родичка {REFERING_HERO.LINK}"/>
+    <string id="Q2JYjFQl" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} {?IS_PLURAL}відступають{?}відступає{\?}."/>
+    <string id="Q3hlcBa4" text="Частина"/>
+    <string id="Q3KrMlLd" text="В АТАКУ!"/>
+    <string id="Q4CaZ0nb" text="Востаннє бачили як бранця у {SETTLEMENT}{.l}."/>
+    <string id="Q67Wys0i" text="Патрулювання поблизу {SETTLEMENT_NAME}{.g}."/>
+    <string id="Q7ONA10T" text="&lt;b&gt;Требушет&lt;/b&gt;{NEWLINE}Дещо неточний, зате нищівний проти мурів."/>
+    <string id="q7xpz1xb" text="Торговельно прив’язане село(а)"/>
+    <string id="Q8mI3b4K" text="Політику не обрано"/>
+    <string id="Q9h3y2oO" text="восьмий"/>
+    <string id="QA8Gm9PY" text="Спекотний день, чи не так? Не зморюйся в бою. Дай нам, чого ми хочемо, і ми підемо.[rf:convo_mocking_revenge]"/>
+    <string id="qaueUlAp" text="Добре. А тепер будь обережний там. Світ повен злодіїв — і не всі з них такі ласкаві, як ми.[ib:closed][rf:convo_bemused]"/>
+    <string id="QAv3upYr" text="Плащ"/>
+    <string id="qb31gnpr" text="Бонус очільника клану"/>
+    <string id="QBbBahLv" text="Маєте наш дозвіл продовжити подорож."/>
+    <string id="qC4OsBt1" text="Села (в облозі)"/>
+    <string id="qDSda1OI" text="{DAY} {?DAY_IS_PLURAL}днів{?}день{\?}"/>
+    <string id="QE1XRyUP" text="+{BONUS_AMOUNT_PERCENT}% бонус до швидкості виготовлення облогових машин"/>
+    <string id="qe686AAn" text="Ви правитель. Ваше рішення буде остаточним і переважить будь-що."/>
+    <string id="QeeK2rge" text="ви"/>
+    <string id="QFMshJaj" text="Збираємося біля {SETTLEMENT_NAME}{.g}."/>
+    <string id="qg0WttZb" text="Вам потрібно належати до королівства"/>
+    <string id="Qg5suamT" text="{?FIGHTER_GENDER}Ви поставили {BET_AMOUNT} на {FIGHTER_NAME}{.a}, але вона програла.{?}Ви поставили {BET_AMOUNT} на {FIGHTER_NAME}{.a}, але він програв.{\?}"/>
+    <string id="qgHblOq4" text="Ви помітили засідку."/>
+    <string id="qgL4P2vO" text="Місто процвітає. Люди виглядають ситими й відносно заможними."/>
+    <string id="QgUej8DP" text="Немає активних завдань"/>
+    <string id="qhhLVJAC" text="&lt;b&gt;Підготовка&lt;/b&gt;"/>
+    <string id="qHkTYCy0" text="Ваші воїни отримають {XP_AMOUNT} досвіду."/>
+    <string id="qKg44yWp" text="Пріоритет"/>
+    <string id="QKGVAVcc" text="Переваги намісника"/>
+    <string id="QL2t7D44" text="Додатковий ліміт майстерень"/>
+    <string id="ql8Xr5ap" text="Облоговий бій{newline}{newline}• Лучники зазнають значного штрафу під час атаки.{newline}• Кіннота зазнає середнього штрафу під час атаки.{newline}• Кінні лучники зазнають суворого штрафу під час атаки."/>
+    <string id="QlaGZAHq" text="Прибули нові підкріплення!"/>
+    <string id="QLM6DWHB" text="Активні завдання"/>
+    <string id="qlnXblKO" text="{ISSUE_NAME}: Ваші воїни розв’язали проблему й повернулися зі своєї місії."/>
+    <string id="QLRbhRKL" text="Проблема"/>
+    <string id="qlw2LWgu" text="Підійти на відстань"/>
+    <string id="QmaVRAkx" text="Ви не змогли виплатити всю платню, ваш загін втрачає {reg1} бойового духу."/>
+    <string id="qMhCpq9k" text="Перевищено ліміт чисельності загону"/>
+    <string id="Qn3DCH3d" text="Землевласник"/>
+    <string id="qNgjr719" text="Військо, що облягає {SETTLEMENT}, почало штурм!"/>
+    <string id="qpmpTdla" text="Впливова особа"/>
+    <string id="qR0s1VvE" text="Ви чуєте деякі нарікання на ціни, нестачі та жадібних торговців, але не більше, ніж зазвичай."/>
+    <string id="qSC0t1lY" text="{DAY_OF_YEAR}, {YEAR}: {FIRST_HERO} та {SECOND_HERO} одружилися."/>
+    <string id="qsh0I4Rm" text="Ваш суперник викидає {DICE_ROLL}."/>
+    <string id="qt7WSK15" text="{SETTLEMENT_NAME} (Пограбовано)"/>
+    <string id="QTbZPyha" text="Супровід"/>
+    <string id="qtHAlJEk" text="Якщо ви поставите 100{GOLD_ICON} і виграєте, то отримаєте {NORMALIZED_EXPECTED_GOLD}{GOLD_ICON}"/>
+    <string id="qtmj7h2r" text="  0"/>
+    <string id="QtXf82OD" text="Зброя має мати шкоду колючим ударом ({THRUST_DAMAGE_TYPE})"/>
+    <string id="quantitysign" text="#"/>
+    <string id="qUtYks66" text="Армія {ARMY_LEADER.LINK} збирається біля {SETTLEMENT_NAME}{.g}."/>
+    <string id="QxdINoOA" text="родичка"/>
+    <string id="QxlDIo3q" text="п'ятий"/>
+    <string id="QY2nuTFB" text="Відступаймо!"/>
+    <string id="qyahMgD3" text="Караван ({A0})"/>
+    <string id="qzRbMK8G" text="Ваші васали охочіше вдаватимуться до оборонних дій проти цього ворога, зокрема відповідатимуть на ворожі набіги та облоги."/>
+    <string id="r312jCKr" text="Запропонувати мир"/>
+    <string id="R4eS65oX" text="Дехто з розлючених селян хапається за знаряддя й готується чинити опір. Схоже, якщо ви продовжите, вам доведеться битися."/>
+    <string id="R5IOmwN1" text="Будівництво облогового табору"/>
+    <string id="R6oKMaZ5" text="{MARRIED_HERO.LINK} та {MARRIED_TO.LINK} одружилися."/>
+    <string id="R7v2UD8b" text="Ви пересуваєте пішака."/>
+    <string id="r7ZX7QAq" text="Сторона нападників"/>
+    <string id="r9Wtbayx" text="Камінь для пращі"/>
+    <string id="RaAnj4On" text="Захисники"/>
+    <string id="rangedtroop" text="Далекобійні"/>
+    <string id="ranksign" text="#"/>
+    <string id="rBieLPA7" text="Ви перевищили ліміт воїнів.{newline}Тимчасово ви збережете їх, але згодом вони швидко покинуть ваш загін. Ви також рухатиметеся повільніше.{newline}Ви певні?"/>
+    <string id="Rbn9l507" text="Бонус поселення повстанців"/>
+    <string id="rdbw9TVm" text="Щит II"/>
+    <string id="rDnWQL87" text="Показати/сховати піхви"/>
+    <string id="RdsbyNE2" text="Розглянути укладення миру, сплачуючи {TRIBUTE_AMOUNT} данини/день протягом {TRIBUTE_DURATION} днів. (Підтримка: {SUPPORT}%)"/>
+    <string id="REdb7vbQ" text="{?RULER.GENDER}Султана{?}Султан{\?} {RULER.NAME}"/>
+    <string id="redwEIlW" text="Квартирмейстер"/>
+    <string id="rFvEZJu7" text="{ITEM_NAME} додано до інвентаря {PLAYER.LINK}."/>
+    <string id="rgmnL6sF" text="Пустельний бій{newline}{newline}• Кіннота отримує великий бонус.{newline}• Кінні лучники отримують великий бонус."/>
+    <string id="rGNrtXSx" text="Ви прибули до {SETTLEMENT}{.g}, щоб допомогти захистити поселення від нападників."/>
+    <string id="RGqPxabq" text="Сила"/>
+    <string id="rhfgzKtA" text="Данина від {A0}{.g}"/>
+    <string id="rHSjMjWX" text="Ухвалити рішення"/>
+    <string id="RiZ9lNAe" text="Рівень мурів"/>
+    <string id="RjgBIYvH" text="&lt;b&gt;Поліпшений таран&lt;/b&gt;{NEWLINE}Використовується для вибивання брам. Кращий за звичайний."/>
+    <string id="RJJ1Pbjk" text="Найманець, що воює за {FACTION_INFORMAL_NAME}{.a}"/>
+    <string id="RJKLJDdf" text="+{BONUS_AMOUNT} збільшення місткості в'язниці"/>
+    <string id="RKyiu5MH" text="Може, ми з вами укладемо угоду."/>
+    <string id="rmSkXZlp" text="Турнір завершено. {TOURNAMENT_FINAL_OPPONENT} перемагає, здолавши вас у фінальному раунді."/>
+    <string id="RNQIG1DS" text="Чуєш те свистіння й виття? То не вітер — то примари тих, хто кинув нам виклик. Готуйся приєднатися до них."/>
+    <string id="RO0a71EP" text="Ваш суперник збудував проти вас загорожу, але у вас лишилася однакова кількість пішаків. Гра завершилася нічиєю!"/>
+    <string id="ROB0VcsI" text="Ваш чемпіон виграв поєдинок. Ваша армія підбадьорена цією перемогою. Ваш загін отримує бойовий дух."/>
+    <string id="RpfgdR45" text="мій пане"/>
+    <string id="rPvzZKFk" text="Недостатній гарнізон"/>
+    <string id="rQ5On2GL" text="Додатковий ліміт загону для кожного загону в клані"/>
+    <string id="RqnEjYVe" text="+{RECRUIT_AMOUNT} {?ISPLURAL}новобранці{?}новобранець{\?}"/>
+    <string id="rqWJL27J" text="Усього золота"/>
+    <string id="RsBO5aOq" text="Зброя має мати шкоду замахом ({SWING_DAMAGE_TYPE})"/>
+    <string id="RTmDiT0l" text="Поточний бонус до розміру загону"/>
+    <string id="rTuptXLg" text="Прапор нападників"/>
+    <string id="RU6D7hSR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} та {?}{\?}{TROOP_NAMES_END} просува{?IS_PLURAL}ються{?}ється{\?}."/>
+    <string id="RUcYGbUH" text="У вас недостатньо очок"/>
+    <string id="RuHaC2Ck" text="Податок скутеджу"/>
+    <string id="RvDxHQ73" text="Ціна:"/>
+    <string id="RVfkxgMm" text="{?IS_PRISONER_FOLLOWING}Залишитися{?}Слідувати{\?}"/>
+    <string id="rxOK6dn1" text="Може стати васалом"/>
+    <string id="rxxZFVOa" text="{HERO_NAME} може виконати {NUMBER} {?NUMBER == 1}наказ{?}наказів{\?}."/>
+    <string id="rY23b263" text="Ваш суперник пересуває пішака."/>
+    <string id="rZ9aqmaq" text="Є краща ціль. Нам треба йти туди."/>
+    <string id="RzjMX0Og" text="Добре. Тепер рушай. І не забудь пити багато води!"/>
+    <string id="rzsRQkXw" text="{CHAR_NAME} уже має перевагу {PERK_NAME}."/>
+    <string id="s1NEbhFL" text="У черзі"/>
+    <string id="s2vaPUdG" text="Упор списа"/>
+    <string id="S3ymfdwB" text="Ви внесли зміни. Бажаєте застосувати їх?"/>
+    <string id="s5h0Yarn" text="Керувати армією"/>
+    <string id="s6ofDDii" text="Барикада"/>
+    <string id="S9tmCkHz" text="Цей герой розчищає спільну територію."/>
+    <string id="sa2TQu1G" text="Цей герой зайнятий проблемою або завданням."/>
+    <string id="SBp4Ja1u" text="Ви можете використати вільні очки фокуса, щоб підвищити ліміт навчання для окремих умінь. Персонажі отримують {FOCUS_PER_LEVEL} {?FOCUS_PER_LEVEL == 1}очко{?}очок{\?} фокуса щоразу, коли підвищують рівень."/>
+    <string id="sbtJb2tL" text="Ви можете поставити золото, щоб збільшити приз. Щораунду коефіцієнти будуть іншими, і щоразу ви можете поставити до {MAX_AMOUNT}{GOLD_ICON}."/>
+    <string id="SCAehHN6" text="син"/>
+    <string id="sceneExit" text="Вийти"/>
+    <string id="SdcpdfaV" text="Гей, ти. Що в тебе в мішках? Що несеш?[if:convo_bared_teeth]"/>
+    <string id="SdXS4lxN" text="Бонус очільника фракції"/>
+    <string id="SEBZa2Lh" text="Підвищити згуртованість"/>
+    <string id="secondabbr" text="с"/>
+    <string id="SeQ0Q7r6" text="Поточна проблема"/>
+    <string id="settlementtrack" text="Відстежувати"/>
+    <string id="sfcbd6QS" text="Ви набрали {CURRENT_PROGRESS} очок із {TARGET_PROGRESS}, потрібних для успіху в цій спробі переконання."/>
+    <string id="SFddKpPz" text="Скупий"/>
+    <string id="SFg3xgCM" text="Поблизу"/>
+    <string id="sFpNAqHs" text="Співчутливий"/>
+    <string id="Sir4XaIL" text="Призначити членів клану до {SETTLEMENT_NAME}{.g}"/>
+    <string id="Sj9Ux8jS" text="Розсіяно"/>
+    <string id="sJLUbnLl" text="Загальна сила"/>
+    <string id="slightSupportDecision" text="Незначна підтримка"/>
+    <string id="slKe6Gyc" text="Усього їжі в армії"/>
+    <string id="SLNKWIj5" text="Риса {TRAIT_NAME} героя має бути {MAX_TRAIT_AMOUNT} або менше."/>
+    <string id="smeltverb" text="Переплавити"/>
+    <string id="smithingverb" text="Ковальство"/>
+    <string id="SMws1ws6" text="Великий щит"/>
+    <string id="SNfvAnuV" text="+{BONUS_AMOUNT_PERCENT}% бонус до швидкості ремонту мурів"/>
+    <string id="SNVrnzES" text="Не можна зібрати армію під час зустрічі"/>
+    <string id="snxLc1Wq" text="По два пішаки кожного гравця починають на дошці, як показано. Гравці по черзі розставляють решту на будь-яку доступну клітинку, окрім центральної."/>
+    <string id="snyxby5L" text="Назад на головну"/>
+    <string id="So5yubRS" text="Не можна використовувати однією рукою"/>
+    <string id="SojzHoCa" text="Лише для жінок"/>
+    <string id="spIe8wd8" text="Одноручна держакова зброя"/>
+    <string id="spkv1rOW" text="Зміна ватажка загону"/>
+    <string id="SqUphVOm" text="Загонів ({CURRENT} / {LIMIT})"/>
+    <string id="SrfYbg3x" text="Очільник"/>
+    <string id="SRxvvau6" text="Востаннє бачили в морі в армії {ARMY_LEADER}{.g} поблизу {SETTLEMENT}{.g}."/>
+    <string id="SRYuaoh1" text="Цей край охоплений громадянськими заворушеннями, та людям усе одно треба поратися щодня. Здебільшого вони не затримуються на ринках і не дивляться в очі. Але ви підслуховуєте приглушені розмови про повстанців у сільській місцевості. Одні, здається, бояться повстанців, інші потай тішаться, що столи перевернулися — хай навіть ненадовго — для багатих і впливових."/>
+    <string id="Ssbr2dYx" text="Оголосити заклик до війни"/>
+    <string id="Sta6PbVU" text="Ви не можете виконати цю дію, поки перебуваєте на поромі."/>
+    <string id="strcharactertypelady" text="Пані"/>
+    <string id="strongSupportDecision" text="Сильна підтримка"/>
+    <string id="stS5PBIr" text="Проповідник"/>
+    <string id="Sv4tD65i" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} було викуплено у {CAPTURER_FACTION}{.g}."/>
+    <string id="svArZT0G" text="Деталі"/>
+    <string id="Svem1NiV" text="Ваш супротивник знепритомнів, і ви перемогли!"/>
+    <string id="svnxJA0L" text="У {HERO}{.g} недостатньо уміння {SKILL}, щоб викувати цю зброю."/>
+    <string id="switchToNextElement" text="Перемкнути"/>
+    <string id="SwY4YLMY" text="Драконячий прапор знову височіє."/>
+    <string id="SydDh9jf" text="Ви отримали {COUNT} {ITEM} від {HERO.NAME}{.g}."/>
+    <string id="SYm7rgCX" text="{COMPANION.LINK} покидає ваш загін."/>
+    <string id="szSjkkyl" text="Слід вибрати наступний об’єкт."/>
+    <string id="T0aULilA" text="&lt;b&gt;Таран&lt;/b&gt;{NEWLINE}Використовується для пробивання воріт. Краще, ніж просто драбини"/>
+    <string id="t1hYTrMR" text="У {DAY_OF_YEAR}, {YEAR} року впала держава. {FORMAL_NAME} більше не існує."/>
+    <string id="T3JJ7aIV" text="Рухайтеся мапою з максимально можливою швидкістю. Бийтеся верхи, отримуючи бонус до швидкості."/>
+    <string id="T592iYI4" text="Ви викинули {DICE_ROLL}."/>
+    <string id="T5VsEnNE" text="Кількість людей"/>
+    <string id="t5X1TNBq" text="Використовувати облогові машини{?IS_GENERAL_SIDE}{?} на {SIDE_STRING} боці{\?}"/>
+    <string id="t6DiaDQ3" text="беґум"/>
+    <string id="t6NXmyoF" text="{.a} {STR}"/>
+    <string id="t6sgwieR" text="Вартість виробу"/>
+    <string id="t6xdCj43" text="О, звісно можемо, звісно можемо. За умови, що у вас тугий гаманець і ви готові його полегшити, звісно.[ib:hip][rf:convo_bemused]"/>
+    <string id="T8w5VRAy" text="Ворожі воїни відступають до замку."/>
+    <string id="taaNCsVZ" text="Ви виграєте турнір, здолавши {TOURNAMENT_FINAL_OPPONENT} у фінальному раунді."/>
+    <string id="tAMBVG9B" text="третій"/>
+    <string id="tb6e1wjQ" text="Ворог знищив усі наші облогові машини!"/>
+    <string id="TBfUP7n3" text="Лігво"/>
+    <string id="TcLnmzr3" text="Після розпуску загону його ватажок стає втікачем, а решта членів намагається дістатися найближчого союзного поселення, щоб приєднатися до його оборони, або розсіюється по диких землях.{?DOES_DISBANDING_PARTY_HAVE_SHIP}Його кораблі буде розподілено між членами вашого клану.{?}{\?}{newline}{newline}Ви не зможете скасувати цю дію.{newline}{newline}Ви впевнені?"/>
+    <string id="tDA5dhn3" text="імператриця"/>
+    <string id="TDQId8c9" text="Ви спорудили загорожу проти супротивника і маєте більше пішаків. Ви виграли гру!"/>
+    <string id="tDy1TfDq" text="Повернутися до героя"/>
+    <string id="tdYB3Tzc" text="Повторити"/>
+    <string id="TeWnL9bh" text="мій чоловік {REFERING_HERO.LINK}"/>
+    <string id="TgtdcMGS" text="Мушка, що трохи смикається й пручається, — нам не проблема.."/>
+    <string id="thIebQAR" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} їдуть в авангарді."/>
+    <string id="ThZdJyVW" text="Зняти намісника"/>
+    <string id="Ti2GeG0U" text="Після вибору цей варіант заблокує один випадковий варіант."/>
+    <string id="ti5FwD4t" text="Невідомий загін"/>
+    <string id="TLuaPAIO" text="{A0} Податки"/>
+    <string id="TlvM7kuQ" text="вісімнадцятий"/>
+    <string id="tMg5AF19" text="Зараз немає доступу до завдань!"/>
+    <string id="TmKbTxQy" text="хатун"/>
+    <string id="TNLRC4Gf" text="Бийтеся одноручною короткою зброєю."/>
+    <string id="tnZ7BfO9" text="Пропозиція миру"/>
+    <string id="toK51MD4" text="Відвідати"/>
+    <string id="tpjGRDHP" text="Двобій завершено. Утримуйте {leave_key}, щоб вийти."/>
+    <string id="Tqa0r78j" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} завдають ударів і відступають."/>
+    <string id="tQDbRfMs" text="Нас розділили в запалі бою"/>
+    <string id="tqSODeKW" text="Ви вбили себе!"/>
+    <string id="tributeIncome" text="Дохід від данини"/>
+    <string id="troopclassname" text="{FORMATION_CLASS}"/>
+    <string id="trRLa9pi" text="Ви зустріли {PARTY}{.a}. Бій із ними спричинить війну з {KINGDOM}{.i}."/>
+    <string id="Tsn6bCft" text="Щедрість"/>
+    <string id="TSw4tD02" text="Справді? Тоді, схоже, сьогодні мені доведеться забруднити руки.[ib:aggressive][if:convo_bared_teeth]"/>
+    <string id="TSWen983" text="Активне завдання"/>
+    <string id="Tu46dFyH" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} використовують облогові знаряддя."/>
+    <string id="TVcqGJ1r" text="Головного героя взято в полон!"/>
+    <string id="TvmDFK6o" text="{REWARD}"/>
+    <string id="twinfemale" text="{.FA}Близнючка{.n}"/>
+    <string id="twinmale" text="{.MA}Близнюк{.n}"/>
+    <string id="txa5GFWE" text="Цей загін зараз у бою"/>
+    <string id="Txbga7js" text="Ви натрапляєте на бій між {ATTACKER}{.i} та {DEFENDER}{.i}"/>
+    <string id="TxeKpK3Y" text="Ваші стосунки з {HERO.NAME}{.i} зростають на {MAGNITUDE} — до {VALUE}."/>
+    <string id="txgWn2RJ" text="Місцеві ріллі"/>
+    <string id="tXl9REtA" text="Ополчення {SETTLEMENT_NAME}"/>
+    <string id="Tyc4aAdz" text="Вступити в бій без командування воїнами."/>
+    <string id="u3c9M8vx" text="{.FA}архонтеса{.n}"/>
+    <string id="U3LdMEXb" text="Борги"/>
+    <string id="U7etPQA2" text="{FIRSTNAME} {JOB_NAME}"/>
+    <string id="U7Z7f7ZT" text="Подружжя"/>
+    <string id="U8TPlwW9" text="Радий зустрічі, {PLAYER.LINK}. Я в боргу перед вами за те, що ви щойно зробили. Сподіваюся, колись знайду спосіб віддячити."/>
+    <string id="U8VHRdwF" text="Броня ніг:"/>
+    <string id="ua15BlYh" text="Скинути все"/>
+    <string id="uAL3bCfN" text="Обтяження{newline}Загальна вага вдягненої броні та зброї.{newline}Високе обтяження уповільнює швидкість пересування пішки."/>
+    <string id="UaV0JT87" text="Цей герой не може виготовити цей предмет."/>
+    <string id="Uaw5VF3D" text="Ваш суперник хоче здатися. Ви приймаєте перемогу? Якщо ні, ви продовжите грати."/>
+    <string id="uawXA7zW" text="У {DAY_OF_YEAR} {YEAR} року {NAME} було вбито."/>
+    <string id="UaYsPbER" text="Невиплачена платня"/>
+    <string id="uB245vWg" text="Їжа:"/>
+    <string id="uBxHeyxy" text="Відвага:"/>
+    <string id="ucHWLtIt" text="+{BONUS_AMOUNT} до кількості дворів підлеглих сіл за день"/>
+    <string id="uCikaIoq" text="Чудово. Бачиш, ми з хлопцями не жорстокі люди. Трохи жадібні, цього не заперечиш, тож будь щедрим.[ib:hip][rf:convo_bemused]"/>
+    <string id="UckVajhO" text="Здобуто слави: + {RENOWN}"/>
+    <string id="UCo8oT1Q" text="Стратегія війни"/>
+    <string id="uEiFfbOq" text="{SEASON} {DAY}, {YEAR}"/>
+    <string id="uFDiRV1Z" text="({PRIMARY_ROLE})"/>
+    <string id="uFuDwaYp" text="{HOUR} {?PLURAL_HOURS}год.{?}год.{\?}"/>
+    <string id="ug4LiPbb" text="Дальнобійна зброя IV"/>
+    <string id="uGahvbVP" text="Обороняйте облогові знаряддя{?IS_GENERAL_SIDE}{?} на боці {SIDE_STRING}{\?}"/>
+    <string id="UgMbCUMO" text="{.MA}мій батько {REFERING_HERO.LINK}{.n}"/>
+    <string id="ugX2RRDY" text="Мене схопили й тримали за викуп"/>
+    <string id="uhcIXeba" text="Ви викидаєте предмети. Ви певні?"/>
+    <string id="uinDitbl" text="Ми маємо проломити мури."/>
+    <string id="UIqPXN62" text="Вражайте ворогів метальною зброєю."/>
+    <string id="uixuohBp" text="Проєкти поселення"/>
+    <string id="UJ01br0b" text="Цей герой не має потрібної навички {SKILL}, щоб виконати це замовлення."/>
+    <string id="UjL7jVYF" text="Бойовий дух"/>
+    <string id="um1Z5swc" text="{.FA}леді {REFERING_HERO.LINK}{.n}"/>
+    <string id="uN5gwV05" text="Померла особа"/>
+    <string id="uOqdr7FM" text="Вітаємо! Ви здолали свого суперника!"/>
+    <string id="uOqfaqbk" text="{PARTY_LIST_TAG}({COUNT} / {MAX_COUNT})"/>
+    <string id="UOr4UP47" text="Велика обережність"/>
+    <string id="UP6yVQ7b" text="Прихильник"/>
+    <string id="uPZH31zw" text="{.MA}Дядько{.n}"/>
+    <string id="uQbT8RwL" text="Морський бій{newline}{newline}• Легкі кораблі отримують значний бонус.{newline}• Важкі кораблі зазнають значного штрафу.{newline}"/>
+    <string id="UQc6zg1Q" text="Провулки у власності"/>
+    <string id="ur8kO8iM" text="Підказки гри"/>
+    <string id="UtQhRvS8" text="{.MA}чоловік{.n}"/>
+    <string id="Uu0wzNj3" text="Рівень клану: {TIER}"/>
+    <string id="uUlO8l6M" text="Чув, ви побилися з кимось із людей, що працюють на {COMMON_AREA_OWNER}{.a}. Ну, це не моя справа."/>
+    <string id="uuwm0Kga" text="Двері"/>
+    <string id="uuyso3mg" text="Дохід від загонів"/>
+    <string id="uvIL0tP9" text="Дальність огляду"/>
+    <string id="uwPByaQg" text="Почати штурм"/>
+    <string id="UX7reJ3K" text="Ми маємо кинутися на оборону наших облогових машин, інакше ворог їх знищить."/>
+    <string id="UxAl9iyi" text="Особисте"/>
+    <string id="UxD6lPXa" text="Ви здобули {INFLUENCE} впливу. Новий рівень впливу: {NEW_INFLUENCE}."/>
+    <string id="UxyIkWah" text="Найманці не можуть приєднувати поселення."/>
+    <string id="uYFd4meY" text="Завдання надано"/>
+    <string id="V03gbccF" text="Ви вдарили союзного воїна!"/>
+    <string id="V0Kw3O7c" text="Навчання"/>
+    <string id="V0OMMQ1F" text="Величний виступ, {PLAYER.LINK}. Хрясть! Трясь! Ви поклали {OPPONENT_COUNT} із них. Натовпу це сподобалося. І ви здобули приз {PRIZE}{GOLD_ICON}."/>
+    <string id="V1FKcYyi" text="{SETTLEMENT_NAME} (Розграбовано)"/>
+    <string id="v3cY44N1" text="Ви не можете приєднати поселення правлячого клану."/>
+    <string id="v3MZGujs" text="{PRISONER_LORD.LINK} було взято в полон фракцією {CAPTOR_FACTION}."/>
+    <string id="v4nltcfz" text="{PARTY_LIST_TAG}{TOTAL_COUNT}/{MAX_COUNT} ({COUNT} + {WEAK_COUNT}п)"/>
+    <string id="v5bJd6mZ" text="+{BONUS_AMOUNT} бонус до зміни добробуту"/>
+    <string id="v5bYO6LW" text="Споживання"/>
+    <string id="V7ESaOJU" text="Оберіть свій прапор"/>
+    <string id="Vap6ahft" text="Воїни! {BEHAVIOUR_NAME_BEGIN}!"/>
+    <string id="Vc9Mx6Jb" text="Завдання"/>
+    <string id="vdK5SaJN" text="М-м. Шкода.[ib:aggressive][if:convo_annoyed]"/>
+    <string id="vdKLq8T5" text="Мури{newline}Рівень {LEVEL}"/>
+    <string id="veiFupWz" text="{?RULER.GENDER}Баронеса{?}Барон{\?} {RULER.NAME}"/>
+    <string id="VeJii4gg" text="Завдання провалено через зраду: {QUEST_TITLE}"/>
+    <string id="VeOqrmx5" text="{LEFT}{FOCUS_ICON}{RIGHT}"/>
+    <string id="VeqwXwYc" text="Вороги тікають. Ви виграли бій."/>
+    <string id="vgXYtMrj" text="Уцілілі в бою"/>
+    <string id="VHjIJGja" text="Потрібно бути в королівстві"/>
+    <string id="vhq22OyK" text="Доброб."/>
+    <string id="Vi6ojGrk" text="{FACTION_1_NAME} проти {FACTION_2_NAME}{.g}"/>
+    <string id="vIpFgbU6" text="Легка броня"/>
+    <string id="VJNJsdif" text="{COMPANION.NAME} приєдна{?COMPANION.GENDER}лася{?}вся{\?} до вашого загону."/>
+    <string id="vK3PVdsN" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} утік з полону."/>
+    <string id="VKzM33n0" text="Утримуйте [{KEY_NAME}], щоб підвищити всіх"/>
+    <string id="vLU6nNwp" text="Ви поставили {BET_AMOUNT} на {FIGHTER_NAME}{.a}, і {?FIGHTER_GENDER}вона{?}він{\?} перемагає. Ось ваша винагорода {REWARD_AMOUNT}{GOLD_ICON}."/>
+    <string id="vn7A8aXV" text="Ви біля {SETTLEMENT_NAME}{.g}. Ваш прапор майорить над брамою замку."/>
+    <string id="vnmy8Bjl" text="Загальні витрати"/>
+    <string id="vo867CHX" text="Виконані завдання за останній рік"/>
+    <string id="VOYhAyJh" text="Натисніть '{MODIFIER_KEY}' + '{CLICK_KEY}', щоб слідувати."/>
+    <string id="VoZBLWay" text="{RULER.NAME} {?RULER.GENDER}Хатун{?}Хан{\?}"/>
+    <string id="VpCa9ATa" text="Так. Ти труп.[ib:aggressive][if:convo_insulted]"/>
+    <string id="VpKIzJxz" text="Агов, мандрівнику. Ми щойно пристали до цих берегів, сподіваючись на трохи вдачі в набігах і грабунку, і ти ж просто знахідка.[rf:convo_mocking_revenge]"/>
+    <string id="vpx7Pa7v" text="Запропонувати"/>
+    <string id="VPYazFVH" text="Швидкість уколу:"/>
+    <string id="VqpmXU1m" text="Стріляйте по ворогах з арбалета."/>
+    <string id="VrTGIQyy" text="+{BONUS_AMOUNT_PERCENT}% до досвідченості ополчення"/>
+    <string id="vSr60kDj" text="У {DAY_OF_YEAR} {YEAR} року у {MOTHER_NAME}{.g} народилася дитина."/>
+    <string id="VSZGbSEO" text="Немає відповідних предметів."/>
+    <string id="vT4MPxNt" text="{PRISONER_LORD.LINK} було викуплено з полону у {CAPTURER_FACTION}{.g}."/>
+    <string id="Vvo92lyj" text="південноімперський"/>
+    <string id="vvUayAoO" text="{HERO.NAME} було вбито."/>
+    <string id="vvXTnr8i" text="Вигнати з клану"/>
+    <string id="vw1bbcww" text="Сутичка позаду союзника {AI_SIDE} {CLASS}"/>
+    <string id="Vw7BUXvw" text="Щедрий"/>
+    <string id="VWahbQGh" text="{?REFERING_HERO.GENDER}{.FA}моя подруга {REFERING_HERO.LINK}{.n}{?}{.MA}мій друг {REFERING_HERO.LINK}{.n}{\?}"/>
+    <string id="VWQbVKT4" text="Розпустити загін"/>
+    <string id="vXY5wPgP" text="{BONUS_AMOUNT_PERCENT}% {?BONUS_AMOUNT_PERCENT &gt; 0}збільшене{?}зменшене{\?} споживання їжі"/>
+    <string id="vXzJJtYq" text="Наш план — підійти на відстань і засипати їх стрілами."/>
+    <string id="VyJMWO8a" text="{GOLD_AMOUNT}{GOLD_ICON} вилучено."/>
+    <string id="VyPwh1CT" text="Додати героя до загону"/>
+    <string id="vZRYAvYH" text="{.nnp}вландійці{.n}"/>
+    <string id="vZVJNTOD" text="Досвід за пожертву"/>
+    <string id="vZzDCjDr" text="Наразі в цьому місті ніхто не бажає найматися."/>
+    <string id="W1seGc3t" text="Набій"/>
+    <string id="w3v2S03V" text="Ваші стосунки з {HERO_NAME}{.i} будуть &lt;a style=&quot;IncreaseStyle&quot; &gt;&lt;b&gt;зростуть&lt;/b&gt;&lt;/a&gt;"/>
+    <string id="W5gPypVY" text="Скористайтеся кузнею, щоб створювати зброю, очищати матеріали та переплавляти стару зброю."/>
+    <string id="w758X31N" text="Предмет"/>
+    <string id="w7Q64T2H" text="{PRISONER_LORD.LINK} помер, перебуваючи в полоні у {CAPTURER_FACTION}{.l}."/>
+    <string id="w9beDbTI" text="Перемкнути режим камери"/>
+    <string id="w9C43LhX" text="Бажаєте ухвалити рішення «{DECISION_NAME}»?"/>
+    <string id="WaQ93uXZ" text="У {DAY_OF_YEAR} {YEAR} року {NAME} померла під час пологів."/>
+    <string id="WDduTwIB" text="+{BONUS_AMOUNT} до автоматичного найму"/>
+    <string id="wdKJWkNQ" text="Патрульні загони"/>
+    <string id="wdsJRYRn" text="Ви з’явилися якраз вчасно, {PLAYER.LINK}. Я не забуду вашої допомоги."/>
+    <string id="Wey28apL" text="Можна вперти"/>
+    <string id="wFzAKWMX" text="Закликати {CALLED_KINGDOM} оголосити війну {KINGDOM_TO_CALL_TO_WAR_AGAINST}{.d}"/>
+    <string id="WharCvcX" text="Ми маємо обороняти мури й не впустити ворога всередину."/>
+    <string id="WHED64rw" text="За деякий час тут стане доступний новий воїн."/>
+    <string id="WHtINdhX" text="двадцять третій"/>
+    <string id="WhuufgY5" text="Стосунки з впливовими"/>
+    <string id="wib91252" text="Фах: {PROFESSION}"/>
+    <string id="wifebrotherinlaw" text="{.MA}шурин{.n}"/>
+    <string id="wifefatherinlaw" text="{.MA}тесть{.n}"/>
+    <string id="wifemotherinlaw" text="{.FA}теща{.n}"/>
+    <string id="wifesisterinlaw" text="{.FA}своячка{.n}"/>
+    <string id="wjb4tZDX" text="Рівень: {LEVEL}"/>
+    <string id="WJGCGka2" text="{PRISONER_LORD.LINK} з {PRISONER_FACTION_LINK}{.g} було взято в полон {CAPTURER_LORD.LINK} з {CAPTURER_FACTION_LINK}{.g}."/>
+    <string id="wjuieMsE" text="Ваш суперник здобув 1 очко за влучання!"/>
+    <string id="wKbafI9r" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} стріляють з облогової вежі."/>
+    <string id="wKgpciSx" text="{AMOUNT}{INFLUENCE_ICON}"/>
+    <string id="WlV9cE5E" text="Найманці не можуть пропонувати військові закони."/>
+    <string id="wmpwMa8j" text="{?IS_POSITIVE}+{?}-{\?}{CHANGE}"/>
+    <string id="wNHfL0x0" text="У {DAY_OF_YEAR} {YEAR} року {NAME} загинув у бою."/>
+    <string id="wNjhpOOM" text="Застосувати обмін"/>
+    <string id="WPH5Ptyq" text="Моряк-стрілець"/>
+    <string id="wshehbFu" text="Найманці не можуть розпускати армії."/>
+    <string id="WsOoZCRR" text="+{BONUS_AMOUNT_PERCENT}% до виробництва майстерень"/>
+    <string id="WSoZkkqD" text="Тюремний вартовий"/>
+    <string id="wtDdqXGW" text="Що ж, радий, що ви шануєте наші давні й священні привілеї."/>
+    <string id="WTR5Lr8W" text="Оборонці перемагають, коли можуть перемістити свого короля на будь-який край дошки.{newline}Нападники перемагають, коли захоплять короля або якщо зможуть не дати жодному оборонцю зробити хід."/>
+    <string id="wTT3Fyzl" text="{.MA}пане{.n}"/>
+    <string id="WusvipsF" text="Недостатньо коштів!"/>
+    <string id="wUU08HXG" text="Востаннє бачили як бранця армії {ARMY_LEADER}{.g} {?IS_IN_SETTLEMENT}у{?}поблизу{\?} {SETTLEMENT}{.g}."/>
+    <string id="WVAUoXMY" text="{CURRENT_XP} / {LEVEL_MAX_XP} досв."/>
+    <string id="WvyWpbE8" text="Вартість покірності для набору полоненого"/>
+    <string id="wXQUXa1P" text="Ви більше не можете додавати очки фокуса до цієї навички"/>
+    <string id="WYfjyuHj" text="Ну що ж... Подорож була довгою, тож заглянь глибше в гаманець."/>
+    <string id="wZnsFoQ6" text="Не думаю, що ми як слід познайомилися, друже. Ти щойно {?PLAYER.GENDER}врятувала{?}врятував{\?} мені життя там, а я й досі не знаю твого імені..."/>
+    <string id="wZovddJ9" text="{PRISONER.NAME} утік з вашого загону."/>
+    <string id="WZTRH6W9" text="Призначені"/>
+    <string id="X1tny9v2" text="Успішні набіги"/>
+    <string id="x2mSJAVa" text="Гравець перемагає, якщо в суперника лишається лише одна або жодної пішки.{newline}{newline}Інший спосіб перемогти — збудувати перегороду так, щоб усі пішки суперника опинилися по один бік. Після спорудження перегороди перемагає гравець, у якого залишилося більше пішок."/>
+    <string id="X4qO3jBf" text="{?RULER.GENDER}Банмормаер{?}Мормаер{\?} {RULER.NAME}"/>
+    <string id="XaCbpDUv" text="Нам варто певний час патрулювати цю місцевість."/>
+    <string id="XaFXqGhz" text="Кулі"/>
+    <string id="xaHELVnx" text="Облогова вежа (рівень 1)"/>
+    <string id="xavuhZtN" text="Якщо продовжите, {LEADER.NAME} стане новим ватажком цього загону.{?DOES_LEADER_NEED_GOLD}{newline}{newline}Це також коштуватиме вам {PARTY_COST}{GOLD_ICON}.{newline}{newline}{?} {\?}Ви певні?"/>
+    <string id="xbh6Bmhf" text="Поточна підтримка в королівстві"/>
+    <string id="XBIPqxA2" text="Порожньо"/>
+    <string id="XbKMacMQ" text="Витрати на прихильників"/>
+    <string id="XbMVn2JV" text="В’ючна тварина"/>
+    <string id="xD3ICb06" text="Сніговий бій{newline}{newline}• Кіннота отримує великий бонус.{newline}• Кінні лучники отримують великий бонус."/>
+    <string id="xD9xlbXt" text="{.MA}принц{.n}"/>
+    <string id="Xedhfj07" text="Щоб {HERO_NAME} прибув до вашого загону, знадобиться {TRAVEL_DURATION}. Продовжити?"/>
+    <string id="xEWwbGVK" text="Влучність:"/>
+    <string id="xf4gqDml" text="Під час облоги не можна зібрати армію"/>
+    <string id="XgioIHv6" text="Розглянути чинне рішення"/>
+    <string id="xGjug9Sd" text="!"/>
+    <string id="xgwjHi1p" text="Зректися"/>
+    <string id="xHc1xhG8" text="Знищіть ворога всередині замку."/>
+    <string id="XJ6EG3Pa" text="+{BONUS_AMOUNT} бонус до ліміту запасів їжі"/>
+    <string id="xKa6TwEX" text="Перебуває в {SETTLEMENT_NAME}{.l}"/>
+    <string id="xmkE6jbm" text="Збільшує максимальну кількість доступних кораблів до {BONUS_AMOUNT}"/>
+    <string id="XNNvdkul" text="Керує в {SETTLEMENT_NAME}{.l}"/>
+    <string id="XnsAbUE3" text="Відпустити"/>
+    <string id="xo2zvOir" text="Ваш суперник не може зробити жодного ходу. Пропускаємо хід."/>
+    <string id="xq62HAIO" text="Захистити{?IS_GENERAL_SIDE}{?} {SIDE_STRING}{\?} фланг союзника {AI_SIDE} {CLASS}"/>
+    <string id="xqeFT0cU" text="На {DAY} {?DAY_IS_PLURAL}днів{?}день{\?}"/>
+    <string id="xqN16a4k" text="Настільна гра"/>
+    <string id="xqOqriWF" text="{.FA}Онука{.n}"/>
+    <string id="XqV3x4i3" text="Вибір цього варіанту переведе спробу переконання на наступний етап."/>
+    <string id="xsIU28Za" text="Чудово! Більше не доведеться спати на твердій холодній скелі й їсти жилаву білку."/>
+    <string id="xSKFr3Rs" text="Чекати"/>
+    <string id="xT8955dO" text="Цивільне вбрання"/>
+    <string id="XTubeiTb" text="Щит III"/>
+    <string id="Xv6knZP8" text="-{PRISONERS_AMOUNT} полонен{?ISPLURAL}их{?}ого{\?}"/>
+    <string id="xv8T0Il8" text="Гравця, що починає, і кількість плиток, на яку можна пересуватися щоходу, визначають кидком чотирьох двоколірних паличок."/>
+    <string id="xwWUDia6" text="Ставка"/>
+    <string id="xWydBJyS" text="Повстанці в {SETTLEMENT}{.l} піднялися проти свого володаря, {RULER}."/>
+    <string id="Xx9EbSwG" text="Чобіт"/>
+    <string id="XxLCJb0W" text="Чесний"/>
+    <string id="xycMiCIq" text="Останнім часом я не знайшов жодних вигідних угод."/>
+    <string id="XzggyCPW" text="Цей герой зайнятий."/>
+    <string id="xZxbFuDI" text="Тоді сьогодні вночі шакали добре наїдяться."/>
+    <string id="y0MmmV8C" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} формують оборонне кільце навколо стрільців."/>
+    <string id="y1uH6Og1" text="Кінське спорядження IV"/>
+    <string id="Y20AQIvo" text="{PRISONER.NAME} захоплено {CAPTOR_NAME}!"/>
+    <string id="y3cP8Etv" text="Завдання скасовано: {QUEST_TITLE}"/>
+    <string id="y3OKIfj0" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} стріляють з-за піхотного прикриття."/>
+    <string id="Y4fht2kI" text="Впливові персонажі"/>
+    <string id="y4MiEr0H" text="Типи воїнів"/>
+    <string id="Y5byltUT" text="{.MA}султан{.n}"/>
+    <string id="y8Catvvn" text="Дальнобійна зброя III"/>
+    <string id="y8tOrlnJ" text="одинадцятий"/>
+    <string id="yaxwYglT" text="Відправлено"/>
+    <string id="YbabzW3H" text="Ви у в'язниці в {SETTLEMENT_NAME}{.l} вже {NUMBER_OF_DAYS} {?PLURAL}днів{?}день{\?}."/>
+    <string id="YbB2IpTR" text="Ваші стосунки з {HERO.NAME}{.i} зменшуються на {MAGNITUDE} — до {VALUE}."/>
+    <string id="yBnwGiuB" text="{.MA}Лорд{.n}"/>
+    <string id="Yc4xzip6" text="Хочете стратити {NAME}{.a}?"/>
+    <string id="yCEMiKjB" text="Оберіть {SELECTION}{.a}"/>
+    <string id="YCYwPPlJ" text="Вимкнути всі навчальні підказки"/>
+    <string id="YeaFZzXS" text="У {DAY_OF_YEAR} {YEAR} року {LEADER_NAME} проголосив створення нового державного утворення — {KINGDOM_NAME}."/>
+    <string id="yeEaBV29" text="Ми це забираємо. Ти житимеш. А тепер йди, поки я не передумав.[ib:closed][if:convo_normal]"/>
+    <string id="yenZGMzi" text="Прискорити"/>
+    <string id="YevUiidU" text="Ваші стосунки з {CLAN_LEADER}{.i} зменшуються на {MAGNITUDE} — до {VALUE}."/>
+    <string id="Yf6bHCeW" text="{SETTLEMENT_NAME} (мито)"/>
+    <string id="yFl9N7wz" text="Взяти"/>
+    <string id="yfNAkFgF" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} формують лаву для сутичок."/>
+    <string id="YgcirtUD" text="Бій на рівнині{newline}{newline}• Кіннота отримує великий бонус.{newline}• Кінні лучники отримують великий бонус."/>
+    <string id="ygY1oKQD" text="Ми до ваших послуг, {?PLAYER.GENDER}пані{?}пане{\?}. Вкажіть нам, кого треба бити, — і решту зробимо самі.[ib:convo_approving]"/>
+    <string id="YhLweMrP" text="Броня"/>
+    <string id="YifFZaG7" text="Власник загону"/>
+    <string id="Yj0cQVLH" text="В атаку!"/>
+    <string id="yjXoftYs" text="Востаннє бачили {?IS_IN_SETTLEMENT}у {SETTLEMENT}{.l}{?}поблизу {SETTLEMENT}{.g}{\?}."/>
+    <string id="YkagFP1z" text="{.FA}моя мати {REFERING_HERO.LINK}{.n}"/>
+    <string id="ykZLXKH3" text="Слава: {RENOWN}"/>
+    <string id="ylQJwqKH" text="Ви залишаєте позаду дармову здобич! Ви певні?"/>
+    <string id="ymBKDAuj" text="Показати останні події цієї війни"/>
+    <string id="YMIFqVOk" text="Ви певні, що хочете здатися? Усі ваші воїни будуть втрачені!"/>
+    <string id="YNND0kc9" text="Списи з гаком і гардою"/>
+    <string id="yNyQ3RFa" text="{HERO.NAME} померла під час пологів."/>
+    <string id="yOJAiSf4" text="Без шикування"/>
+    <string id="YOSEIvyf" text="Керованість:"/>
+    <string id="yQiDdDPY" text="Легка кіннота"/>
+    <string id="yRQDL2ab" text="Гарнізон:"/>
+    <string id="yRTV90eN" text="Вам потрібно обрати результат."/>
+    <string id="yrvH6Oa1" text="Чекайте на стартовій позиції!"/>
+    <string id="ySlVPZyF" text="Коли ви намагаєтеся змусити впливових людей дати вам рекрутів, частина мешканців збирається, щоб чинити опір. Бій із ними спричинить війну з {KINGDOM}{.i}."/>
+    <string id="YSM0lxns" text="Вартість"/>
+    <string id="ySmxkiKH" text="Ходімо!"/>
+    <string id="ytlsMCCn" text="{DESERTER_COUNT} {?PLURAL}воїнів{?}воїн{\?} дезертирува{?PLURAL}ли{?}в{\?} з {PARTY}{.g}."/>
+    <string id="ytYPOCZ8" text="{NUMBER}% виконано"/>
+    <string id="yU35xy1f" text="Ви не можете створити армію, поки ваш загін у морі."/>
+    <string id="YukbQgHJ" text="Швидкість снаряда:"/>
+    <string id="yUo269Us" text="Дякую за допомогу, чужинцю. Ми ж іще як слід не познайомилися, правда? Як тебе звати?"/>
+    <string id="yVLv2Q23" text="Продовжити"/>
+    <string id="YvwQL9aa" text="Вага:"/>
+    <string id="yWD4Nwy2" text="Нам варто допомогти нашим союзникам."/>
+    <string id="YxEcX6pS" text="У {DAY_OF_YEAR} {YEAR} року ви знайшли другу частину Драконового прапора Калрадіоса."/>
+    <string id="YxKHEUEX" text="Турнір завершено. {TOURNAMENT_FINAL_PARTICIPANT_A} перемагає, здолавши {TOURNAMENT_FINAL_PARTICIPANT_B} у фінальному раунді. Вас вибили в раунді {TOURNAMENT_ELIMINATED_ROUND}."/>
+    <string id="yXWbcyyV" text="Заблокування збереже {TRANSFERABLE} у вашому загоні, коли ви скористаєтеся перенесенням усіх воїнів"/>
+    <string id="YYdPfXEP" text="Таблут — гра нападників (чорні) проти оборонців (білі).{newline}Нападників більше, але оборонцям не потрібно захоплювати фігури, щоб перемогти. Їхня головна мета — врятувати свого короля (центральну фішку).{newline}Король рухається й захоплює за тими самими правилами, що й інші фішки."/>
+    <string id="YYvzM5Dh" text="Викинути все"/>
+    <string id="yzIOcJoK" text="Гравець перемагає, якщо його суперника заблоковано і він більше не може зробити жодного ходу."/>
+    <string id="z0c2pDhZ" text="Мир"/>
+    <string id="z3AvJZMt" text="Можна купити в {SETTLEMENT_NAME}{.l} за: {BUY_PRICE}"/>
+    <string id="Z3yCe1HS" text="{TROOP_NAMES_BEGIN}{?IS_PLURAL} і {?}{\?}{TROOP_NAMES_END} перегруповуються."/>
+    <string id="Z5kGFH7k" text="шт."/>
+    <string id="Z5RlxyPJ" text="Вас тримали в полоні {NUMBER_OF_DAYS} {?PLURAL}днів{?}день{\?} {PARTY_NAME}."/>
+    <string id="Z6sDPstD" text="Сільські поля"/>
+    <string id="z716wRaB" text="Ви не можете розпустити загін ополчення"/>
+    <string id="z7vSaa7L" text="Виробництво в селі"/>
+    <string id="Z8LeI4ho" text="Охоронці"/>
+    <string id="ZaoZKcx9" text="Містяни"/>
+    <string id="ZaseErqk" text="Не можна відступити — поруч вороги!"/>
+    <string id="zBC5cQic" text="Підтримка скасування"/>
+    <string id="ZdeswYbM" text="У торговця недостатньо грошей! Ви певні?"/>
+    <string id="ZdqbU2gw" text="Прийняти"/>
+    <string id="zE6OFPRu" text="Податок із поселення"/>
+    <string id="zEbvDH7V" text="Ви не можете підтримувати власний клан."/>
+    <string id="zeGAw2IE" text="Убив:"/>
+    <string id="ZEzxHLaH" text="Не можна вербувати героїв-полонених"/>
+    <string id="zg0q1aqD" text="Ви не можете розпустити гарнізонний загін"/>
+    <string id="Zg5Zmgui" text="Ми повертаємося з ринку в {TOWN}{.l} до нашого села."/>
+    <string id="ZhiB1EOM" text="Полонений у {SETTLEMENT_NAME}{.l}"/>
+    <string id="zkJPFtYn" text="Завдання виконано: {QUEST_TITLE}"/>
+    <string id="ZlJIpfWg" text="Бонус до швидкості: {SPEED_BONUS}%."/>
+    <string id="ZMdOAbTd" text="Армія нападників"/>
+    <string id="zNekjGmR" text="Вербувати полоненого"/>
+    <string id="zNEvBr6R" text="Ваш хід"/>
+    <string id="zNHtgL0S" text="Турнір буде змаганням зі стрільби з лука."/>
+    <string id="ZnsseELq" text="Назва фракції має містити від {MIN} до {MAX} символів."/>
+    <string id="znxbib0f" text="Показати статистику для цього використання"/>
+    <string id="zo5hQfll" text="Вовки перемагають, якщо зможуть прибрати з дошки 5 овець.{newline}{newline}Вівці перемагають, якщо зможуть заблокувати вовків так, щоб ті більше не могли ходити."/>
+    <string id="zpaLDTI4" text="Плати — і пройдеш."/>
+    <string id="ZPaw3WuO" text="Вландійці — нащадки авантюристів із заходу, які століттями жили під владою Імперії, перш ніж утворити незалежне королівство. Зі занепадом імперської влади вони перетворилися на добре організоване феодальне суспільство, яким керує каста войовничих вельмож, що воліють битися верхи зі списами та ланцами."/>
+    <string id="zqihwKAs" text="&lt;b&gt;Баліста&lt;/b&gt;{NEWLINE}Стріляє болтами з убивчою силою. Ефективна проти воїнів."/>
+    <string id="ZqWOb1jM" text="Ви біля міста {SETTLEMENT_NAME}{.g}. Ви не можете увійти, бо вас розшукує {FACTION_TERM}."/>
+    <string id="ZR2bAa1p" text="Легка кіннота"/>
+    <string id="zruLFJDG" text="Оборона поселень має більшу вагу в рішеннях. Загін також переслідуватиме ворогів на меншу відстань."/>
+    <string id="ztP8UKb8" text="Обрати піхоту"/>
+    <string id="zTxMEKaY" text="Зараз немає доступу до меню флоту!"/>
+    <string id="ZuLa12aT" text="Оце по-нашому... Ми зграя покидьків, з якою тобі краще не зв’язуватися.[rf:convo_bemused]"/>
+    <string id="Zuq5mO5e" text="Поговорити з ватажком загону"/>
+    <string id="ZuRzP6kF" text="Ви не можете зібрати армію під час бою"/>
+    <string id="ZV7bt7Il" text="{newline}{PARTY_NAME}: {PARTY_MORALE}"/>
+    <string id="ZvoyX6DX" text="Баттанійський"/>
+    <string id="zw5IEUuD" text="{TITLE}: журнал оновлено."/>
+    <string id="Zw60OTJe" text="Здебільшого люди задоволені, хоча ви чуєте нарікання на зростання цін, нерівний розподіл достатку та мігрантів, що прибувають із сільської місцевості."/>
+    <string id="ZwjHn603" text="Ви не зможете скасувати цю дію."/>
+    <string id="ZwyPnboN" text="+{BONUS_AMOUNT} бонус до лояльності поселення"/>
+    <string id="zX4C3332" text="Тоді тебе буде вбито. Готуйся."/>
+    <string id="zxckitKe" text="Ви зробили вилазку, щоб атакувати {PARTY}."/>
+    <string id="ZxcnmaXi" text="Ви прибули до {SETTLEMENT}{.g}, щоб учинити набіг. Ви не зустрічаєте жодного опору. Набіг на це село спричинить війну з {KINGDOM}{.i}."/>
+    <string id="ZXXNrvvg" text="Гравець перемагає, якщо в його суперника не лишається доступних пішок ні в руці, ні на дошці."/>
+    <string id="zzUk6ZaA" text="Відхід"/>
+    <string id="zzZkRNrD" text="Востаннє бачили в морі поблизу {SETTLEMENT}{.g} як бранця армії {ARMY_LEADER}{.g}."/>
+  </strings>
+</base>

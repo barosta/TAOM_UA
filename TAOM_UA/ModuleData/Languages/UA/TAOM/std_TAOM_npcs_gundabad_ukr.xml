@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_gb_arena" text="Борець на арені" />
+    <string id="aom_gb_armed_trader" text="Збройний торговець Ґундабаду" />
+    <string id="aom_gb_armorer" text="Зброяр" />
+    <string id="aom_gb_barber" text="Цирульник" />
+    <string id="aom_gb_beggar" text="Жебрак" />
+    <string id="aom_gb_blacksmith" text="Коваль" />
+    <string id="aom_gb_caravan_guard" text="Охоронець каравану Ґундабаду" />
+    <string id="aom_gb_caravan_master" text="Керівник каравану Ґундабаду" />
+    <string id="aom_gb_dancer" text="Танцюрист" />
+    <string id="aom_gb_female_beggar" text="Жебрак" />
+    <string id="aom_gb_gamehost" text="Господар гри" />
+    <string id="aom_gb_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_gb_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_gb_guard" text="Вартовий" />
+    <string id="aom_gb_headman_1" text="Заколотний капітан Ґундабаду" />
+    <string id="aom_gb_headman_2" text="Обережний старий орк" />
+    <string id="aom_gb_headman_3" text="Хитрий голова з Ґундабаду" />
+    <string id="aom_gb_merchant" text="Торговець" />
+    <string id="aom_gb_musician" text="Музикант" />
+    <string id="aom_gb_notable_0" text="Обережний блідий орк-торговець" />
+    <string id="aom_gb_notable_0b" text="Хитрий торговець з Ґундабаду" />
+    <string id="aom_gb_notable_1" text="Безжальний орк-постачальник" />
+    <string id="aom_gb_notable_10" text="Рикаючий орк-пристав" />
+    <string id="aom_gb_notable_11" text="Загрозливий блідий орк-велетень" />
+    <string id="aom_gb_notable_12" text="Хитрий орк-рекетир" />
+    <string id="aom_gb_notable_13" text="Похмурий ґундабадський головоріз" />
+    <string id="aom_gb_notable_1b" text="Холодний ґундабадський чвертьмайстер" />
+    <string id="aom_gb_notable_2" text="Підступний блідий орк-постачальник" />
+    <string id="aom_gb_notable_21" text="Грубий блідий орк-наглядач" />
+    <string id="aom_gb_notable_22" text="Приємний ґундабадський польовий начальник" />
+    <string id="aom_gb_notable_23" text="Жорстокий ґундабадський примушувач до праці" />
+    <string id="aom_gb_notable_2b" text="Обережний ґундабадський скнара" />
+    <string id="aom_gb_notable_3" text="Саморобний орк-торговець" />
+    <string id="aom_gb_notable_3b" text="Веселий ґундабадський перекупник" />
+    <string id="aom_gb_notable_4" text="Хитрий блідий орк-спекулянт" />
+    <string id="aom_gb_notable_4b" text="Підступний ґундабадський торговець" />
+    <string id="aom_gb_notable_5" text="Завзятий ґундабадський воєнний співак" />
+    <string id="aom_gb_notable_6" text="Суворий блідий орк-наглядач" />
+    <string id="aom_gb_notable_7" text="Похмурий орк-містик" />
+    <string id="aom_gb_notable_8" text="Грубий блідий орк-коваль" />
+    <string id="aom_gb_notable_9" text="Комунікабельний ґундабадський коваль" />
+    <string id="aom_gb_notable_gl1" text="Захисний ґундабадський пан ями" />
+    <string id="aom_gb_notable_gl4" text="Звірячий ґундабадський головоріз" />
+    <string id="aom_gb_practice_1" text="Боєць для тренування" />
+    <string id="aom_gb_practice_2" text="Боєць для тренування" />
+    <string id="aom_gb_practice_3" text="Боєць для тренування" />
+    <string id="aom_gb_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_gb_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_gb_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_gb_shop_worker" text="Працівник крамниці" />
+    <string id="aom_gb_tavern_wench" text="Тавернянка" />
+    <string id="aom_gb_tavernkeeper" text="Господар таверни" />
+    <string id="aom_gb_townsman" text="Міщанин" />
+    <string id="aom_gb_townsman_child" text="Міщанин" />
+    <string id="aom_gb_townsman_infant" text="Міщанин" />
+    <string id="aom_gb_townsman_teen" text="Міщанин" />
+    <string id="aom_gb_townswoman" text="Міщанка" />
+    <string id="aom_gb_townswoman_child" text="Міщанка" />
+    <string id="aom_gb_townswoman_infant" text="Міщанка" />
+    <string id="aom_gb_townswoman_teen" text="Міщанка" />
+    <string id="aom_gb_vet_caravan_guard" text="Ветераний караванник з охорони Ґундабаду" />
+    <string id="aom_gb_village_woman" text="Селючка" />
+    <string id="aom_gb_village_woman_child" text="Дитина села" />
+    <string id="aom_gb_village_woman_teen" text="Підліток із села" />
+    <string id="aom_gb_villager" text="Раб" />
+    <string id="aom_gb_villager_child" text="Дитина села" />
+    <string id="aom_gb_villager_teen" text="Підліток із села" />
+    <string id="aom_gb_warg_merchant" text="Торговець варгами" />
+    <string id="aom_gb_weaponsmith" text="Зброяр" />
+    <string id="aom_gundabad_lord_1" text="Сміливий капітан орків Ґундабаду" />
+    <string id="aom_gundabad_lord_2" text="Обережний капітан орків Ґундабаду" />
+  </strings>
+</base>

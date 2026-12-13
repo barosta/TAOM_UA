@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+      xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/BUTR/Bannerlord.XmlSchemas/master/ModuleLanguage.xsd" >
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="eySpdc25EE" text="Попередження від Bannerlord.UIExtenderEx!" />
+    <string id="FE6ya1gzZR" text="Модуль {REQUIRED_MODULE} не знайдено!" />
+    <string id="EvI6KPAqTT" text="Виявлено несумісний модуль {DENIED_MODULE}!" />
+    <string id="5G9zffrgMh" text="{MODULE} завантажено перед {REQUIRED_MODULE}!{NL}Переконайтеся, що {MODULE} завантажено після нього!" />
+    <string id="UZ8zfvudMs" text="{MODULE} завантажено після {REQUIRED_MODULE}!{NL}Переконайтеся, що {MODULE} завантажено перед ним!" />
+    <string id="FcR4BXnhx8" text="Для {REQUIRED_MODULE} у {MODULE} задано взаємовиключні правила порядку завантаження!" />
+    <string id="eXs6FLm5DP" text="Наполегливо рекомендовано завершити гру зараз. Завершити її?" />
+  </strings>
+</base>

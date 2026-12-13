@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_lord_mirkwood_body_name" text="[Морок-ліс] Панцер тілоохоронця палацу Володаря" />
+    <string id="taom_lord_mirkwood_boots_name" text="[Морок-ліс] Чоботи тілоохоронця палацу Володаря" />
+    <string id="taom_lord_mkwd_inf3_chest_bronze_name" text="[Морок-ліс] Панцер піхотинця III Володаря" />
+    <string id="taom_lord_mkwd_inf3_chest_name" text="[Морок-ліс] Панцер піхотинця I Володаря" />
+    <string id="taom_lord_mkwd_inf3_greaves_bronze_name" text="[Морок-ліс] Поножі III Володаря" />
+    <string id="taom_lord_mkwd_inf3_greaves_name" text="[Морок-ліс] Поножі I Володаря" />
+    <string id="taom_lord_mkwd_inf3_pauldrons_bronze_name" text="[Морок-ліс] Наплічники III Володаря" />
+    <string id="taom_lord_sk_hr_st_chest_cav_heavy_b_name" text="[Гаруан] Панцер кіннотника B Володаря" />
+    <string id="taom_lord_sk_hr_st_chest_inf_chest_heavy_b_name" text="[Гаруан] Панцер піхотинця B II Володаря" />
+    <string id="taom_lord_sk_hr_st_chest_inf_chest_light_a_name" text="[Гаруан] Панцер піхотинця A I Володаря" />
+    <string id="taom_lord_sk_hr_st_chest_inf_chest_med_a_name" text="[Гаруан] Панцер піхотинця A II Володаря" />
+    <string id="taom_lord_sk_hr_st_chest_inf_chest_med_b_name" text="[Гаруан] Панцер піхотинця B I Володаря" />
+    <string id="taom_lord_sk_hr_st_grvs_light_a_name" text="[Гаруан] Поножі A I Володаря" />
+    <string id="taom_lord_sk_hr_st_grvs_med_a_name" text="[Гаруан] Поножі A II Володаря" />
+    <string id="taom_lord_sk_hr_st_helmet_heavy_a_name" text="[Гаруан] Шолом A Володаря" />
+    <string id="taom_lord_sk_hr_st_helmet_heavy_b_name" text="[Гаруан] Шолом B Володаря" />
+    <string id="taom_lord_sk_hr_st_helmet_heavy_c_name" text="[Гаруан] Шолом C Володаря" />
+    <string id="taom_lord_sk_hr_st_helmet_heavy_d_name" text="[Гаруан] Шолом D Володаря" />
+    <string id="taom_lord_sk_hr_st_pauld_inf_med_a_name" text="[Гаруан] Наплічник піхотинця A Володаря" />
+    <string id="taom_lord_sk_sg_st_helmet_heavy_d_name" text="[Шаґана] Шолом D Володаря" />
+  </strings>
+</base>

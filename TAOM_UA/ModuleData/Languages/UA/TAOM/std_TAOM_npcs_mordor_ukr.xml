@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_mordor_lord_1" text="Сміливий мордорський капітан" />
+    <string id="aom_mordor_lord_2" text="Обережний мордорський капітан" />
+    <string id="aom_mr_arena" text="Борець на арені" />
+    <string id="aom_mr_armed_trader" text="Мордорський озброєний купець" />
+    <string id="aom_mr_armorer" text="Зброяр" />
+    <string id="aom_mr_barber" text="Цирульник" />
+    <string id="aom_mr_beggar" text="Жебрак" />
+    <string id="aom_mr_blacksmith" text="Коваль" />
+    <string id="aom_mr_caravan_guard" text="Вартовий мордорського каравану" />
+    <string id="aom_mr_caravan_master" text="Мордорський господар каравану" />
+    <string id="aom_mr_dancer" text="Танцюрист" />
+    <string id="aom_mr_female_beggar" text="Жебрак" />
+    <string id="aom_mr_gamehost" text="Господар гри" />
+    <string id="aom_mr_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_mr_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_mr_guard" text="Вартовий" />
+    <string id="aom_mr_headman_1" text="Заколотний голова мордорців" />
+    <string id="aom_mr_headman_2" text="Консервативний голова мордорців" />
+    <string id="aom_mr_headman_3" text="Підступний голова мордорців" />
+    <string id="aom_mr_merchant" text="Торговець" />
+    <string id="aom_mr_musician" text="Музикант" />
+    <string id="aom_mr_notable_0" text="Хитрий мордорський торговець рабами" />
+    <string id="aom_mr_notable_0b" text="Мордорський постачальник ям" />
+    <string id="aom_mr_notable_1" text="Безжальний мордорський зброяр" />
+    <string id="aom_mr_notable_10" text="Бос мордорської ями" />
+    <string id="aom_mr_notable_11" text="Жорстокий наглядач з Мордору" />
+    <string id="aom_mr_notable_12" text="Хитрий контрабандист з Мордору" />
+    <string id="aom_mr_notable_13" text="Грізний воєвода з Мордору" />
+    <string id="aom_mr_notable_1b" text="Незворушний купець з Мордору" />
+    <string id="aom_mr_notable_2" text="Торговець рудою з Мордору" />
+    <string id="aom_mr_notable_21" text="Буркотливий очільник табору з Мордору" />
+    <string id="aom_mr_notable_22" text="Пильний старійшина з Мордору" />
+    <string id="aom_mr_notable_23" text="Похмурий розбійник з Мордору" />
+    <string id="aom_mr_notable_2b" text="Обережний кур'єр постачання з Мордору" />
+    <string id="aom_mr_notable_3" text="Саморобний торговець з Мордору" />
+    <string id="aom_mr_notable_3b" text="Підступний купець з Мордору" />
+    <string id="aom_mr_notable_4" text="Кмітливий постачальник з Мордору" />
+    <string id="aom_mr_notable_4b" text="Хитрий торгівець чорного ринку з Мордору" />
+    <string id="aom_mr_notable_5" text="Гергальд Темного Володаря" />
+    <string id="aom_mr_notable_6" text="Суворий жертвоприносець війни з Мордору" />
+    <string id="aom_mr_notable_7" text="Хранитель темних обрядів" />
+    <string id="aom_mr_notable_8" text="Буркотливий наглядач ями з Мордору" />
+    <string id="aom_mr_notable_9" text="Кузень Мордору" />
+    <string id="aom_mr_notable_gl1" text="Каратель Темного Володаря" />
+    <string id="aom_mr_notable_gl4" text="Звірячий головоріз з Мордору" />
+    <string id="aom_mr_practice_1" text="Боєць для тренування" />
+    <string id="aom_mr_practice_2" text="Боєць для тренування" />
+    <string id="aom_mr_practice_3" text="Боєць для тренування" />
+    <string id="aom_mr_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_mr_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_mr_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_mr_shop_worker" text="Працівник крамниці" />
+    <string id="aom_mr_tavern_wench" text="Тавернянка" />
+    <string id="aom_mr_tavernkeeper" text="Господар таверни" />
+    <string id="aom_mr_townsman" text="Міщанин" />
+    <string id="aom_mr_townsman_child" text="Міщанин" />
+    <string id="aom_mr_townsman_infant" text="Міщанин" />
+    <string id="aom_mr_townsman_teen" text="Міщанин" />
+    <string id="aom_mr_townswoman" text="Міщанка" />
+    <string id="aom_mr_townswoman_child" text="Міщанка" />
+    <string id="aom_mr_townswoman_infant" text="Міщанка" />
+    <string id="aom_mr_townswoman_teen" text="Міщанка" />
+    <string id="aom_mr_vet_caravan_guard" text="Досвідчений охоронець каравану з Мордору" />
+    <string id="aom_mr_village_woman" text="Селючка" />
+    <string id="aom_mr_village_woman_child" text="Дитина села" />
+    <string id="aom_mr_village_woman_teen" text="Підліток із села" />
+    <string id="aom_mr_villager" text="Раб" />
+    <string id="aom_mr_villager_child" text="Дитина села" />
+    <string id="aom_mr_villager_teen" text="Підліток із села" />
+    <string id="aom_mr_warg_merchant" text="Торговець варгами" />
+    <string id="aom_mr_weaponsmith" text="Зброяр" />
+  </strings>
+</base>

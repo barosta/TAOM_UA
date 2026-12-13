@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_anduinvale_desc" text="Беорнінги та лісовики Долин тримають верхню течію Андуїна між Імлистими горами й Морок-лісом. Вони утримують Високий перевал і Старий брід відкритими для чесних мандрівників, а орків і вовків беруть важкою даниною. Їхні ватажки тримають Зал Беорна й Карок і не хочуть брати участі у війнах королів." />
+    <string id="taom_anduinvale_name" text="Долина Андуїну" />
+    <string id="taom_anduinvale_ruler_title" text="Вождь" />
+    <string id="taom_anduinvale_short_name" text="Долина Андуїну" />
+    <string id="taom_anduinvale_title" text="Долина Андуїну" />
+    <string id="taom_angaladh_desc" text="Лісовики західного Морок-лісу очистили свої садиби під покровом лісу та назвали свою землю на честь залізних дерев, що оточують Лісове містечко. Вони лучники й охоронці лісів, малочисельні, у мирі з ельфами на півночі та завжди пильнують Дол-Ґулдур на півдні." />
+    <string id="taom_angaladh_name" text="Анґалад" />
+    <string id="taom_angaladh_ruler_title" text="Король" />
+    <string id="taom_angaladh_short_name" text="Анґалад" />
+    <string id="taom_angaladh_title" text="Королівство Анг'аладх" />
+    <string id="taom_arthedain_desc" text="Артедайн — остання з трьох областей, на які було роздроблено Арнор. Він не впав. Лінія Арведуї досі утримує Форност на Північних Пагорбах, хоча його лорди малочисельні, міста бідні, а тінь Ангмару завжди лежить над північними пагорбами." />
+    <string id="taom_arthedain_name" text="Артедайн" />
+    <string id="taom_arthedain_ruler_title" text="Король" />
+    <string id="taom_arthedain_short_name" text="Артедайн" />
+    <string id="taom_arthedain_title" text="Північне королівство Артедайну" />
+    <string id="taom_bluecraig_desc" text="Ґоблінські нори Блакитної Скелі в Синіх горах (Еред-Луїн) на далекому заході, поблизу Сірих Гаваней Ліндону. Чисельна, окрема від їхніх родичів з Імлистих гір у Місті Ґоблінів — вони роєм обсіли західні скелі та турбують ельфів західного узбережжя." />
+    <string id="taom_bluecraig_name" text="Ґобліни Блакитного Краю" />
+    <string id="taom_bluecraig_ruler_title" text="Великий ґоблін" />
+    <string id="taom_bluecraig_short_name" text="Блакитна Скеля" />
+    <string id="taom_bluecraig_title" text="Ґоблінське королівство Блакитного Краю" />
+    <string id="taom_cardolan_desc" text="Південне з трьох царств, на які було розірвано Арнор. Його королі лежать у курганах Тирн Ґортаду, а його вершники охороняють рівнини між Барандуїном і Сірою Рікою, але міст там мало, а лорди сперечаються з Артедайном та Рудауром за трон Арнору." />
+    <string id="taom_cardolan_name" text="Кардолан" />
+    <string id="taom_cardolan_ruler_title" text="Король" />
+    <string id="taom_cardolan_short_name" text="Кардолан" />
+    <string id="taom_cardolan_title" text="Кардолан" />
+    <string id="taom_dolguldur_desc" text="Дол-Ґулдур, фортеця тіней і відчаю, височіє як зловісний маяк темної волі Некроманта. Орки та бридкі створіння, що населяють її глибини, вселяють жах у серця всіх." />
+    <string id="taom_dolguldur_name" text="Дол-Ґулдур" />
+    <string id="taom_dolguldur_ruler_title" text="Володар жаху" />
+    <string id="taom_dolguldur_short_name" text="Дол-Ґулдур" />
+    <string id="taom_dolguldur_title" text="Некромантія Дол-Ґулдуру" />
+    <string id="taom_dorwinion_desc" text="Винороби Дорвініону доглядають теплі схили, де Річка Біжить зустрічається з Морем Руну. Їхнє вино пливе річкою в Дейл, до ельфів Морок-лісу та у кожний зал, який може за нього заплатити, і їхні королі багатіють на цьому. Вони тримаються осторонь західних війн і купують мир зі Сходу, коли це необхідно." />
+    <string id="taom_dorwinion_name" text="Дорвініон" />
+    <string id="taom_dorwinion_ruler_title" text="Король" />
+    <string id="taom_dorwinion_short_name" text="Дорвініон" />
+    <string id="taom_dorwinion_title" text="Королівство Дорвініон" />
+    <string id="taom_erebor_desc" text="Самотня Гора, Еребор, є найбільшим з дворфських королівств на півночі. Багата золотом і мітрилом, вона є домом для роду Дуріна. Дворфи Еребору відомі майстри та запеклі воїни, їхні зали відлунюють піснями своїх предків." />
+    <string id="taom_erebor_name" text="Еребор" />
+    <string id="taom_erebor_ruler_title" text="Король" />
+    <string id="taom_erebor_short_name" text="Еребор" />
+    <string id="taom_erebor_title" text="Королівство Еребору" />
+    <string id="taom_eredluin_desc" text="Дворфське королівство Синіх гір. Народ Дуріна створив там Зали Торіна у своєму вигнанні, і в ці дні Широкозубі та Вогнебороди знову тримають Белеґост і Ноґрод. Його лордів мало, а зали бідніші за ті, що на сході, але його ковалі найдавніші на Заході, а їхні сокири не дають гоблінам Синьої Скелі виходити на дороги до Ліндону." />
+    <string id="taom_eredluin_name" text="Еред-Луїн" />
+    <string id="taom_eredluin_ruler_title" text="Король" />
+    <string id="taom_eredluin_short_name" text="Еред-Луїн" />
+    <string id="taom_eredluin_title" text="Королівство Еред-Луїну" />
+    <string id="taom_goblin_desc" text="Ґобліни Високого перевалу зграями наповнюють тунелі під Імлистими горами, породження війська, яким колись керував Великий Ґоблін проти дворфів і подорожніх. Незліченні та люті, вони виливаються з Ґоблінграда, щоб грабувати гірські шляхи." />
+    <string id="taom_goblin_name" text="Ґобліни" />
+    <string id="taom_goblin_ruler_title" text="Великий ґоблін" />
+    <string id="taom_goblin_short_name" text="Ґобліни" />
+    <string id="taom_goblin_title" text="Ґоблінське Царство Високого перевалу" />
+    <string id="taom_gundabad_desc" text="Ґундабад — давня й похмура фортеця орків, що стоїть як бастіон жорстокості та панування. Орки Ґундабаду, виведені для війни та хаосу, збираються під кривавими знаменами." />
+    <string id="taom_gundabad_name" text="Ґундабад" />
+    <string id="taom_gundabad_ruler_title" text="Воєвода" />
+    <string id="taom_gundabad_short_name" text="Ґундабад" />
+    <string id="taom_gundabad_title" text="Ґундабад" />
+    <string id="taom_isengard_desc" text="Ізенґард, фортеця Білого Чарівника Сарумана, стоїть як бастіон сили та амбіцій. Урук-хаї виступають під прапором Білої Руки, їхня дисципліна і жорстокість неперевершені." />
+    <string id="taom_isengard_name" text="Ізенґард" />
+    <string id="taom_isengard_ruler_title" text="Воєвода" />
+    <string id="taom_isengard_short_name" text="Ізенґард" />
+    <string id="taom_isengard_title" text="Володарство Ізенґарду" />
+    <string id="taom_lindon_desc" text="Ліндон, зелена земля на захід від Синіх гір, — остання держава Високих ельфів на берегах Середзем'я. З Сірих Гаваней Мітлонду білі кораблі пливуть у Захід, а Кірдан Кораблебудівник пильнує за світлом Ельдар." />
+    <string id="taom_lindon_name" text="Ліндон" />
+    <string id="taom_lindon_ruler_title" text="Володар Гаваней" />
+    <string id="taom_lindon_short_name" text="Ліндон" />
+    <string id="taom_lindon_title" text="Високе царство Ліндону" />
+    <string id="taom_lothlorien_desc" text="Золотий Ліс примостився між Сріблястою та могутнім Андуїном. Охороняється волею Ґаладріель і Келеборна, він стоїть як бастіон ельфійської грації й непокори — земля, не зворушена часом, де листя не опадає." />
+    <string id="taom_lothlorien_name" text="Лотлорієн" />
+    <string id="taom_lothlorien_ruler_title" text="Пані" />
+    <string id="taom_lothlorien_short_name" text="Лотлорієн" />
+    <string id="taom_lothlorien_title" text="Царство Лотлорієну" />
+    <string id="taom_mirkwood_desc" text="Володіння Морок-лісу зазнало багато лиха протягом років. Під керівництвом Трандуїла лісові ельфи стали відлюдниками й обережними до чужинців. Однак у серці Трандуїла жевріє вогонь, розпалений ще в давні часи Першої Епохи." />
+    <string id="taom_mirkwood_name" text="Ласґален" />
+    <string id="taom_mirkwood_ruler_title" text="Аран" />
+    <string id="taom_mirkwood_short_name" text="Морок-ліс" />
+    <string id="taom_mirkwood_title" text="[Морок-ліс] Володіння" />
+    <string id="taom_mistymountainorcs_desc" text="Орки Імлистих гір тримають високі місця й глибокі печери від Гори Грам до воріт Морії. Виведених для війни в холодних вершинах, вони відповідають на заклик Тіні та прагнуть повернути гори." />
+    <string id="taom_mistymountainorcs_name" text="Орки Імлистих гір" />
+    <string id="taom_mistymountainorcs_ruler_title" text="Воєвода" />
+    <string id="taom_mistymountainorcs_short_name" text="Імлисті орки" />
+    <string id="taom_mistymountainorcs_title" text="Оркська рать Імлистих гір" />
+    <string id="taom_rhudaur_desc" text="Східне з-поміж трьох королівств, на які було розірвано Арнор. Гірське королівство між Гоаруеллом і Гучною Річкою. Його дунедайнські володарі тримають Камет Брін і Кут, а також панують над суворими племенами гірців. У горах живуть тролі, а на всіх перевалах чатують орки." />
+    <string id="taom_rhudaur_name" text="Рудаур" />
+    <string id="taom_rhudaur_ruler_title" text="Король" />
+    <string id="taom_rhudaur_short_name" text="Рудаур" />
+    <string id="taom_rhudaur_title" text="Королівство Рудаура" />
+    <string id="taom_rivendell_desc" text="Сховавшись глибоко в розколинах Імлистих гір, Рівенділ — це Останній привітний дім на Схід від Моря. Заснований Елрондом Напівельфом, він є прихистком проти темряви, що збирається, місцем лікування, знань і тихої сили." />
+    <string id="taom_rivendell_name" text="Імладріс" />
+    <string id="taom_rivendell_ruler_title" text="Володарю" />
+    <string id="taom_rivendell_short_name" text="Імладріс" />
+    <string id="taom_rivendell_title" text="Схов Імладрісу" />
+    <string id="taom_southrhovanion_desc" text="Нортмени Південного Рованіону їздять по широких рівнинах між південними схилами Морок-лісу та Морським Руном. Вони — конярі, родичі Еотеоду, які давно рушили на північ, і вони не забули про Вайнрайдерів, що колись спалили їхні зали." />
+    <string id="taom_southrhovanion_name" text="Південний Рованіон" />
+    <string id="taom_southrhovanion_ruler_title" text="Король" />
+    <string id="taom_southrhovanion_short_name" text="Південний Рованіон" />
+    <string id="taom_southrhovanion_title" text="Королівство Південного Рованіону" />
+    <string id="taom_umbar_desc" text="Умбар — темна гавань корсарів, край, що славиться морською могутністю та підступними амбіціями. Корсари нападають на узбережжя Середзем'я, сіючи жах своїми швидкими кораблями." />
+    <string id="taom_umbar_name" text="Умбар" />
+    <string id="taom_umbar_ruler_title" text="Король корсарів" />
+    <string id="taom_umbar_short_name" text="Умбар" />
+    <string id="taom_umbar_title" text="Гавань Умбару" />
+  </strings>
+</base>

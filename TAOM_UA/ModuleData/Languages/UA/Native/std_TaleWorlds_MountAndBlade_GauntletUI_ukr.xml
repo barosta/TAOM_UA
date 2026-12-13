@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="0pd93SuK" text="Перемкнути присідання"/>
+    <string id="1e12bdjj" text="Знімок екрана збережено в {PATH}"/>
+    <string id="5U8vXv4E" text="Натисніть {KEY}, щоб скасувати"/>
+    <string id="79bODbwZ" text="Фоторежим уже активний."/>
+    <string id="7xU2wu7M" text="Фоторежим недоступний."/>
+    <string id="aogZyZlR" text="Потрібно зачекати {SECONDS} с, щоб знову можна було вигукувати."/>
+    <string id="asCeKZXx" text="Знову увімкнути бойовий інтерфейс"/>
+    <string id="controllerDisconnectedDescriptionXB" text="Будь ласка, під’єднайте контролер знову, щоб продовжити"/>
+    <string id="controllerDisconnectedTitleXB" text="Контролер від’єднано"/>
+    <string id="hvaDkG4w" text="Натисніть будь-яку клавішу."/>
+    <string id="ImQnhIQ5" text="Не можна використовувати фоторежим під час розмови."/>
+    <string id="rZSjkCpw" text="Не можна використовувати фоторежим під час розгортання."/>
+    <string id="WA6Sk6cH" text="Меню читів"/>
+    <string id="WazbgBDJ" text="Недоступно під час катсцен."/>
+    <string id="zmS2FpJH" text="Перемкнути ходьбу"/>
+  </strings>
+</base>

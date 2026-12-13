@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_elu_arena" text="Борець на арені" />
+    <string id="aom_elu_armed_trader" text="Збройний торговець з Еред-Луїну" />
+    <string id="aom_elu_armorer" text="Зброяр" />
+    <string id="aom_elu_barber" text="Цирульник" />
+    <string id="aom_elu_beggar" text="Жебрак" />
+    <string id="aom_elu_blacksmith" text="Коваль" />
+    <string id="aom_elu_caravan_guard" text="Охоронець каравану з Еред-Луїну" />
+    <string id="aom_elu_caravan_master" text="Господар каравану з Еред-Луїну" />
+    <string id="aom_elu_dancer" text="Танцюрист" />
+    <string id="aom_elu_female_beggar" text="Жебрак" />
+    <string id="aom_elu_gamehost" text="Господар гри" />
+    <string id="aom_elu_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_elu_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_elu_guard" text="Вартовий" />
+    <string id="aom_elu_headman_1" text="Бунтівний дворфський староста" />
+    <string id="aom_elu_headman_2" text="Консервативний дворфський староста" />
+    <string id="aom_elu_headman_3" text="Підступний дворфський староста" />
+    <string id="aom_elu_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_elu_merchant" text="Торговець" />
+    <string id="aom_elu_musician" text="Музикант" />
+    <string id="aom_elu_notable_0" text="Обережний дворф-купець" />
+    <string id="aom_elu_notable_0b" text="Дворф-винороб" />
+    <string id="aom_elu_notable_1" text="Безжальний дворф-торговець" />
+    <string id="aom_elu_notable_10" text="Іронічний ватажок дворфської банди" />
+    <string id="aom_elu_notable_11" text="Загрозливий дворф-виконавець покарань" />
+    <string id="aom_elu_notable_12" text="Хитрий дворф-контрабандист" />
+    <string id="aom_elu_notable_13" text="Похмурий ватажок дворфської банди" />
+    <string id="aom_elu_notable_1b" text="Холодний дворф-купець" />
+    <string id="aom_elu_notable_2" text="Дворф, що торгує коштовним камінням" />
+    <string id="aom_elu_notable_21" text="Буркотливий дворф-землевласник" />
+    <string id="aom_elu_notable_22" text="Привітний старійшина дворфів" />
+    <string id="aom_elu_notable_2b" text="Обережний дворф, що торгує рудою" />
+    <string id="aom_elu_notable_3" text="Дворф-купець, який зробив себе сам" />
+    <string id="aom_elu_notable_3b" text="Жартівливий дворф-купець" />
+    <string id="aom_elu_notable_4" text="Кмітливий дворф-купець" />
+    <string id="aom_elu_notable_4b" text="Підступний дворф-купець" />
+    <string id="aom_elu_notable_5" text="Завзятий дворф-знавцезнавець" />
+    <string id="aom_elu_notable_6" text="Суворий старійшина дворфів" />
+    <string id="aom_elu_notable_7" text="Дворф, що зберігає традиції" />
+    <string id="aom_elu_notable_8" text="Буркотливий дворф-коваль" />
+    <string id="aom_elu_notable_9" text="Комунікабельний дворф-майстер" />
+    <string id="aom_elu_notable_gl1" text="Опікунський ватажок дворфів" />
+    <string id="aom_elu_notable_gl4" text="Звіроподібний дворф-хуліган" />
+    <string id="aom_elu_practice_1" text="Боєць для тренування" />
+    <string id="aom_elu_practice_2" text="Боєць для тренування" />
+    <string id="aom_elu_practice_3" text="Боєць для тренування" />
+    <string id="aom_elu_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_elu_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_elu_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_elu_shop_worker" text="Працівник крамниці" />
+    <string id="aom_elu_tavern_wench" text="Тавернянка" />
+    <string id="aom_elu_tavernkeeper" text="Господар таверни" />
+    <string id="aom_elu_town_child" text="Міська дитина" />
+    <string id="aom_elu_town_teen" text="Міський підліток" />
+    <string id="aom_elu_townsman" text="Міщанин" />
+    <string id="aom_elu_townsman_child" text="Міщанин" />
+    <string id="aom_elu_townsman_infant" text="Міщанин" />
+    <string id="aom_elu_townsman_teen" text="Міщанин" />
+    <string id="aom_elu_townswoman" text="Міщанка" />
+    <string id="aom_elu_townswoman_child" text="Міщанка" />
+    <string id="aom_elu_townswoman_infant" text="Міщанка" />
+    <string id="aom_elu_townswoman_teen" text="Міщанка" />
+    <string id="aom_elu_vet_caravan_guard" text="Ветераний охоронець каравану Еред-Луїн" />
+    <string id="aom_elu_village_child" text="Дитина села" />
+    <string id="aom_elu_village_teen" text="Підліток із села" />
+    <string id="aom_elu_village_woman" text="Селючка" />
+    <string id="aom_elu_village_woman_child" text="Дитина села" />
+    <string id="aom_elu_village_woman_teen" text="Підліток із села" />
+    <string id="aom_elu_villager" text="Селянин" />
+    <string id="aom_elu_villager_child" text="Дитина села" />
+    <string id="aom_elu_villager_teen" text="Підліток із села" />
+    <string id="aom_elu_weaponsmith" text="Зброяр" />
+    <string id="aom_eredluin_lord_1" text="Сміливий дворфський лорд" />
+    <string id="aom_eredluin_lord_2" text="Обережний дворфський лорд" />
+  </strings>
+</base>

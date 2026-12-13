@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_spider_brood_brown_name" text="Великий павук" />
+    <string id="taom_spider_brood_forest_name" text="Величезний павук" />
+    <string id="taom_spider_brood_pale_name" text="Бліда Матка-Павучиха" />
+  </strings>
+</base>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_rivendell_lord_1" text="Сміливий ельфійський володар Імладрісу" />
+    <string id="aom_rivendell_lord_2" text="Обережний ельфійський лорд з Імладріса" />
+    <string id="aom_rv_armed_trader" text="[Рівенділ] Озброєний торговець" />
+    <string id="aom_rv_caravan_guard" text="[Рівенділ] Охоронець каравану" />
+    <string id="aom_rv_caravan_master" text="[Рівенділ] Начальник каравану" />
+    <string id="aom_rv_vet_caravan_guard" text="Ветерани охорони каравану Рівенділу" />
+  </strings>
+</base>

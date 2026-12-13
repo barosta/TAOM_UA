@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<base type="string">
+  <tags>
+    <tag language="Українська"/>
+  </tags>
+  <strings>
+    <string id="1gC25EMb" text="Обернутися в цей бік"/>
+    <string id="bUh0x6rA" text="Редактор"/>
+    <string id="Ema5Vd6o" text="Пішки"/>
+    <string id="itoYrj8d" text="Вогонь за власним розсудом"/>
+    <string id="LWVwNcRA" text="Обернені в бік"/>
+    <string id="qWzBa3KT" text="Обернені до ворога"/>
+    <string id="ubTGIdcv" text="Верхи"/>
+    <string id="vbAZwibd" text="Перейти на позицію"/>
+    <string id="VyI0rimN" text="Не стріляти"/>
+    <string id="xsC8Ierj" text="({BATTLE_COMBATANT})"/>
+    <string id="YbpzLHzk" text="Вийти з гри"/>
+  </strings>
+</base>

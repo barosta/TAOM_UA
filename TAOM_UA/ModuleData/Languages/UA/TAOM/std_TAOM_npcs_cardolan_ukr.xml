@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="aom_card_arena" text="Борець на арені" />
+    <string id="aom_card_armed_trader" text="Кардоланський озброєний торговець" />
+    <string id="aom_card_armorer" text="Зброяр" />
+    <string id="aom_card_barber" text="Цирульник" />
+    <string id="aom_card_beggar" text="Жебрак" />
+    <string id="aom_card_blacksmith" text="Коваль" />
+    <string id="aom_card_caravan_guard" text="Охоронець кардоланського каравану" />
+    <string id="aom_card_caravan_master" text="Господар кардоланського каравану" />
+    <string id="aom_card_dancer" text="Танцюрист" />
+    <string id="aom_card_female_beggar" text="Жебрак" />
+    <string id="aom_card_gamehost" text="Господар гри" />
+    <string id="aom_card_gang_bodyguard" text="Охоронець банди" />
+    <string id="aom_card_gear_dummy" text="Манекен спорядження" />
+    <string id="aom_card_guard" text="Вартовий" />
+    <string id="aom_card_headman_1" text="Заколотний голова Кардолана" />
+    <string id="aom_card_headman_2" text="Обережний голова Кардолана" />
+    <string id="aom_card_headman_3" text="Підступний голова Кардолана" />
+    <string id="aom_card_horse_merchant" text="Торговець кіньми" />
+    <string id="aom_card_merchant" text="Торговець" />
+    <string id="aom_card_musician" text="Музикант" />
+    <string id="aom_card_notable_0" text="Розсудливий кардоланський купець" />
+    <string id="aom_card_notable_0b" text="Кардоланський винороб" />
+    <string id="aom_card_notable_1" text="Безжальний кардоланський торговець" />
+    <string id="aom_card_notable_10" text="Знущальний кардоланський розбійник" />
+    <string id="aom_card_notable_11" text="Залякуючий кардоланський пристав" />
+    <string id="aom_card_notable_12" text="Хитрий контрабандист з Кардолану." />
+    <string id="aom_card_notable_13" text="Підступний інтриган з Кардолану." />
+    <string id="aom_card_notable_1b" text="Холодний купець із Кардолану." />
+    <string id="aom_card_notable_2" text="Карас Ґортадський торговець коштовностями." />
+    <string id="aom_card_notable_21" text="Суворий землевласник з Кардолану." />
+    <string id="aom_card_notable_22" text="Привітний старійшина з Кардолану." />
+    <string id="aom_card_notable_2b" text="Мудрий купець із Кардолану." />
+    <string id="aom_card_notable_3" text="Купець, що зробив себе сам з Кардолану." />
+    <string id="aom_card_notable_3b" text="Веселий купець із Кардолану." />
+    <string id="aom_card_notable_4" text="Кмітливий купець з Кардолану." />
+    <string id="aom_card_notable_4b" text="Підступний купець із Кардолану." />
+    <string id="aom_card_notable_5" text="Завзятий кардоланський знавець наук." />
+    <string id="aom_card_notable_6" text="Суворий лорд з Кардолану." />
+    <string id="aom_card_notable_7" text="Кардоланський охоронець традицій." />
+    <string id="aom_card_notable_8" text="Буркотливий ремісник з Карас Ґортаду." />
+    <string id="aom_card_notable_9" text="Обдарований кардоланський майстер." />
+    <string id="aom_card_notable_gl1" text="Захисний ватажок з Кардолану." />
+    <string id="aom_card_notable_gl4" text="Безжальний бандит із Кардолану." />
+    <string id="aom_card_practice_1" text="Боєць для тренування" />
+    <string id="aom_card_practice_2" text="Боєць для тренування" />
+    <string id="aom_card_practice_3" text="Боєць для тренування" />
+    <string id="aom_card_practice_dummy" text="Тренувальний манекен" />
+    <string id="aom_card_prison_guard" text="Вартовий в'язниці" />
+    <string id="aom_card_ransom_broker" text="Посередник з викупу" />
+    <string id="aom_card_shop_worker" text="Працівник крамниці" />
+    <string id="aom_card_tavern_wench" text="Тавернянка" />
+    <string id="aom_card_tavernkeeper" text="Господар таверни" />
+    <string id="aom_card_townsman" text="Міщанин" />
+    <string id="aom_card_townsman_child" text="Міщанин" />
+    <string id="aom_card_townsman_infant" text="Міщанин" />
+    <string id="aom_card_townsman_teen" text="Міщанин" />
+    <string id="aom_card_townswoman" text="Міщанка" />
+    <string id="aom_card_townswoman_child" text="Міщанка" />
+    <string id="aom_card_townswoman_infant" text="Міщанка" />
+    <string id="aom_card_townswoman_teen" text="Міщанка" />
+    <string id="aom_card_vet_caravan_guard" text="Кардоланський ветеран-охоронець караванів." />
+    <string id="aom_card_village_woman" text="Селючка" />
+    <string id="aom_card_village_woman_child" text="Дитина села" />
+    <string id="aom_card_village_woman_teen" text="Підліток із села" />
+    <string id="aom_card_villager" text="Селянин" />
+    <string id="aom_card_villager_child" text="Дитина села" />
+    <string id="aom_card_villager_teen" text="Підліток із села" />
+    <string id="aom_card_weaponsmith" text="Зброяр" />
+    <string id="aom_cardolan_lord_1" text="Сміливий лорд Кардолану" />
+    <string id="aom_cardolan_lord_2" text="Обережний лорд Кардолану" />
+  </strings>
+</base>

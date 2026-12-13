@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+  <tags>
+    <tag language="Українська" />
+  </tags>
+  <strings>
+    <string id="taom_career_abanissa_house_guard" text="Охорона дому Дамудура" />
+    <string id="taom_career_abanissa_house_guard_desc" text="Воїн пустельних племен Дамудуру, чия тактика виснажливої війни знесилює ворогів невпинним тиском і отруєними лезами." />
+    <string id="taom_career_abanissa_ivory_rider" text="Вершник на бику зі Слонової Дороги" />
+    <string id="taom_career_abanissa_ivory_rider_desc" text="Страхітливий вершник з Далекого Гараду, який вганяє великих звірів у ворожі ряди, руйнуючи їхні лави шоком і первісним жахом." />
+    <string id="taom_career_abanissa_jiret_javelineer" text="Джиретський метальник списів" />
+    <string id="taom_career_abanissa_jiret_javelineer_desc" text="Швидкорухливий стрілець з Джірету, який прикриває кавалерію градом списів, перш ніж відступити поза межі досяжності ворожої відповіді." />
+    <string id="taom_career_archer_of_eastbank" text="Стрілець Східного Берега" />
+    <string id="taom_career_archer_of_eastbank_desc" text="Лучник з Долин, який стріляє зі схилів Морок-лісу та берегів Гладдену, продовжуючи традицію бездоганної влучності." />
+    <string id="taom_career_avanc_luth_raider" text="Чемпіон дунландців" />
+    <string id="taom_career_avanc_luth_raider_desc" text="Криваво розмальований стрілець клану Аванц-лут, який кидається в рукопашний бій з нерозсудливою агресією, жертвуючи хірургічною точністю заради сирої дикої сили, що перемагає супротивників через невпинний тиск." />
+    <string id="taom_career_axe_warden_of_beorns_hall" text="Охоронник сокири з Залу Беорна" />
+    <string id="taom_career_axe_warden_of_beorns_hall_desc" text="Кремезний сокирник беорнінгів, який тримає переправи та проходи Долин проти гоблінів і вовків." />
+    <string id="taom_career_balchoth_kan" text="Бальхотський Кан" />
+    <string id="taom_career_balchoth_kan_desc" text="Важкий кавалерійський командир бальхотів, який веде нестримні кінні атаки, підтримуючи залізний бойовий дух незалежно від обставин." />
+    <string id="taom_career_black_uruk_captain" text="Капітан чорного урук-хая" />
+    <string id="taom_career_black_uruk_captain_desc" text="Залізно-м'язистий чемпіон Мордору, який веде загони чорних уруків на прорив, витримуючи поранення, що звалили б менш стійких воїнів, і переломлюючи хід битви через свою грубу перевагу." />
+    <string id="taom_career_blade_dancer" text="Мечник нолдорів" />
+    <string id="taom_career_blade_dancer_desc" text="Граціозний ельфійський воїн, який прослизає крізь битву як тече вода, завдаючи ударів стародавніми мечами, кутими в Першу Епоху." />
+    <string id="taom_career_blademaster_of_ren" text="Мечник Рена" />
+    <string id="taom_career_blademaster_of_ren_desc" text="Точний дуелянт з воїнських дворів Рена, який розправляється з ворогами завдяки прорахованій і смертоносній роботі мечем." />
+    <string id="taom_career_bowman_of_minhiriath" text="Лучник Мінхіріату" />
+    <string id="taom_career_bowman_of_minhiriath_desc" text="Елітний розвідник, що виходить з річкової країни Мінгіріату та влаштовує засідки на дунландських грабіжників із смертельною точністю." />
+    <string id="taom_career_bowman_of_redwater" text="Лучник Червоної Води" />
+    <string id="taom_career_bowman_of_redwater_desc" text="Лучник з Червоної Води, що стріляє зі стін Сіаґету та очеретів річки, продовжуючи традицію бездоганного володіння луком." />
+    <string id="taom_career_captain_of_cameth_brin" text="Капітан Камет Брін" />
+    <string id="taom_career_captain_of_cameth_brin_desc" text="Загартований у боях піхотний офіцер, який тримає вежу Камет Брін проти гір, створюючи порядок з хаосу, коли горять пагорби. Капітан стоїть на лінії там, де інші б зламалися, підбадьорюючи вояків силою власної волі." />
+    <string id="taom_career_captain_of_osgiliath" text="Капітан Осґіліату" />
+    <string id="taom_career_captain_of_osgiliath_desc" text="Загартований у боях піхотний офіцер, який командує передовою обороною Гондору в руїнах Осґіліату, створюючи порядок з хаосу в жорстоких міських боях. Капітан стоїть на лінії там, де інші б зламалися, підбадьорюючи вояків силою власної волі." />
+    <string id="taom_career_cave_troll_master" text="Берсерк з Ґундабаду" />
+    <string id="taom_career_cave_troll_master_desc" text="Жорстокий орчий ватажок з Ґундабаду, який командує печерними тролями в бою, жене їх уперед батогом і хитрістю." />
+    <string id="taom_career_chariot_warlord" text="Воєвода колісниць" />
+    <string id="taom_career_chariot_warlord_desc" text="Командир колісниць із серпом з Ханду, чиї жорстокі штурмові атаки руйнують бойові порядки та розганяють тих, хто вижив, на всі чотири сторони." />
+    <string id="taom_career_clanguard_rider" text="Дунландський вивідувач" />
+    <string id="taom_career_clanguard_rider_desc" text="Швидкий кінний воїн клану, який дошкуляє флангам ворога швидкими набігами, використовуючи перевагу в швидкості та злагодженості дій загонів для порушення бойових порядків перед тим, як піхота клану підійде для вирішального удару." />
+    <string id="taom_career_codyan_legionaire" text="Легіонер Кодяну" />
+    <string id="taom_career_codyan_legionaire_desc" text="Дисциплінований солдат щитової стіни кодянських формувань, який відзначається оборонною згуртованістю, витримуючи удари, поки лінія тримається." />
+    <string id="taom_career_corsair_boarder" text="Корсарський десантник" />
+    <string id="taom_career_corsair_boarder_desc" text="Корсар, що орудує кортиком і штурмує палуби ворожих кораблів з безжальною люттю, забираючи те, чого бажають Корсари." />
+    <string id="taom_career_corsair_captain" text="Капітан Корсарів" />
+    <string id="taom_career_corsair_captain_desc" text="Досвідчений флотський командир, який керує з носу корабля, надихаючи екіпажі обіцянками здобичі та слави у відкритому морі." />
+    <string id="taom_career_corsair_crossbow" text="Арбалет Корсарів" />
+    <string id="taom_career_corsair_crossbow_desc" text="Влучний стрілець флоту Корсарів, який з фатальною точністю прибирає рульових і офіцерів з реї." />
+    <string id="taom_career_craig_crag_stalker" text="Мисливець на скелях Блакитної Скелі" />
+    <string id="taom_career_craig_crag_stalker_desc" text="Підступний гоблін-стрілець, який ховається в гірських ущелинах і прибирає цілі отруйними дротиками та грубими луками." />
+    <string id="taom_career_craig_pit_driver" text="Шахтар Блакитної Скелі" />
+    <string id="taom_career_craig_pit_driver_desc" text="Жорстокий орк-вождь Блакитної Скелі, який командує печерними тролями в бою, підганяючи їх батогом і хитрістю." />
+    <string id="taom_career_craig_warg_master" text="Вершник на варзі з Блакитної Скелі" />
+    <string id="taom_career_craig_warg_master_desc" text="Страхітливий орк-альфа, який їздить на найбільшому варгу в зграї, ведучи дикі полювання через Еред-Луїн." />
+    <string id="taom_career_crossbow_master" text="Майстер арбалету" />
+    <string id="taom_career_crossbow_master_desc" text="Дварфський інженер-воїн з Езґарготу, який володіє майстерськими арбалетами неймовірної сили. Кожен болт виготовлений з точністю." />
+    <string id="taom_career_dale_guardsman" text="Далійський Майстер Меча" />
+    <string id="taom_career_dale_guardsman_desc" text="Непохитний захисник відбудованого міста Дейл, який тримає ворота проти всіх супротивників щитом і списом." />
+    <string id="taom_career_dale_marksman" text="Стрілець Варти Барад-Дуру" />
+    <string id="taom_career_dale_marksman_desc" text="Легендарний лучник з Дейлу, чиї предки вбили Смоґа, продовжуючи традицію бездоганної стрільби." />
+    <string id="taom_career_dale_outrider" text="Далійський Кавалерист" />
+    <string id="taom_career_dale_outrider_desc" text="Кінний патруль північних торгових шляхів, який охороняє каравани між Дейлом і Самотньою Горою." />
+    <string id="taom_career_elk_rider" text="Вершник на Лосі" />
+    <string id="taom_career_elk_rider_desc" text="Кіннотник гвардії Трандуїла, який їздить у бій на великих лісових лосях, пробиваючись крізь підлісок і ворогів." />
+    <string id="taom_career_elven_archer" text="Вартовий нолдорів" />
+    <string id="taom_career_elven_archer_desc" text="Неперевершений стрілець з Імладрісу, чиї стріли летять точно на величезні відстані, керовані століттями практики." />
+    <string id="taom_career_eotheod_windrider" text="Вітроносець еотеодів" />
+    <string id="taom_career_eotheod_windrider_desc" text="Нащадок давніх конярів еотеодів, який їздить у бій з громом поколінь легенд, надихаючи союзників бойовим кличем, що лунає від Еорла Молодого та розганяючи ворогів під копитами нестримної важкої кавалерії." />
+    <string id="taom_career_falathrim_blade_dancer" text="Танцюрист з мечем фалатрімів" />
+    <string id="taom_career_falathrim_blade_dancer_desc" text="Граціозний ельфійський воїн, який прослизає крізь битву як тече вода, завдаючи ударів стародавніми мечами, кутими в Першу Епоху." />
+    <string id="taom_career_falathrim_mariner" text="Морський воїн фалатрімів" />
+    <string id="taom_career_falathrim_mariner_desc" text="Кіннотник дому Кірдана, який їде на війну на швидких ельфійських конях — маяк надії проти тіні." />
+    <string id="taom_career_falathrim_sentinel" text="Вартовий фалатрімів" />
+    <string id="taom_career_falathrim_sentinel_desc" text="Неперевершений стрілець з Мітлонду, чиї стріли летять точно на величезні відстані, керовані століттями практики." />
+    <string id="taom_career_far_harad_halftroll" text="Напівтроль з Гараду" />
+    <string id="taom_career_far_harad_halftroll_desc" text="Жорстокий напівтроль найглибших джунглів Гараду, який витримує покарання, що вбило б менш стійких воїнів, і мститься з мерзенною жорстокістю." />
+    <string id="taom_career_fell_rider" text="Вершник-привид" />
+    <string id="taom_career_fell_rider_desc" text="Страхітливий вершник тіньового війська, який поширює страх кожною атакою, а його кінь оповитий темним туманом." />
+    <string id="taom_career_galadhrim_archer" text="Стрілець Ґаладримів" />
+    <string id="taom_career_galadhrim_archer_desc" text="Елітний лучник Лотлорієну, який висипає срібні стріли з мальнорового пологу, кожна стріла керована світлом Ґаладріель." />
+    <string id="taom_career_goblin_sniper" text="Мисливець на орків з Гундабаду" />
+    <string id="taom_career_goblin_sniper_desc" text="Підступний гоблін-стрілець, який ховається в гірських ущелинах і прибирає цілі отруйними дротиками та грубими луками." />
+    <string id="taom_career_goblin_troll_driver" text="Водій печерних тролів з Ґоблінграду" />
+    <string id="taom_career_goblin_troll_driver_desc" text="Жорстокий вождь орків з Ґоблінграду, який командує печерними тролями в бою, підганяючи їх батогом і хитрощами." />
+    <string id="taom_career_goblin_tunnel_stalker" text="Підземний мисливець з Ґоблінграду" />
+    <string id="taom_career_goblin_tunnel_stalker_desc" text="Підступний гоблін-стрілець, який ховається в гірських ущелинах і прибирає цілі отруйними дротиками та грубими луками." />
+    <string id="taom_career_goblin_warg_master" text="Володар варгів з Ґоблінграду" />
+    <string id="taom_career_goblin_warg_master_desc" text="Страшний альфа-орк, який їздить на найбільшому варзі зграї, очолюючи дикі полювання Імлистими горами." />
+    <string id="taom_career_hewer_of_belegost" text="Сокироборець Белеґосту" />
+    <string id="taom_career_hewer_of_belegost_desc" text="Широкоплечий сокироборець Белеґосту, який розмахує великою киркою в обох руках, пробиваючи щити та орків за ними." />
+    <string id="taom_career_hewer_of_ironwood_hall" text="Сокироборець Залу Залізного Лісу" />
+    <string id="taom_career_hewer_of_ironwood_hall_desc" text="Сокироборець Анґаладу, який розмахує великою сокирою в обох руках, розколюючи щити та орків за ними." />
+    <string id="taom_career_ironguard" text="Залізна Варта" />
+    <string id="taom_career_ironguard_desc" text="Елітний дворфський воїн у куваних з мітрилу обладунках, який захищає глибини Еребору від орків і драконів." />
+    <string id="taom_career_knight_of_arthedain" text="Лицар Артедайну" />
+    <string id="taom_career_knight_of_arthedain_desc" text="Броньований чемпіон Північного королівства, чий грім удару розбив незліченну кількість ворожих лав. Лицар Артедайну поєднує дисципліну Артедайну з гордою традицією кінноти Форностії, стаючи непорушною стіною зі сталі." />
+    <string id="taom_career_knight_of_belfalas" text="Лицар Бельфаласу" />
+    <string id="taom_career_knight_of_belfalas_desc" text="Броньований чемпіон прибережного володіння Бельфалас, чий грім удару розбив незліченну кількість ворожих лав. Лицар Бельфаласу поєднує ґондоріанську дисципліну з гордою традицією кінноти Дол-Амроту, стаючи непорушною стіною зі сталі." />
+    <string id="taom_career_knight_of_cardolan" text="Лицар Кардолану" />
+    <string id="taom_career_knight_of_cardolan_desc" text="Броньований чемпіон південного королівства, чий грім удару розбив незліченну кількість ворожих лав. Лицар Кардолану поєднує дисципліну Кардолану з гордою традицією кінноти Караса Ґортаду, стаючи непорушною стіною зі сталі." />
+    <string id="taom_career_lokhas_drus_marksman" text="Лохас Друський стрілець" />
+    <string id="taom_career_lokhas_drus_marksman_desc" text="Спеціаліст з пробивання броні з корпусу Лохас Дру, який тренується випускати стріли крізь найважчі обладунки на відстані." />
+    <string id="taom_career_mahud_beast_rider" text="Магудський вершник-звіролов" />
+    <string id="taom_career_mahud_beast_rider_desc" text="Страхітливий вершник з Далекого Гараду, який вганяє великих звірів у ворожі ряди, руйнуючи їхні лави шоком і первісним жахом." />
+    <string id="taom_career_marksman_of_aldburg" text="Стрілець Альдурга" />
+    <string id="taom_career_marksman_of_aldburg_desc" text="Важкий лучник гарнізону Альдурга, який опанував мистецтво випускати легкі стріли з високою швидкістю зі смертельною точністю, здатний пробивати обладунки на відстанях, що не залишають ворогам жодного безпечного місця." />
+    <string id="taom_career_marksman_of_westmark" text="Стрілець Західної Марки" />
+    <string id="taom_career_marksman_of_westmark_desc" text="Важкий лучник гарнізону Західної Марки, який опанував мистецтво випускати легкі стріли з високою швидкістю зі смертельною точністю, здатний пробивати обладунки на відстанях, що не залишають ворогам жодного безпечного місця." />
+    <string id="taom_career_misty_deep_marksman" text="Глибокий стрілець Морії" />
+    <string id="taom_career_misty_deep_marksman_desc" text="Підступний гоблін-стрілець, який ховається в гірських ущелинах і прибирає цілі отруйними дротиками та грубими луками." />
+    <string id="taom_career_misty_troll_goad" text="Морійський підбурювач тролів" />
+    <string id="taom_career_misty_troll_goad_desc" text="Жорстокий оркський вождь Морії, який командує печерними тролями в бою, женучи їх уперед батогом і хитрістю." />
+    <string id="taom_career_misty_warg_chieftain" text="Вождь туругів Туманних гір" />
+    <string id="taom_career_misty_warg_chieftain_desc" text="Страшний альфа-орк, який їздить на найбільшому варзі зграї, очолюючи дикі полювання Імлистими горами." />
+    <string id="taom_career_mulkerhili_cultist" text="Культист Мулькергілі" />
+    <string id="taom_career_mulkerhili_cultist_desc" text="Завзятий прихильник обіцянок Єдиного Персня, який черпає з терору голосу Саурона, щоб розбити волю ворога, поєднуючи прокляте стрільництво зі божевільною присутністю, що руйнує бажання боротися." />
+    <string id="taom_career_necromancer_acolyte" text="Послідовник Некроманта" />
+    <string id="taom_career_necromancer_acolyte_desc" text="Злий чаклун, який черпає темні енергії на відстані, сіючи жах і розпад по всьому полі бою." />
+    <string id="taom_career_nogrod_arbalester" text="Вогнебородий арбалетник" />
+    <string id="taom_career_nogrod_arbalester_desc" text="Інженер-воїн з Ноґроду, який володіє майстерськими арбалетами великої сили. Кожна стріла кується в горнах Синіх гір." />
+    <string id="taom_career_olog_hai_warchief" text="Вождь Олог-Хай" />
+    <string id="taom_career_olog_hai_warchief_desc" text="Величезний воєнний троль Олог-Хай, що вривається у найгустішу битву як живий тарарам. Він витримує неймовірні удари та забиває ворогів у землю нищівними махами зверху." />
+    <string id="taom_career_pezarsani_javelineer" text="Пезарсанський дротиконосець" />
+    <string id="taom_career_pezarsani_javelineer_desc" text="Спритний розвідник з Пезарсану, що заслоняє кавалерію градом списів, перш ніж відступити поза межі досяжності для відповіді." />
+    <string id="taom_career_ram_rider" text="Вершник на рамі" />
+    <string id="taom_career_ram_rider_desc" text="Дварфський вершник, що сидить на великій військовій рамі та мчить через вузькі гірські ущелини, де коні не можуть пройти." />
+    <string id="taom_career_ranger_of_ithilien" text="Слідопит Ітілієну" />
+    <string id="taom_career_ranger_of_ithilien_desc" text="Слідопит з Ітілієну, що завдає ударів із тіней і підстерігає ворогів Ґондору зі смертельною точністю." />
+    <string id="taom_career_ranger_of_the_angle" text="Слідопит Кута" />
+    <string id="taom_career_ranger_of_the_angle_desc" text="Слідопит з пагорбів Кута, що підстерігає орків і тролів із гір зі смертельною точністю." />
+    <string id="taom_career_ranger_of_the_north" text="Слідопит Півночі" />
+    <string id="taom_career_ranger_of_the_north_desc" text="Слідопит з диких земель Еріадору, що підстерігає слуг Ангмару зі смертельною точністю." />
+    <string id="taom_career_rank1_abanissa_house_guard" text="Вартовий дому Дамудур" />
+    <string id="taom_career_rank1_abanissa_ivory_rider" text="Приборкувач звірів з Іворі-Роуд" />
+    <string id="taom_career_rank1_abanissa_jiret_javelineer" text="Джиретський метальник списів" />
+    <string id="taom_career_rank1_archer_of_eastbank" text="Лучник Гладдену" />
+    <string id="taom_career_rank1_avanc_luth_raider" text="Розбійник, розмальований фарбами" />
+    <string id="taom_career_rank1_axe_warden_of_beorns_hall" text="Сокироносець Долини" />
+    <string id="taom_career_rank1_balchoth_kan" text="Вершник Бальхот" />
+    <string id="taom_career_rank1_black_uruk_captain" text="Урукський воїн" />
+    <string id="taom_career_rank1_blade_dancer" text="Клинкоборець нолдорів" />
+    <string id="taom_career_rank1_blademaster_of_ren" text="Клинок Рена" />
+    <string id="taom_career_rank1_bowman_of_minhiriath" text="Розвідник Мінгіріату" />
+    <string id="taom_career_rank1_bowman_of_redwater" text="Лучник Червоної Води" />
+    <string id="taom_career_rank1_captain_of_cameth_brin" text="Охтар Останнього Мосту" />
+    <string id="taom_career_rank1_captain_of_osgiliath" text="Охтар Броду" />
+    <string id="taom_career_rank1_cave_troll_master" text="Водій Ями" />
+    <string id="taom_career_rank1_chariot_warlord" text="Водій Серпа" />
+    <string id="taom_career_rank1_clanguard_rider" text="Вивідувач Роду" />
+    <string id="taom_career_rank1_codyan_legionaire" text="Щитоносець Кодіяну" />
+    <string id="taom_career_rank1_corsair_boarder" text="Розбійник палуби" />
+    <string id="taom_career_rank1_corsair_captain" text="Володар Чорного Флоту" />
+    <string id="taom_career_rank1_corsair_crossbow" text="Влучний Гарматник" />
+    <string id="taom_career_rank1_craig_crag_stalker" text="Підземний Засідник" />
+    <string id="taom_career_rank1_craig_pit_driver" text="Водій Ями" />
+    <string id="taom_career_rank1_craig_warg_master" text="Вершник Вовка з Зграї" />
+    <string id="taom_career_rank1_crossbow_master" text="Коваль Болтів" />
+    <string id="taom_career_rank1_dale_guardsman" text="Вартовий Брами Дейлу" />
+    <string id="taom_career_rank1_dale_marksman" text="Лучник Есґароту" />
+    <string id="taom_career_rank1_dale_outrider" text="Вершник Дороги Дейлу" />
+    <string id="taom_career_rank1_elk_rider" text="Вивідувач Лісу" />
+    <string id="taom_career_rank1_elven_archer" text="Лучник нолдорів" />
+    <string id="taom_career_rank1_eotheod_windrider" text="Вершник Марки" />
+    <string id="taom_career_rank1_falathrim_blade_dancer" text="Мечоносець Фалатрімів" />
+    <string id="taom_career_rank1_falathrim_mariner" text="Охтар Мітлонду" />
+    <string id="taom_career_rank1_falathrim_sentinel" text="Лучник Фалатрімів" />
+    <string id="taom_career_rank1_fell_rider" text="Чорний Вершник" />
+    <string id="taom_career_rank1_galadhrim_archer" text="Лучник Ґаладрімів" />
+    <string id="taom_career_rank1_goblin_sniper" text="Підземний Засідник" />
+    <string id="taom_career_rank1_goblin_troll_driver" text="Водій Ями" />
+    <string id="taom_career_rank1_goblin_tunnel_stalker" text="Підземний Засідник" />
+    <string id="taom_career_rank1_goblin_warg_master" text="Вершник Вовка з Зграї" />
+    <string id="taom_career_rank1_hewer_of_belegost" text="Носій Мотики" />
+    <string id="taom_career_rank1_hewer_of_ironwood_hall" text="Сокироносець Залізного Лісу" />
+    <string id="taom_career_rank1_ironguard" text="Глибинний Вартовий" />
+    <string id="taom_career_rank1_knight_of_arthedain" text="Зброєносець Форност-Елдану" />
+    <string id="taom_career_rank1_knight_of_belfalas" text="Зброєносець Дол Амроту" />
+    <string id="taom_career_rank1_knight_of_cardolan" text="Зброєносець Карас Ґортаду" />
+    <string id="taom_career_rank1_lokhas_drus_marksman" text="Лучник Лохас Друсу" />
+    <string id="taom_career_rank1_mahud_beast_rider" text="Приборкувач звірів Магуд" />
+    <string id="taom_career_rank1_marksman_of_aldburg" text="Лучник Східної Країни" />
+    <string id="taom_career_rank1_marksman_of_westmark" text="Лучник Західної Марки" />
+    <string id="taom_career_rank1_misty_deep_marksman" text="Підземний Засідник" />
+    <string id="taom_career_rank1_misty_troll_goad" text="Водій Ями" />
+    <string id="taom_career_rank1_misty_warg_chieftain" text="Вершник Вовка з Зграї" />
+    <string id="taom_career_rank1_mulkerhili_cultist" text="Поклятий у Таємниці" />
+    <string id="taom_career_rank1_necromancer_acolyte" text="Адепт Чаклунства" />
+    <string id="taom_career_rank1_nogrod_arbalester" text="Кузень Болтів Ноґроду" />
+    <string id="taom_career_rank1_olog_hai_warchief" text="Військовий Троль" />
+    <string id="taom_career_rank1_pezarsani_javelineer" text="Пезарсанський Драгун" />
+    <string id="taom_career_rank1_ram_rider" text="Руйнівник Бар'єрів" />
+    <string id="taom_career_rank1_ranger_of_ithilien" text="Розвідник Ітілієну" />
+    <string id="taom_career_rank1_ranger_of_the_angle" text="Розвідник Кута" />
+    <string id="taom_career_rank1_ranger_of_the_north" text="Розвідник Еріадору" />
+    <string id="taom_career_rank1_rider_of_the_fells" text="Зброєносець Кута" />
+    <string id="taom_career_rank1_rider_of_the_vales" text="Вершник Долинних Шляхів" />
+    <string id="taom_career_rank1_rider_of_vidugard" text="Вершник Рівнини" />
+    <string id="taom_career_rank1_rivendell_knight" text="Охтар Імладрісу" />
+    <string id="taom_career_rank1_river_rider_of_seagate" text="Річковий Вершник Сіаґету" />
+    <string id="taom_career_rank1_sentinel" text="Вершник Еґладілу" />
+    <string id="taom_career_rank1_shadow_walker" text="Лісовий Полювальник" />
+    <string id="taom_career_rank1_shadow_warrior" text="Раб Тіні" />
+    <string id="taom_career_rank1_shaghana_beast_rider" text="Приборкувач звірів Сормедану" />
+    <string id="taom_career_rank1_shaghana_chatak_javelineer" text="Хатакський Драгун" />
+    <string id="taom_career_rank1_shaghana_zajana_tribesman" text="Воїн Заджани" />
+    <string id="taom_career_rank1_silvan_archer" text="Лучник Зеленого Лісу" />
+    <string id="taom_career_rank1_snaga_rider" text="Снага" />
+    <string id="taom_career_rank1_spear_warden_of_vinewatch" text="Списник Виноградного Посту" />
+    <string id="taom_career_rank1_steppe_bowmaster" text="Роз'їздник Рівнин" />
+    <string id="taom_career_rank1_tribesman_of_jelut" text="Воїн племені Єлут" />
+    <string id="taom_career_rank1_uruk_berserker" text="Орк, породжений у ямі" />
+    <string id="taom_career_rank1_uruk_crossbow" text="Орк з кузнею-зброєю" />
+    <string id="taom_career_rank1_warden" text="Вартовий Ущелин" />
+    <string id="taom_career_rank1_warden_of_fornost" text="Охтар Північних Рівнин" />
+    <string id="taom_career_rank1_warden_of_the_forest_gate" text="Спис Лісової Брами" />
+    <string id="taom_career_rank1_warden_of_thorins_halls" text="Глибинний Вартовий" />
+    <string id="taom_career_rank1_warden_of_tyrn_gorthad" text="Охтар Броду Сарну" />
+    <string id="taom_career_rank1_warden_of_wainwatch" text="Вартовий Посту Візників" />
+    <string id="taom_career_rank1_warg_pack_leader" text="Вершник Вовка з Зграї" />
+    <string id="taom_career_rank1_warg_scout" text="Вовчий Вершник" />
+    <string id="taom_career_rank1_watchman_of_stangard" text="Вартовий Станґарду" />
+    <string id="taom_career_rank1_wolfskin_hunter" text="Слідопит у Вовчій Шкурі" />
+    <string id="taom_career_rank1_woodward_of_the_forest_road" text="Лучник Тернового Замку" />
+    <string id="taom_career_rank2_abanissa_house_guard" text="Охоронець Каравану" />
+    <string id="taom_career_rank2_abanissa_ivory_rider" text="Візник Мамука" />
+    <string id="taom_career_rank2_abanissa_jiret_javelineer" text="Стрілець-розвідник з метальним списом" />
+    <string id="taom_career_rank2_archer_of_eastbank" text="Яструбоке Око Східного Берега" />
+    <string id="taom_career_rank2_avanc_luth_raider" text="Кланський Берсерк" />
+    <string id="taom_career_rank2_axe_warden_of_beorns_hall" text="Охоронник сокири з Залу Беорна" />
+    <string id="taom_career_rank2_balchoth_kan" text="Капітан Колісниці Балхот" />
+    <string id="taom_career_rank2_black_uruk_captain" text="Чорний урук-хай" />
+    <string id="taom_career_rank2_blade_dancer" text="Клинок Золотої Квітки" />
+    <string id="taom_career_rank2_blademaster_of_ren" text="Клятий Мечник" />
+    <string id="taom_career_rank2_bowman_of_minhiriath" text="Лучник Мінхіріату" />
+    <string id="taom_career_rank2_bowman_of_redwater" text="Яструбоке Око Червоної Води" />
+    <string id="taom_career_rank2_captain_of_cameth_brin" text="Вартовий Пагорбів" />
+    <string id="taom_career_rank2_captain_of_osgiliath" text="Вартовий Осґіліату" />
+    <string id="taom_career_rank2_cave_troll_master" text="Підганяльник тролів Ґундабаду" />
+    <string id="taom_career_rank2_chariot_warlord" text="Воєвода колісниць" />
+    <string id="taom_career_rank2_clanguard_rider" text="Вершник з бойовим прапором кабана" />
+    <string id="taom_career_rank2_codyan_legionaire" text="Ветерани ламелярної броні Кодіану" />
+    <string id="taom_career_rank2_corsair_boarder" text="Корсар Гавані" />
+    <string id="taom_career_rank2_corsair_captain" text="Капітан кораблів" />
+    <string id="taom_career_rank2_corsair_crossbow" text="Влучний стрілець корсарів" />
+    <string id="taom_career_rank2_craig_crag_stalker" text="Слідопит Еред-Луїну" />
+    <string id="taom_career_rank2_craig_pit_driver" text="Підганяльник тролів Блакитної Скелі" />
+    <string id="taom_career_rank2_craig_warg_master" text="Вожак диких вовків" />
+    <string id="taom_career_rank2_crossbow_master" text="Майстер суперечок" />
+    <string id="taom_career_rank2_dale_guardsman" text="Щитоносець Ґіріона" />
+    <string id="taom_career_rank2_dale_marksman" text="Стрілець по драконах" />
+    <string id="taom_career_rank2_dale_outrider" text="Вартовий Північного Шляху" />
+    <string id="taom_career_rank2_elk_rider" text="Охоронець оленів Морок-лісу" />
+    <string id="taom_career_rank2_elven_archer" text="Вартовий Небесного Зводу" />
+    <string id="taom_career_rank2_eotheod_windrider" text="Капітан еореду" />
+    <string id="taom_career_rank2_falathrim_blade_dancer" text="Клинок Золотої Квітки" />
+    <string id="taom_career_rank2_falathrim_mariner" text="Рокен Мітлонду" />
+    <string id="taom_career_rank2_falathrim_sentinel" text="Вартовий Небесного Зводу" />
+    <string id="taom_career_rank2_fell_rider" text="Вершник-привид" />
+    <string id="taom_career_rank2_galadhrim_archer" text="Стрілець з дахів маллорну" />
+    <string id="taom_career_rank2_goblin_sniper" text="Слідопит Високого перевалу" />
+    <string id="taom_career_rank2_goblin_troll_driver" text="Підганяльник тролів Ґоблінграду" />
+    <string id="taom_career_rank2_goblin_tunnel_stalker" text="Слідопит Високого перевалу" />
+    <string id="taom_career_rank2_goblin_warg_master" text="Вожак диких вовків" />
+    <string id="taom_career_rank2_hewer_of_belegost" text="Рубака Белеґосту" />
+    <string id="taom_career_rank2_hewer_of_ironwood_hall" text="Сокироборець Залу Залізного Лісу" />
+    <string id="taom_career_rank2_ironguard" text="Залізна гвардія Еребору" />
+    <string id="taom_career_rank2_knight_of_arthedain" text="Срібний лицар" />
+    <string id="taom_career_rank2_knight_of_belfalas" text="Лебединий лицар" />
+    <string id="taom_career_rank2_knight_of_cardolan" text="Лицар курганів" />
+    <string id="taom_career_rank2_lokhas_drus_marksman" text="Прошивач пластин Луґбурзу" />
+    <string id="taom_career_rank2_mahud_beast_rider" text="Візник Мамука" />
+    <string id="taom_career_rank2_marksman_of_aldburg" text="Стрілець Альдурга" />
+    <string id="taom_career_rank2_marksman_of_westmark" text="Стрілець Західної Марки" />
+    <string id="taom_career_rank2_misty_deep_marksman" text="Слідопит Високого перевалу" />
+    <string id="taom_career_rank2_misty_troll_goad" text="Підбурювач тролів Морії" />
+    <string id="taom_career_rank2_misty_warg_chieftain" text="Вожак диких вовків" />
+    <string id="taom_career_rank2_mulkerhili_cultist" text="Голос Луґбурзу" />
+    <string id="taom_career_rank2_necromancer_acolyte" text="Творець Чорного Подиху" />
+    <string id="taom_career_rank2_nogrod_arbalester" text="Сперечальник Вогняної Бороди" />
+    <string id="taom_career_rank2_olog_hai_warchief" text="Олог-гай" />
+    <string id="taom_career_rank2_pezarsani_javelineer" text="Стрілець-розвідник з метальним списом" />
+    <string id="taom_career_rank2_ram_rider" text="Козачий Вершник" />
+    <string id="taom_career_rank2_ranger_of_ithilien" text="Слідопит Ітілієну" />
+    <string id="taom_career_rank2_ranger_of_the_angle" text="Слідопит Кута" />
+    <string id="taom_career_rank2_ranger_of_the_north" text="Слідопит Півночі" />
+    <string id="taom_career_rank2_rider_of_the_fells" text="Лицар Пустки" />
+    <string id="taom_career_rank2_rider_of_the_vales" text="Вартовий Старого Броду" />
+    <string id="taom_career_rank2_rider_of_vidugard" text="Капітан Вершників" />
+    <string id="taom_career_rank2_rivendell_knight" text="Рокен Імладрісу" />
+    <string id="taom_career_rank2_river_rider_of_seagate" text="Вартовий Прибережного Шляху" />
+    <string id="taom_career_rank2_sentinel" text="Тірит Золотого Лісу" />
+    <string id="taom_career_rank2_shadow_walker" text="Тінь Таур-ну-Фуїну" />
+    <string id="taom_career_rank2_shadow_warrior" text="Слуга Дол-Ґулдуру" />
+    <string id="taom_career_rank2_shaghana_beast_rider" text="Візник Мамука" />
+    <string id="taom_career_rank2_shaghana_chatak_javelineer" text="Стрілець-розвідник з метальним списом" />
+    <string id="taom_career_rank2_shaghana_zajana_tribesman" text="Нападник Піщаної Бурі" />
+    <string id="taom_career_rank2_silvan_archer" text="Сільванський Стрілець" />
+    <string id="taom_career_rank2_snaga_rider" text="Димовий Нападник" />
+    <string id="taom_career_rank2_spear_warden_of_vinewatch" text="Списоносець Виноградного Посту" />
+    <string id="taom_career_rank2_steppe_bowmaster" text="Майстер Степового Луку" />
+    <string id="taom_career_rank2_tribesman_of_jelut" text="Нападник Піщаної Бурі" />
+    <string id="taom_career_rank2_uruk_berserker" text="Бойові урук-хаї" />
+    <string id="taom_career_rank2_uruk_crossbow" text="Стрілець Ортанку" />
+    <string id="taom_career_rank2_warden" text="Вартовий Ло́рієну" />
+    <string id="taom_career_rank2_warden_of_fornost" text="Вартовий Стін" />
+    <string id="taom_career_rank2_warden_of_the_forest_gate" text="Вартовий Лісової Брами" />
+    <string id="taom_career_rank2_warden_of_thorins_halls" text="Вартовий Залів Торіна" />
+    <string id="taom_career_rank2_warden_of_tyrn_gorthad" text="Вартовий Курганів" />
+    <string id="taom_career_rank2_warden_of_wainwatch" text="Вартовий Посту Візників" />
+    <string id="taom_career_rank2_warg_pack_leader" text="Вожак диких вовків" />
+    <string id="taom_career_rank2_warg_scout" text="Розвідник Ізенґарду на вовку-вершнику" />
+    <string id="taom_career_rank2_watchman_of_stangard" text="Вартовий броду Лімлайт" />
+    <string id="taom_career_rank2_wolfskin_hunter" text="Тіньовий Стрілець" />
+    <string id="taom_career_rank2_woodward_of_the_forest_road" text="Павуколов" />
+    <string id="taom_career_rank3_abanissa_house_guard" text="Вождь з Іворівого Трону" />
+    <string id="taom_career_rank3_abanissa_ivory_rider" text="Воєначальник Мумаків" />
+    <string id="taom_career_rank3_abanissa_jiret_javelineer" text="Позолочений Майстер Списів" />
+    <string id="taom_career_rank3_archer_of_eastbank" text="Лучник Долин" />
+    <string id="taom_career_rank3_avanc_luth_raider" text="Вождь Аванґ-лутхів" />
+    <string id="taom_career_rank3_axe_warden_of_beorns_hall" text="Чемпіон Кароку" />
+    <string id="taom_career_rank3_balchoth_kan" text="Варлорд-Кан Балхотів" />
+    <string id="taom_career_rank3_black_uruk_captain" text="Капітан Червоного Ока" />
+    <string id="taom_career_rank3_blade_dancer" text="Мечник Імладрісу" />
+    <string id="taom_career_rank3_blademaster_of_ren" text="Кан Багряного Леза" />
+    <string id="taom_career_rank3_bowman_of_minhiriath" text="Капітан Лучників" />
+    <string id="taom_career_rank3_bowman_of_redwater" text="Лучник Червоної Води" />
+    <string id="taom_career_rank3_captain_of_cameth_brin" text="Капітан Камет Брін" />
+    <string id="taom_career_rank3_captain_of_osgiliath" text="Капітан Осґіліату" />
+    <string id="taom_career_rank3_cave_troll_master" text="Творець Розбитих Тролів" />
+    <string id="taom_career_rank3_chariot_warlord" text="Вайнкан Ханду" />
+    <string id="taom_career_rank3_clanguard_rider" text="Володар Дикого Полювання" />
+    <string id="taom_career_rank3_codyan_legionaire" text="Залізна Стіна Руну" />
+    <string id="taom_career_rank3_corsair_boarder" text="Чорний Грабіжник Умбару" />
+    <string id="taom_career_rank3_corsair_captain" text="Володар Умбару" />
+    <string id="taom_career_rank3_corsair_crossbow" text="Розколювач Натовпу Флотилії" />
+    <string id="taom_career_rank3_craig_crag_stalker" text="Око Блакитної Скелі" />
+    <string id="taom_career_rank3_craig_pit_driver" text="Творець Розбитих Тролів" />
+    <string id="taom_career_rank3_craig_warg_master" text="Володар вовків Дикого Полювання" />
+    <string id="taom_career_rank3_crossbow_master" text="Інженер Залізних Пагорбів" />
+    <string id="taom_career_rank3_dale_guardsman" text="Лицар Дейлу" />
+    <string id="taom_career_rank3_dale_marksman" text="Носій Чорної Стріли" />
+    <string id="taom_career_rank3_dale_outrider" text="Маршал Бардінгів" />
+    <string id="taom_career_rank3_elk_rider" text="Рогатий Володар Ерін Ласґалену" />
+    <string id="taom_career_rank3_elven_archer" text="Охоронець Імладрісу" />
+    <string id="taom_career_rank3_eotheod_windrider" text="Маршал Ріддермарку" />
+    <string id="taom_career_rank3_falathrim_blade_dancer" text="Мечник Мітлонду" />
+    <string id="taom_career_rank3_falathrim_mariner" text="Лицар Золотої Квітки" />
+    <string id="taom_career_rank3_falathrim_sentinel" text="Охоронець Мітлонду" />
+    <string id="taom_career_rank3_fell_rider" text="Тінь Сходу" />
+    <string id="taom_career_rank3_galadhrim_archer" text="Лучник Золотого Лісу" />
+    <string id="taom_career_rank3_goblin_sniper" text="Погляд Ґундабаду" />
+    <string id="taom_career_rank3_goblin_troll_driver" text="Творець Розбитих Тролів" />
+    <string id="taom_career_rank3_goblin_tunnel_stalker" text="Око Ґоблінграду" />
+    <string id="taom_career_rank3_goblin_warg_master" text="Володар вовків Дикого Полювання" />
+    <string id="taom_career_rank3_hewer_of_belegost" text="Руйнівник Каменю Синіх гір" />
+    <string id="taom_career_rank3_hewer_of_ironwood_hall" text="Бойова сокира Емін Дуїру" />
+    <string id="taom_career_rank3_ironguard" text="Стінобійний щит Дуріна" />
+    <string id="taom_career_rank3_knight_of_arthedain" text="Лицар Семи Зірок" />
+    <string id="taom_career_rank3_knight_of_belfalas" text="Лицар Срібного Лебедя" />
+    <string id="taom_career_rank3_knight_of_cardolan" text="Лицар Царів Курганів" />
+    <string id="taom_career_rank3_lokhas_drus_marksman" text="Смерть на Східних Стрілах, освітлених сонцем" />
+    <string id="taom_career_rank3_mahud_beast_rider" text="Воєначальник Мумаків" />
+    <string id="taom_career_rank3_marksman_of_aldburg" text="Охоронець стріл Марки" />
+    <string id="taom_career_rank3_marksman_of_westmark" text="Охоронець стріл Рівнини" />
+    <string id="taom_career_rank3_misty_deep_marksman" text="Погляд Морії" />
+    <string id="taom_career_rank3_misty_troll_goad" text="Творець Розбитих Тролів" />
+    <string id="taom_career_rank3_misty_warg_chieftain" text="Володар вовків Дикого Полювання" />
+    <string id="taom_career_rank3_mulkerhili_cultist" text="Гербт Беззорого Ока" />
+    <string id="taom_career_rank3_necromancer_acolyte" text="Володар Дол-Ґулдуру" />
+    <string id="taom_career_rank3_nogrod_arbalester" text="Коваль Вогняних Бород" />
+    <string id="taom_career_rank3_olog_hai_warchief" text="Вождь Луґбурзу" />
+    <string id="taom_career_rank3_pezarsani_javelineer" text="Червоноводний Майстер Списів" />
+    <string id="taom_career_rank3_ram_rider" text="Передовий Загін Даїна" />
+    <string id="taom_career_rank3_ranger_of_ithilien" text="Капітан Білої Компанії" />
+    <string id="taom_career_rank3_ranger_of_the_angle" text="Капітан Слідопитів Кута" />
+    <string id="taom_career_rank3_ranger_of_the_north" text="Вождь Слідопитів" />
+    <string id="taom_career_rank3_rider_of_the_fells" text="Лицар Пагорбів" />
+    <string id="taom_career_rank3_rider_of_the_vales" text="Маршал Долин" />
+    <string id="taom_career_rank3_rider_of_vidugard" text="Вершник Рованіону" />
+    <string id="taom_career_rank3_rivendell_knight" text="Лицар Золотої Квітки" />
+    <string id="taom_career_rank3_river_rider_of_seagate" text="Маршал Червоної Води" />
+    <string id="taom_career_rank3_sentinel" text="Таліон з Карас Ґаладону" />
+    <string id="taom_career_rank3_shadow_walker" text="Кара Павуків" />
+    <string id="taom_career_rank3_shadow_warrior" text="Чорна Рука Некроманта" />
+    <string id="taom_career_rank3_shaghana_beast_rider" text="Воєначальник Мумаків" />
+    <string id="taom_career_rank3_shaghana_chatak_javelineer" text="Червоноводний Майстер Списів" />
+    <string id="taom_career_rank3_shaghana_zajana_tribesman" text="Вождь Змієподібного Прапора" />
+    <string id="taom_career_rank3_silvan_archer" text="Лучник Ельфійського Короля" />
+    <string id="taom_career_rank3_snaga_rider" text="Тінь Луґбурзу" />
+    <string id="taom_career_rank3_spear_warden_of_vinewatch" text="Капітан Виноградного Дому" />
+    <string id="taom_career_rank3_steppe_bowmaster" text="Бурестріл Кан" />
+    <string id="taom_career_rank3_tribesman_of_jelut" text="Вождь Змієподібного Прапора" />
+    <string id="taom_career_rank3_uruk_berserker" text="Руйнівник Білої Руки" />
+    <string id="taom_career_rank3_uruk_crossbow" text="Влучний Стрілець Білої Руки" />
+    <string id="taom_career_rank3_warden" text="Капітан Вартових Марші" />
+    <string id="taom_career_rank3_warden_of_fornost" text="Охоронець Форносту" />
+    <string id="taom_career_rank3_warden_of_the_forest_gate" text="Капітан Лісового Містечка" />
+    <string id="taom_career_rank3_warden_of_thorins_halls" text="Щит Синіх гір" />
+    <string id="taom_career_rank3_warden_of_tyrn_gorthad" text="Вартовий Тирн Ґортад" />
+    <string id="taom_career_rank3_warden_of_wainwatch" text="Охоронець Східної Рівнини" />
+    <string id="taom_career_rank3_warg_pack_leader" text="Володар вовків Дикого Полювання" />
+    <string id="taom_career_rank3_warg_scout" text="Мисливець Білої Руки" />
+    <string id="taom_career_rank3_watchman_of_stangard" text="Охоронець Східних Маршів" />
+    <string id="taom_career_rank3_wolfskin_hunter" text="Сірий Мисливець Гір" />
+    <string id="taom_career_rank3_woodward_of_the_forest_road" text="Володар Луків Лісових Вартових" />
+    <string id="taom_career_rider_of_the_fells" text="Вершник Пагорбів" />
+    <string id="taom_career_rider_of_the_fells_desc" text="Броньований чемпіон гірського королівства, чий гучний напад розбив незліченні ворожі лави. Вершник Пагорбів поєднує дисципліну Рудауру з гордою традицією кінноти Камет Брін, стаючи непорушною стіною зі сталі." />
+    <string id="taom_career_rider_of_the_vales" text="Вершник Долин" />
+    <string id="taom_career_rider_of_the_vales_desc" text="Кінний патруль Долин, що їздить дорогою Старого Броду та підніжжям Імлистих гір, оберігаючи ферми й каравани від гоблінських нападників." />
+    <string id="taom_career_rider_of_vidugard" text="Вершник Відуґарда" />
+    <string id="taom_career_rider_of_vidugard_desc" text="Північний коняр-володар рівнин на південь від Морок-лісу, що їздить з громом поколінь чабанів, надихаючи союзників бойовим кличем, який розноситься по траві та розганяє ворогів під копитами важкої кінноти." />
+    <string id="taom_career_rivendell_knight" text="Лицар нолдорів" />
+    <string id="taom_career_rivendell_knight_desc" text="Кінний воїн з почту Елронда, що їде на війну на швидких ельфійських конях, стаючи маяком надії проти тіні." />
+    <string id="taom_career_river_rider_of_seagate" text="Річковий Вершник Сіаґету" />
+    <string id="taom_career_river_rider_of_seagate_desc" text="Патрульний берега Червоної Води, який їздить виноградними дорогами та дорогою до Сіаґету, оберігаючи винні каравани від нападників зі сходу." />
+    <string id="taom_career_sentinel" text="Вартовий Золотого Лісу" />
+    <string id="taom_career_sentinel_desc" text="Кінний охоронець, який патрулює кордони Лорієну, їздячи швидко й тихо під золотими навісами." />
+    <string id="taom_career_shadow_walker" text="Тіньовий Блукач" />
+    <string id="taom_career_shadow_walker_desc" text="Лісовий ельф, який непомітно рухається по затемнених стежках Морок-лісу, безшумно усуваючи павуків і орків." />
+    <string id="taom_career_shadow_warrior" text="Тіньовий Воїн" />
+    <string id="taom_career_shadow_warrior_desc" text="Темний чемпіон Дол-Ґулдура, наділений чарами Некромантера, виснажуючи життя всіх, хто стає перед ним." />
+    <string id="taom_career_shaghana_beast_rider" text="Вершник Сормедана на звірі" />
+    <string id="taom_career_shaghana_beast_rider_desc" text="Страхітливий вершник з Далекого Гараду, який вганяє великих звірів у ворожі ряди, руйнуючи їхні лави шоком і первісним жахом." />
+    <string id="taom_career_shaghana_chatak_javelineer" text="Хатакський Драгун" />
+    <string id="taom_career_shaghana_chatak_javelineer_desc" text="Швидконогий розвідник Хатака, який заслоняє кавалерію градом списів перед тим, як відступити поза межі досяжності ворожої відповіді." />
+    <string id="taom_career_shaghana_zajana_tribesman" text="Воїн племен Заджани" />
+    <string id="taom_career_shaghana_zajana_tribesman_desc" text="Вояк пустельних племен Заджани, чия тактика виснажливої війни змушує ворогів відступати під невпинним тиском і отруєними лезами." />
+    <string id="taom_career_silvan_archer" text="Сільванський лучник" />
+    <string id="taom_career_silvan_archer_desc" text="Влучний мисливець Лісового королівства, який завдає смертоносних ударів з верхівок дерев." />
+    <string id="taom_career_snaga_rider" text="Вершник снаги" />
+    <string id="taom_career_snaga_rider_desc" text="Спритний кавалерійський розбійник снаги, який прослизає за ворожі лінії з тривожною тишею, нападаючи на обози та ізольовані загони перед тим, як розтанути в диму Мордору." />
+    <string id="taom_career_spear_warden_of_vinewatch" text="Списоносець Виноградного Посту" />
+    <string id="taom_career_spear_warden_of_vinewatch_desc" text="Відважний захисник Виноградного Посту, який тримає виноградні дороги й мури над Червоною Водою проти набігів і розбійників щитом та списом." />
+    <string id="taom_career_steppe_bowmaster" text="Майстер Степового Луку" />
+    <string id="taom_career_steppe_bowmaster_desc" text="Мобільний лучник рівнин Ханду, який безперервними залпами дошкуляє ворожим лавам, ніколи не затримуючись на місці достатньо довго, щоб його спіймали." />
+    <string id="taom_career_tribesman_of_jelut" text="Воїн племен Єлуту" />
+    <string id="taom_career_tribesman_of_jelut_desc" text="Вояк пустельних племен Єлуту, чия тактика виснажливої війни змушує ворогів відступати під невпинним тиском і отруєними лезами." />
+    <string id="taom_career_uruk_berserker" text="Берсерк урук-хая" />
+    <string id="taom_career_uruk_berserker_desc" text="Урук-хай у шаленій люті, який кидається в бій напролом, стаючи сильнішим з кожною раною, що підживлює нестримний гнів." />
+    <string id="taom_career_uruk_crossbow" text="Арбалетник урук-хая" />
+    <string id="taom_career_uruk_crossbow_desc" text="Дисциплінований стрілець з лука, озброєний залізними арбалетами Сарумана, що завдає нищівних залпів із кузень Ортоанку." />
+    <string id="taom_career_warden" text="Охоронець Лотлорієну" />
+    <string id="taom_career_warden_desc" text="Мовчазний захисник Золотого Лісу, який нападає зненацька, обороняючи кордони Лотлорієну зі стародавнім завзяттям." />
+    <string id="taom_career_warden_of_fornost" text="Охоронець Форносту" />
+    <string id="taom_career_warden_of_fornost_desc" text="Загартований у боях офіцер піхоти, що тримає мури Форносту проти військ Ангмара, створюючи лад із хаосу, коли Північні Пагорби палають. Охоронець стоїть на лінії там, де інші б зламалися, підбадьорюючи воїнів силою власної волі." />
+    <string id="taom_career_warden_of_the_forest_gate" text="Вартовий Лісової Брами" />
+    <string id="taom_career_warden_of_the_forest_gate_desc" text="Відданий охоронець Лісової Брами, який тримає вузьку стежку між деревами проти орків, вовків і павуків щитом та списом." />
+    <string id="taom_career_warden_of_thorins_halls" text="Вартовий Залів Торіна" />
+    <string id="taom_career_warden_of_thorins_halls_desc" text="Елітний дворфський воїн у важких латах із залізного Синього Пагорба, який тримає ворота Залів Торіна проти гоблінів і орків." />
+    <string id="taom_career_warden_of_tyrn_gorthad" text="Вартовий Тирн Ґортад" />
+    <string id="taom_career_warden_of_tyrn_gorthad_desc" text="Загартований у боях офіцер піхоти, що охороняє кургани Тирн Ґортаду та мури Карас Ґортаду, створюючи лад із хаосу, коли палають пагорби. Охоронець стоїть на лінії там, де інші б зламалися, підбадьорюючи воїнів силою власної волі." />
+    <string id="taom_career_warden_of_wainwatch" text="Охоронець Посту Візників" />
+    <string id="taom_career_warden_of_wainwatch_desc" text="Постарілий списак-охоронець Посту Візників, який патрулює Східну рівнину пішки та на коні, оберігаючи східний фланг королівства від вайнрайдерів завдяки витривалості, місцевим знанням і наполегливому утриманню спірної території." />
+    <string id="taom_career_warg_pack_leader" text="Вожак зграї варгів із Ґундабаду" />
+    <string id="taom_career_warg_pack_leader_desc" text="Страшний альфа-орк, який їздить на найбільшому варзі зграї, очолюючи дикі полювання Імлистими горами." />
+    <string id="taom_career_warg_scout" text="Вершник варга" />
+    <string id="taom_career_warg_scout_desc" text="Хитрий вершник-урук, що сидить на швидкому варзі, розвідує попереду армій Ізенгарду та переслідує втікачів." />
+    <string id="taom_career_watchman_of_stangard" text="Вартовий Станґарду" />
+    <string id="taom_career_watchman_of_stangard_desc" text="Постарілий річковий охоронець Станґарда, який патрулює брод через Андуїн на плоскодонці та пішки, оберігаючи східний фланг Рохану завдяки витривалості, місцевим знанням і наполегливому утриманню спірної території." />
+    <string id="taom_career_wolfskin_hunter" text="Стрілець-дунландець" />
+    <string id="taom_career_wolfskin_hunter_desc" text="Терплячий підстерігач, який одягається в вовчі шкури та пересувається туманними гірськими схилами як привид, позначаючи здобич із засідки перед тим, як випустити точно націлену стрілу, яку жертва ніколи не чує." />
+    <string id="taom_career_woodward_of_the_forest_road" text="Лісовий охоронець Лісової Дороги" />
+    <string id="taom_career_woodward_of_the_forest_road_desc" text="Стрілець-лісовик західного Морок-лісу, який стріляє з платформ Лісової Брами та дерев дороги, продовжуючи традицію бездоганної влучності." />
+  </strings>
+</base>
