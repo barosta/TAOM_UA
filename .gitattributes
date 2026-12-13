@@ -1,6 +1,4 @@
 * text=auto
-*.xml text eol=crlf
-*.txt text eol=crlf
 *.md text eol=lf
 *.py text eol=lf
 *.yml text eol=lf
@@ -11,3 +9,7 @@
 *.jpg binary
 *.jpeg binary
 *.zip binary
+
+# Файли модуля мають зберігатися байт-у-байт: їхні SHA-256 внесені в
+# SHA256SUMS.txt і мають збігатися з архівом релізу.
+TAOM_UA/** -text
